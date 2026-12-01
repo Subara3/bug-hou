@@ -154,11 +154,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。chat80.sql_queryでシンボリックリンクから範囲外を読める&lt;br&gt;→ nltk 3.10.4に更新&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.9.4, &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-126302&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[様子見] pip: Duplicate Advisory: Quadratic CPU exhaustion in LegalitySyllableTokenizer.tokenize via unguarded onset reversal loop (MEDIUM)</title>
+<title>pip: Duplicate Advisory: Quadratic CPU exhaustion in LegalitySyllableTokenizer.tokenize via unguarded onset reversal loop (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-x4p7-2mv3-x7px"/>
 <id>urn:bug-hou:GHSA-x4p7-2mv3-x7px</id>
 <updated>2026-11-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。重複した勧告。音節の分割処理でCPUを使いすぎる&lt;br&gt;→ nltk 3.10.4より前が対象なので3.10.4以降に更新&lt;/p&gt;&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-x4p7-2mv3-x7px&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-x4p7-2mv3-x7px&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] pip: Duplicate Advisory: Symlink escape in chat80.sql_query bypasses the pathsec data-root sandbox to read out-of-root SQLite databases (MEDIUM)</title>
@@ -203,11 +203,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NLTKのTree.chomsky_normal_formでCPUを使い切る。HIGH&lt;br&gt;→ NLTKの利用を確認し、3.10.4に更新&lt;/p&gt;&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-126298&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] pip: Duplicate Advisory: Quadratic-time CPU denial of service in ConllCorpusReader SRL instance builder via nested span rescan (HIGH)</title>
+<title>pip: Duplicate Advisory: Quadratic-time CPU denial of service in ConllCorpusReader SRL instance builder via nested span rescan (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-qvhx-rvgc-jhwf"/>
 <id>urn:bug-hou:GHSA-qvhx-rvgc-jhwf</id>
 <updated>2026-11-14T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; ConllCorpusReaderのCPU使い切りの重複情報。HIGH&lt;br&gt;→ NLTKの利用を確認し、3.10.4以降に更新&lt;/p&gt;&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-qvhx-rvgc-jhwf&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-qvhx-rvgc-jhwf&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] pip: NLTK: Symlink escape in YCOECorpusReader lets a psd/pos directory symlink read files outside the corpus root within the data sandbox (HIGH)</title>
@@ -217,11 +217,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NLTKのYCOECorpusReaderでシンボリックリンク経由でコーパス外を読める。HIGH&lt;br&gt;→ NLTKの利用を確認し、3.10.4に更新&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.10.0, &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-126304&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] pip: Duplicate Advisory: Quadratic-time CPU denial of service in NLTK CCG lexicon parser (fromstring) on wide bracket bodies and operator chains (HIGH)</title>
+<title>pip: Duplicate Advisory: Quadratic-time CPU denial of service in NLTK CCG lexicon parser (fromstring) on wide bracket bodies and operator chains (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-jh6r-h4rx-2j3w"/>
 <id>urn:bug-hou:GHSA-jh6r-h4rx-2j3w</id>
 <updated>2026-11-14T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NLTKのCCG辞書の解析でのCPU使い切りの重複情報。HIGH&lt;br&gt;→ NLTKの利用を確認し、3.10.4以降に更新&lt;/p&gt;&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-jh6r-h4rx-2j3w&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-jh6r-h4rx-2j3w&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] pip: NLTK: Quadratic CPU exhaustion in LegalitySyllableTokenizer.tokenize via unguarded onset reversal loop (MEDIUM)</title>
@@ -231,11 +231,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKのLegalitySyllableTokenizerでCPUを使い切る。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.6, &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-126301&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[様子見] pip: Duplicate Advisory: Path Traversal in save_maxent_params / load_maxent_params Allow Arbitrary File READ/WRITE (MEDIUM)</title>
+<title>pip: Duplicate Advisory: Path Traversal in save_maxent_params / load_maxent_params Allow Arbitrary File READ/WRITE (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-g5wx-957h-f4wj"/>
 <id>urn:bug-hou:GHSA-g5wx-957h-f4wj</id>
 <updated>2026-11-14T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKのmaxentパラメータ保存・読込でパスをたどれる重複情報。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-g5wx-957h-f4wj&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-g5wx-957h-f4wj&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] pip: NLTK: BllipParser passes caller-supplied model paths to the bllipparser C extension with no pathsec check, enabling arbitrary read (MEDIUM)</title>
@@ -252,11 +252,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKのTreebankWordTokenizerでCPUを使い切る。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.2.5, &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-126300&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] pip: Duplicate Advisory: BllipParser passes caller-supplied model paths to the bllipparser C extension with no pathsec check, enabling arbitrary read (HIGH)</title>
+<title>pip: Duplicate Advisory: BllipParser passes caller-supplied model paths to the bllipparser C extension with no pathsec check, enabling arbitrary read (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-f7j6-hf97-9v99"/>
 <id>urn:bug-hou:GHSA-f7j6-hf97-9v99</id>
 <updated>2026-11-14T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; BllipParserのモデルのパスで任意のファイルを読める重複情報。HIGH&lt;br&gt;→ NLTKの利用を確認し、3.10.4以降に更新&lt;/p&gt;&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-f7j6-hf97-9v99&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-f7j6-hf97-9v99&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] pip: NLTK: Unbounded CPU consumption in SteppingRecursiveDescentParser.parse() with ambiguous or self-embedding grammars (HIGH)</title>
@@ -280,11 +280,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; YCOECorpusReaderのシンボリックリンク経由の読み出しの重複情報。HIGH&lt;br&gt;→ NLTKの利用を確認し、3.10.4以降に更新&lt;/p&gt;&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-7r4r-6ppg-7ff8&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] pip: Duplicate Advisory: Quadratic-time CPU denial of service in Tree.chomsky_normal_form right-factor binarization via list.pop(0) (HIGH)</title>
+<title>pip: Duplicate Advisory: Quadratic-time CPU denial of service in Tree.chomsky_normal_form right-factor binarization via list.pop(0) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-6665-2vj3-h76r"/>
 <id>urn:bug-hou:GHSA-6665-2vj3-h76r</id>
 <updated>2026-11-14T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Tree.chomsky_normal_formのCPU使い切りの重複情報。HIGH&lt;br&gt;→ NLTKの利用を確認し、3.10.4以降に更新&lt;/p&gt;&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-6665-2vj3-h76r&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;lt; 3.10.4&lt;/p&gt;&lt;p&gt;GHSA-6665-2vj3-h76r&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] pip: Duplicate Advisory: Unbounded CPU consumption in NLTK SteppingRecursiveDescentParser.parse() with ambiguous or self-embedding grammars (HIGH)</title>

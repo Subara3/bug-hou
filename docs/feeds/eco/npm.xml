@@ -7,116 +7,116 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Node.js: codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items (HIGH)</title>
+<title>[要確認] Node.js: codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-vpgh-g3jg-ggx9"/>
 <id>urn:bug-hou:GHSA-vpgh-g3jg-ggx9</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0, codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-114494&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; codebase-memory-mcpのquery_graphでスタックの範囲外書き込み。HIGH&lt;br&gt;→ codebase-memory-mcpを0.9.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0, codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-114494&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: PinePaper MCP: Server-side request forgery in URL fetching (MEDIUM)</title>
+<title>[様子見] Node.js: PinePaper MCP: Server-side request forgery in URL fetching (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-r32g-3hfv-h4jj"/>
 <id>urn:bug-hou:GHSA-r32g-3hfv-h4jj</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@pinepaper.studio/mcp-server &amp;gt;= 1.6.13, &amp;lt;= 1.6.21 → 1.6.22&lt;/p&gt;&lt;p&gt;CVE-2026-137188&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。PinePaper MCPのURL取得でのSSRF&lt;br&gt;→ @pinepaper.studio/mcp-serverを1.6.22に更新&lt;/p&gt;&lt;p&gt;@pinepaper.studio/mcp-server &amp;gt;= 1.6.13, &amp;lt;= 1.6.21 → 1.6.22&lt;/p&gt;&lt;p&gt;CVE-2026-137188&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes (MEDIUM)</title>
+<title>[様子見] Node.js: codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-r2qv-x3rg-p49m"/>
 <id>urn:bug-hou:GHSA-r2qv-x3rg-p49m</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.1-rc.1 → 0.9.1-rc.1, codebase-memory-mcp &amp;lt; 0.10.0 → 0.10.0&lt;/p&gt;&lt;p&gt;CVE-2026-114497&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。Windowsで画面のプロセス終了機能が所有者を確かめない&lt;br&gt;→ codebase-memory-mcpを0.10.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.1-rc.1 → 0.9.1-rc.1, codebase-memory-mcp &amp;lt; 0.10.0 → 0.10.0&lt;/p&gt;&lt;p&gt;CVE-2026-114497&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern` (MEDIUM)</title>
+<title>[様子見] Node.js: Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern` (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-qxr8-q827-836c"/>
 <id>urn:bug-hou:GHSA-qxr8-q827-836c</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;glob &amp;gt;= 13.0.5, &amp;lt;= 14.0.5 → 14.0.6&lt;/p&gt;&lt;p&gt;CVE-2026-137196&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。globのignoreパターンに波かっこ展開の上限がかからない&lt;br&gt;→ globを14.0.6に更新&lt;/p&gt;&lt;p&gt;glob &amp;gt;= 13.0.5, &amp;lt;= 14.0.5 → 14.0.6&lt;/p&gt;&lt;p&gt;CVE-2026-137196&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: mcp-ssh-manager: Remote code execution (RCE) via command injection in the backup subsystem (HIGH)</title>
+<title>[要確認] Node.js: mcp-ssh-manager: Remote code execution (RCE) via command injection in the backup subsystem (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-qwwm-vrm9-4mw8"/>
 <id>urn:bug-hou:GHSA-qwwm-vrm9-4mw8</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mcp-ssh-manager &amp;lt; 3.8.5 → 3.8.5&lt;/p&gt;&lt;p&gt;CVE-2026-129995&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mcp-ssh-managerのバックアップ機能でコマンド注入からコード実行。HIGH&lt;br&gt;→ mcp-ssh-managerを3.8.5に更新&lt;/p&gt;&lt;p&gt;mcp-ssh-manager &amp;lt; 3.8.5 → 3.8.5&lt;/p&gt;&lt;p&gt;CVE-2026-129995&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: isomorphic-git: Arbitrary File Write via Symlink (HIGH)</title>
+<title>[要確認] Node.js: isomorphic-git: Arbitrary File Write via Symlink (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-pvh8-4vwp-j58p"/>
 <id>urn:bug-hou:GHSA-pvh8-4vwp-j58p</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;isomorphic-git &amp;lt; 1.38.8 → 1.38.8&lt;/p&gt;&lt;p&gt;CVE-2026-86017&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; isomorphic-gitでシンボリックリンクを使って任意のファイルを書けるHIGH&lt;br&gt;→ isomorphic-gitを1.38.8に更新&lt;/p&gt;&lt;p&gt;isomorphic-git &amp;lt; 1.38.8 → 1.38.8&lt;/p&gt;&lt;p&gt;CVE-2026-86017&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Vite+: Shell Command Injection via an Unvalidated Registry Version String (HIGH)</title>
+<title>[要確認] Node.js: Vite+: Shell Command Injection via an Unvalidated Registry Version String (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-p79r-mf8q-r78h"/>
 <id>urn:bug-hou:GHSA-p79r-mf8q-r78h</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;vite-plus &amp;gt;= 0.3.3, &amp;lt;= 1.5.0 → 1.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-137190&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Vite+でレジストリのバージョン文字列からシェルコマンドを注入できるHIGH&lt;br&gt;→ vite-plusを1.5.1に更新&lt;/p&gt;&lt;p&gt;vite-plus &amp;gt;= 0.3.3, &amp;lt;= 1.5.0 → 1.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-137190&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line (HIGH)</title>
+<title>[要確認] Node.js: PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-mf4q-589h-8gwx"/>
 <id>urn:bug-hou:GHSA-mf4q-589h-8gwx</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@imrrd/powershell-mcp &amp;lt;= 0.5.2 → 0.5.3, powershell-mcp &amp;lt;= 0.3.2&lt;/p&gt;&lt;p&gt;CVE-2026-137184&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PowerShell MCPでWinRMの認証情報がコマンドラインに見えてしまうHIGH&lt;br&gt;→ @imrrd/powershell-mcpを0.5.3に更新。powershell-mcpは修正版の記載なし&lt;/p&gt;&lt;p&gt;@imrrd/powershell-mcp &amp;lt;= 0.5.2 → 0.5.3, powershell-mcp &amp;lt;= 0.3.2&lt;/p&gt;&lt;p&gt;CVE-2026-137184&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-opcua-client is vulnerable to prototype pollution via fieldsToJson() (LOW)</title>
+<title>[様子見] Node.js: node-opcua-client is vulnerable to prototype pollution via fieldsToJson() (LOW)</title>
 <link href="https://github.com/advisories/GHSA-cv5q-7543-48q4"/>
 <id>urn:bug-hou:GHSA-cv5q-7543-48q4</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-opcua-client &amp;gt;= 2.137.0, &amp;lt; 2.139.0 → 2.139.0, node-opcua-client &amp;gt;= 2.144.0, &amp;lt; 2.145.0 → 2.145.0&lt;/p&gt;&lt;p&gt;CVE-2026-69200&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。node-opcua-clientのfieldsToJson()でのプロトタイプ汚染&lt;br&gt;→ 2.139.0 / 2.145.0 に更新&lt;/p&gt;&lt;p&gt;node-opcua-client &amp;gt;= 2.137.0, &amp;lt; 2.139.0 → 2.139.0, node-opcua-client &amp;gt;= 2.144.0, &amp;lt; 2.145.0 → 2.145.0&lt;/p&gt;&lt;p&gt;CVE-2026-69200&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer (MEDIUM)</title>
+<title>[様子見] Node.js: codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-cjhf-76h2-4hwg"/>
 <id>urn:bug-hou:GHSA-cjhf-76h2-4hwg</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;codebase-memory-mcp &amp;lt; 0.10.0 → 0.10.0, codebase-memory-mcp &amp;lt; 0.10.0 → 0.10.0&lt;/p&gt;&lt;p&gt;CVE-2026-114499&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。.gitignoreの照合が極端に遅くなりインデックス作成が止まる&lt;br&gt;→ codebase-memory-mcpを0.10.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.10.0 → 0.10.0, codebase-memory-mcp &amp;lt; 0.10.0 → 0.10.0&lt;/p&gt;&lt;p&gt;CVE-2026-114499&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity (HIGH)</title>
+<title>[要確認] Node.js: codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-8xwq-xv2x-853r"/>
 <id>urn:bug-hou:GHSA-8xwq-xv2x-853r</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0, codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-114495&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; codebase-memory-mcpの取り込み処理でヒープのバッファあふれ。HIGH&lt;br&gt;→ codebase-memory-mcpを0.9.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0, codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-114495&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir (HIGH)</title>
+<title>[要確認] Node.js: isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-6fxm-h49m-4fg3"/>
 <id>urn:bug-hou:GHSA-6fxm-h49m-4fg3</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;isomorphic-git &amp;lt;= 1.38.6 → 1.38.7&lt;/p&gt;&lt;p&gt;CVE-2026-77355&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; isomorphic-gitでNTFSの別名を使い.gitの中に書き込めるHIGH&lt;br&gt;→ isomorphic-gitを1.38.7以降に更新&lt;/p&gt;&lt;p&gt;isomorphic-git &amp;lt;= 1.38.6 → 1.38.7&lt;/p&gt;&lt;p&gt;CVE-2026-77355&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID (MEDIUM)</title>
+<title>[様子見] Node.js: @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5xhm-p3jx-2fmc"/>
 <id>urn:bug-hou:GHSA-5xhm-p3jx-2fmc</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@zereight/mcp-gitlab &amp;gt;= 2.2.5, &amp;lt;= 2.3.6 → 2.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-137187&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。GitLab用MCPでプロジェクトの許可リストが効かない場合がある&lt;br&gt;→ @zereight/mcp-gitlabを2.3.7に更新&lt;/p&gt;&lt;p&gt;@zereight/mcp-gitlab &amp;gt;= 2.2.5, &amp;lt;= 2.3.6 → 2.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-137187&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry (HIGH)</title>
+<title>[要確認] Node.js: Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-5qr3-w62x-jmwx"/>
 <id>urn:bug-hou:GHSA-5qr3-w62x-jmwx</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;vite-plus &amp;lt;= 1.5.0 → 1.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-137191&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Vite+でパッケージマネージャーを確かめずにダウンロードし、コードを実行するHIGH&lt;br&gt;→ vite-plusを1.5.1に更新&lt;/p&gt;&lt;p&gt;vite-plus &amp;lt;= 1.5.0 → 1.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-137191&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import) (HIGH)</title>
+<title>[要確認] Node.js: mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-4jx9-2fwj-pg4j"/>
 <id>urn:bug-hou:GHSA-4jx9-2fwj-pg4j</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mcp-ssh-manager &amp;lt;= 3.6.6 → 3.6.7&lt;/p&gt;&lt;p&gt;CVE-2026-77383&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mcp-ssh-managerのデータベース用機能でコマンド注入。HIGH&lt;br&gt;→ mcp-ssh-managerを3.6.7以降に更新&lt;/p&gt;&lt;p&gt;mcp-ssh-manager &amp;lt;= 3.6.6 → 3.6.7&lt;/p&gt;&lt;p&gt;CVE-2026-77383&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project (MEDIUM)</title>
+<title>[様子見] Node.js: codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-2vj2-hwgx-6f23"/>
 <id>urn:bug-hou:GHSA-2vj2-hwgx-6f23</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0, codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-114496&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。base_branchからgitのオプションを注入してプロジェクト外に書き込める&lt;br&gt;→ codebase-memory-mcpを0.9.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0, codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-114496&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: @waline/client vulnerable to stored XSS through unsanitized comment edit previews (CRITICAL)</title>

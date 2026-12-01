@@ -7,11 +7,11 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern` (MEDIUM)</title>
+<title>[様子見] npm: Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern` (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-qxr8-q827-836c"/>
 <id>urn:bug-hou:GHSA-qxr8-q827-836c</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;glob &amp;gt;= 13.0.5, &amp;lt;= 14.0.5 → 14.0.6&lt;/p&gt;&lt;p&gt;CVE-2026-137196&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。globのignoreパターンに波かっこ展開の上限がかからない&lt;br&gt;→ globを14.0.6に更新&lt;/p&gt;&lt;p&gt;glob &amp;gt;= 13.0.5, &amp;lt;= 14.0.5 → 14.0.6&lt;/p&gt;&lt;p&gt;CVE-2026-137196&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>npm: Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal (MEDIUM)</title>

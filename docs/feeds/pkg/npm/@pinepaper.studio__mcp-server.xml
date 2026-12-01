@@ -7,10 +7,10 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: PinePaper MCP: Server-side request forgery in URL fetching (MEDIUM)</title>
+<title>[様子見] npm: PinePaper MCP: Server-side request forgery in URL fetching (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-r32g-3hfv-h4jj"/>
 <id>urn:bug-hou:GHSA-r32g-3hfv-h4jj</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@pinepaper.studio/mcp-server &amp;gt;= 1.6.13, &amp;lt;= 1.6.21 → 1.6.22&lt;/p&gt;&lt;p&gt;CVE-2026-137188&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。PinePaper MCPのURL取得でのSSRF&lt;br&gt;→ @pinepaper.studio/mcp-serverを1.6.22に更新&lt;/p&gt;&lt;p&gt;@pinepaper.studio/mcp-server &amp;gt;= 1.6.13, &amp;lt;= 1.6.21 → 1.6.22&lt;/p&gt;&lt;p&gt;CVE-2026-137188&lt;/p&gt;</content>
 </entry>
 </feed>

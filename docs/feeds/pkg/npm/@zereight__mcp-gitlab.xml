@@ -7,10 +7,10 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID (MEDIUM)</title>
+<title>[様子見] npm: @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5xhm-p3jx-2fmc"/>
 <id>urn:bug-hou:GHSA-5xhm-p3jx-2fmc</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@zereight/mcp-gitlab &amp;gt;= 2.2.5, &amp;lt;= 2.3.6 → 2.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-137187&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。GitLab用MCPでプロジェクトの許可リストが効かない場合がある&lt;br&gt;→ @zereight/mcp-gitlabを2.3.7に更新&lt;/p&gt;&lt;p&gt;@zereight/mcp-gitlab &amp;gt;= 2.2.5, &amp;lt;= 2.3.6 → 2.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-137187&lt;/p&gt;</content>
 </entry>
 </feed>

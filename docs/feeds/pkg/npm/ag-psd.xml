@@ -14,10 +14,10 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; ag-psdで細工したPSDの寸法を読むとメモリを使い切る。HIGH&lt;br&gt;→ ag-psdの利用を確認し、31.0.0に更新&lt;/p&gt;&lt;p&gt;ag-psd &amp;lt; 31.0.0 → 31.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-62297&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] npm: ag-psd: Uncontrolled Memory Allocation in PSD Layer Decoding (totalMemoryLimit bypass) (HIGH)</title>
+<title>npm: ag-psd: Uncontrolled Memory Allocation in PSD Layer Decoding (totalMemoryLimit bypass) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-6w3r-6hpr-hp6p"/>
 <id>urn:bug-hou:GHSA-6w3r-6hpr-hp6p</id>
 <updated>2026-11-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。PSDのレイヤー読み込みでメモリ上限をすり抜け、大量に使われる&lt;br&gt;→ ag-psd を 31.0.1 以降に更新&lt;/p&gt;&lt;p&gt;ag-psd &amp;lt;= 31.0.0 → 31.0.1&lt;/p&gt;&lt;p&gt;CVE-2026-63501&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;ag-psd &amp;lt;= 31.0.0 → 31.0.1&lt;/p&gt;&lt;p&gt;CVE-2026-63501&lt;/p&gt;</content>
 </entry>
 </feed>

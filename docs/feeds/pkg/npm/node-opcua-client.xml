@@ -7,10 +7,10 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: node-opcua-client is vulnerable to prototype pollution via fieldsToJson() (LOW)</title>
+<title>[様子見] npm: node-opcua-client is vulnerable to prototype pollution via fieldsToJson() (LOW)</title>
 <link href="https://github.com/advisories/GHSA-cv5q-7543-48q4"/>
 <id>urn:bug-hou:GHSA-cv5q-7543-48q4</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-opcua-client &amp;gt;= 2.137.0, &amp;lt; 2.139.0 → 2.139.0, node-opcua-client &amp;gt;= 2.144.0, &amp;lt; 2.145.0 → 2.145.0&lt;/p&gt;&lt;p&gt;CVE-2026-69200&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。node-opcua-clientのfieldsToJson()でのプロトタイプ汚染&lt;br&gt;→ 2.139.0 / 2.145.0 に更新&lt;/p&gt;&lt;p&gt;node-opcua-client &amp;gt;= 2.137.0, &amp;lt; 2.139.0 → 2.139.0, node-opcua-client &amp;gt;= 2.144.0, &amp;lt; 2.145.0 → 2.145.0&lt;/p&gt;&lt;p&gt;CVE-2026-69200&lt;/p&gt;</content>
 </entry>
 </feed>

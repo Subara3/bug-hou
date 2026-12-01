@@ -7,109 +7,109 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>PHP: TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery (HIGH)</title>
+<title>[要確認] PHP: TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-whc7-2g23-hfwj"/>
 <id>urn:bug-hou:GHSA-whc7-2g23-hfwj</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tastyigniter/ti-ext-payregister &amp;lt; 4.3.1 → 4.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-134021&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; TastyIgniterのMollie決済で注文と金額を確かめず、注文状態を偽れるHIGH&lt;br&gt;→ ti-ext-payregisterを4.3.1に更新&lt;/p&gt;&lt;p&gt;tastyigniter/ti-ext-payregister &amp;lt; 4.3.1 → 4.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-134021&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel (LOW)</title>
+<title>[様子見] PHP: TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel (LOW)</title>
 <link href="https://github.com/advisories/GHSA-w5x6-r6v9-m8mg"/>
 <id>urn:bug-hou:GHSA-w5x6-r6v9-m8mg</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tastyigniter/ti-ext-user &amp;lt; 4.2.0 → 4.2.0, tastyigniter/ti-theme-orange &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-134022&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。パスワード再設定の応答時間でアカウントの有無が分かる&lt;br&gt;→ ti-ext-userを4.2.0、ti-theme-orangeを4.3.0に更新&lt;/p&gt;&lt;p&gt;tastyigniter/ti-ext-user &amp;lt; 4.2.0 → 4.2.0, tastyigniter/ti-theme-orange &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-134022&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: TastyIgniter: Unrestricted outbound URL fetch in Media::addFromUrl() is a latent SSRF gadget (MEDIUM)</title>
+<title>[様子見] PHP: TastyIgniter: Unrestricted outbound URL fetch in Media::addFromUrl() is a latent SSRF gadget (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-rfq9-vxwf-vmg8"/>
 <id>urn:bug-hou:GHSA-rfq9-vxwf-vmg8</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tastyigniter/core &amp;lt; 4.4.4 → 4.4.4&lt;/p&gt;&lt;p&gt;CVE-2026-134024&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。TastyIgniterの外部URL取得でSSRFにつながるおそれ&lt;br&gt;→ tastyigniter/coreを4.4.4に更新&lt;/p&gt;&lt;p&gt;tastyigniter/core &amp;lt; 4.4.4 → 4.4.4&lt;/p&gt;&lt;p&gt;CVE-2026-134024&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization (HIGH)</title>
+<title>[要確認] PHP: NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-p7cw-whjw-crcm"/>
 <id>urn:bug-hou:GHSA-p7cw-whjw-crcm</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.08, &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94598&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NukeVietのiframe srcdocの無害化をすり抜ける保存型XSS。HIGH&lt;br&gt;→ 4.5.12に更新。4.6系は修正版の記載なし&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.08, &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94598&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: NukeViet CMS: Authenticated path traversal to arbitrary file write via S/MIME certificate CN in SMTP settings (MEDIUM)</title>
+<title>[様子見] PHP: NukeViet CMS: Authenticated path traversal to arbitrary file write via S/MIME certificate CN in SMTP settings (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-j79f-jrwm-2f2h"/>
 <id>urn:bug-hou:GHSA-j79f-jrwm-2f2h</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.00, &amp;lt;= 4.6.00 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94563&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。ログインが必要なSMTP設定から任意の場所にファイルを書ける&lt;br&gt;→ 4.6.01に更新&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.00, &amp;lt;= 4.6.00 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94563&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module (HIGH)</title>
+<title>[要確認] PHP: NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-hjxg-4v29-j33c"/>
 <id>urn:bug-hou:GHSA-hjxg-4v29-j33c</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94562&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NukeVietのusersモジュールの独自項目の確認処理からコードを実行できるHIGH&lt;br&gt;→ 4.6.01に更新&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94562&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads (CRITICAL)</title>
+<title>[要確認] PHP: NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-cp55-wmv6-wxpp"/>
 <id>urn:bug-hou:GHSA-cp55-wmv6-wxpp</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94567&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NukeVietのSVGアップロードでの保存型XSS。利用者の少ないCMSのCRITICAL&lt;br&gt;→ 4.5.12に更新。4.6系は修正版の記載なし&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94567&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: NukeViet: Login Lockout Bypass via Untrusted Forwarded-IP Headers (MEDIUM)</title>
+<title>[様子見] PHP: NukeViet: Login Lockout Bypass via Untrusted Forwarded-IP Headers (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-ccf2-6mf6-j78j"/>
 <id>urn:bug-hou:GHSA-ccf2-6mf6-j78j</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.6.00, &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94566&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。転送元IPのヘッダーを信じてログイン制限をすり抜けられる&lt;br&gt;→ 4.6.01に更新&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.6.00, &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94566&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response (HIGH)</title>
+<title>[要確認] PHP: NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-9xfw-vx6g-wpmm"/>
 <id>urn:bug-hou:GHSA-9xfw-vx6g-wpmm</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.6.00 → 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-61832&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NukeVietの拡張ストアの応答を確かめずオブジェクト注入からコード実行。HIGH&lt;br&gt;→ 4.6.00に更新&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.6.00 → 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-61832&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: NukeViet: Pre-authentication SSRF via incomplete X-Forwarded-Host fix (HIGH)</title>
+<title>[要確認] PHP: NukeViet: Pre-authentication SSRF via incomplete X-Forwarded-Host fix (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-8xch-674f-grqr"/>
 <id>urn:bug-hou:GHSA-8xch-674f-grqr</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.6.00, &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94561&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NukeVietでログインなしのSSRF。X-Forwarded-Hostの修正が不完全。HIGH&lt;br&gt;→ 4.6.01に更新&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.6.00, &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94561&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass (HIGH)</title>
+<title>[要確認] PHP: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-7pv3-g7fw-7xhq"/>
 <id>urn:bug-hou:GHSA-7pv3-g7fw-7xhq</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94564&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NukeVietの問い合わせフォームでログインなしの保存型XSS。HIGH&lt;br&gt;→ 4.6.01に更新&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94564&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module (CRITICAL)</title>
+<title>[要確認] PHP: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-662q-v5rm-78gm"/>
 <id>urn:bug-hou:GHSA-662q-v5rm-78gm</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 3.0.0, &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94565&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NukeVietの問い合わせフォームでログインなしの保存型XSS。利用者の少ないCMSのCRITICAL&lt;br&gt;→ 4.6.01に更新&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;gt;= 3.0.0, &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94565&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: TastyIgniter: Password reset code comparison is not constant-time (timing side-channel) (HIGH)</title>
+<title>[要確認] PHP: TastyIgniter: Password reset code comparison is not constant-time (timing side-channel) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-46f8-hgf3-9p6m"/>
 <id>urn:bug-hou:GHSA-46f8-hgf3-9p6m</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tastyigniter/ti-ext-user &amp;lt; 4.2.0 → 4.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-134023&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; TastyIgniterのパスワード再設定コードの比較で時間差から推測されるHIGH&lt;br&gt;→ ti-ext-userを4.2.0に更新&lt;/p&gt;&lt;p&gt;tastyigniter/ti-ext-user &amp;lt; 4.2.0 → 4.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-134023&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter (MEDIUM)</title>
+<title>[様子見] PHP: NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-3q6c-wfxw-7hj6"/>
 <id>urn:bug-hou:GHSA-3q6c-wfxw-7hj6</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.00, &amp;lt; 4.5.13 → 4.5.13, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94599&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。NukeVietのニュース検索での反射型XSS&lt;br&gt;→ 4.5.13に更新。4.6系は修正版の記載なし&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.00, &amp;lt; 4.5.13 → 4.5.13, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94599&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename) (HIGH)</title>
+<title>[要確認] PHP: NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-2cvj-x8hg-6wcq"/>
 <id>urn:bug-hou:GHSA-2cvj-x8hg-6wcq</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94597&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NukeVietの画像アップロードの確認をすり抜けてコードを実行できるHIGH&lt;br&gt;→ 4.5.12に更新。4.6系は修正版の記載なし&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94597&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] PHP: TastyIgniter permits Path Traversal in Media Upload (HIGH)</title>
