@@ -4,8 +4,113 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/composer.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/composer.xml</id>
-<updated>2026-11-26T00:00:00Z</updated>
+<updated>2026-12-01T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>PHP: TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-whc7-2g23-hfwj"/>
+<id>urn:bug-hou:GHSA-whc7-2g23-hfwj</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tastyigniter/ti-ext-payregister &amp;lt; 4.3.1 → 4.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-134021&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel (LOW)</title>
+<link href="https://github.com/advisories/GHSA-w5x6-r6v9-m8mg"/>
+<id>urn:bug-hou:GHSA-w5x6-r6v9-m8mg</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tastyigniter/ti-ext-user &amp;lt; 4.2.0 → 4.2.0, tastyigniter/ti-theme-orange &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-134022&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: TastyIgniter: Unrestricted outbound URL fetch in Media::addFromUrl() is a latent SSRF gadget (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-rfq9-vxwf-vmg8"/>
+<id>urn:bug-hou:GHSA-rfq9-vxwf-vmg8</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tastyigniter/core &amp;lt; 4.4.4 → 4.4.4&lt;/p&gt;&lt;p&gt;CVE-2026-134024&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-p7cw-whjw-crcm"/>
+<id>urn:bug-hou:GHSA-p7cw-whjw-crcm</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.08, &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94598&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: NukeViet CMS: Authenticated path traversal to arbitrary file write via S/MIME certificate CN in SMTP settings (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-j79f-jrwm-2f2h"/>
+<id>urn:bug-hou:GHSA-j79f-jrwm-2f2h</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.00, &amp;lt;= 4.6.00 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94563&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-hjxg-4v29-j33c"/>
+<id>urn:bug-hou:GHSA-hjxg-4v29-j33c</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94562&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-cp55-wmv6-wxpp"/>
+<id>urn:bug-hou:GHSA-cp55-wmv6-wxpp</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94567&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: NukeViet: Login Lockout Bypass via Untrusted Forwarded-IP Headers (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-ccf2-6mf6-j78j"/>
+<id>urn:bug-hou:GHSA-ccf2-6mf6-j78j</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.6.00, &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94566&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-9xfw-vx6g-wpmm"/>
+<id>urn:bug-hou:GHSA-9xfw-vx6g-wpmm</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.6.00 → 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-61832&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: NukeViet: Pre-authentication SSRF via incomplete X-Forwarded-Host fix (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-8xch-674f-grqr"/>
+<id>urn:bug-hou:GHSA-8xch-674f-grqr</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.6.00, &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94561&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-7pv3-g7fw-7xhq"/>
+<id>urn:bug-hou:GHSA-7pv3-g7fw-7xhq</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94564&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-662q-v5rm-78gm"/>
+<id>urn:bug-hou:GHSA-662q-v5rm-78gm</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 3.0.0, &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94565&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: TastyIgniter: Password reset code comparison is not constant-time (timing side-channel) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-46f8-hgf3-9p6m"/>
+<id>urn:bug-hou:GHSA-46f8-hgf3-9p6m</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tastyigniter/ti-ext-user &amp;lt; 4.2.0 → 4.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-134023&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-3q6c-wfxw-7hj6"/>
+<id>urn:bug-hou:GHSA-3q6c-wfxw-7hj6</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.00, &amp;lt; 4.5.13 → 4.5.13, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94599&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-2cvj-x8hg-6wcq"/>
+<id>urn:bug-hou:GHSA-2cvj-x8hg-6wcq</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94597&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] PHP: TastyIgniter permits Path Traversal in Media Upload (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-rj59-9f77-mvg5"/>
@@ -250,110 +355,5 @@
 <id>urn:bug-hou:GHSA-qqrg-8jpm-8mph</id>
 <updated>2026-11-17T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。XHTMLのdata URIを使ったXSS&lt;br&gt;→ silverstripe/frameworkを6.2.13に更新&lt;/p&gt;&lt;p&gt;silverstripe/framework &amp;lt; 6.2.13 → 6.2.13&lt;/p&gt;&lt;p&gt;CVE-2026-88987&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: EGroupware: User-Controlled Identity Provider Selection in SAML Authentication (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-pr4x-6fj4-gm4h"/>
-<id>urn:bug-hou:GHSA-pr4x-6fj4-gm4h</id>
-<updated>2026-11-17T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; EGroupwareのSAML認証で利用者がIdPを選べてしまう。MEDIUM&lt;br&gt;→ 使っているなら23.1.20260601 / 26.6.20260616 に更新&lt;/p&gt;&lt;p&gt;egroupware/egroupware &amp;lt; 23.1.20260601 → 23.1.20260601, egroupware/egroupware &amp;gt;= 26.0.20251208, &amp;lt; 26.6.20260616 → 26.6.20260616&lt;/p&gt;&lt;p&gt;CVE-2026-63672&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: Silverstripe Framework: RCE via i18nTextCollectorTask writer parameter (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-c94f-87xg-65wf"/>
-<id>urn:bug-hou:GHSA-c94f-87xg-65wf</id>
-<updated>2026-11-17T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; SilverstripeのHIGHのRCE。i18nTextCollectorTaskのwriter引数経由&lt;br&gt;→ silverstripe/frameworkを6.2.13に更新&lt;/p&gt;&lt;p&gt;silverstripe/framework &amp;gt;= 6.0.0, &amp;lt; 6.2.13 → 6.2.13&lt;/p&gt;&lt;p&gt;CVE-2026-91115&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Filament Curator: Stored XSS via unsanitized SVG upload served inline (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-8vm9-f75m-5h2m"/>
-<id>urn:bug-hou:GHSA-8vm9-f75m-5h2m</id>
-<updated>2026-11-17T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Filament CuratorでSVGアップロードによる保存型XSS。MEDIUM&lt;br&gt;→ 使っているなら5.1.2 / 4.1.2 / 3.7.9 に更新&lt;/p&gt;&lt;p&gt;awcodes/filament-curator &amp;gt;= 5.0.0, &amp;lt;= 5.1.1 → 5.1.2, awcodes/filament-curator &amp;gt;= 4.0.0, &amp;lt;= 4.1.1 → 4.1.2, awcodes/filament-curator &amp;gt;= 3.0.0, &amp;lt;= 3.7.8 → 3.7.9&lt;/p&gt;&lt;p&gt;CVE-2026-69241&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Filament Curator: Cross-tenant media metadata disclosure via Curator picker search (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-828w-6qgx-3rcf"/>
-<id>urn:bug-hou:GHSA-828w-6qgx-3rcf</id>
-<updated>2026-11-17T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Filament Curatorの検索で別テナントのメディア情報が見える。MEDIUM&lt;br&gt;→ 使っているなら5.1.1 / 4.1.1 / 3.7.8 に更新&lt;/p&gt;&lt;p&gt;awcodes/filament-curator &amp;gt;= 5.0.0, &amp;lt; 5.1.1 → 5.1.1, awcodes/filament-curator &amp;gt;= 4.0.0, &amp;lt; 4.1.1 → 4.1.1, awcodes/filament-curator &amp;gt;= 3.2.4, &amp;lt; 3.7.8 → 3.7.8&lt;/p&gt;&lt;p&gt;CVE-2026-63389&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Silverstripe Framework: User-controlled ClassName allows unauthorized record type change (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-4qv2-g5vp-wjjw"/>
-<id>urn:bug-hou:GHSA-4qv2-g5vp-wjjw</id>
-<updated>2026-11-17T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。ClassNameを書き換えてレコードの種類を変えられる&lt;br&gt;→ silverstripe/frameworkを6.2.13に更新&lt;/p&gt;&lt;p&gt;silverstripe/framework &amp;lt; 6.2.13 → 6.2.13&lt;/p&gt;&lt;p&gt;CVE-2026-91113&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Silverstripe Framework: Auth bypass GridFieldDetailForm (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-3qh3-54qg-gpq3"/>
-<id>urn:bug-hou:GHSA-3qh3-54qg-gpq3</id>
-<updated>2026-11-17T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。GridFieldDetailFormでの認可の回避&lt;br&gt;→ silverstripe/frameworkを6.2.13に更新&lt;/p&gt;&lt;p&gt;silverstripe/framework &amp;lt; 6.2.13 → 6.2.13&lt;/p&gt;&lt;p&gt;CVE-2026-88989&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Laravel: Task Output Injection - Concurrency Process (LOW)</title>
-<link href="https://github.com/advisories/GHSA-63hm-g96r-2m2q"/>
-<id>urn:bug-hou:GHSA-63hm-g96r-2m2q</id>
-<updated>2026-11-13T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LaravelのConcurrencyのタスク出力への注入でLOW&lt;br&gt;→ 12.71.0 / 13.40.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.71.0 → 12.71.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.40.0 → 13.40.0&lt;/p&gt;&lt;p&gt;CVE-2026-128083&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: code16/sharp: Arbitrary class instantiation through the embed_key API parameter (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-h24v-f482-8cwf"/>
-<id>urn:bug-hou:GHSA-h24v-f482-8cwf</id>
-<updated>2026-11-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。code16/sharpのembed_keyで任意クラスを生成できる&lt;br&gt;→ code16/sharpを9.23.0（10系は10.0.0-beta.4）以降に更新&lt;/p&gt;&lt;p&gt;code16/sharp &amp;lt; 9.23.0 → 9.23.0, code16/sharp &amp;gt;= 10.0.0-beta.1, &amp;lt; 10.0.0-beta.4 → 10.0.0-beta.4&lt;/p&gt;&lt;p&gt;CVE-2026-84974&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: code16/sharp: Server-side request forgery through an unanchored autocomplete endpoint check (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-g6f8-c3x9-jv7f"/>
-<id>urn:bug-hou:GHSA-g6f8-c3x9-jv7f</id>
-<updated>2026-11-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。code16/sharpのautocomplete経由のSSRF&lt;br&gt;→ code16/sharpを9.23.0（10系は10.0.0-beta.4）以降に更新&lt;/p&gt;&lt;p&gt;code16/sharp &amp;lt; 9.23.0 → 9.23.0, code16/sharp &amp;gt;= 10.0.0-beta.1, &amp;lt; 10.0.0-beta.4 → 10.0.0-beta.4&lt;/p&gt;&lt;p&gt;CVE-2026-84987&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: FileGator: Missing authorization in GET /batchdownload allows cross-user retrieval of another user's archive (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-f74m-x83r-c4v4"/>
-<id>urn:bug-hou:GHSA-f74m-x83r-c4v4</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。FileGatorで他の利用者のまとめてダウンロードを取得できる&lt;br&gt;→ filegator/filegator を 7.15.0 以降に更新&lt;/p&gt;&lt;p&gt;filegator/filegator &amp;lt;= 7.14.4 → 7.15.0&lt;/p&gt;&lt;p&gt;CVE-2026-94618&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: FileGator: Missing authorization in POST /upload allows cross-user read and deletion of temporary files (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-44r8-3p76-84mw"/>
-<id>urn:bug-hou:GHSA-44r8-3p76-84mw</id>
-<updated>2026-11-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。FileGatorで他の利用者の一時ファイルを読めたり消せたりする&lt;br&gt;→ filegator/filegator を 7.15.0 以降に更新&lt;/p&gt;&lt;p&gt;filegator/filegator &amp;lt;= 7.14.4 → 7.15.0&lt;/p&gt;&lt;p&gt;CVE-2026-94619&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: AdminNeo: CSRF Token Secret Recoverable from Single Observed Token, Enabling Cross-Site Request Forgery (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-wm25-49w3-5qrg"/>
-<id>urn:bug-hou:GHSA-wm25-49w3-5qrg</id>
-<updated>2026-10-30T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; AdminNeoのCSRFトークン秘密が推測可能。MEDIUM&lt;br&gt;→ AdminNeo 5.5.1に更新&lt;/p&gt;&lt;p&gt;adminneo-org/adminneo &amp;lt; 5.5.1 → 5.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-96629&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: AdminNeo Vulnerable to XSS via Rogue MySQL Server Version String (CSP Nonce Bypass) (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-rx7m-wxwq-vxr9"/>
-<id>urn:bug-hou:GHSA-rx7m-wxwq-vxr9</id>
-<updated>2026-10-30T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; AdminNeoで不正MySQLサーバーのバージョン文字列からXSS。HIGH&lt;br&gt;→ AdminNeo 5.5.1に更新&lt;/p&gt;&lt;p&gt;adminneo-org/adminneo &amp;lt; 5.5.1 → 5.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-96632&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: AdminNeo: RCE via SQLite VACUUM INTO (ATTACH Blocklist Bypass) (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-q5mp-gfjf-cf2j"/>
-<id>urn:bug-hou:GHSA-q5mp-gfjf-cf2j</id>
-<updated>2026-10-30T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; AdminNeoでSQLiteのVACUUM INTOによるRCE。HIGH&lt;br&gt;→ AdminNeo 5.5.1に更新&lt;/p&gt;&lt;p&gt;adminneo-org/adminneo &amp;lt; 5.5.1 → 5.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-96630&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: AdminNeo SQLite: multi_query Incorrect Check of Function Return Value RCE (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-p96f-p2p2-2g3h"/>
-<id>urn:bug-hou:GHSA-p96f-p2p2-2g3h</id>
-<updated>2026-10-30T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; AdminNeoのSQLite関連RCE。MEDIUM&lt;br&gt;→ AdminNeo 5.5.1に更新&lt;/p&gt;&lt;p&gt;adminneo-org/adminneo &amp;lt; 5.5.1 → 5.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-96634&lt;/p&gt;</content>
 </entry>
 </feed>

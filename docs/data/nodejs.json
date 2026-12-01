@@ -52,6 +52,361 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-qxr8-q827-836c",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-137196",
+   "summary": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
+   "severity": "MEDIUM",
+   "score": 6.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
+   "kev": false,
+   "packages": [
+    {
+     "name": "glob",
+     "range": ">= 13.0.5, <= 14.0.5",
+     "fixed": "14.0.6"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-p79r-mf8q-r78h",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-137190",
+   "summary": "Vite+: Shell Command Injection via an Unvalidated Registry Version String",
+   "severity": "HIGH",
+   "score": 7.0,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-p79r-mf8q-r78h",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vite-plus",
+     "range": ">= 0.3.3, <= 1.5.0",
+     "fixed": "1.5.1"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-5qr3-w62x-jmwx",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-137191",
+   "summary": "Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
+   "severity": "HIGH",
+   "score": 7.8,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-5qr3-w62x-jmwx",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vite-plus",
+     "range": "<= 1.5.0",
+     "fixed": "1.5.1"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-r32g-3hfv-h4jj",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-137188",
+   "summary": "PinePaper MCP: Server-side request forgery in URL fetching",
+   "severity": "MEDIUM",
+   "score": 6.1,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:N/A:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@pinepaper.studio/mcp-server",
+     "range": ">= 1.6.13, <= 1.6.21",
+     "fixed": "1.6.22"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-5xhm-p3jx-2fmc",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-137187",
+   "summary": "@zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
+   "severity": "MEDIUM",
+   "score": 5.4,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-5xhm-p3jx-2fmc",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@zereight/mcp-gitlab",
+     "range": ">= 2.2.5, <= 2.3.6",
+     "fixed": "2.3.7"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-cjhf-76h2-4hwg",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-114499",
+   "summary": "codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
+   "severity": "MEDIUM",
+   "score": 5.5,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg",
+   "kev": false,
+   "packages": [
+    {
+     "name": "codebase-memory-mcp",
+     "range": "< 0.10.0",
+     "fixed": "0.10.0"
+    },
+    {
+     "name": "codebase-memory-mcp",
+     "range": "< 0.10.0",
+     "fixed": "0.10.0"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-r2qv-x3rg-p49m",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-114497",
+   "summary": "codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
+   "severity": "MEDIUM",
+   "score": 5.5,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m",
+   "kev": false,
+   "packages": [
+    {
+     "name": "codebase-memory-mcp",
+     "range": "< 0.9.1-rc.1",
+     "fixed": "0.9.1-rc.1"
+    },
+    {
+     "name": "codebase-memory-mcp",
+     "range": "< 0.10.0",
+     "fixed": "0.10.0"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-2vj2-hwgx-6f23",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-114496",
+   "summary": "codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
+   "severity": "MEDIUM",
+   "score": 5.5,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-2vj2-hwgx-6f23",
+   "kev": false,
+   "packages": [
+    {
+     "name": "codebase-memory-mcp",
+     "range": "< 0.9.0",
+     "fixed": "0.9.0"
+    },
+    {
+     "name": "codebase-memory-mcp",
+     "range": "< 0.9.0",
+     "fixed": "0.9.0"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-8xwq-xv2x-853r",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-114495",
+   "summary": "codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
+   "severity": "HIGH",
+   "score": 7.8,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-8xwq-xv2x-853r",
+   "kev": false,
+   "packages": [
+    {
+     "name": "codebase-memory-mcp",
+     "range": "< 0.9.0",
+     "fixed": "0.9.0"
+    },
+    {
+     "name": "codebase-memory-mcp",
+     "range": "< 0.9.0",
+     "fixed": "0.9.0"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-vpgh-g3jg-ggx9",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-114494",
+   "summary": "codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items",
+   "severity": "HIGH",
+   "score": 7.8,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-vpgh-g3jg-ggx9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "codebase-memory-mcp",
+     "range": "< 0.9.0",
+     "fixed": "0.9.0"
+    },
+    {
+     "name": "codebase-memory-mcp",
+     "range": "< 0.9.0",
+     "fixed": "0.9.0"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-mf4q-589h-8gwx",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-137184",
+   "summary": "PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
+   "severity": "HIGH",
+   "score": 7.8,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-mf4q-589h-8gwx",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@imrrd/powershell-mcp",
+     "range": "<= 0.5.2",
+     "fixed": "0.5.3"
+    },
+    {
+     "name": "powershell-mcp",
+     "range": "<= 0.3.2",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-qwwm-vrm9-4mw8",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-129995",
+   "summary": "mcp-ssh-manager: Remote code execution (RCE) via command injection in the backup subsystem",
+   "severity": "HIGH",
+   "score": 8.8,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-qwwm-vrm9-4mw8",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mcp-ssh-manager",
+     "range": "< 3.8.5",
+     "fixed": "3.8.5"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-pvh8-4vwp-j58p",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-86017",
+   "summary": "isomorphic-git: Arbitrary File Write via Symlink",
+   "severity": "HIGH",
+   "score": 8.0,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-pvh8-4vwp-j58p",
+   "kev": false,
+   "packages": [
+    {
+     "name": "isomorphic-git",
+     "range": "< 1.38.8",
+     "fixed": "1.38.8"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-4jx9-2fwj-pg4j",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-77383",
+   "summary": "mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import)",
+   "severity": "HIGH",
+   "score": 8.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-4jx9-2fwj-pg4j",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mcp-ssh-manager",
+     "range": "<= 3.6.6",
+     "fixed": "3.6.7"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-6fxm-h49m-4fg3",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-77355",
+   "summary": "isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir",
+   "severity": "HIGH",
+   "score": 8.8,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-6fxm-h49m-4fg3",
+   "kev": false,
+   "packages": [
+    {
+     "name": "isomorphic-git",
+     "range": "<= 1.38.6",
+     "fixed": "1.38.7"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-cv5q-7543-48q4",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-69200",
+   "summary": "node-opcua-client is vulnerable to prototype pollution via fieldsToJson()",
+   "severity": "LOW",
+   "score": 3.7,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-cv5q-7543-48q4",
+   "kev": false,
+   "packages": [
+    {
+     "name": "node-opcua-client",
+     "range": ">= 2.137.0, < 2.139.0",
+     "fixed": "2.139.0"
+    },
+    {
+     "name": "node-opcua-client",
+     "range": ">= 2.144.0, < 2.145.0",
+     "fixed": "2.145.0"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "GHSA-crj3-q72p-ggqm",
    "ecosystem": "npm",
    "cve": "CVE-2026-64670",
@@ -2135,371 +2490,6 @@
     }
    ],
    "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-9wg5-mj3p-v49q",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-118774",
-   "summary": "Forge: Certificate signature verified with the issuer's RSA signature scheme",
-   "severity": "LOW",
-   "score": 3.7,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-9wg5-mj3p-v49q",
-   "kev": false,
-   "packages": [
-    {
-     "name": "node-forge",
-     "range": "<= 1.4.0",
-     "fixed": "1.4.1"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-2vgq-wchc-25w7",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-118776",
-   "summary": "Forge: Incomplete PKCS#7 padding validation in AES/DES CBC and ECB decryption",
-   "severity": "LOW",
-   "score": 3.7,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-2vgq-wchc-25w7",
-   "kev": false,
-   "packages": [
-    {
-     "name": "node-forge",
-     "range": "<= 1.4.0",
-     "fixed": "1.4.1"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-h46v-rmh6-fq4f",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-119189",
-   "summary": "Forge: X.509 pathLenConstraint not enforced by verifyCertificateChain() for CA certificates without keyUsage",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-h46v-rmh6-fq4f",
-   "kev": false,
-   "packages": [
-    {
-     "name": "node-forge",
-     "range": "<= 1.4.0",
-     "fixed": "1.4.1"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-rhr8-3pm8-cq29",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-119191",
-   "summary": "Forge: ASN.1 resource exhaustion via BIT STRING decoding in asn1.fromDer",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-rhr8-3pm8-cq29",
-   "kev": false,
-   "packages": [
-    {
-     "name": "node-forge",
-     "range": "<= 1.4.0",
-     "fixed": "1.4.1"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-6qrw-m8cv-hcxf",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-119192",
-   "summary": "Forge: RSA PKCS#1 v1.5 signature forgery via non-canonical DigestInfo encoding",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-6qrw-m8cv-hcxf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "node-forge",
-     "range": "<= 1.4.0",
-     "fixed": "1.4.1"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-chp3-j5qr-2vfr",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-115779",
-   "summary": "Effect: Cookie attribute injection via domain, path, and name fields in @effect/platform makeCookie()",
-   "severity": "MEDIUM",
-   "score": 6.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-chp3-j5qr-2vfr",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@effect/platform",
-     "range": ">= 0.1.0, < 0.97.1",
-     "fixed": "0.97.1"
-    },
-    {
-     "name": "effect",
-     "range": ">= 4.0.0-beta.0, < 4.0.0-beta.103",
-     "fixed": "4.0.0-beta.103"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-752m-7p75-49gf",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-110802",
-   "summary": "Altair: DOM-based XSS via attacker-controlled script URLs in the iframe sandbox",
-   "severity": "MEDIUM",
-   "score": 6.1,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-752m-7p75-49gf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "altair-static",
-     "range": ">= 7.2.4, < 8.5.8",
-     "fixed": "8.5.8"
-    },
-    {
-     "name": "altair-express-middleware",
-     "range": ">= 7.2.4, < 8.5.8",
-     "fixed": "8.5.8"
-    },
-    {
-     "name": "altair-koa-middleware",
-     "range": ">= 7.2.4, < 8.5.8",
-     "fixed": "8.5.8"
-    },
-    {
-     "name": "altair-fastify-plugin",
-     "range": ">= 7.2.4, < 8.5.8",
-     "fixed": "8.5.8"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-8vv3-6qpc-gpw6",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-107846",
-   "summary": "bitcoinjs-lib: Undetected merkle node duplication in block root computation validates a forged transaction list",
-   "severity": "CRITICAL",
-   "score": 9.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:H/SA:H",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-8vv3-6qpc-gpw6",
-   "kev": false,
-   "packages": [
-    {
-     "name": "bitcoinjs-lib",
-     "range": ">= 2.3.0, < 5.2.1",
-     "fixed": "5.2.1"
-    },
-    {
-     "name": "bitcoinjs-lib",
-     "range": ">= 6.0.0, < 6.1.8",
-     "fixed": "6.1.8"
-    },
-    {
-     "name": "bitcoinjs-lib",
-     "range": ">= 7.0.0-rc.0, < 7.0.2",
-     "fixed": "7.0.2"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-xxrh-5hgg-gj4h",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-102650",
-   "summary": "Nuxt Content: Unauthenticated SQLite Function DoS via Content Query API",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-xxrh-5hgg-gj4h",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@nuxt/content",
-     "range": ">= 3.0.0, < 3.15.2",
-     "fixed": "3.15.2"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-xggf-m53x-jc3f",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-95860",
-   "summary": "node-opcua: Namespace-Level RBAC Fail-Open - Anonymous Write/Call Bypass via Unbound `DefaultRolePermissions",
-   "severity": "CRITICAL",
-   "score": 9.1,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-xggf-m53x-jc3f",
-   "kev": false,
-   "packages": [
-    {
-     "name": "node-opcua",
-     "range": ">= 2.42.0, < 2.180.0",
-     "fixed": "2.180.0"
-    },
-    {
-     "name": "node-opcua-address-space",
-     "range": ">= 2.42.0, < 2.180.0",
-     "fixed": "2.180.0"
-    },
-    {
-     "name": "node-opcua-server",
-     "range": ">= 2.42.0, < 2.180.0",
-     "fixed": "2.180.0"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-5xjx-9qx6-jcrv",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-88968",
-   "summary": "Claude Code: TOCTOU Race in Edit Tool Allows File Writes Outside the Workspace",
-   "severity": "HIGH",
-   "score": 7.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-11-09",
-   "url": "https://github.com/advisories/GHSA-5xjx-9qx6-jcrv",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@anthropic-ai/claude-code",
-     "range": "< 2.1.251",
-     "fixed": "2.1.251"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-h89v-g948-47vp",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-97705",
-   "summary": "Moleculer: Unauthenticated Denial of Service via negative length field in the TCP transporter packet parser",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-09",
-   "url": "https://github.com/advisories/GHSA-h89v-g948-47vp",
-   "kev": false,
-   "packages": [
-    {
-     "name": "moleculer",
-     "range": ">= 0.15.0-beta1, < 0.15.2",
-     "fixed": "0.15.2"
-    },
-    {
-     "name": "moleculer",
-     "range": "< 0.14.36",
-     "fixed": "0.14.36"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-h7c4-q426-7jh9",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-76893",
-   "summary": "tsParticles: A single anonymous MCP session can monopolize HTTP mode and deny new clients",
-   "severity": "MEDIUM",
-   "score": 6.9,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-11-09",
-   "url": "https://github.com/advisories/GHSA-h7c4-q426-7jh9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@tsparticles/mcp-server",
-     "range": "< 4.3.2",
-     "fixed": "4.3.2"
-    }
-   ],
-   "first_seen": "2026-11-09"
-  },
-  {
-   "id": "GHSA-4p8p-pjpq-2w7h",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-76892",
-   "summary": "tsParticles: Malformed JSON requests can terminate the @tsparticles/mcp-server HTTP process",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-11-09",
-   "url": "https://github.com/advisories/GHSA-4p8p-pjpq-2w7h",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@tsparticles/mcp-server",
-     "range": "<= 4.3.0",
-     "fixed": "4.3.1"
-    }
-   ],
-   "first_seen": "2026-11-09"
-  },
-  {
-   "id": "GHSA-447x-qqwf-m7xq",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-63655",
-   "summary": "tsParticles: Unbounded HTTP Request Body Buffering in @tsparticles/mcp-server Leads to Remote DoS",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-09",
-   "url": "https://github.com/advisories/GHSA-447x-qqwf-m7xq",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@tsparticles/mcp-server",
-     "range": "< 4.3.1",
-     "fixed": "4.3.1"
-    }
-   ],
-   "first_seen": "2026-11-09"
-  },
-  {
-   "id": "GHSA-6w3r-6hpr-hp6p",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-63501",
-   "summary": "ag-psd: Uncontrolled Memory Allocation in PSD Layer Decoding (totalMemoryLimit bypass)",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-09",
-   "url": "https://github.com/advisories/GHSA-6w3r-6hpr-hp6p",
-   "kev": false,
-   "packages": [
-    {
-     "name": "ag-psd",
-     "range": "<= 31.0.0",
-     "fixed": "31.0.1"
-    }
-   ],
-   "first_seen": "2026-11-09"
   }
  ],
  "eol": {

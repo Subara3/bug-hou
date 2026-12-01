@@ -955,6 +955,331 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-3q6c-wfxw-7hj6",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-94599",
+   "summary": "NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter",
+   "severity": "MEDIUM",
+   "score": 6.1,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-3q6c-wfxw-7hj6",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nukeviet/nukeviet",
+     "range": ">= 4.5.00, < 4.5.13",
+     "fixed": "4.5.13"
+    },
+    {
+     "name": "nukeviet/nukeviet",
+     "range": ">= 4.6.00",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-p7cw-whjw-crcm",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-94598",
+   "summary": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
+   "severity": "HIGH",
+   "score": 8.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-p7cw-whjw-crcm",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nukeviet/nukeviet",
+     "range": ">= 4.5.08, < 4.5.12",
+     "fixed": "4.5.12"
+    },
+    {
+     "name": "nukeviet/nukeviet",
+     "range": ">= 4.6.00",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-2cvj-x8hg-6wcq",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-94597",
+   "summary": "NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename)",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-2cvj-x8hg-6wcq",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nukeviet/nukeviet",
+     "range": "< 4.5.12",
+     "fixed": "4.5.12"
+    },
+    {
+     "name": "nukeviet/nukeviet",
+     "range": ">= 4.6.00",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-cp55-wmv6-wxpp",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-94567",
+   "summary": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
+   "severity": "CRITICAL",
+   "score": 9.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nukeviet/nukeviet",
+     "range": "< 4.5.12",
+     "fixed": "4.5.12"
+    },
+    {
+     "name": "nukeviet/nukeviet",
+     "range": ">= 4.6.00",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-rfq9-vxwf-vmg8",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-134024",
+   "summary": "TastyIgniter: Unrestricted outbound URL fetch in Media::addFromUrl() is a latent SSRF gadget",
+   "severity": "MEDIUM",
+   "score": 6.8,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-rfq9-vxwf-vmg8",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tastyigniter/core",
+     "range": "< 4.4.4",
+     "fixed": "4.4.4"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-46f8-hgf3-9p6m",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-134023",
+   "summary": "TastyIgniter: Password reset code comparison is not constant-time (timing side-channel)",
+   "severity": "HIGH",
+   "score": 7.4,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-46f8-hgf3-9p6m",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tastyigniter/ti-ext-user",
+     "range": "< 4.2.0",
+     "fixed": "4.2.0"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-w5x6-r6v9-m8mg",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-134022",
+   "summary": "TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel",
+   "severity": "LOW",
+   "score": 3.7,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-w5x6-r6v9-m8mg",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tastyigniter/ti-ext-user",
+     "range": "< 4.2.0",
+     "fixed": "4.2.0"
+    },
+    {
+     "name": "tastyigniter/ti-theme-orange",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-whc7-2g23-hfwj",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-134021",
+   "summary": "TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-whc7-2g23-hfwj",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tastyigniter/ti-ext-payregister",
+     "range": "< 4.3.1",
+     "fixed": "4.3.1"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-7pv3-g7fw-7xhq",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-94564",
+   "summary": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass",
+   "severity": "HIGH",
+   "score": 8.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-7pv3-g7fw-7xhq",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nukeviet/nukeviet",
+     "range": "< 4.6.01",
+     "fixed": "4.6.01"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-662q-v5rm-78gm",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-94565",
+   "summary": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
+   "severity": "CRITICAL",
+   "score": 9.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-662q-v5rm-78gm",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nukeviet/nukeviet",
+     "range": ">= 3.0.0, < 4.6.01",
+     "fixed": "4.6.01"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-hjxg-4v29-j33c",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-94562",
+   "summary": "NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-hjxg-4v29-j33c",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nukeviet/nukeviet",
+     "range": "< 4.6.01",
+     "fixed": "4.6.01"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-ccf2-6mf6-j78j",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-94566",
+   "summary": "NukeViet: Login Lockout Bypass via Untrusted Forwarded-IP Headers",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-ccf2-6mf6-j78j",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nukeviet/nukeviet",
+     "range": ">= 4.6.00, < 4.6.01",
+     "fixed": "4.6.01"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-8xch-674f-grqr",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-94561",
+   "summary": "NukeViet: Pre-authentication SSRF via incomplete X-Forwarded-Host fix",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-8xch-674f-grqr",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nukeviet/nukeviet",
+     "range": ">= 4.6.00, < 4.6.01",
+     "fixed": "4.6.01"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-j79f-jrwm-2f2h",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-94563",
+   "summary": "NukeViet CMS: Authenticated path traversal to arbitrary file write via S/MIME certificate CN in SMTP settings",
+   "severity": "MEDIUM",
+   "score": 5.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:L",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-j79f-jrwm-2f2h",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nukeviet/nukeviet",
+     "range": ">= 4.5.00, <= 4.6.00",
+     "fixed": "4.6.01"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "GHSA-9xfw-vx6g-wpmm",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-61832",
+   "summary": "NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "published": "2026-11-30",
+   "url": "https://github.com/advisories/GHSA-9xfw-vx6g-wpmm",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nukeviet/nukeviet",
+     "range": "< 4.6.00",
+     "fixed": "4.6.00"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "GHSA-rj59-9f77-mvg5",
    "ecosystem": "composer",
    "cve": "CVE-2026-69181",
@@ -2975,356 +3300,6 @@
      "name": "composer/composer",
      "range": ">= 1.0, < 2.2.30",
      "fixed": "2.2.30"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-97jj-33gv-5xf9",
-   "ecosystem": "composer",
-   "cve": null,
-   "summary": "league/commonmark: DisallowedRawHtml bypassed when a disallowed tag name ends the raw-HTML literal",
-   "severity": "MEDIUM",
-   "score": 6.1,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
-   "published": "2026-09-30",
-   "url": "https://github.com/advisories/GHSA-97jj-33gv-5xf9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "league/commonmark",
-     "range": ">= 1.3.0, <= 2.10.1",
-     "fixed": "2.10.2"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-3q6v-r5mr-hxv8",
-   "ecosystem": "composer",
-   "cve": null,
-   "summary": "league/commonmark: Quadratic-time denial of service in the GitHub Flavored Markdown Table extension block-start scan",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-09-30",
-   "url": "https://github.com/advisories/GHSA-3q6v-r5mr-hxv8",
-   "kev": false,
-   "packages": [
-    {
-     "name": "league/commonmark",
-     "range": ">= 2.0.0, <= 2.10.1",
-     "fixed": "2.10.2"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-jh5r-qr3c-85q8",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-102279",
-   "summary": "Laravel: XSS in Debug Page Information",
-   "severity": "LOW",
-   "score": 3.1,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N",
-   "published": "2026-09-29",
-   "url": "https://github.com/advisories/GHSA-jh5r-qr3c-85q8",
-   "kev": false,
-   "packages": [
-    {
-     "name": "laravel/framework",
-     "range": "< 12.69.0",
-     "fixed": "12.69.0"
-    },
-    {
-     "name": "laravel/framework",
-     "range": ">= 13.0.0, < 13.30.0",
-     "fixed": "13.30.0"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-cxf4-7mrp-vvpr",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-102601",
-   "summary": "Flysystem: WhitespacePathNormalizer's control-character (CorruptedPathDetected) check is bypassed by malformed UTF-8 in the path, affecting every adapter",
-   "severity": "LOW",
-   "score": 3.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:L/A:N",
-   "published": "2026-09-29",
-   "url": "https://github.com/advisories/GHSA-cxf4-7mrp-vvpr",
-   "kev": false,
-   "packages": [
-    {
-     "name": "league/flysystem",
-     "range": "<= 3.35.2",
-     "fixed": "3.35.3"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-r6hr-vr92-vv28",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-65954",
-   "summary": "PHPCSUtils: Remote code execution via eval() in AbstractArrayDeclarationSniff::getActualArrayKey()",
-   "severity": "HIGH",
-   "score": 8.6,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-   "published": "2026-09-29",
-   "url": "https://github.com/advisories/GHSA-r6hr-vr92-vv28",
-   "kev": false,
-   "packages": [
-    {
-     "name": "phpcsstandards/phpcsutils",
-     "range": ">= 1.0.0-alpha1, < 1.2.3",
-     "fixed": "1.2.3"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-g7vj-c29h-3h5m",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-92161",
-   "summary": "FriendsOfFlarum OAuth: Unauthenticated account takeover via unverified email trust in Discord OAuth provider",
-   "severity": "CRITICAL",
-   "score": 9.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-09-25",
-   "url": "https://github.com/advisories/GHSA-g7vj-c29h-3h5m",
-   "kev": false,
-   "packages": [
-    {
-     "name": "fof/oauth",
-     "range": "< 1.7.4",
-     "fixed": "1.7.4"
-    },
-    {
-     "name": "fof/oauth",
-     "range": ">= 2.0.0-beta.1, < 2.0.0-beta.4",
-     "fixed": "2.0.0-beta.4"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-v65j-hff3-753c",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-57440",
-   "summary": "Mediawiki EmbedVideo Extension has stored XSS via malformed src url with $wgEmbedVideoRequireConsent disabled",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-09-25",
-   "url": "https://github.com/advisories/GHSA-v65j-hff3-753c",
-   "kev": false,
-   "packages": [
-    {
-     "name": "starcitizenwiki/embedvideo",
-     "range": "<= 4.0.0",
-     "fixed": "4.1.0"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-qxg3-46rw-79j8",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-61823",
-   "summary": "code16 Sharp vulnerable to stored XSS via iframe srcdoc Attribute",
-   "severity": "HIGH",
-   "score": 7.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
-   "published": "2026-09-25",
-   "url": "https://github.com/advisories/GHSA-qxg3-46rw-79j8",
-   "kev": false,
-   "packages": [
-    {
-     "name": "code16/sharp",
-     "range": "< 9.22.5",
-     "fixed": "9.22.5"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-vj3q-vp3g-j9c8",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-61825",
-   "summary": "code16/sharp has a stored XSS via data-html-content Sanitizer Bypass",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
-   "published": "2026-09-25",
-   "url": "https://github.com/advisories/GHSA-vj3q-vp3g-j9c8",
-   "kev": false,
-   "packages": [
-    {
-     "name": "code16/sharp",
-     "range": "< 9.22.5",
-     "fixed": "9.22.5"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-87mg-5grr-rhwh",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-57232",
-   "summary": "Contao: Server-Side Request Forgery (SSRF) via Unvalidated RSS Feed URL in Feed Reader Module",
-   "severity": "LOW",
-   "score": 3.1,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-09-24",
-   "url": "https://github.com/advisories/GHSA-87mg-5grr-rhwh",
-   "kev": false,
-   "packages": [
-    {
-     "name": "contao/contao",
-     "range": ">= 5.3.35, < 5.3.48",
-     "fixed": "5.3.48"
-    },
-    {
-     "name": "contao/contao",
-     "range": ">= 5.4.0, < 5.7.9",
-     "fixed": "5.7.9"
-    },
-    {
-     "name": "contao/core-bundle",
-     "range": ">= 5.3.35, < 5.3.48",
-     "fixed": "5.3.48"
-    },
-    {
-     "name": "contao/core-bundle",
-     "range": ">= 5.4.0, < 5.7.9",
-     "fixed": "5.7.9"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-36h5-qg4p-q2qf",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-61815",
-   "summary": "zbateson/mail-mime-parser has CRLF header injection via attachment filename",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-   "published": "2026-09-24",
-   "url": "https://github.com/advisories/GHSA-36h5-qg4p-q2qf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "zbateson/mail-mime-parser",
-     "range": "< 3.0.6",
-     "fixed": "3.0.6"
-    },
-    {
-     "name": "zbateson/mail-mime-parser",
-     "range": ">= 4.0.0, < 4.0.2",
-     "fixed": "4.0.2"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-f6v3-2qmr-vfjx",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-61816",
-   "summary": "zbateson/mail-mime-parser has uncontrolled resource consumption (CPU/memory DoS) parsing untrusted MIME",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-09-24",
-   "url": "https://github.com/advisories/GHSA-f6v3-2qmr-vfjx",
-   "kev": false,
-   "packages": [
-    {
-     "name": "zbateson/mail-mime-parser",
-     "range": ">= 2.0.0, < 3.0.6",
-     "fixed": "3.0.6"
-    },
-    {
-     "name": "zbateson/mail-mime-parser",
-     "range": ">= 4.0.0, < 4.0.2",
-     "fixed": "4.0.2"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-rw77-vq4g-x3hp",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-56738",
-   "summary": "phpMyFAQ has SQL Injection in `StopWords::add()` — Unescaped Stop Word Insertion",
-   "severity": "HIGH",
-   "score": 8.5,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-09-24",
-   "url": "https://github.com/advisories/GHSA-rw77-vq4g-x3hp",
-   "kev": false,
-   "packages": [
-    {
-     "name": "phpmyfaq/phpmyfaq",
-     "range": "<= 4.1.5",
-     "fixed": "4.1.6"
-    },
-    {
-     "name": "thorsten/phpmyfaq",
-     "range": "<= 4.1.5",
-     "fixed": "4.1.6"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-8gpw-xvpf-hvx5",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-56737",
-   "summary": "phpMyFAQ's two-factor authentication login bypasses the password factor",
-   "severity": "HIGH",
-   "score": 8.1,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-09-24",
-   "url": "https://github.com/advisories/GHSA-8gpw-xvpf-hvx5",
-   "kev": false,
-   "packages": [
-    {
-     "name": "thorsten/phpmyfaq",
-     "range": ">= 3.2.0, < 4.1.6",
-     "fixed": "4.1.6"
-    },
-    {
-     "name": "phpmyfaq/phpmyfaq",
-     "range": ">= 3.2.0, < 4.1.6",
-     "fixed": "4.1.6"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-pgwp-vc7q-cvj3",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-56736",
-   "summary": "phpMyFAQ has Stored XSS in Admin FAQ Editor via HTML Entity Bypass in Frontend FAQ Submission",
-   "severity": "HIGH",
-   "score": 8.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
-   "published": "2026-09-24",
-   "url": "https://github.com/advisories/GHSA-pgwp-vc7q-cvj3",
-   "kev": false,
-   "packages": [
-    {
-     "name": "thorsten/phpmyfaq",
-     "range": "< 4.2.0-alpha",
-     "fixed": "4.2.0-alpha"
-    },
-    {
-     "name": "phpmyfaq/phpmyfaq",
-     "range": "< 4.2.0-alpha",
-     "fixed": "4.2.0-alpha"
     }
    ],
    "first_seen": "0000-00-00"

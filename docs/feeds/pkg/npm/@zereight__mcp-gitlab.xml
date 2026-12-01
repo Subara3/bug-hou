@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜@zereight/mcp-gitlab（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/@zereight__mcp-gitlab.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/@zereight__mcp-gitlab.xml</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-5xhm-p3jx-2fmc"/>
+<id>urn:bug-hou:GHSA-5xhm-p3jx-2fmc</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@zereight/mcp-gitlab &amp;gt;= 2.2.5, &amp;lt;= 2.3.6 → 2.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-137187&lt;/p&gt;</content>
+</entry>
+</feed>

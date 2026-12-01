@@ -4,8 +4,15 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/jupyter-mcp-server.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/pip/jupyter-mcp-server.xml</id>
-<updated>2026-11-20T00:00:00Z</updated>
+<updated>2026-12-01T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>pip: Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"/>
+<id>urn:bug-hou:GHSA-f8rf-rcrx-h6r9</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;jupyter-mcp-server &amp;lt; 2.1.3 → 2.1.3&lt;/p&gt;&lt;p&gt;CVE-2026-137189&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] pip: Jupyter MCP Server: Browser DNS rebinding can hijack the Jupyter backend through management routes (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-9x8x-crjq-g64h"/>

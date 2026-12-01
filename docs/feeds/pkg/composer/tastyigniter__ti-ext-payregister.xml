@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜tastyigniter/ti-ext-payregister（composer）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/composer/tastyigniter__ti-ext-payregister.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/composer/tastyigniter__ti-ext-payregister.xml</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>composer: TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-whc7-2g23-hfwj"/>
+<id>urn:bug-hou:GHSA-whc7-2g23-hfwj</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tastyigniter/ti-ext-payregister &amp;lt; 4.3.1 → 4.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-134021&lt;/p&gt;</content>
+</entry>
+</feed>

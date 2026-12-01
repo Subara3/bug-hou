@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜tastyigniter/ti-theme-orange（composer）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/composer/tastyigniter__ti-theme-orange.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/composer/tastyigniter__ti-theme-orange.xml</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>composer: TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel (LOW)</title>
+<link href="https://github.com/advisories/GHSA-w5x6-r6v9-m8mg"/>
+<id>urn:bug-hou:GHSA-w5x6-r6v9-m8mg</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tastyigniter/ti-ext-user &amp;lt; 4.2.0 → 4.2.0, tastyigniter/ti-theme-orange &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-134022&lt;/p&gt;</content>
+</entry>
+</feed>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜nukeviet/nukeviet（composer）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/composer/nukeviet__nukeviet.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/composer/nukeviet__nukeviet.xml</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>composer: NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-p7cw-whjw-crcm"/>
+<id>urn:bug-hou:GHSA-p7cw-whjw-crcm</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.08, &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94598&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: NukeViet CMS: Authenticated path traversal to arbitrary file write via S/MIME certificate CN in SMTP settings (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-j79f-jrwm-2f2h"/>
+<id>urn:bug-hou:GHSA-j79f-jrwm-2f2h</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.00, &amp;lt;= 4.6.00 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94563&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-hjxg-4v29-j33c"/>
+<id>urn:bug-hou:GHSA-hjxg-4v29-j33c</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94562&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-cp55-wmv6-wxpp"/>
+<id>urn:bug-hou:GHSA-cp55-wmv6-wxpp</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94567&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: NukeViet: Login Lockout Bypass via Untrusted Forwarded-IP Headers (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-ccf2-6mf6-j78j"/>
+<id>urn:bug-hou:GHSA-ccf2-6mf6-j78j</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.6.00, &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94566&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-9xfw-vx6g-wpmm"/>
+<id>urn:bug-hou:GHSA-9xfw-vx6g-wpmm</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.6.00 → 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-61832&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: NukeViet: Pre-authentication SSRF via incomplete X-Forwarded-Host fix (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-8xch-674f-grqr"/>
+<id>urn:bug-hou:GHSA-8xch-674f-grqr</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.6.00, &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94561&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-7pv3-g7fw-7xhq"/>
+<id>urn:bug-hou:GHSA-7pv3-g7fw-7xhq</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94564&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-662q-v5rm-78gm"/>
+<id>urn:bug-hou:GHSA-662q-v5rm-78gm</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 3.0.0, &amp;lt; 4.6.01 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94565&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-3q6c-wfxw-7hj6"/>
+<id>urn:bug-hou:GHSA-3q6c-wfxw-7hj6</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.00, &amp;lt; 4.5.13 → 4.5.13, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94599&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-2cvj-x8hg-6wcq"/>
+<id>urn:bug-hou:GHSA-2cvj-x8hg-6wcq</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nukeviet/nukeviet &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94597&lt;/p&gt;</content>
+</entry>
+</feed>

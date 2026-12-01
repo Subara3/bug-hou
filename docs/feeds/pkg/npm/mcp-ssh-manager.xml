@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜mcp-ssh-manager（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/mcp-ssh-manager.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/mcp-ssh-manager.xml</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: mcp-ssh-manager: Remote code execution (RCE) via command injection in the backup subsystem (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-qwwm-vrm9-4mw8"/>
+<id>urn:bug-hou:GHSA-qwwm-vrm9-4mw8</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mcp-ssh-manager &amp;lt; 3.8.5 → 3.8.5&lt;/p&gt;&lt;p&gt;CVE-2026-129995&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-4jx9-2fwj-pg4j"/>
+<id>urn:bug-hou:GHSA-4jx9-2fwj-pg4j</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mcp-ssh-manager &amp;lt;= 3.6.6 → 3.6.7&lt;/p&gt;&lt;p&gt;CVE-2026-77383&lt;/p&gt;</content>
+</entry>
+</feed>
