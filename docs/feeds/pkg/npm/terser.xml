@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜terser（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/terser.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/terser.xml</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: Terser: Input sourcemap sourcesContent leaks, revealing input source code (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-6jpm-p5cq-9q44"/>
+<id>urn:bug-hou:GHSA-6jpm-p5cq-9q44</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;terser &amp;lt; 4.8.2 → 4.8.2, terser &amp;gt;= 5.0.0, &amp;lt; 5.51.3 → 5.51.3&lt;/p&gt;&lt;p&gt;CVE-2026-140012&lt;/p&gt;</content>
+</entry>
+</feed>

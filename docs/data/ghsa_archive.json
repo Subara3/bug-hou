@@ -1,5 +1,366 @@
 [
  {
+  "id": "GHSA-wpwg-r92p-fjjh",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140234",
+  "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+  "severity": "HIGH",
+  "score": 7.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "< 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-rgjp-p5j7-w36x",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140235",
+  "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 7.5.0, < 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-qv2w-fc3h-pm27",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140236",
+  "summary": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "< 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-p96f-8xj2-g85p",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140237",
+  "summary": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
+  "severity": "MEDIUM",
+  "score": 6.9,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-p96f-8xj2-g85p",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 7.0.0, < 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-mpg7-vg3p-wc3m",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140238",
+  "summary": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "< 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-ffhw-4r4q-5cwv",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140239",
+  "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "< 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-7c32-79xj-j3jp",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140240",
+  "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+  "severity": "HIGH",
+  "score": 7.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "< 8.0.2",
+    "fixed": "8.0.2"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-72fp-85cc-g945",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140241",
+  "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+  "severity": "HIGH",
+  "score": 7.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-72fp-85cc-g945",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 7.5.22, < 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-ph3c-p786-j4rp",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140242",
+  "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+  "severity": "HIGH",
+  "score": 7.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 7.0.0, < 7.5.24",
+    "fixed": "7.5.24"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-mhqm-9wj8-w7r4",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140244",
+  "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "< 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-jmj2-9c5q-vw73",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140245",
+  "summary": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 7.5.5, < 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hqgx-p3r3-2cfg",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140246",
+  "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "< 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-gvrf-jx37-rjv5",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140247",
+  "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "< 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-6wwr-g865-f46r",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140248",
+  "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-6wwr-g865-f46r",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 7.5.22, < 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-4pf9-5fpx-xmr6",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140249",
+  "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 7.5.5, < 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-3wwj-8j6r-q339",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140250",
+  "summary": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-3wwj-8j6r-q339",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 7.5.5, < 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-98v3-7xjr-fg83",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140251",
+  "summary": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+  "severity": "HIGH",
+  "score": 7.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-98v3-7xjr-fg83",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 7.5.22, < 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-pj28-6c95-2682",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-141468",
+  "summary": "Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
+  "severity": "MEDIUM",
+  "score": 6.1,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-pj28-6c95-2682",
+  "kev": false,
+  "packages": [
+   {
+    "name": "bootstrap",
+    "range": ">= 6.0.0-alpha.1, < 6.0.0-alpha.2",
+    "fixed": "6.0.0-alpha.2"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hhp5-vh47-5858",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-141416",
+  "summary": "Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML",
+  "severity": "MEDIUM",
+  "score": 6.1,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-hhp5-vh47-5858",
+  "kev": false,
+  "packages": [
+   {
+    "name": "bootstrap",
+    "range": ">= 6.0.0-alpha.1, < 6.0.0-alpha.2",
+    "fixed": "6.0.0-alpha.2"
+   }
+  ]
+ },
+ {
   "id": "GHSA-qxr8-q827-836c",
   "ecosystem": "npm",
   "cve": "CVE-2026-137196",
@@ -211,6 +572,1348 @@
     "name": "codebase-memory-mcp",
     "range": "< 0.9.0",
     "fixed": "0.9.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-5jff-8h8q-r5qx",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-123824",
+  "summary": "Symfony: XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
+  "severity": "LOW",
+  "score": 2.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-5jff-8h8q-r5qx",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/config",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/config",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/config",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/config",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8f57-m8wj-x65w",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-123746",
+  "summary": "Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers",
+  "severity": "LOW",
+  "score": 2.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-8f57-m8wj-x65w",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/security-http",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/security-http",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/security-http",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/security-http",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-q8jq-xrf4-v5j8",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-121949",
+  "summary": "Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass",
+  "severity": "LOW",
+  "score": 2.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-q8jq-xrf4-v5j8",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/html-sanitizer",
+    "range": ">= 6.1.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/html-sanitizer",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/html-sanitizer",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.1.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c76g-9c4c-gxrw",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-118517",
+  "summary": "Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Authority: Incomplete Fix for CVE-2026-45066",
+  "severity": "LOW",
+  "score": 2.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-c76g-9c4c-gxrw",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/html-sanitizer",
+    "range": ">= 6.1.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/html-sanitizer",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/html-sanitizer",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.1.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-wm2w-4mgj-vw33",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-121373",
+  "summary": "Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for CVE-2026-48761",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-wm2w-4mgj-vw33",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/html-sanitizer",
+    "range": ">= 6.1.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/html-sanitizer",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/html-sanitizer",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.1.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-5w3m-mfwg-9f8r",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-118513",
+  "summary": "Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries",
+  "severity": "HIGH",
+  "score": 7.7,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-5w3m-mfwg-9f8r",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/security-http",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/security-http",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/security-http",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/security-http",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-4qpf-57w4-m3wc",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-123125",
+  "summary": "Symfony: Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: SSRF Filter Bypass",
+  "severity": "MEDIUM",
+  "score": 6.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-4qpf-57w4-m3wc",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/symfony",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/validator",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/validator",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/validator",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/validator",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-gq53-v8w2-gjhj",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-121971",
+  "summary": "Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
+  "severity": "HIGH",
+  "score": 8.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-gq53-v8w2-gjhj",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/http-client",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/http-client",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/http-client",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/http-client",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hqp2-7rr8-hf26",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-122053",
+  "summary": "Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects",
+  "severity": "MEDIUM",
+  "score": 6.9,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-hqp2-7rr8-hf26",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/serializer",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/serializer",
+    "range": ">= 6.4.9, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/serializer",
+    "range": ">= 7.0.9, < 7.1.0",
+    "fixed": "7.1.0"
+   },
+   {
+    "name": "symfony/serializer",
+    "range": ">= 7.1.2, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/serializer",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.4.9, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.9, < 7.1.0",
+    "fixed": "7.1.0"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.1.2, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-wg5q-m2ww-f3c9",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-123339",
+  "summary": "Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request",
+  "severity": "LOW",
+  "score": 2.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:L/VA:N/SC:L/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-wg5q-m2ww-f3c9",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/http-kernel",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/http-kernel",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/http-kernel",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/http-kernel",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c7hm-wqwp-f9v8",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-123119",
+  "summary": "Symfony: NoPrivateNetworkHttpClient Does Not Pin the Checked IP of Cached Hosts, Letting DNS Rebinding Enumerate Internal Ports: Incomplete Fix for CVE-2024-50342",
+  "severity": "LOW",
+  "score": 2.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-c7hm-wqwp-f9v8",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/http-client",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/http-client",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/http-client",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/http-client",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-h38r-xrmh-cwhr",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-118515",
+  "summary": "Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server File",
+  "severity": "HIGH",
+  "score": 8.4,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-h38r-xrmh-cwhr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/serializer",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/serializer",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/serializer",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/serializer",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-xqw3-x93m-887x",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-118516",
+  "summary": "Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
+  "severity": "MEDIUM",
+  "score": 6.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-xqw3-x93m-887x",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/routing",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/routing",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/routing",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/routing",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": "< 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-7cfw-w2rf-f3jc",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-141469",
+  "summary": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-7cfw-w2rf-f3jc",
+  "kev": false,
+  "packages": [
+   {
+    "name": "fast-xml-parser",
+    "range": "<= 5.12.0",
+    "fixed": "5.12.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-25mm-r35j-6hgm",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140252",
+  "summary": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
+  "severity": "HIGH",
+  "score": 7.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-25mm-r35j-6hgm",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 7.5.22, < 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-7487-9gcw-9w8w",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140001",
+  "summary": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-7487-9gcw-9w8w",
+  "kev": false,
+  "packages": [
+   {
+    "name": "websocket-driver",
+    "range": "< 0.8.1",
+    "fixed": "0.8.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-v674-7268-hvqh",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140002",
+  "summary": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-v674-7268-hvqh",
+  "kev": false,
+  "packages": [
+   {
+    "name": "websocket-driver",
+    "range": "< 0.8.1",
+    "fixed": "0.8.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-qppr-rxr4-jjq2",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140098",
+  "summary": "Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`",
+  "severity": "MEDIUM",
+  "score": 6.9,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:H/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-qppr-rxr4-jjq2",
+  "kev": false,
+  "packages": [
+   {
+    "name": "vite",
+    "range": "= 8.4.0-beta.1",
+    "fixed": "8.4.0-beta.2"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-w73w-hhm4-q25p",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140099",
+  "summary": "Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-w73w-hhm4-q25p",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.3",
+    "fixed": "1.4.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hvp5-3mrg-q5hg",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140102",
+  "summary": "http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-hvp5-3mrg-q5hg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "http-proxy-middleware",
+    "range": ">= 0.8.0, < 2.0.12",
+    "fixed": "2.0.12"
+   },
+   {
+    "name": "http-proxy-middleware",
+    "range": ">= 3.0.0-beta.0, < 3.0.11",
+    "fixed": "3.0.11"
+   },
+   {
+    "name": "http-proxy-middleware",
+    "range": ">= 4.0.0-beta.0, < 4.2.2",
+    "fixed": "4.2.2"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-6jpm-p5cq-9q44",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140012",
+  "summary": "Terser: Input sourcemap sourcesContent leaks, revealing input source code",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-6jpm-p5cq-9q44",
+  "kev": false,
+  "packages": [
+   {
+    "name": "terser",
+    "range": "< 4.8.2",
+    "fixed": "4.8.2"
+   },
+   {
+    "name": "terser",
+    "range": ">= 5.0.0, < 5.51.3",
+    "fixed": "5.51.3"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-x8j4-g9rr-8j87",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-139998",
+  "summary": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
+  "severity": "HIGH",
+  "score": 8.7,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-x8j4-g9rr-8j87",
+  "kev": false,
+  "packages": [
+   {
+    "name": "react-router",
+    "range": ">= 6.0.0, < 7.18.3",
+    "fixed": "7.18.3"
+   },
+   {
+    "name": "react-router",
+    "range": ">= 8.0.0, < 8.3.1",
+    "fixed": "8.3.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8wpx-2pj4-ggvx",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-139999",
+  "summary": "React Router: Cross-scheme CSRF bypass in Origin validation",
+  "severity": "MEDIUM",
+  "score": 6.0,
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-8wpx-2pj4-ggvx",
+  "kev": false,
+  "packages": [
+   {
+    "name": "react-router",
+    "range": ">= 7.12.0, < 7.18.3",
+    "fixed": "7.18.3"
+   },
+   {
+    "name": "react-router",
+    "range": ">= 8.0.0, < 8.3.1",
+    "fixed": "8.3.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-7m2v-44vx-v55w",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-139997",
+  "summary": "React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-7m2v-44vx-v55w",
+  "kev": false,
+  "packages": [
+   {
+    "name": "react-router",
+    "range": ">= 6.4.0, < 7.18.3",
+    "fixed": "7.18.3"
+   },
+   {
+    "name": "react-router",
+    "range": ">= 8.0.0, < 8.3.1",
+    "fixed": "8.3.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c4gv-fww2-jp3r",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140003",
+  "summary": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-c4gv-fww2-jp3r",
+  "kev": false,
+  "packages": [
+   {
+    "name": "websocket-driver",
+    "range": "< 0.8.0",
+    "fixed": "0.8.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-v36f-rjg3-3v46",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140004",
+  "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+  "severity": "CRITICAL",
+  "score": 9.1,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46",
+  "kev": false,
+  "packages": [
+   {
+    "name": "websocket-driver",
+    "range": "< 0.8.0",
+    "fixed": "0.8.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-9g4r-f5gq-qjrr",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140005",
+  "summary": "websocket-driver: Denial of service triggered by client sending a single pong frame",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-9g4r-f5gq-qjrr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "websocket-driver",
+    "range": "< 0.8.0",
+    "fixed": "0.8.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-vp89-2qrg-8fwc",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140103",
+  "summary": "http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival",
+  "severity": "MEDIUM",
+  "score": 5.4,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-vp89-2qrg-8fwc",
+  "kev": false,
+  "packages": [
+   {
+    "name": "http-proxy-middleware",
+    "range": ">= 4.0.0-beta.0, <= 4.2.0",
+    "fixed": "4.2.1"
+   },
+   {
+    "name": "http-proxy-middleware",
+    "range": ">= 3.0.5, <= 3.0.7",
+    "fixed": "3.0.10"
+   },
+   {
+    "name": "http-proxy-middleware",
+    "range": ">= 2.0.9, <= 2.0.10",
+    "fixed": "2.0.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-37g9-w4hg-h9qr",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140009",
+  "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "ws",
+    "range": "< 5.2.8",
+    "fixed": "5.2.8"
+   },
+   {
+    "name": "ws",
+    "range": ">= 6.0.0, < 6.2.7",
+    "fixed": "6.2.7"
+   },
+   {
+    "name": "ws",
+    "range": ">= 7.0.0, < 7.5.14",
+    "fixed": "7.5.14"
+   },
+   {
+    "name": "ws",
+    "range": ">= 8.0.0, < 8.23.0",
+    "fixed": "8.23.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c859-jr93-m5j4",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140006",
+  "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+  "severity": "MEDIUM",
+  "score": 5.4,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+  "kev": false,
+  "packages": [
+   {
+    "name": "minimatch",
+    "range": ">= 7.4.0, <= 11.0.7",
+    "fixed": "11.0.8"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hqmv-qgp3-jx75",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140007",
+  "summary": "minimatch: Global pattern cache retains large expansions, enabling memory exhaustion",
+  "severity": "MEDIUM",
+  "score": 5.9,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-hqmv-qgp3-jx75",
+  "kev": false,
+  "packages": [
+   {
+    "name": "minimatch",
+    "range": ">= 11.0.3, <= 11.0.7",
+    "fixed": "11.0.8"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-cf2h-pxjq-68xw",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140008",
+  "summary": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
+  "severity": "HIGH",
+  "score": 8.7,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-cf2h-pxjq-68xw",
+  "kev": false,
+  "packages": [
+   {
+    "name": "minimatch",
+    "range": ">= 11.0.0, <= 11.0.6",
+    "fixed": "11.0.7"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-9wmg-23wv-h297",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140010",
+  "summary": "HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content",
+  "severity": "HIGH",
+  "score": 8.7,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-9wmg-23wv-h297",
+  "kev": false,
+  "packages": [
+   {
+    "name": "html-minifier-next",
+    "range": "<= 9.1.1",
+    "fixed": "9.1.2"
+   },
+   {
+    "name": "html-minifier",
+    "range": ">= 3.1.1, < 5.0.1",
+    "fixed": "5.0.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-2g46-22mc-6gwp",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-85393",
+  "summary": "node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-2g46-22mc-6gwp",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.0",
+    "fixed": "1.4.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-ghv9-86vm-4v8m",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-137199",
+  "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+  "severity": "CRITICAL",
+  "score": 9.2,
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+  "kev": false,
+  "packages": [
+   {
+    "name": "cross-spawn",
+    "range": ">= 7.0.0, < 7.1.0",
+    "fixed": "7.1.0"
+   },
+   {
+    "name": "cross-spawn",
+    "range": "< 6.0.7",
+    "fixed": "6.0.7"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-v775-f652-7rv6",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-137200",
+  "summary": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-v775-f652-7rv6",
+  "kev": false,
+  "packages": [
+   {
+    "name": "engine.io",
+    "range": "< 6.6.12",
+    "fixed": "6.6.12"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-2rq8-3rm6-2w8f",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-139995",
+  "summary": "React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
+  "kev": false,
+  "packages": [
+   {
+    "name": "react-router",
+    "range": ">= 7.0.0, < 7.18.5",
+    "fixed": "7.18.5"
+   },
+   {
+    "name": "react-router",
+    "range": ">= 8.0.0, < 8.5.1",
+    "fixed": "8.5.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-qhgm-jj2j-75wj",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-139996",
+  "summary": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
+  "severity": "HIGH",
+  "score": 7.4,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
+  "kev": false,
+  "packages": [
+   {
+    "name": "react-router",
+    "range": ">= 7.0.0, < 7.18.5",
+    "fixed": "7.18.5"
+   },
+   {
+    "name": "react-router",
+    "range": ">= 8.0.0, < 8.5.1",
+    "fixed": "8.5.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-mjj8-rxh9-q8f5",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-139994",
+  "summary": "React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
+  "severity": "MEDIUM",
+  "score": 4.7,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5",
+  "kev": false,
+  "packages": [
+   {
+    "name": "react-router",
+    "range": ">= 8.0.0, < 8.4.0",
+    "fixed": "8.4.0"
+   },
+   {
+    "name": "react-router",
+    "range": ">= 7.11.0, < 7.18.4",
+    "fixed": "7.18.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-jwjq-c2gw-w78m",
+  "ecosystem": "pip",
+  "cve": null,
+  "summary": "Malicious code in executor-engine (PyPI)",
+  "severity": "HIGH",
+  "score": 8.5,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-jwjq-c2gw-w78m",
+  "kev": false,
+  "packages": [
+   {
+    "name": "executor-engine",
+    "range": "= 0.3.4",
+    "fixed": null
+   },
+   {
+    "name": "executor-engine",
+    "range": "= 0.3.5",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-2cv2-jjxv-85fg",
+  "ecosystem": "pip",
+  "cve": null,
+  "summary": "Malicious code in funcdesc (PyPI)",
+  "severity": "HIGH",
+  "score": 8.5,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-2cv2-jjxv-85fg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "funcdesc",
+    "range": "= 0.2.2",
+    "fixed": null
+   },
+   {
+    "name": "funcdesc",
+    "range": "= 0.2.3",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-3qgw-g8j9-rcg4",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-140095",
+  "summary": "python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
+  "severity": "HIGH",
+  "score": 8.7,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-3qgw-g8j9-rcg4",
+  "kev": false,
+  "packages": [
+   {
+    "name": "semver",
+    "range": "<= 3.1.2",
+    "fixed": "3.1.3"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-f858-585q-v7xp",
+  "ecosystem": "pip",
+  "cve": null,
+  "summary": "FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec",
+  "severity": "HIGH",
+  "score": 8.2,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-f858-585q-v7xp",
+  "kev": false,
+  "packages": [
+   {
+    "name": "flexviz",
+    "range": ">= 0.1.0b1, <= 0.1.0b4",
+    "fixed": "0.1.0b5"
    }
   ]
  },
@@ -6708,6 +8411,60 @@
     "name": "odf-kit",
     "range": ">= 0.6.0, < 0.14.2",
     "fixed": "0.14.2"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-wgw5-9p87-vhvp",
+  "ecosystem": "composer",
+  "cve": null,
+  "summary": "Duplicate Advisory: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
+  "severity": "HIGH",
+  "score": 8.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "published": "2026-11-04",
+  "url": "https://github.com/advisories/GHSA-wgw5-9p87-vhvp",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symfony/http-client",
+    "range": ">= 4.3.0, < 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/http-client",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/http-client",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/http-client",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 4.3.0, < 5.4.56",
+    "fixed": "5.4.56"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 6.0.0, < 6.4.50",
+    "fixed": "6.4.50"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 7.0.0, < 7.4.23",
+    "fixed": "7.4.23"
+   },
+   {
+    "name": "symfony/symfony",
+    "range": ">= 8.0.0, < 8.1.11",
+    "fixed": "8.1.11"
    }
   ]
  },

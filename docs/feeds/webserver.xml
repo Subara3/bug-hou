@@ -668,32 +668,10 @@ This vulnerability may allow remote attackers to cause a denial-of-service (DoS)
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] Apache / nginx: CVE-2026-78689 9.2 CRITICAL</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-78689"/>
-<id>urn:bug-hou:CVE-2026-78689</id>
-<updated>2026-09-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; njsのxml.exclusiveC14n()に外部入力を渡す設定で境界外書込み&lt;br&gt;→ njsのXMLモジュール利用有無を確認&lt;/p&gt;&lt;p&gt;Description
-
-
-NGINX JavaScript (njs) has a vulnerability in the XML module's namespace prefix list parser, reachable through the xml.exclusiveC14n() method. An unauthenticated remote attacker can trigger it when an affected NGINX configuration passes an externally controlled XML namespace prefix list to that method. Both the njs and the QuickJS (qjs) engines are affected. A crafted prefix list causes an out-of-bounds write past the end of a heap allocation. With the njs engine, which is the engine used when the js_engine directive is absent, this corrupts adjacent objects and crashes the NGINX worker. With the QuickJS engine, the same call additionally leaks the prefix list on every invocation, causing worker memory to grow across requests. The official nginxinc/nginx-saml reference implementation is affected during SAML signature verification. It reads InclusiveNamespaces/@PrefixList from an untrusted SAML message and passes it to xml.exclusiveC14n() before the signature has been verified, so a valid SAML signature is not required. A crafted SAML Response, Assertion, LogoutRequest, or LogoutResponse is sufficient. Code execution has not been demonstrated and cannot be ruled out for all platforms, as the effect of the out-of-bounds write depends on conditions beyond the attacker's control.  
-
-
-
-
-
-
-
-
- Impact
-
-
-This vulnerability allows remote attackers to cause a denial of service on the NGINX system, either through repeatable worker restarts or through worker memory growth or possibly trigger code execution. There is no control plane exposure; this is a data plane issue only.
-
-
-
-
-
-
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
+<title>[悪用確認] Apache / nginx: CVE-2024-38475 Apache HTTP Server</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2024-38475"/>
+<id>urn:bug-hou:kev:CVE-2024-38475</id>
+<updated>2025-05-01T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Apache HTTP Server Improper Escaping of Output Vulnerability&lt;/p&gt;&lt;p&gt;Apache HTTP Server contains an improper escaping of output vulnerability in mod_rewrite that allows an attacker to map URLs to filesystem locations that are permitted to be served by the server but are not intentionally/directly reachable by any URL, resulting in code execution or source code disclosure.&lt;/p&gt;&lt;p&gt;対応期限 2025-05-22&lt;/p&gt;</content>
 </entry>
 </feed>

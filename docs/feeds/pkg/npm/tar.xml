@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜tar（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/tar.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/tar.xml</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-wpwg-r92p-fjjh"/>
+<id>urn:bug-hou:GHSA-wpwg-r92p-fjjh</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140234&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-rgjp-p5j7-w36x"/>
+<id>urn:bug-hou:GHSA-rgjp-p5j7-w36x</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.0, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140235&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-qv2w-fc3h-pm27"/>
+<id>urn:bug-hou:GHSA-qv2w-fc3h-pm27</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140236&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-ph3c-p786-j4rp"/>
+<id>urn:bug-hou:GHSA-ph3c-p786-j4rp</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.0.0, &amp;lt; 7.5.24 → 7.5.24&lt;/p&gt;&lt;p&gt;CVE-2026-140242&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling  (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-p96f-8xj2-g85p"/>
+<id>urn:bug-hou:GHSA-p96f-8xj2-g85p</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.0.0, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140237&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-mpg7-vg3p-wc3m"/>
+<id>urn:bug-hou:GHSA-mpg7-vg3p-wc3m</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140238&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-mhqm-9wj8-w7r4"/>
+<id>urn:bug-hou:GHSA-mhqm-9wj8-w7r4</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140244&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: Symlink linkpath containment bypass via entry paths ending in '/.' (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-jmj2-9c5q-vw73"/>
+<id>urn:bug-hou:GHSA-jmj2-9c5q-vw73</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140245&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-hqgx-p3r3-2cfg"/>
+<id>urn:bug-hou:GHSA-hqgx-p3r3-2cfg</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140246&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-gvrf-jx37-rjv5"/>
+<id>urn:bug-hou:GHSA-gvrf-jx37-rjv5</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140247&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-ffhw-4r4q-5cwv"/>
+<id>urn:bug-hou:GHSA-ffhw-4r4q-5cwv</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140239&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-98v3-7xjr-fg83"/>
+<id>urn:bug-hou:GHSA-98v3-7xjr-fg83</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140251&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-7c32-79xj-j3jp"/>
+<id>urn:bug-hou:GHSA-7c32-79xj-j3jp</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.2 → 8.0.2&lt;/p&gt;&lt;p&gt;CVE-2026-140240&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-72fp-85cc-g945"/>
+<id>urn:bug-hou:GHSA-72fp-85cc-g945</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140241&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: Nested symlink target can escape node-tar extraction root (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-6wwr-g865-f46r"/>
+<id>urn:bug-hou:GHSA-6wwr-g865-f46r</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140248&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-4pf9-5fpx-xmr6"/>
+<id>urn:bug-hou:GHSA-4pf9-5fpx-xmr6</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140249&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-3wwj-8j6r-q339"/>
+<id>urn:bug-hou:GHSA-3wwj-8j6r-q339</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140250&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-25mm-r35j-6hgm"/>
+<id>urn:bug-hou:GHSA-25mm-r35j-6hgm</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140252&lt;/p&gt;</content>
+</entry>
+</feed>

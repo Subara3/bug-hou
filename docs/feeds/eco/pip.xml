@@ -4,8 +4,36 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/pip.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/pip.xml</id>
-<updated>2026-12-01T00:00:00Z</updated>
+<updated>2026-12-02T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Python: Malicious code in executor-engine (PyPI) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-jwjq-c2gw-w78m"/>
+<id>urn:bug-hou:GHSA-jwjq-c2gw-w78m</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;executor-engine = 0.3.4, executor-engine = 0.3.5&lt;/p&gt;&lt;p&gt;GHSA-jwjq-c2gw-w78m&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-f858-585q-v7xp"/>
+<id>urn:bug-hou:GHSA-f858-585q-v7xp</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;flexviz &amp;gt;= 0.1.0b1, &amp;lt;= 0.1.0b4 → 0.1.0b5&lt;/p&gt;&lt;p&gt;GHSA-f858-585q-v7xp&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-3qgw-g8j9-rcg4"/>
+<id>urn:bug-hou:GHSA-3qgw-g8j9-rcg4</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;semver &amp;lt;= 3.1.2 → 3.1.3&lt;/p&gt;&lt;p&gt;CVE-2026-140095&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Malicious code in funcdesc (PyPI) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-2cv2-jjxv-85fg"/>
+<id>urn:bug-hou:GHSA-2cv2-jjxv-85fg</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;funcdesc = 0.2.2, funcdesc = 0.2.3&lt;/p&gt;&lt;p&gt;GHSA-2cv2-jjxv-85fg&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] Python: codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-vpgh-g3jg-ggx9"/>
@@ -327,33 +355,5 @@
 <id>urn:bug-hou:GHSA-56v3-jrq2-4q9m</id>
 <updated>2026-11-20T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; iSponsorBlockTVの機器探索で偽の応答からSSRF。LOW&lt;/p&gt;&lt;p&gt;iSponsorBlockTV &amp;lt;= 2.10.0 → 2.11.0&lt;/p&gt;&lt;p&gt;CVE-2026-77597&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: NLTK: Uncontrolled recursion in WordNet Synset hypernym walkers (max_depth/min_depth/hypernym_paths/hypernym_distances) causes DoS (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-53pg-5qp8-mhvr"/>
-<id>urn:bug-hou:GHSA-53pg-5qp8-mhvr</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKのWordNetの上位語たどりで深い再帰。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129230&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: NLTK: Uncontrolled recursion in CCG lexicon parser causes denial of service via deeply nested category input (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-3h95-x772-4765"/>
-<id>urn:bug-hou:GHSA-3h95-x772-4765</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKのCCG辞書の解析で深い再帰によりサービス停止。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129224&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: NLTK: Compile-time regex DoS in NLTK search/tokenizer sinks: quadratic regex-engine compile bypasses the match-only timeout (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-32p6-cwhc-8r78"/>
-<id>urn:bug-hou:GHSA-32p6-cwhc-8r78</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NLTKの検索・分割処理で正規表現のコンパイルが重くなる&lt;br&gt;→ nltkを3.10.4に更新&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.10.0, &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129229&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: Flyto2 Core: http.paginate follows server-supplied next-page URLs (Link header / cursor) without SSRF revalidation (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-2mr3-rxrq-238c"/>
-<id>urn:bug-hou:GHSA-2mr3-rxrq-238c</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Flyto2 Coreのページ送りで次のURLを確かめずSSRF&lt;br&gt;→ flyto-coreを2.26.8に更新&lt;/p&gt;&lt;p&gt;flyto-core &amp;lt;= 2.26.7 → 2.26.8&lt;/p&gt;&lt;p&gt;CVE-2026-77315&lt;/p&gt;</content>
 </entry>
 </feed>

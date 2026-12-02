@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜symfony/html-sanitizer（composer）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/composer/symfony__html-sanitizer.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/composer/symfony__html-sanitizer.xml</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>composer: Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for CVE-2026-48761 (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-wm2w-4mgj-vw33"/>
+<id>urn:bug-hou:GHSA-wm2w-4mgj-vw33</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;symfony/html-sanitizer &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/html-sanitizer &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/html-sanitizer &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-121373&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass (LOW)</title>
+<link href="https://github.com/advisories/GHSA-q8jq-xrf4-v5j8"/>
+<id>urn:bug-hou:GHSA-q8jq-xrf4-v5j8</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;symfony/html-sanitizer &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/html-sanitizer &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/html-sanitizer &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-121949&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Authority: Incomplete Fix for CVE-2026-45066 (LOW)</title>
+<link href="https://github.com/advisories/GHSA-c76g-9c4c-gxrw"/>
+<id>urn:bug-hou:GHSA-c76g-9c4c-gxrw</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;symfony/html-sanitizer &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/html-sanitizer &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/html-sanitizer &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-118517&lt;/p&gt;</content>
+</entry>
+</feed>

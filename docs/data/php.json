@@ -955,6 +955,701 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-5jff-8h8q-r5qx",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-123824",
+   "summary": "Symfony: XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
+   "severity": "LOW",
+   "score": 2.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-5jff-8h8q-r5qx",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/config",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/config",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/config",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/config",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-8f57-m8wj-x65w",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-123746",
+   "summary": "Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers",
+   "severity": "LOW",
+   "score": 2.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-8f57-m8wj-x65w",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/security-http",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/security-http",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/security-http",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/security-http",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-q8jq-xrf4-v5j8",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-121949",
+   "summary": "Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass",
+   "severity": "LOW",
+   "score": 2.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-q8jq-xrf4-v5j8",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/html-sanitizer",
+     "range": ">= 6.1.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/html-sanitizer",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/html-sanitizer",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.1.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-c76g-9c4c-gxrw",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-118517",
+   "summary": "Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Authority: Incomplete Fix for CVE-2026-45066",
+   "severity": "LOW",
+   "score": 2.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-c76g-9c4c-gxrw",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/html-sanitizer",
+     "range": ">= 6.1.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/html-sanitizer",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/html-sanitizer",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.1.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-wm2w-4mgj-vw33",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-121373",
+   "summary": "Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for CVE-2026-48761",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-wm2w-4mgj-vw33",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/html-sanitizer",
+     "range": ">= 6.1.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/html-sanitizer",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/html-sanitizer",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.1.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-5w3m-mfwg-9f8r",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-118513",
+   "summary": "Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries",
+   "severity": "HIGH",
+   "score": 7.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-5w3m-mfwg-9f8r",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/security-http",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/security-http",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/security-http",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/security-http",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-4qpf-57w4-m3wc",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-123125",
+   "summary": "Symfony: Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: SSRF Filter Bypass",
+   "severity": "MEDIUM",
+   "score": 6.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-4qpf-57w4-m3wc",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/symfony",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/validator",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/validator",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/validator",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/validator",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-gq53-v8w2-gjhj",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-121971",
+   "summary": "Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
+   "severity": "HIGH",
+   "score": 8.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-gq53-v8w2-gjhj",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/http-client",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/http-client",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/http-client",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/http-client",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-hqp2-7rr8-hf26",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-122053",
+   "summary": "Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects",
+   "severity": "MEDIUM",
+   "score": 6.9,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-hqp2-7rr8-hf26",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/serializer",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/serializer",
+     "range": ">= 6.4.9, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/serializer",
+     "range": ">= 7.0.9, < 7.1.0",
+     "fixed": "7.1.0"
+    },
+    {
+     "name": "symfony/serializer",
+     "range": ">= 7.1.2, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/serializer",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.4.9, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.9, < 7.1.0",
+     "fixed": "7.1.0"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.1.2, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-wg5q-m2ww-f3c9",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-123339",
+   "summary": "Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request",
+   "severity": "LOW",
+   "score": 2.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:L/VA:N/SC:L/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-wg5q-m2ww-f3c9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/http-kernel",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/http-kernel",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/http-kernel",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/http-kernel",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-c7hm-wqwp-f9v8",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-123119",
+   "summary": "Symfony: NoPrivateNetworkHttpClient Does Not Pin the Checked IP of Cached Hosts, Letting DNS Rebinding Enumerate Internal Ports: Incomplete Fix for CVE-2024-50342",
+   "severity": "LOW",
+   "score": 2.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-c7hm-wqwp-f9v8",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/http-client",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/http-client",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/http-client",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/http-client",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-h38r-xrmh-cwhr",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-118515",
+   "summary": "Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server File",
+   "severity": "HIGH",
+   "score": 8.4,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-h38r-xrmh-cwhr",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/serializer",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/serializer",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/serializer",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/serializer",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-xqw3-x93m-887x",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-118516",
+   "summary": "Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
+   "severity": "MEDIUM",
+   "score": 6.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-xqw3-x93m-887x",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/routing",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/routing",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/routing",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/routing",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": "< 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "GHSA-3q6c-wfxw-7hj6",
    "ecosystem": "composer",
    "cve": "CVE-2026-94599",
@@ -2295,6 +2990,61 @@
    "first_seen": "2026-11-09"
   },
   {
+   "id": "GHSA-wgw5-9p87-vhvp",
+   "ecosystem": "composer",
+   "cve": null,
+   "summary": "Duplicate Advisory: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
+   "severity": "HIGH",
+   "score": 8.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "published": "2026-11-04",
+   "url": "https://github.com/advisories/GHSA-wgw5-9p87-vhvp",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symfony/http-client",
+     "range": ">= 4.3.0, < 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/http-client",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/http-client",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/http-client",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 4.3.0, < 5.4.56",
+     "fixed": "5.4.56"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 6.0.0, < 6.4.50",
+     "fixed": "6.4.50"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 7.0.0, < 7.4.23",
+     "fixed": "7.4.23"
+    },
+    {
+     "name": "symfony/symfony",
+     "range": ">= 8.0.0, < 8.1.11",
+     "fixed": "8.1.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "GHSA-9vw2-f4vp-x7gf",
    "ecosystem": "composer",
    "cve": "CVE-2026-119193",
@@ -2975,331 +3725,6 @@
      "name": "react/http",
      "range": ">= 1.0.0, <= 1.11.0",
      "fixed": "1.11.1"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-x2rp-9qf7-2fmq",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-107842",
-   "summary": "Contao: Protected page content is disclosed to anonymous visitors after contao.search.index_protected is disabled",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-10-09",
-   "url": "https://github.com/advisories/GHSA-x2rp-9qf7-2fmq",
-   "kev": false,
-   "packages": [
-    {
-     "name": "contao/core-bundle",
-     "range": ">= 4.0.0, < 5.3.50",
-     "fixed": "5.3.50"
-    },
-    {
-     "name": "contao/core-bundle",
-     "range": ">= 5.4.0-RC1, < 5.7.12",
-     "fixed": "5.7.12"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-mfxh-vp55-7gc6",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-107843",
-   "summary": "Contao: The registration module re-sends activation mails",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-10-09",
-   "url": "https://github.com/advisories/GHSA-mfxh-vp55-7gc6",
-   "kev": false,
-   "packages": [
-    {
-     "name": "contao/core-bundle",
-     "range": ">= 4.1.0, < 5.3.50",
-     "fixed": "5.3.50"
-    },
-    {
-     "name": "contao/core-bundle",
-     "range": ">= 5.4.0-RC1, < 5.7.12",
-     "fixed": "5.7.12"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-9ff2-p842-45wq",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-107848",
-   "summary": "Contao: Cross-site request forgery in custom backend actions",
-   "severity": "LOW",
-   "score": 3.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:L/A:N",
-   "published": "2026-10-09",
-   "url": "https://github.com/advisories/GHSA-9ff2-p842-45wq",
-   "kev": false,
-   "packages": [
-    {
-     "name": "contao/core-bundle",
-     "range": ">= 4.0.0, < 5.3.50",
-     "fixed": "5.3.50"
-    },
-    {
-     "name": "contao/core-bundle",
-     "range": ">= 5.4.0-RC1, < 5.7.12",
-     "fixed": "5.7.12"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-mrvp-7wmx-5m4h",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-107844",
-   "summary": "Contao: Path traversal in the images controller",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-10-09",
-   "url": "https://github.com/advisories/GHSA-mrvp-7wmx-5m4h",
-   "kev": false,
-   "packages": [
-    {
-     "name": "contao/core-bundle",
-     "range": ">= 4.1.0, < 5.3.50",
-     "fixed": "5.3.50"
-    },
-    {
-     "name": "contao/core-bundle",
-     "range": ">= 5.4.0-RC1, < 5.7.12",
-     "fixed": "5.7.12"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-628f-v4f6-p37r",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-107845",
-   "summary": "Contao: Cross-site scripting in the comments bundle",
-   "severity": "CRITICAL",
-   "score": 9.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
-   "published": "2026-10-09",
-   "url": "https://github.com/advisories/GHSA-628f-v4f6-p37r",
-   "kev": false,
-   "packages": [
-    {
-     "name": "contao/comments-bundle",
-     "range": ">= 4.0.0, < 5.3.50",
-     "fixed": "5.3.50"
-    },
-    {
-     "name": "contao/comments-bundle",
-     "range": ">= 5.4.0-RC1, < 5.7.12",
-     "fixed": "5.7.12"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-q6wp-fr43-gm9v",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-107850",
-   "summary": "Contao: Improper access control in the preview links module",
-   "severity": "MEDIUM",
-   "score": 4.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-10-09",
-   "url": "https://github.com/advisories/GHSA-q6wp-fr43-gm9v",
-   "kev": false,
-   "packages": [
-    {
-     "name": "contao/core-bundle",
-     "range": ">= 5.7.1, < 5.7.12",
-     "fixed": "5.7.12"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-5974-gfqc-wrcm",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-107851",
-   "summary": "Contao: Improper access control in the table access voter",
-   "severity": "MEDIUM",
-   "score": 4.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-10-09",
-   "url": "https://github.com/advisories/GHSA-5974-gfqc-wrcm",
-   "kev": false,
-   "packages": [
-    {
-     "name": "contao/core-bundle",
-     "range": ">= 5.7.0, < 5.7.12",
-     "fixed": "5.7.12"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-9rjx-3jch-6vjf",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-107380",
-   "summary": "enshrined/svg-sanitize: Stored XSS via DTD Entity / HTML5 Named Character Reference Collision",
-   "severity": "MEDIUM",
-   "score": 5.4,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
-   "published": "2026-10-08",
-   "url": "https://github.com/advisories/GHSA-9rjx-3jch-6vjf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "enshrined/svg-sanitize",
-     "range": "<= 0.22.0",
-     "fixed": "1.0.0"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-m9xh-6747-9r6f",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-107381",
-   "summary": "svg-sanitizer: Mixed-case xlink:HrEf skips the `<use>` nesting-DoS check in Resolver::processReferences",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
-   "published": "2026-10-08",
-   "url": "https://github.com/advisories/GHSA-m9xh-6747-9r6f",
-   "kev": false,
-   "packages": [
-    {
-     "name": "enshrined/svg-sanitize",
-     "range": "<= 0.22.0",
-     "fixed": "1.0.0"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-v383-3rw5-q8rf",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-107379",
-   "summary": "enshrined/svg-sanitize: Denial of Service via DTD Attribute Declaration Crash",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-10-08",
-   "url": "https://github.com/advisories/GHSA-v383-3rw5-q8rf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "enshrined/svg-sanitize",
-     "range": "<= 0.22.0",
-     "fixed": "1.0.0"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-p279-5wcv-45vq",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-104890",
-   "summary": "Kunstmaan CMS: MediaBundle extension blacklist bypass allows authenticated administrators to upload executable PHP files leading to remote code execution",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-10-07",
-   "url": "https://github.com/advisories/GHSA-p279-5wcv-45vq",
-   "kev": false,
-   "packages": [
-    {
-     "name": "kunstmaan/media-bundle",
-     "range": "< 7.3.2",
-     "fixed": "7.3.2"
-    },
-    {
-     "name": "kunstmaan/bundles-cms",
-     "range": "< 7.3.2",
-     "fixed": "7.3.2"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-7m6h-rg42-m449",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-104181",
-   "summary": "Filament: Multi-factor authentication (app) management actions do not require password reauthentication",
-   "severity": "MEDIUM",
-   "score": 5.4,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
-   "published": "2026-10-05",
-   "url": "https://github.com/advisories/GHSA-7m6h-rg42-m449",
-   "kev": false,
-   "packages": [
-    {
-     "name": "filament/filament",
-     "range": ">= 4.0.0, <= 4.13.2",
-     "fixed": "4.13.3"
-    },
-    {
-     "name": "filament/filament",
-     "range": ">= 5.0.0, <= 5.8.2",
-     "fixed": "5.8.3"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-8fxw-fmj8-xp7j",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-88023",
-   "summary": "MongoDB: GridFS data disclosure and deletion via query-operator injection in file IDs",
-   "severity": "MEDIUM",
-   "score": 6.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-10-05",
-   "url": "https://github.com/advisories/GHSA-8fxw-fmj8-xp7j",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mongodb/mongodb",
-     "range": ">= 1.1.0, < 1.21.5",
-     "fixed": "1.21.5"
-    },
-    {
-     "name": "mongodb/mongodb",
-     "range": ">= 2.0.0, < 2.4.2",
-     "fixed": "2.4.2"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-96h3-5x6v-m776",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-59944",
-   "summary": "Composer: GHSA-gjfg-22fp-rrxx fix bypass via symlinked package bin path",
-   "severity": "MEDIUM",
-   "score": 6.1,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N",
-   "published": "2026-10-02",
-   "url": "https://github.com/advisories/GHSA-96h3-5x6v-m776",
-   "kev": false,
-   "packages": [
-    {
-     "name": "composer/composer",
-     "range": ">= 2.3.0, < 2.10.3",
-     "fixed": "2.10.3"
-    },
-    {
-     "name": "composer/composer",
-     "range": ">= 1.0, < 2.2.30",
-     "fixed": "2.2.30"
     }
    ],
    "first_seen": "0000-00-00"

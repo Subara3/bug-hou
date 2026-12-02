@@ -1,5 +1,27 @@
 [
  {
+  "id": "https://www.jpcert.or.jp/at/2026/at260036.html",
+  "org": "JPCERT/CC",
+  "title": "Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起",
+  "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+  "date": "2026-12-01",
+  "updated": false,
+  "cves": [
+   "CVE-2026-125615"
+  ],
+  "first": "2026-12-01"
+ },
+ {
+  "id": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
+  "org": "IPA",
+  "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
+  "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
+  "date": "2026-12-01",
+  "updated": false,
+  "cves": [],
+  "first": "2026-12-01"
+ },
+ {
   "id": "https://www.ipa.go.jp/security/security-alert/2026/alert20261124.html",
   "org": "IPA",
   "title": "VMware製品の脆弱性対策について(CVE-2026-123890)",

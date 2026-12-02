@@ -52,6 +52,986 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-wpwg-r92p-fjjh",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140234",
+   "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+   "severity": "HIGH",
+   "score": 7.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": "< 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-rgjp-p5j7-w36x",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140235",
+   "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": ">= 7.5.0, < 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-qv2w-fc3h-pm27",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140236",
+   "summary": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": "< 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-p96f-8xj2-g85p",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140237",
+   "summary": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
+   "severity": "MEDIUM",
+   "score": 6.9,
+   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-p96f-8xj2-g85p",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": ">= 7.0.0, < 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-mpg7-vg3p-wc3m",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140238",
+   "summary": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": "< 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-ffhw-4r4q-5cwv",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140239",
+   "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": "< 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-7c32-79xj-j3jp",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140240",
+   "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+   "severity": "HIGH",
+   "score": 7.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": "< 8.0.2",
+     "fixed": "8.0.2"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-72fp-85cc-g945",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140241",
+   "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+   "severity": "HIGH",
+   "score": 7.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-72fp-85cc-g945",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": ">= 7.5.22, < 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-ph3c-p786-j4rp",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140242",
+   "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+   "severity": "HIGH",
+   "score": 7.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": ">= 7.0.0, < 7.5.24",
+     "fixed": "7.5.24"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-mhqm-9wj8-w7r4",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140244",
+   "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": "< 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-jmj2-9c5q-vw73",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140245",
+   "summary": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": ">= 7.5.5, < 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-hqgx-p3r3-2cfg",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140246",
+   "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": "< 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-gvrf-jx37-rjv5",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140247",
+   "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": "< 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-6wwr-g865-f46r",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140248",
+   "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-6wwr-g865-f46r",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": ">= 7.5.22, < 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-4pf9-5fpx-xmr6",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140249",
+   "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": ">= 7.5.5, < 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-3wwj-8j6r-q339",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140250",
+   "summary": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-3wwj-8j6r-q339",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": ">= 7.5.5, < 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-98v3-7xjr-fg83",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140251",
+   "summary": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+   "severity": "HIGH",
+   "score": 7.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-98v3-7xjr-fg83",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": ">= 7.5.22, < 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-pj28-6c95-2682",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-141468",
+   "summary": "Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
+   "severity": "MEDIUM",
+   "score": 6.1,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-pj28-6c95-2682",
+   "kev": false,
+   "packages": [
+    {
+     "name": "bootstrap",
+     "range": ">= 6.0.0-alpha.1, < 6.0.0-alpha.2",
+     "fixed": "6.0.0-alpha.2"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-hhp5-vh47-5858",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-141416",
+   "summary": "Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML",
+   "severity": "MEDIUM",
+   "score": 6.1,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-hhp5-vh47-5858",
+   "kev": false,
+   "packages": [
+    {
+     "name": "bootstrap",
+     "range": ">= 6.0.0-alpha.1, < 6.0.0-alpha.2",
+     "fixed": "6.0.0-alpha.2"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-7cfw-w2rf-f3jc",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-141469",
+   "summary": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-7cfw-w2rf-f3jc",
+   "kev": false,
+   "packages": [
+    {
+     "name": "fast-xml-parser",
+     "range": "<= 5.12.0",
+     "fixed": "5.12.1"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-25mm-r35j-6hgm",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140252",
+   "summary": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
+   "severity": "HIGH",
+   "score": 7.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-25mm-r35j-6hgm",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": ">= 7.5.22, < 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-7487-9gcw-9w8w",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140001",
+   "summary": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-7487-9gcw-9w8w",
+   "kev": false,
+   "packages": [
+    {
+     "name": "websocket-driver",
+     "range": "< 0.8.1",
+     "fixed": "0.8.1"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-v674-7268-hvqh",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140002",
+   "summary": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-v674-7268-hvqh",
+   "kev": false,
+   "packages": [
+    {
+     "name": "websocket-driver",
+     "range": "< 0.8.1",
+     "fixed": "0.8.1"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-qppr-rxr4-jjq2",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140098",
+   "summary": "Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`",
+   "severity": "MEDIUM",
+   "score": 6.9,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:H/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-qppr-rxr4-jjq2",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vite",
+     "range": "= 8.4.0-beta.1",
+     "fixed": "8.4.0-beta.2"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-w73w-hhm4-q25p",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140099",
+   "summary": "Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
+   "severity": "LOW",
+   "score": 3.7,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-w73w-hhm4-q25p",
+   "kev": false,
+   "packages": [
+    {
+     "name": "node-forge",
+     "range": "<= 1.4.3",
+     "fixed": "1.4.4"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-hvp5-3mrg-q5hg",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140102",
+   "summary": "http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-hvp5-3mrg-q5hg",
+   "kev": false,
+   "packages": [
+    {
+     "name": "http-proxy-middleware",
+     "range": ">= 0.8.0, < 2.0.12",
+     "fixed": "2.0.12"
+    },
+    {
+     "name": "http-proxy-middleware",
+     "range": ">= 3.0.0-beta.0, < 3.0.11",
+     "fixed": "3.0.11"
+    },
+    {
+     "name": "http-proxy-middleware",
+     "range": ">= 4.0.0-beta.0, < 4.2.2",
+     "fixed": "4.2.2"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-6jpm-p5cq-9q44",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140012",
+   "summary": "Terser: Input sourcemap sourcesContent leaks, revealing input source code",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-6jpm-p5cq-9q44",
+   "kev": false,
+   "packages": [
+    {
+     "name": "terser",
+     "range": "< 4.8.2",
+     "fixed": "4.8.2"
+    },
+    {
+     "name": "terser",
+     "range": ">= 5.0.0, < 5.51.3",
+     "fixed": "5.51.3"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-x8j4-g9rr-8j87",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-139998",
+   "summary": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
+   "severity": "HIGH",
+   "score": 8.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-x8j4-g9rr-8j87",
+   "kev": false,
+   "packages": [
+    {
+     "name": "react-router",
+     "range": ">= 6.0.0, < 7.18.3",
+     "fixed": "7.18.3"
+    },
+    {
+     "name": "react-router",
+     "range": ">= 8.0.0, < 8.3.1",
+     "fixed": "8.3.1"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-8wpx-2pj4-ggvx",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-139999",
+   "summary": "React Router: Cross-scheme CSRF bypass in Origin validation",
+   "severity": "MEDIUM",
+   "score": 6.0,
+   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-8wpx-2pj4-ggvx",
+   "kev": false,
+   "packages": [
+    {
+     "name": "react-router",
+     "range": ">= 7.12.0, < 7.18.3",
+     "fixed": "7.18.3"
+    },
+    {
+     "name": "react-router",
+     "range": ">= 8.0.0, < 8.3.1",
+     "fixed": "8.3.1"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-7m2v-44vx-v55w",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-139997",
+   "summary": "React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-7m2v-44vx-v55w",
+   "kev": false,
+   "packages": [
+    {
+     "name": "react-router",
+     "range": ">= 6.4.0, < 7.18.3",
+     "fixed": "7.18.3"
+    },
+    {
+     "name": "react-router",
+     "range": ">= 8.0.0, < 8.3.1",
+     "fixed": "8.3.1"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-c4gv-fww2-jp3r",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140003",
+   "summary": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-c4gv-fww2-jp3r",
+   "kev": false,
+   "packages": [
+    {
+     "name": "websocket-driver",
+     "range": "< 0.8.0",
+     "fixed": "0.8.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-v36f-rjg3-3v46",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140004",
+   "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+   "severity": "CRITICAL",
+   "score": 9.1,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46",
+   "kev": false,
+   "packages": [
+    {
+     "name": "websocket-driver",
+     "range": "< 0.8.0",
+     "fixed": "0.8.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-9g4r-f5gq-qjrr",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140005",
+   "summary": "websocket-driver: Denial of service triggered by client sending a single pong frame",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-9g4r-f5gq-qjrr",
+   "kev": false,
+   "packages": [
+    {
+     "name": "websocket-driver",
+     "range": "< 0.8.0",
+     "fixed": "0.8.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-vp89-2qrg-8fwc",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140103",
+   "summary": "http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival",
+   "severity": "MEDIUM",
+   "score": 5.4,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-vp89-2qrg-8fwc",
+   "kev": false,
+   "packages": [
+    {
+     "name": "http-proxy-middleware",
+     "range": ">= 4.0.0-beta.0, <= 4.2.0",
+     "fixed": "4.2.1"
+    },
+    {
+     "name": "http-proxy-middleware",
+     "range": ">= 3.0.5, <= 3.0.7",
+     "fixed": "3.0.10"
+    },
+    {
+     "name": "http-proxy-middleware",
+     "range": ">= 2.0.9, <= 2.0.10",
+     "fixed": "2.0.11"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-37g9-w4hg-h9qr",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140009",
+   "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+   "kev": false,
+   "packages": [
+    {
+     "name": "ws",
+     "range": "< 5.2.8",
+     "fixed": "5.2.8"
+    },
+    {
+     "name": "ws",
+     "range": ">= 6.0.0, < 6.2.7",
+     "fixed": "6.2.7"
+    },
+    {
+     "name": "ws",
+     "range": ">= 7.0.0, < 7.5.14",
+     "fixed": "7.5.14"
+    },
+    {
+     "name": "ws",
+     "range": ">= 8.0.0, < 8.23.0",
+     "fixed": "8.23.0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-c859-jr93-m5j4",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140006",
+   "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+   "severity": "MEDIUM",
+   "score": 5.4,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+   "kev": false,
+   "packages": [
+    {
+     "name": "minimatch",
+     "range": ">= 7.4.0, <= 11.0.7",
+     "fixed": "11.0.8"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-hqmv-qgp3-jx75",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140007",
+   "summary": "minimatch: Global pattern cache retains large expansions, enabling memory exhaustion",
+   "severity": "MEDIUM",
+   "score": 5.9,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-hqmv-qgp3-jx75",
+   "kev": false,
+   "packages": [
+    {
+     "name": "minimatch",
+     "range": ">= 11.0.3, <= 11.0.7",
+     "fixed": "11.0.8"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-cf2h-pxjq-68xw",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140008",
+   "summary": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
+   "severity": "HIGH",
+   "score": 8.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-cf2h-pxjq-68xw",
+   "kev": false,
+   "packages": [
+    {
+     "name": "minimatch",
+     "range": ">= 11.0.0, <= 11.0.6",
+     "fixed": "11.0.7"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-9wmg-23wv-h297",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140010",
+   "summary": "HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content",
+   "severity": "HIGH",
+   "score": 8.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-9wmg-23wv-h297",
+   "kev": false,
+   "packages": [
+    {
+     "name": "html-minifier-next",
+     "range": "<= 9.1.1",
+     "fixed": "9.1.2"
+    },
+    {
+     "name": "html-minifier",
+     "range": ">= 3.1.1, < 5.0.1",
+     "fixed": "5.0.1"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-2g46-22mc-6gwp",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-85393",
+   "summary": "node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-2g46-22mc-6gwp",
+   "kev": false,
+   "packages": [
+    {
+     "name": "node-forge",
+     "range": "<= 1.4.0",
+     "fixed": "1.4.1"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-ghv9-86vm-4v8m",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-137199",
+   "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+   "severity": "CRITICAL",
+   "score": 9.2,
+   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+   "kev": false,
+   "packages": [
+    {
+     "name": "cross-spawn",
+     "range": ">= 7.0.0, < 7.1.0",
+     "fixed": "7.1.0"
+    },
+    {
+     "name": "cross-spawn",
+     "range": "< 6.0.7",
+     "fixed": "6.0.7"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-v775-f652-7rv6",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-137200",
+   "summary": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-v775-f652-7rv6",
+   "kev": false,
+   "packages": [
+    {
+     "name": "engine.io",
+     "range": "< 6.6.12",
+     "fixed": "6.6.12"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-2rq8-3rm6-2w8f",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-139995",
+   "summary": "React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
+   "kev": false,
+   "packages": [
+    {
+     "name": "react-router",
+     "range": ">= 7.0.0, < 7.18.5",
+     "fixed": "7.18.5"
+    },
+    {
+     "name": "react-router",
+     "range": ">= 8.0.0, < 8.5.1",
+     "fixed": "8.5.1"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-qhgm-jj2j-75wj",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-139996",
+   "summary": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
+   "severity": "HIGH",
+   "score": 7.4,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
+   "kev": false,
+   "packages": [
+    {
+     "name": "react-router",
+     "range": ">= 7.0.0, < 7.18.5",
+     "fixed": "7.18.5"
+    },
+    {
+     "name": "react-router",
+     "range": ">= 8.0.0, < 8.5.1",
+     "fixed": "8.5.1"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "GHSA-mjj8-rxh9-q8f5",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-139994",
+   "summary": "React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
+   "severity": "MEDIUM",
+   "score": 4.7,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5",
+   "kev": false,
+   "packages": [
+    {
+     "name": "react-router",
+     "range": ">= 8.0.0, < 8.4.0",
+     "fixed": "8.4.0"
+    },
+    {
+     "name": "react-router",
+     "range": ">= 7.11.0, < 7.18.4",
+     "fixed": "7.18.4"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "GHSA-qxr8-q827-836c",
    "ecosystem": "npm",
    "cve": "CVE-2026-137196",
@@ -1250,1246 +2230,6 @@
     }
    ],
    "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-x2wv-5868-p7v2",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128072",
-   "summary": "@nuxt/webpack-builder and @nuxt/rspack-builder dev server serves built source to DNS rebinding pages",
-   "severity": "LOW",
-   "score": 3.1,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-x2wv-5868-p7v2",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@nuxt/webpack-builder",
-     "range": ">= 4.0.0, < 4.6.4",
-     "fixed": "4.6.4"
-    },
-    {
-     "name": "@nuxt/webpack-builder",
-     "range": ">= 3.0.0, < 4.0.0",
-     "fixed": null
-    },
-    {
-     "name": "@nuxt/rspack-builder",
-     "range": ">= 4.0.0, < 4.6.4",
-     "fixed": "4.6.4"
-    },
-    {
-     "name": "@nuxt/rspack-builder",
-     "range": ">= 3.12.2, < 4.0.0",
-     "fixed": null
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-f3x9-2chm-73c8",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128071",
-   "summary": "Nuxt: Incomplete fix for GHSA-6gq8-jgmh-3ffp: an encoded slash (`%2F`) in the request path bypasses route rules on catch-all page routes",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-f3x9-2chm-73c8",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nuxt",
-     "range": ">= 4.0.0, < 4.6.4",
-     "fixed": "4.6.4"
-    },
-    {
-     "name": "nuxt",
-     "range": ">= 3.0.0, < 4.0.0",
-     "fixed": null
-    },
-    {
-     "name": "@nuxt/nitro-server",
-     "range": ">= 4.2.0, < 4.6.4",
-     "fixed": "4.6.4"
-    },
-    {
-     "name": "@nuxt/nitro-server",
-     "range": ">= 3.20.0, < 4.0.0",
-     "fixed": null
-    },
-    {
-     "name": "@nuxt/vite-server",
-     "range": ">= 4.6.0, < 4.6.4",
-     "fixed": "4.6.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-m9j8-jcmv-hp69",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128118",
-   "summary": "SvelteKit: Build-time server-only module import guard could fail, resulting in server secrets being statically replaced in client bundle",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-m9j8-jcmv-hp69",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@sveltejs/kit",
-     "range": ">= 3.0.0, <= 3.1.0",
-     "fixed": "3.1.1"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-3r8g-jcqq-3p5j",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128120",
-   "summary": "SvelteKit: DoS while parsing form data from a remote functions `form`",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-3r8g-jcqq-3p5j",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@sveltejs/kit",
-     "range": ">= 2.42.0, <= 3.1.0",
-     "fixed": "3.1.1"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-6cf5-gc4q-fm3x",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128119",
-   "summary": "SvelteKit: Private `query.batch` functions could collide, producing unexpected parameter / function combinations",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-6cf5-gc4q-fm3x",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@sveltejs/kit",
-     "range": ">= 2.60.1, <= 3.1.0",
-     "fixed": "3.1.1"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-rqp5-r3wg-vg35",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128116",
-   "summary": "SvelteKit: Protocol-relative module import during server-side route resolution allows cross-origin script execution",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-rqp5-r3wg-vg35",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@sveltejs/kit",
-     "range": ">= 3.0.0, < 3.1.1",
-     "fixed": "3.1.1"
-    },
-    {
-     "name": "@sveltejs/kit",
-     "range": "< 2.70.4",
-     "fixed": "2.70.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-qfx6-q44v-9qqw",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-62297",
-   "summary": "ag-psd can exhaust memory when parsing crafted PSD dimensions",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-13",
-   "url": "https://github.com/advisories/GHSA-qfx6-q44v-9qqw",
-   "kev": false,
-   "packages": [
-    {
-     "name": "ag-psd",
-     "range": "< 31.0.0",
-     "fixed": "31.0.0"
-    }
-   ],
-   "first_seen": "2026-11-14"
-  },
-  {
-   "id": "GHSA-mw6w-2fmv-pvw3",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128117",
-   "summary": "SvelteKit: adapter-node crashes with an unhandled URIError when `reroute` rewrites malformed pathnames",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-13",
-   "url": "https://github.com/advisories/GHSA-mw6w-2fmv-pvw3",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@sveltejs/kit",
-     "range": ">= 3.0.0, < 3.1.1",
-     "fixed": "3.1.1"
-    },
-    {
-     "name": "@sveltejs/kit",
-     "range": "< 2.70.4",
-     "fixed": "2.70.4"
-    }
-   ],
-   "first_seen": "2026-11-14"
-  },
-  {
-   "id": "GHSA-jf9x-2fg2-hx4w",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128121",
-   "summary": "SvelteKit: Prerendered paths are interpreted as regular expressions in Vercel route config generated by @sveltejs/adapter-vercel and @sveltejs/adapter-static",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-11-13",
-   "url": "https://github.com/advisories/GHSA-jf9x-2fg2-hx4w",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@sveltejs/adapter-vercel",
-     "range": "< 6.3.5",
-     "fixed": "6.3.5"
-    },
-    {
-     "name": "@sveltejs/adapter-static",
-     "range": ">= 4.0.0-next.0, < 4.0.1",
-     "fixed": "4.0.1"
-    },
-    {
-     "name": "@sveltejs/adapter-vercel",
-     "range": ">= 7.0.0-next.0, < 7.0.2",
-     "fixed": "7.0.2"
-    },
-    {
-     "name": "@sveltejs/adapter-static",
-     "range": "< 3.0.11",
-     "fixed": "3.0.11"
-    }
-   ],
-   "first_seen": "2026-11-14"
-  },
-  {
-   "id": "GHSA-5wg4-q3ww-283h",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128122",
-   "summary": "SvelteKit: Prerendered redirect paths can inject arbitrary rules into the `_redirects` file generated by `@sveltejs/adapter-cloudflare`",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-11-13",
-   "url": "https://github.com/advisories/GHSA-5wg4-q3ww-283h",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@sveltejs/adapter-cloudflare",
-     "range": ">= 4.7.0, < 7.2.10",
-     "fixed": "7.2.10"
-    },
-    {
-     "name": "@sveltejs/adapter-cloudflare",
-     "range": ">= 8.0.0-next.0, < 8.0.2",
-     "fixed": "8.0.2"
-    }
-   ],
-   "first_seen": "2026-11-14"
-  },
-  {
-   "id": "GHSA-rqw3-x7hx-mm3p",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128123",
-   "summary": "SvelteKit: `@sveltejs/adapter-node` crashes when proxying certain requests via `fetch`",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-13",
-   "url": "https://github.com/advisories/GHSA-rqw3-x7hx-mm3p",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@sveltejs/adapter-node",
-     "range": ">= 5.5.7, < 5.5.8",
-     "fixed": "5.5.8"
-    },
-    {
-     "name": "@sveltejs/adapter-node",
-     "range": ">= 6.0.0-next.0, < 6.0.1",
-     "fixed": "6.0.1"
-    }
-   ],
-   "first_seen": "2026-11-14"
-  },
-  {
-   "id": "GHSA-r99w-jh2x-3mg9",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128077",
-   "summary": "Nuxt: Incomplete fix for GHSA-9v7c-q64q-vv33: a leading `//` in the request path bypasses `server/middleware` path checks and server route rules on page routes",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-   "published": "2026-11-13",
-   "url": "https://github.com/advisories/GHSA-r99w-jh2x-3mg9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@nuxt/nitro-server",
-     "range": ">= 4.6.0, < 4.6.4",
-     "fixed": "4.6.4"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-3v2p-hm54-8qcq",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128080",
-   "summary": "OpenTelemetry JavaScript: Insertion of Sensitive Information into Log File and Exposure of Sensitive Information to an Unauthorized Actor in @opentelemetry/instrumentation-http",
-   "severity": "MEDIUM",
-   "score": 5.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
-   "published": "2026-11-13",
-   "url": "https://github.com/advisories/GHSA-3v2p-hm54-8qcq",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@opentelemetry/instrumentation-http",
-     "range": ">= 0.204.0, < 0.222.0",
-     "fixed": "0.222.0"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-mh32-jxcr-mh9f",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126361",
-   "summary": "Astro: XSS via attribute injection in dynamic tag names",
-   "severity": "LOW",
-   "score": 2.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
-   "published": "2026-11-13",
-   "url": "https://github.com/advisories/GHSA-mh32-jxcr-mh9f",
-   "kev": false,
-   "packages": [
-    {
-     "name": "astro",
-     "range": "<= 7.4.4",
-     "fixed": "7.4.5"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-r3h5-4585-7x3w",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126364",
-   "summary": "Astro: Image endpoint in @astrojs/node can read files from a case-variant sibling of the output directory on case-sensitive filesystems",
-   "severity": "MEDIUM",
-   "score": 6.3,
-   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-11-13",
-   "url": "https://github.com/advisories/GHSA-r3h5-4585-7x3w",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@astrojs/node",
-     "range": "<= 11.1.11",
-     "fixed": null
-    },
-    {
-     "name": "astro",
-     "range": ">= 5.14.3, <= 7.4.6",
-     "fixed": "7.4.7"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-mjrq-cffv-q4qc",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128070",
-   "summary": "Nuxt dev server serves files from a parent directory with a stray lockfile or workspace file",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-11-13",
-   "url": "https://github.com/advisories/GHSA-mjrq-cffv-q4qc",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@nuxt/schema",
-     "range": ">= 3.5.0, < 4.6.4",
-     "fixed": "4.6.4"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-46wx-v44x-9hh2",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126355",
-   "summary": "Hono: `csrf()` does not check requests sent by hyperlink auditing (`text/ping`)",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-46wx-v44x-9hh2",
-   "kev": false,
-   "packages": [
-    {
-     "name": "hono",
-     "range": "< 4.13.16",
-     "fixed": "4.13.16"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-4h7h-rv7c-7m2v",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126356",
-   "summary": "Hono: `validator('form')` skips validation for `multipart/form-data` requests with extra parameters",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-4h7h-rv7c-7m2v",
-   "kev": false,
-   "packages": [
-    {
-     "name": "hono",
-     "range": ">= 4.5.1, <= 4.13.15",
-     "fixed": "4.13.16"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-4m76-xfj5-7975",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126357",
-   "summary": "Hono: `mount()` and `app.mount()` can forward a path that bypasses middleware scoped inside the mount prefix",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-4m76-xfj5-7975",
-   "kev": false,
-   "packages": [
-    {
-     "name": "hono",
-     "range": "< 4.13.16",
-     "fixed": "4.13.16"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-h7mg-cq63-vhpq",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126358",
-   "summary": "Hono: RegExpRouter skips wildcard middleware for some route sets and for paths with an encoded line terminator",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-h7mg-cq63-vhpq",
-   "kev": false,
-   "packages": [
-    {
-     "name": "hono",
-     "range": ">= 4.1.4, <= 4.13.15",
-     "fixed": "4.13.16"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-3gg2-335m-rxc6",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126359",
-   "summary": "Hono: `css` helper does not escape a closing tag split between the template and an interpolated value, allowing HTML injection",
-   "severity": "LOW",
-   "score": 3.4,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-3gg2-335m-rxc6",
-   "kev": false,
-   "packages": [
-    {
-     "name": "hono",
-     "range": ">= 3.12.0, <= 4.13.15",
-     "fixed": "4.13.16"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-r7hq-q2xm-6c5m",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126367",
-   "summary": "@grpc/grpc-js: safe_regex incorrectly applies partial string matching for patterns with alternation",
-   "severity": "MEDIUM",
-   "score": 4.8,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-r7hq-q2xm-6c5m",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@grpc/grpc-js-xds",
-     "range": ">= 1.14.0, < 1.14.2",
-     "fixed": "1.14.2"
-    },
-    {
-     "name": "@grpc/grpc-js-xds",
-     "range": "< 1.13.2",
-     "fixed": "1.13.2"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-gg5j-6742-v827",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128065",
-   "summary": "@grpc/grpc-js: RBAC override configs in VirtualHost and Route resources are not applied",
-   "severity": "MEDIUM",
-   "score": 6.9,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-gg5j-6742-v827",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@grpc/grpc-js-xds",
-     "range": ">= 1.14.0, < 1.14.2",
-     "fixed": "1.14.2"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-jmv2-qgxf-f995",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126363",
-   "summary": "Astro: Reflected XSS via unescaped slot names in @astrojs/solid-js",
-   "severity": "LOW",
-   "score": 2.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-jmv2-qgxf-f995",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@astrojs/solid-js",
-     "range": ">= 0.2.0, <= 7.1.1",
-     "fixed": "7.1.2"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-f4j9-crrj-867q",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126362",
-   "summary": "Astro: Reflected XSS via unescaped slot names in @astrojs/svelte",
-   "severity": "LOW",
-   "score": 2.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-f4j9-crrj-867q",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@astrojs/svelte",
-     "range": ">= 5.7.3, <= 9.1.1",
-     "fixed": "9.1.2"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-r4jh-29pc-gfqr",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126346",
-   "summary": "basic-ftp: Uncaught exception crashes the Node.js process when a password (or resumed-download path) contains CR/LF",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-r4jh-29pc-gfqr",
-   "kev": false,
-   "packages": [
-    {
-     "name": "basic-ftp",
-     "range": "<= 6.2.2",
-     "fixed": "6.2.3"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-5pm8-86m8-9m6r",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126345",
-   "summary": "basic-ftp: Uncaught TypeError in MLSD directory-listing parser via __proto__ fact name causes DoS in Client.list()",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-5pm8-86m8-9m6r",
-   "kev": false,
-   "packages": [
-    {
-     "name": "basic-ftp",
-     "range": "<= 6.2.3",
-     "fixed": "6.2.4"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-qv5m-9pm6-hqp3",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126343",
-   "summary": "@hono/node-server: Unhandled `ECONNRESET` on the socket during an asynchronous WebSocket upgrade crashes the process",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-qv5m-9pm6-hqp3",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@hono/node-server",
-     "range": ">= 2.0.0, < 2.1.6",
-     "fixed": "2.1.6"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-jpvv-r467-5p4w",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126210",
-   "summary": "@hono/node-server: Backslash in the request path is parsed as a path separator, bypassing path-based access control at a reverse proxy",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-jpvv-r467-5p4w",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@hono/node-server",
-     "range": ">= 2.0.0, < 2.1.6",
-     "fixed": "2.1.6"
-    },
-    {
-     "name": "@hono/node-server",
-     "range": "< 1.19.18",
-     "fixed": "1.19.18"
-    }
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-7m8x-x364-m26j",
-   "ecosystem": "npm",
-   "cve": null,
-   "summary": "Signal K Server: Buffered logs exposed to unauthenticated WebSocket clients",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-7m8x-x364-m26j",
-   "kev": false,
-   "packages": [
-    {
-     "name": "signalk-server",
-     "range": "< 2.31.0-beta.1",
-     "fixed": "2.31.0-beta.1"
-    }
-   ],
-   "first_seen": "2026-11-12"
-  },
-  {
-   "id": "GHSA-q6jf-24jf-m3cg",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-120792",
-   "summary": "Microsoft Security Advisory CVE-2026-120792 - Aspire Information Disclosure Vulnerability",
-   "severity": "HIGH",
-   "score": 7.3,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:H/I:L/A:L",
-   "published": "2026-11-11",
-   "url": "https://github.com/advisories/GHSA-q6jf-24jf-m3cg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "Aspire.Cli",
-     "range": ">= 13.2.0, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "Aspire.Cli.linux-x64",
-     "range": ">= 13.3.0, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "Aspire.Cli.linux-arm64",
-     "range": ">= 13.3.0, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "Aspire.Cli.linux-musl-x64",
-     "range": ">= 13.3.0, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "Aspire.Cli.osx-x64",
-     "range": ">= 13.3.0, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "Aspire.Cli.osx-arm64",
-     "range": ">= 13.3.0, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "@microsoft/aspire-cli",
-     "range": ">= 13.4.2, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "@microsoft/aspire-cli-linux-x64",
-     "range": ">= 13.4.2, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "@microsoft/aspire-cli-linux-arm64",
-     "range": ">= 13.4.2, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "@microsoft/aspire-cli-linux-musl-x64",
-     "range": ">= 13.4.2, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "@microsoft/aspire-cli-osx-x64",
-     "range": ">= 13.4.2, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "@microsoft/aspire-cli-osx-arm64",
-     "range": ">= 13.4.2, < 13.6.5",
-     "fixed": "13.6.5"
-    }
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
-   "id": "GHSA-m63f-xhvm-6mv5",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-120778",
-   "summary": "Microsoft Security Advisory CVE-2026-120778 - Aspire Elevation of Privilege Vulnerability",
-   "severity": "HIGH",
-   "score": 7.3,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
-   "published": "2026-11-11",
-   "url": "https://github.com/advisories/GHSA-m63f-xhvm-6mv5",
-   "kev": false,
-   "packages": [
-    {
-     "name": "Aspire.Cli",
-     "range": ">= 13.2.0, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "Aspire.Cli.linux-x64",
-     "range": ">= 13.3.0, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "Aspire.Cli.linux-arm64",
-     "range": ">= 13.3.0, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "Aspire.Cli.linux-musl-x64",
-     "range": ">= 13.3.0, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "Aspire.Cli.osx-x64",
-     "range": ">= 13.3.0, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "Aspire.Cli.osx-arm64",
-     "range": ">= 13.3.0, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "@microsoft/aspire-cli",
-     "range": ">= 13.4.2, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "@microsoft/aspire-cli-linux-x64",
-     "range": ">= 13.4.2, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "@microsoft/aspire-cli-linux-arm64",
-     "range": ">= 13.4.2, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "@microsoft/aspire-cli-linux-musl-x64",
-     "range": ">= 13.4.2, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "@microsoft/aspire-cli-osx-x64",
-     "range": ">= 13.4.2, < 13.6.5",
-     "fixed": "13.6.5"
-    },
-    {
-     "name": "@microsoft/aspire-cli-osx-arm64",
-     "range": ">= 13.4.2, < 13.6.5",
-     "fixed": "13.6.5"
-    }
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
-   "id": "GHSA-xqc2-xf4c-x3h3",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126187",
-   "summary": "React: Unauthenticated Remote Code Execution in React Server Components",
-   "severity": "CRITICAL",
-   "score": 9.5,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-xqc2-xf4c-x3h3",
-   "kev": false,
-   "packages": [
-    {
-     "name": "react-server-dom-parcel",
-     "range": ">= 19.0.0, < 19.0.9",
-     "fixed": "19.0.9"
-    },
-    {
-     "name": "react-server-dom-parcel",
-     "range": ">= 19.1.0, < 19.1.10",
-     "fixed": "19.1.10"
-    },
-    {
-     "name": "react-server-dom-parcel",
-     "range": ">= 19.2.0, < 19.2.9",
-     "fixed": "19.2.9"
-    },
-    {
-     "name": "react-server-dom-parcel",
-     "range": ">= 19.3.0, < 19.3.1",
-     "fixed": "19.3.1"
-    },
-    {
-     "name": "react-server-dom-turbopack",
-     "range": ">= 19.0.0, < 19.0.9",
-     "fixed": "19.0.9"
-    },
-    {
-     "name": "react-server-dom-turbopack",
-     "range": ">= 19.1.0, < 19.1.10",
-     "fixed": "19.1.10"
-    },
-    {
-     "name": "react-server-dom-turbopack",
-     "range": ">= 19.2.0, < 19.2.9",
-     "fixed": "19.2.9"
-    },
-    {
-     "name": "react-server-dom-turbopack",
-     "range": ">= 19.3.0, < 19.3.1",
-     "fixed": "19.3.1"
-    },
-    {
-     "name": "react-server-dom-webpack",
-     "range": ">= 19.0.0, < 19.0.9",
-     "fixed": "19.0.9"
-    },
-    {
-     "name": "react-server-dom-webpack",
-     "range": ">= 19.1.0, < 19.1.10",
-     "fixed": "19.1.10"
-    },
-    {
-     "name": "react-server-dom-webpack",
-     "range": ">= 19.2.0, < 19.2.9",
-     "fixed": "19.2.9"
-    },
-    {
-     "name": "react-server-dom-webpack",
-     "range": ">= 19.3.0, < 19.3.1",
-     "fixed": "19.3.1"
-    }
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
-   "id": "GHSA-6889-vf6x-f3g5",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-125335",
-   "summary": "Forge: Ed25519 signature verification accepts small-order public keys",
-   "severity": "LOW",
-   "score": 3.7,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-6889-vf6x-f3g5",
-   "kev": false,
-   "packages": [
-    {
-     "name": "node-forge",
-     "range": "<= 1.4.2",
-     "fixed": "1.4.3"
-    }
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
-   "id": "GHSA-w4xr-hqv8-ch44",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-125332",
-   "summary": "Forge: TLS client crash on an unsupported ServerHello compression method",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-w4xr-hqv8-ch44",
-   "kev": false,
-   "packages": [
-    {
-     "name": "node-forge",
-     "range": "<= 1.4.2",
-     "fixed": "1.4.3"
-    }
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
-   "id": "GHSA-6cv4-p8m7-4r25",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-125333",
-   "summary": "Forge: ReDoS in forge.http response header and cookie trimming",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-6cv4-p8m7-4r25",
-   "kev": false,
-   "packages": [
-    {
-     "name": "node-forge",
-     "range": ">= 0.1.2, <= 1.4.2",
-     "fixed": "1.4.3"
-    }
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
-   "id": "GHSA-j8rw-jp99-435v",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-125334",
-   "summary": "Forge: TLS client crash on a handshake record received without a session",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-j8rw-jp99-435v",
-   "kev": false,
-   "packages": [
-    {
-     "name": "node-forge",
-     "range": "<= 1.4.2",
-     "fixed": "1.4.3"
-    }
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
-   "id": "GHSA-474x-hrwr-fgx4",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-126066",
-   "summary": "fast-xml-parser: Quadratic CPU consumption scanning unterminated stop-node tags",
-   "severity": "LOW",
-   "score": 3.7,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-474x-hrwr-fgx4",
-   "kev": false,
-   "packages": [
-    {
-     "name": "fast-xml-parser",
-     "range": "<= 5.11.2",
-     "fixed": "5.12.0"
-    }
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
-   "id": "GHSA-wr5m-5jph-8m96",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-125116",
-   "summary": "Mongoose: Discriminator key values matching inherited properties (e.g. __t: 'constructor') bypass schema casting and can poison collections",
-   "severity": "MEDIUM",
-   "score": 4.8,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-wr5m-5jph-8m96",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mongoose",
-     "range": "< 6.13.12",
-     "fixed": "6.13.12"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 7.0.0, < 7.8.13",
-     "fixed": "7.8.13"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 8.0.0, < 8.24.7",
-     "fixed": "8.24.7"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 9.0.0, < 9.11.4",
-     "fixed": "9.11.4"
-    }
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
-   "id": "GHSA-8332-j7wj-wjw4",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-125117",
-   "summary": "Mongoose walks into inherited properties when hydrating, setting, and merging, allowing overwrites of built-in functions (denial of service) and shared schema state",
-   "severity": "HIGH",
-   "score": 8.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-8332-j7wj-wjw4",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mongoose",
-     "range": "< 6.13.12",
-     "fixed": "6.13.12"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 7.0.0, < 7.8.13",
-     "fixed": "7.8.13"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 8.0.0, < 8.24.7",
-     "fixed": "8.24.7"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 9.0.0, < 9.11.4",
-     "fixed": "9.11.4"
-    }
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
-   "id": "GHSA-6972-9mcm-vhwj",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-125118",
-   "summary": "Mongoose: Prototype pollution via Schema.prototype.virtual()",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-6972-9mcm-vhwj",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mongoose",
-     "range": "< 6.13.12",
-     "fixed": "6.13.12"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 7.0.0, < 7.8.13",
-     "fixed": "7.8.13"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 8.0.0, < 8.24.7",
-     "fixed": "8.24.7"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 9.0.0, < 9.11.4",
-     "fixed": "9.11.4"
-    }
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
-   "id": "GHSA-gg4r-jv3p-qx3c",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-125119",
-   "summary": "Mongoose: Connection-level sanitizeFilter not applied",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-gg4r-jv3p-qx3c",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mongoose",
-     "range": ">= 6.0.0, < 6.13.12",
-     "fixed": "6.13.12"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 7.0.0, < 7.8.13",
-     "fixed": "7.8.13"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 8.0.0, < 8.24.7",
-     "fixed": "8.24.7"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 9.0.0, < 9.11.4",
-     "fixed": "9.11.4"
-    }
-   ],
-   "first_seen": "2026-11-11"
-  },
-  {
-   "id": "GHSA-pcrw-h46h-c93h",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-125120",
-   "summary": "Mongoose: sanitizeFilter not applied on countDocuments",
-   "severity": "CRITICAL",
-   "score": 9.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-pcrw-h46h-c93h",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mongoose",
-     "range": "< 6.13.11",
-     "fixed": "6.13.11"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 7.0.0, < 7.8.12",
-     "fixed": "7.8.12"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 8.0.0, < 8.24.3",
-     "fixed": "8.24.3"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 9.0.0, < 9.9.2",
-     "fixed": "9.9.2"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-wrr5-j383-f7h2",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-79914",
-   "summary": "NocoBase: @nocobase/plugin-action-custom-request allows server-side request forgery through runtime URL overrides",
-   "severity": "MEDIUM",
-   "score": 4.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-wrr5-j383-f7h2",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@nocobase/plugin-action-custom-request",
-     "range": ">= 2.1.0-alpha.8, < 2.1.15",
-     "fixed": "2.1.15"
-    },
-    {
-     "name": "@nocobase/plugin-action-custom-request",
-     "range": ">= 2.2.0-alpha.1, < 2.2.0-alpha.4",
-     "fixed": "2.2.0-alpha.4"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "GHSA-xwgp-w3pj-q5h3",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-118670",
-   "summary": "OHIF Viewers: DOM-Based Cross Site Scripting (XSS) through MIME type of document",
-   "severity": "HIGH",
-   "score": 8.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:L",
-   "published": "2026-11-10",
-   "url": "https://github.com/advisories/GHSA-xwgp-w3pj-q5h3",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@ohif/extension-dicom-pdf",
-     "range": ">= 3.5.0-beta.0, < 3.12.18",
-     "fixed": "3.12.18"
-    },
-    {
-     "name": "@ohif/extension-dicom-pdf",
-     "range": ">= 3.13.0-beta.0, < 3.13.10",
-     "fixed": "3.13.10"
-    },
-    {
-     "name": "@ohif/extension-dicom-pdf",
-     "range": ">= 3.14.0-beta.0, < 3.14.0-beta.36",
-     "fixed": "3.14.0-beta.36"
-    }
-   ],
-   "first_seen": "2026-11-10"
   }
  ],
  "eol": {
@@ -2499,8 +2239,8 @@
     "releaseDate": "2026-05-05",
     "support": "2027-10-27",
     "eol": "2029-04-30",
-    "latest": "26.13.1",
-    "latestReleaseDate": "2026-11-11",
+    "latest": "26.14.0",
+    "latestReleaseDate": "2026-11-30",
     "lts": "2026-10-28"
    },
    {
@@ -2517,8 +2257,8 @@
     "releaseDate": "2025-05-06",
     "support": "2026-10-20",
     "eol": "2028-04-30",
-    "latest": "24.22.3",
-    "latestReleaseDate": "2026-11-11",
+    "latest": "24.23.0",
+    "latestReleaseDate": "2026-11-30",
     "lts": "2025-10-28"
    },
    {

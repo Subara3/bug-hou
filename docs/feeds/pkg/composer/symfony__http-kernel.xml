@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜symfony/http-kernel（composer）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/composer/symfony__http-kernel.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/composer/symfony__http-kernel.xml</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>composer: Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request (LOW)</title>
+<link href="https://github.com/advisories/GHSA-wg5q-m2ww-f3c9"/>
+<id>urn:bug-hou:GHSA-wg5q-m2ww-f3c9</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;symfony/http-kernel &amp;lt; 5.4.56 → 5.4.56, symfony/http-kernel &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/http-kernel &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/http-kernel &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-123339&lt;/p&gt;</content>
+</entry>
+</feed>

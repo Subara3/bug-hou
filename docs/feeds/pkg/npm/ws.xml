@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜ws（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/ws.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/ws.xml</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: ws: Memory exhaustion DoS via unbounded automatic pong responses (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-37g9-w4hg-h9qr"/>
+<id>urn:bug-hou:GHSA-37g9-w4hg-h9qr</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;ws &amp;lt; 5.2.8 → 5.2.8, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.7 → 6.2.7, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.14 → 7.5.14, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.0 → 8.23.0&lt;/p&gt;&lt;p&gt;CVE-2026-140009&lt;/p&gt;</content>
+</entry>
+</feed>

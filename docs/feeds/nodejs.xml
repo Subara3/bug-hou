@@ -4,8 +4,323 @@
 <link href="https://subara3.github.io/bug-hou/#nodejs"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/nodejs.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/nodejs.xml</id>
-<updated>2026-12-01T00:00:00Z</updated>
+<updated>2026-12-02T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Node.js: React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-x8j4-g9rr-8j87"/>
+<id>urn:bug-hou:GHSA-x8j4-g9rr-8j87</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;react-router &amp;gt;= 6.0.0, &amp;lt; 7.18.3 → 7.18.3, react-router &amp;gt;= 8.0.0, &amp;lt; 8.3.1 → 8.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-139998&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-wpwg-r92p-fjjh"/>
+<id>urn:bug-hou:GHSA-wpwg-r92p-fjjh</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140234&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus (LOW)</title>
+<link href="https://github.com/advisories/GHSA-w73w-hhm4-q25p"/>
+<id>urn:bug-hou:GHSA-w73w-hhm4-q25p</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.3 → 1.4.4&lt;/p&gt;&lt;p&gt;CVE-2026-140099&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-vp89-2qrg-8fwc"/>
+<id>urn:bug-hou:GHSA-vp89-2qrg-8fwc</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;http-proxy-middleware &amp;gt;= 4.0.0-beta.0, &amp;lt;= 4.2.0 → 4.2.1, http-proxy-middleware &amp;gt;= 3.0.5, &amp;lt;= 3.0.7 → 3.0.10, http-proxy-middleware &amp;gt;= 2.0.9, &amp;lt;= 2.0.10 → 2.0.11&lt;/p&gt;&lt;p&gt;CVE-2026-140103&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Socket.IO: Engine.IO DoS via unhandled upgrade error (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-v775-f652-7rv6"/>
+<id>urn:bug-hou:GHSA-v775-f652-7rv6</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;engine.io &amp;lt; 6.6.12 → 6.6.12&lt;/p&gt;&lt;p&gt;CVE-2026-137200&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-v674-7268-hvqh"/>
+<id>urn:bug-hou:GHSA-v674-7268-hvqh</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.1 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-140002&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: websocket-driver: Message corruption and denial of service triggered by crafted client message (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-v36f-rjg3-3v46"/>
+<id>urn:bug-hou:GHSA-v36f-rjg3-3v46</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.0 → 0.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-140004&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-rgjp-p5j7-w36x"/>
+<id>urn:bug-hou:GHSA-rgjp-p5j7-w36x</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.0, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140235&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-qv2w-fc3h-pm27"/>
+<id>urn:bug-hou:GHSA-qv2w-fc3h-pm27</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140236&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker` (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-qppr-rxr4-jjq2"/>
+<id>urn:bug-hou:GHSA-qppr-rxr4-jjq2</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;vite = 8.4.0-beta.1 → 8.4.0-beta.2&lt;/p&gt;&lt;p&gt;CVE-2026-140098&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: React Router: Prototype Pollution via Vendored turbo-stream Deserializer (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-qhgm-jj2j-75wj"/>
+<id>urn:bug-hou:GHSA-qhgm-jj2j-75wj</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;react-router &amp;gt;= 7.0.0, &amp;lt; 7.18.5 → 7.18.5, react-router &amp;gt;= 8.0.0, &amp;lt; 8.5.1 → 8.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-139996&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-pj28-6c95-2682"/>
+<id>urn:bug-hou:GHSA-pj28-6c95-2682</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;bootstrap &amp;gt;= 6.0.0-alpha.1, &amp;lt; 6.0.0-alpha.2 → 6.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-141468&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-ph3c-p786-j4rp"/>
+<id>urn:bug-hou:GHSA-ph3c-p786-j4rp</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.0.0, &amp;lt; 7.5.24 → 7.5.24&lt;/p&gt;&lt;p&gt;CVE-2026-140242&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling  (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-p96f-8xj2-g85p"/>
+<id>urn:bug-hou:GHSA-p96f-8xj2-g85p</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.0.0, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140237&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-mpg7-vg3p-wc3m"/>
+<id>urn:bug-hou:GHSA-mpg7-vg3p-wc3m</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140238&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-mjj8-rxh9-q8f5"/>
+<id>urn:bug-hou:GHSA-mjj8-rxh9-q8f5</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;react-router &amp;gt;= 8.0.0, &amp;lt; 8.4.0 → 8.4.0, react-router &amp;gt;= 7.11.0, &amp;lt; 7.18.4 → 7.18.4&lt;/p&gt;&lt;p&gt;CVE-2026-139994&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-mhqm-9wj8-w7r4"/>
+<id>urn:bug-hou:GHSA-mhqm-9wj8-w7r4</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140244&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Symlink linkpath containment bypass via entry paths ending in '/.' (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-jmj2-9c5q-vw73"/>
+<id>urn:bug-hou:GHSA-jmj2-9c5q-vw73</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140245&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-hvp5-3mrg-q5hg"/>
+<id>urn:bug-hou:GHSA-hvp5-3mrg-q5hg</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;http-proxy-middleware &amp;gt;= 0.8.0, &amp;lt; 2.0.12 → 2.0.12, http-proxy-middleware &amp;gt;= 3.0.0-beta.0, &amp;lt; 3.0.11 → 3.0.11, http-proxy-middleware &amp;gt;= 4.0.0-beta.0, &amp;lt; 4.2.2 → 4.2.2&lt;/p&gt;&lt;p&gt;CVE-2026-140102&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: minimatch: Global pattern cache retains large expansions, enabling memory exhaustion (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-hqmv-qgp3-jx75"/>
+<id>urn:bug-hou:GHSA-hqmv-qgp3-jx75</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;minimatch &amp;gt;= 11.0.3, &amp;lt;= 11.0.7 → 11.0.8&lt;/p&gt;&lt;p&gt;CVE-2026-140007&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-hqgx-p3r3-2cfg"/>
+<id>urn:bug-hou:GHSA-hqgx-p3r3-2cfg</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140246&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-hhp5-vh47-5858"/>
+<id>urn:bug-hou:GHSA-hhp5-vh47-5858</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;bootstrap &amp;gt;= 6.0.0-alpha.1, &amp;lt; 6.0.0-alpha.2 → 6.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-141416&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-gvrf-jx37-rjv5"/>
+<id>urn:bug-hou:GHSA-gvrf-jx37-rjv5</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140247&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: cross-spawn: Command injection on Windows when spawning batch files (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-ghv9-86vm-4v8m"/>
+<id>urn:bug-hou:GHSA-ghv9-86vm-4v8m</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;cross-spawn &amp;gt;= 7.0.0, &amp;lt; 7.1.0 → 7.1.0, cross-spawn &amp;lt; 6.0.7 → 6.0.7&lt;/p&gt;&lt;p&gt;CVE-2026-137199&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-ffhw-4r4q-5cwv"/>
+<id>urn:bug-hou:GHSA-ffhw-4r4q-5cwv</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140239&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-cf2h-pxjq-68xw"/>
+<id>urn:bug-hou:GHSA-cf2h-pxjq-68xw</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;minimatch &amp;gt;= 11.0.0, &amp;lt;= 11.0.6 → 11.0.7&lt;/p&gt;&lt;p&gt;CVE-2026-140008&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: minimatch: minimatch.escape() output matches more or less than the literal input (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-c859-jr93-m5j4"/>
+<id>urn:bug-hou:GHSA-c859-jr93-m5j4</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;minimatch &amp;gt;= 7.4.0, &amp;lt;= 11.0.7 → 11.0.8&lt;/p&gt;&lt;p&gt;CVE-2026-140006&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-c4gv-fww2-jp3r"/>
+<id>urn:bug-hou:GHSA-c4gv-fww2-jp3r</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.0 → 0.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-140003&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-9wmg-23wv-h297"/>
+<id>urn:bug-hou:GHSA-9wmg-23wv-h297</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;html-minifier-next &amp;lt;= 9.1.1 → 9.1.2, html-minifier &amp;gt;= 3.1.1, &amp;lt; 5.0.1 → 5.0.1&lt;/p&gt;&lt;p&gt;CVE-2026-140010&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: websocket-driver: Denial of service triggered by client sending a single pong frame (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-9g4r-f5gq-qjrr"/>
+<id>urn:bug-hou:GHSA-9g4r-f5gq-qjrr</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.0 → 0.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-140005&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-98v3-7xjr-fg83"/>
+<id>urn:bug-hou:GHSA-98v3-7xjr-fg83</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140251&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: React Router: Cross-scheme CSRF bypass in Origin validation (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-8wpx-2pj4-ggvx"/>
+<id>urn:bug-hou:GHSA-8wpx-2pj4-ggvx</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;react-router &amp;gt;= 7.12.0, &amp;lt; 7.18.3 → 7.18.3, react-router &amp;gt;= 8.0.0, &amp;lt; 8.3.1 → 8.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-139999&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-7m2v-44vx-v55w"/>
+<id>urn:bug-hou:GHSA-7m2v-44vx-v55w</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;react-router &amp;gt;= 6.4.0, &amp;lt; 7.18.3 → 7.18.3, react-router &amp;gt;= 8.0.0, &amp;lt; 8.3.1 → 8.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-139997&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-7cfw-w2rf-f3jc"/>
+<id>urn:bug-hou:GHSA-7cfw-w2rf-f3jc</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;fast-xml-parser &amp;lt;= 5.12.0 → 5.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-141469&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-7c32-79xj-j3jp"/>
+<id>urn:bug-hou:GHSA-7c32-79xj-j3jp</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.2 → 8.0.2&lt;/p&gt;&lt;p&gt;CVE-2026-140240&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-7487-9gcw-9w8w"/>
+<id>urn:bug-hou:GHSA-7487-9gcw-9w8w</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.1 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-140001&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-72fp-85cc-g945"/>
+<id>urn:bug-hou:GHSA-72fp-85cc-g945</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140241&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Nested symlink target can escape node-tar extraction root (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-6wwr-g865-f46r"/>
+<id>urn:bug-hou:GHSA-6wwr-g865-f46r</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140248&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Terser: Input sourcemap sourcesContent leaks, revealing input source code (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-6jpm-p5cq-9q44"/>
+<id>urn:bug-hou:GHSA-6jpm-p5cq-9q44</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;terser &amp;lt; 4.8.2 → 4.8.2, terser &amp;gt;= 5.0.0, &amp;lt; 5.51.3 → 5.51.3&lt;/p&gt;&lt;p&gt;CVE-2026-140012&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-4pf9-5fpx-xmr6"/>
+<id>urn:bug-hou:GHSA-4pf9-5fpx-xmr6</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140249&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-3wwj-8j6r-q339"/>
+<id>urn:bug-hou:GHSA-3wwj-8j6r-q339</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140250&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: ws: Memory exhaustion DoS via unbounded automatic pong responses (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-37g9-w4hg-h9qr"/>
+<id>urn:bug-hou:GHSA-37g9-w4hg-h9qr</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;ws &amp;lt; 5.2.8 → 5.2.8, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.7 → 6.2.7, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.14 → 7.5.14, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.0 → 8.23.0&lt;/p&gt;&lt;p&gt;CVE-2026-140009&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-2rq8-3rm6-2w8f"/>
+<id>urn:bug-hou:GHSA-2rq8-3rm6-2w8f</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;react-router &amp;gt;= 7.0.0, &amp;lt; 7.18.5 → 7.18.5, react-router &amp;gt;= 8.0.0, &amp;lt; 8.5.1 → 8.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-139995&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-2g46-22mc-6gwp"/>
+<id>urn:bug-hou:GHSA-2g46-22mc-6gwp</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.0 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-85393&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-25mm-r35j-6hgm"/>
+<id>urn:bug-hou:GHSA-25mm-r35j-6hgm</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140252&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] Node.js: codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-vpgh-g3jg-ggx9"/>
@@ -40,320 +355,5 @@
 <id>urn:bug-hou:GHSA-qwwm-vrm9-4mw8</id>
 <updated>2026-12-01T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mcp-ssh-managerのバックアップ機能でコマンド注入からコード実行。HIGH&lt;br&gt;→ mcp-ssh-managerを3.8.5に更新&lt;/p&gt;&lt;p&gt;mcp-ssh-manager &amp;lt; 3.8.5 → 3.8.5&lt;/p&gt;&lt;p&gt;CVE-2026-129995&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: isomorphic-git: Arbitrary File Write via Symlink (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-pvh8-4vwp-j58p"/>
-<id>urn:bug-hou:GHSA-pvh8-4vwp-j58p</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; isomorphic-gitでシンボリックリンクを使って任意のファイルを書けるHIGH&lt;br&gt;→ isomorphic-gitを1.38.8に更新&lt;/p&gt;&lt;p&gt;isomorphic-git &amp;lt; 1.38.8 → 1.38.8&lt;/p&gt;&lt;p&gt;CVE-2026-86017&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Vite+: Shell Command Injection via an Unvalidated Registry Version String (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-p79r-mf8q-r78h"/>
-<id>urn:bug-hou:GHSA-p79r-mf8q-r78h</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Vite+でレジストリのバージョン文字列からシェルコマンドを注入できるHIGH&lt;br&gt;→ vite-plusを1.5.1に更新&lt;/p&gt;&lt;p&gt;vite-plus &amp;gt;= 0.3.3, &amp;lt;= 1.5.0 → 1.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-137190&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-mf4q-589h-8gwx"/>
-<id>urn:bug-hou:GHSA-mf4q-589h-8gwx</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PowerShell MCPでWinRMの認証情報がコマンドラインに見えてしまうHIGH&lt;br&gt;→ @imrrd/powershell-mcpを0.5.3に更新。powershell-mcpは修正版の記載なし&lt;/p&gt;&lt;p&gt;@imrrd/powershell-mcp &amp;lt;= 0.5.2 → 0.5.3, powershell-mcp &amp;lt;= 0.3.2&lt;/p&gt;&lt;p&gt;CVE-2026-137184&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: node-opcua-client is vulnerable to prototype pollution via fieldsToJson() (LOW)</title>
-<link href="https://github.com/advisories/GHSA-cv5q-7543-48q4"/>
-<id>urn:bug-hou:GHSA-cv5q-7543-48q4</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。node-opcua-clientのfieldsToJson()でのプロトタイプ汚染&lt;br&gt;→ 2.139.0 / 2.145.0 に更新&lt;/p&gt;&lt;p&gt;node-opcua-client &amp;gt;= 2.137.0, &amp;lt; 2.139.0 → 2.139.0, node-opcua-client &amp;gt;= 2.144.0, &amp;lt; 2.145.0 → 2.145.0&lt;/p&gt;&lt;p&gt;CVE-2026-69200&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-cjhf-76h2-4hwg"/>
-<id>urn:bug-hou:GHSA-cjhf-76h2-4hwg</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。.gitignoreの照合が極端に遅くなりインデックス作成が止まる&lt;br&gt;→ codebase-memory-mcpを0.10.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.10.0 → 0.10.0, codebase-memory-mcp &amp;lt; 0.10.0 → 0.10.0&lt;/p&gt;&lt;p&gt;CVE-2026-114499&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-8xwq-xv2x-853r"/>
-<id>urn:bug-hou:GHSA-8xwq-xv2x-853r</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; codebase-memory-mcpの取り込み処理でヒープのバッファあふれ。HIGH&lt;br&gt;→ codebase-memory-mcpを0.9.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0, codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-114495&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-6fxm-h49m-4fg3"/>
-<id>urn:bug-hou:GHSA-6fxm-h49m-4fg3</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; isomorphic-gitでNTFSの別名を使い.gitの中に書き込めるHIGH&lt;br&gt;→ isomorphic-gitを1.38.7以降に更新&lt;/p&gt;&lt;p&gt;isomorphic-git &amp;lt;= 1.38.6 → 1.38.7&lt;/p&gt;&lt;p&gt;CVE-2026-77355&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-5xhm-p3jx-2fmc"/>
-<id>urn:bug-hou:GHSA-5xhm-p3jx-2fmc</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。GitLab用MCPでプロジェクトの許可リストが効かない場合がある&lt;br&gt;→ @zereight/mcp-gitlabを2.3.7に更新&lt;/p&gt;&lt;p&gt;@zereight/mcp-gitlab &amp;gt;= 2.2.5, &amp;lt;= 2.3.6 → 2.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-137187&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-5qr3-w62x-jmwx"/>
-<id>urn:bug-hou:GHSA-5qr3-w62x-jmwx</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Vite+でパッケージマネージャーを確かめずにダウンロードし、コードを実行するHIGH&lt;br&gt;→ vite-plusを1.5.1に更新&lt;/p&gt;&lt;p&gt;vite-plus &amp;lt;= 1.5.0 → 1.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-137191&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import) (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-4jx9-2fwj-pg4j"/>
-<id>urn:bug-hou:GHSA-4jx9-2fwj-pg4j</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mcp-ssh-managerのデータベース用機能でコマンド注入。HIGH&lt;br&gt;→ mcp-ssh-managerを3.6.7以降に更新&lt;/p&gt;&lt;p&gt;mcp-ssh-manager &amp;lt;= 3.6.6 → 3.6.7&lt;/p&gt;&lt;p&gt;CVE-2026-77383&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-2vj2-hwgx-6f23"/>
-<id>urn:bug-hou:GHSA-2vj2-hwgx-6f23</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。base_branchからgitのオプションを注入してプロジェクト外に書き込める&lt;br&gt;→ codebase-memory-mcpを0.9.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0, codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-114496&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: @waline/client vulnerable to stored XSS through unsanitized comment edit previews (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-crj3-q72p-ggqm"/>
-<id>urn:bug-hou:GHSA-crj3-q72p-ggqm</id>
-<updated>2026-11-25T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @waline/clientのコメント編集プレビューで保存型XSS。利用者の少ないパッケージのCRITICAL&lt;br&gt;→ 修正版はまだない。3.16.2以下を使っているか確認&lt;/p&gt;&lt;p&gt;@waline/client &amp;lt;= 3.16.2&lt;/p&gt;&lt;p&gt;CVE-2026-64670&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: ruflo MCP bridge allows unauthenticated remote code execution in default Docker Compose deployments (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-c4hm-4h84-2cf3"/>
-<id>urn:bug-hou:GHSA-c4hm-4h84-2cf3</id>
-<updated>2026-11-24T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないrufloのCRITICAL。標準のDocker Compose構成でログインなしにコード実行される&lt;br&gt;→ rufloを使っていれば3.16.3に更新&lt;/p&gt;&lt;p&gt;ruflo &amp;lt; 3.16.3 → 3.16.3&lt;/p&gt;&lt;p&gt;CVE-2026-59726&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: isomorphic-git allows unbounded memory allocation from attacker-controlled delta target size (DoS) (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-9x82-4j54-863h"/>
-<id>urn:bug-hou:GHSA-9x82-4j54-863h</id>
-<updated>2026-11-23T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; isomorphic-gitでメモリを使い切らせるDoS。MEDIUM&lt;br&gt;→ isomorphic-gitを使っていれば1.38.6に更新&lt;/p&gt;&lt;p&gt;isomorphic-git &amp;lt; 1.38.6 → 1.38.6&lt;/p&gt;&lt;p&gt;CVE-2026-63476&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: i18next deepExtend recurses into inherited built-ins, allowing corruption of shared built-in objects (DoS) (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-6jcc-5g8w-32mx"/>
-<id>urn:bug-hou:GHSA-6jcc-5g8w-32mx</id>
-<updated>2026-11-23T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; i18nextのdeepExtendで組み込みオブジェクトが壊されるDoS。MEDIUM&lt;br&gt;→ i18nextを使っていれば26.3.4に更新&lt;/p&gt;&lt;p&gt;i18next &amp;lt; 26.3.4 → 26.3.4&lt;/p&gt;&lt;p&gt;CVE-2026-63402&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要対応] Node.js: Xen Orchestra: Empty-object login token (CRITICAL) ⚠KEV</title>
-<link href="https://github.com/advisories/GHSA-2r3w-c2vx-fv5g"/>
-<id>urn:bug-hou:GHSA-2r3w-c2vx-fv5g</id>
-<updated>2026-11-23T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; Xen Orchestra（xo-server）のログイン用トークンの問題でKEV掲載&lt;br&gt;→ 修正版の情報はまだない。5.7.4以下を使っていれば外から触れないようにする&lt;/p&gt;&lt;p&gt;xo-server &amp;lt;= 5.7.4&lt;/p&gt;&lt;p&gt;CVE-2026-133469&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Aedes has Uncaught Exception and Uncontrolled Resource Consumption (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-xxqp-5qx8-gj5q"/>
-<id>urn:bug-hou:GHSA-xxqp-5qx8-gj5q</id>
-<updated>2026-11-21T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; MQTTブローカーAedesで例外や資源の使いすぎが起きるHIGH&lt;br&gt;→ aedesを1.1.1に更新&lt;/p&gt;&lt;p&gt;aedes &amp;lt; 1.1.1 → 1.1.1&lt;/p&gt;&lt;p&gt;CVE-2026-63341&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Budibase: Cross-privilege Stored XSS in the Budibase Builder via broken HTML-escaping in `jsonFormatter.format()` rendered through `{@html}` in the CSP-less Builder origin (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-r2q3-7m4h-63qg"/>
-<id>urn:bug-hou:GHSA-r2q3-7m4h-63qg</id>
-<updated>2026-11-21T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Budibaseのビルダー画面に保存型XSSがあり、権限の違う利用者に影響&lt;br&gt;→ 修正版はまだない。出たら@budibase/serverを更新&lt;/p&gt;&lt;p&gt;@budibase/server &amp;lt;= 3.38.1&lt;/p&gt;&lt;p&gt;CVE-2026-122244&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Budibase: Unauthenticated global-admin &amp; database creation via tenant-confusion bypass of the one-time init guard (`POST /api/global/users/init`) (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-25qc-m4pw-2w8r"/>
-<id>urn:bug-hou:GHSA-25qc-m4pw-2w8r</id>
-<updated>2026-11-21T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Budibaseでログインなしに管理者を作れるHIGH。修正版はまだない&lt;br&gt;→ 修正版が出たら更新。それまで/api/global/users/initへの外からの接続を確認&lt;/p&gt;&lt;p&gt;@budibase/server &amp;lt;= 3.38.1&lt;/p&gt;&lt;p&gt;CVE-2026-122247&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Next.js: Cache poisoning of shared fallback shells in Cache Components via request-supplied placeholder route params (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-vvgp-ww4w-46vf"/>
-<id>urn:bug-hou:GHSA-vvgp-ww4w-46vf</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Next.jsのCache Componentsでキャッシュ汚染。MEDIUM&lt;/p&gt;&lt;p&gt;next &amp;gt;= 16.4.0, &amp;lt;= 16.4.4 → 16.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-119350&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: storyblok-backup: Stored path traversal via unsanitized Storyblok component names in backup output (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-vcx7-pfrh-mcfg"/>
-<id>urn:bug-hou:GHSA-vcx7-pfrh-mcfg</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; storyblok-backupのパストラバーサル。MEDIUM&lt;br&gt;→ 0.7.1に更新&lt;/p&gt;&lt;p&gt;storyblok-backup &amp;lt;= 0.7.0 → 0.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-115565&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Next.js: Cross-user cache disclosure and poisoning in Next.js use cache with binary arguments (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-rhh4-g77r-r9qj"/>
-<id>urn:bug-hou:GHSA-rhh4-g77r-r9qj</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Next.jsのuse cacheで別ユーザーのキャッシュが見える。MEDIUM&lt;/p&gt;&lt;p&gt;next &amp;gt;= 16.0.0, &amp;lt;= 16.4.4 → 16.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-119349&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Next.js: Cross-client response injection and disclosure in self-hosted Next.js applications forwarding fetched responses (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-pc58-hwjq-p385"/>
-<id>urn:bug-hou:GHSA-pc58-hwjq-p385</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; セルフホストのNext.jsで別の利用者の応答が混ざる。MEDIUM&lt;/p&gt;&lt;p&gt;next &amp;gt;= 16.0.0, &amp;lt;= 16.4.4 → 16.4.5, next &amp;lt;= 15.5.28 → 15.5.29&lt;/p&gt;&lt;p&gt;CVE-2026-119348&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: obsidian-sync-mcp: Missing Host/Origin validation lets a public website drive a victim's Obsidian vault via DNS rebinding (no-auth mode) (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-mx6p-3fg7-v6pj"/>
-<id>urn:bug-hou:GHSA-mx6p-3fg7-v6pj</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; obsidian-sync-mcpを認証なしで使うとDNSリバインディングで操作される&lt;br&gt;→ obsidian-sync-mcpを0.5.7に更新&lt;/p&gt;&lt;p&gt;obsidian-sync-mcp &amp;lt;= 0.5.6 → 0.5.7&lt;/p&gt;&lt;p&gt;CVE-2026-77283&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要対応] Node.js: Etherpad: Pre-auth arbitrary file read (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-mc8w-wjhw-45x5"/>
-<id>urn:bug-hou:GHSA-mc8w-wjhw-45x5</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; Etherpadでログインなしに任意のファイルを読める。CRITICAL&lt;br&gt;→ ep_etherpad-liteを3.3.3に更新&lt;/p&gt;&lt;p&gt;ep_etherpad-lite &amp;gt;= 1.8.14, &amp;lt; 3.3.3 → 3.3.3&lt;/p&gt;&lt;p&gt;CVE-2026-114516&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: appium allows unauthenticated arbitrary file/directory deletion in @appium/storage-plugin (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-jwgx-mp9m-jwcr"/>
-<id>urn:bug-hou:GHSA-jwgx-mp9m-jwcr</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @appium/storage-pluginでログインなしに任意のファイルを消せる&lt;br&gt;→ @appium/storage-pluginを1.1.6に更新&lt;/p&gt;&lt;p&gt;@appium/storage-plugin &amp;lt; 1.1.6 → 1.1.6&lt;/p&gt;&lt;p&gt;CVE-2026-58192&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: tiny-secp256k1: Stale buffer after ignored wasm failure accepts invalid infinity tweak (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-hj9c-qx2w-g7mh"/>
-<id>urn:bug-hou:GHSA-hj9c-qx2w-g7mh</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; tiny-secp256k1でwasm失敗後に不正な値を受け入れる。MEDIUM&lt;/p&gt;&lt;p&gt;tiny-secp256k1 &amp;gt;= 2.1.0, &amp;lt; 2.2.5 → 2.2.5, @bitcoin-js/tiny-secp256k1-asmjs &amp;gt;= 2.2.2, &amp;lt; 2.2.5 → 2.2.5&lt;/p&gt;&lt;p&gt;CVE-2026-107853&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Next.js: HttpOnly cookie exposure through internal response header on Next.js Edge runtime routes (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-f3mh-rxg3-f5g2"/>
-<id>urn:bug-hou:GHSA-f3mh-rxg3-f5g2</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Next.jsのEdge runtimeでHttpOnlyのクッキーが漏れる。MEDIUM&lt;/p&gt;&lt;p&gt;next &amp;gt;= 15.0.0, &amp;lt;= 15.5.28 → 15.5.29, next &amp;gt;= 16.0.0, &amp;lt;= 16.4.4 → 16.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-119346&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: CodeWhale: Automation auto_approve defaults to true, bypassing the task-path hardening fix for silent recurring agent execution (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-8hp3-xxrg-v9c8"/>
-<id>urn:bug-hou:GHSA-8hp3-xxrg-v9c8</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; CodeWhaleの定期実行で自動承認が初期設定で有効になっている&lt;br&gt;→ codewhaleを0.9.0に更新&lt;/p&gt;&lt;p&gt;codewhale-tui &amp;lt;= 0.8.67 → 0.9.0, codewhale &amp;lt;= 0.8.67 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-83817&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Next.js: SVG rejection bypass in the image optimization (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-7qx7-33qx-rqx2"/>
-<id>urn:bug-hou:GHSA-7qx7-33qx-rqx2</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Next.jsの画像最適化でSVGの拒否を回避。MEDIUM&lt;/p&gt;&lt;p&gt;next &amp;gt;= 15.0.0, &amp;lt;= 15.5.28 → 15.5.29, next &amp;gt;= 16.0.0, &amp;lt;= 16.4.4 → 16.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-119347&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Effect: ReDoS in Schema.TemplateLiteral compiled regex (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-7589-6fvf-x4pw"/>
-<id>urn:bug-hou:GHSA-7589-6fvf-x4pw</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; EffectのSchema.TemplateLiteralの正規表現でReDoS&lt;br&gt;→ effectを3.22.1に更新&lt;/p&gt;&lt;p&gt;effect &amp;lt;= 3.22.0 → 3.22.1&lt;/p&gt;&lt;p&gt;CVE-2026-121707&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Safari MCP: JavaScript injection through single-quoted tool arguments (backslash not escaped) (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-4rj4-rcrq-gr92"/>
-<id>urn:bug-hou:GHSA-4rj4-rcrq-gr92</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Safari MCPで引数からJavaScriptを差し込める。MEDIUM&lt;/p&gt;&lt;p&gt;safari-mcp &amp;lt; 2.22.15 → 2.22.15&lt;/p&gt;&lt;p&gt;GHSA-4rj4-rcrq-gr92&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: CodeWhale: exec_shell parallel-readonly classifier auto-approves fd/rg/git grep exec flags enabling silent RCE (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-3mgh-93r5-r7jf"/>
-<id>urn:bug-hou:GHSA-3mgh-93r5-r7jf</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; CodeWhaleでシェル実行が自動承認され、気づかずにRCE&lt;br&gt;→ codewhaleを0.9.0に更新&lt;/p&gt;&lt;p&gt;codewhale-tui &amp;lt;= 0.8.67 → 0.9.0, codewhale &amp;lt;= 0.8.67 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-83816&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: js-toml allows uncontrolled recursion in `load()` leading `RangeError` (stack exhaustion) on deeply nested input (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-3g82-77xr-68x5"/>
-<id>urn:bug-hou:GHSA-3g82-77xr-68x5</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; js-tomlで深く入れ子の入力を読むとスタックがあふれる。MEDIUM&lt;br&gt;→ 1.1.3に更新&lt;/p&gt;&lt;p&gt;js-toml &amp;lt; 1.1.3 → 1.1.3&lt;/p&gt;&lt;p&gt;CVE-2026-63386&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: DOMShell: domshell_eval classified as read-tier can execute side-effecting JavaScript without --allow-write (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-vg83-hcp4-5qcc"/>
-<id>urn:bug-hou:GHSA-vg83-hcp4-5qcc</id>
-<updated>2026-11-19T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。DOMShellで読み取り専用のはずのevalが書き込みできる&lt;br&gt;→ 使っていれば2.0.8に更新&lt;/p&gt;&lt;p&gt;@apireno/domshell &amp;lt; 2.0.8 → 2.0.8&lt;/p&gt;&lt;p&gt;CVE-2026-75518&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: install-artifact-from-github loads downloaded native artifacts without integrity verification (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-88q3-gch3-5396"/>
-<id>urn:bug-hou:GHSA-88q3-gch3-5396</id>
-<updated>2026-11-19T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; ダウンロードしたネイティブ部品を改ざんの確認なしで読み込む&lt;br&gt;→ install-artifact-from-githubを1.7.0に更新&lt;/p&gt;&lt;p&gt;install-artifact-from-github &amp;lt;= 1.6.0 → 1.7.0&lt;/p&gt;&lt;p&gt;CVE-2026-73864&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Todoist MCP Server: Browser DNS rebinding lets websites write and delete Todoist data through local MCP server (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-833v-v58w-294h"/>
-<id>urn:bug-hou:GHSA-833v-v58w-294h</id>
-<updated>2026-11-19T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Todoist MCPがDNSリバインディングで外部サイトから操作される。利用者の少ないパッケージのCRITICAL&lt;br&gt;→ 使っていれば10.3.3に更新&lt;/p&gt;&lt;p&gt;@doist/todoist-mcp &amp;lt;= 10.3.2 → 10.3.3&lt;/p&gt;&lt;p&gt;CVE-2026-76807&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Outstatic: Authenticated GitHub REST proxy can send OAuth token to non-GitHub origins (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-7jvc-9xq8-frff"/>
-<id>urn:bug-hou:GHSA-7jvc-9xq8-frff</id>
-<updated>2026-11-19T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。ログイン済みの人がOAuthトークンをGitHub以外へ送らせられる&lt;br&gt;→ outstaticを2.2.1に更新&lt;/p&gt;&lt;p&gt;outstatic &amp;lt;= 2.2.0 → 2.2.1&lt;/p&gt;&lt;p&gt;CVE-2026-71425&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: OpenID4VP: X.509 chain validation accepts a forged certificate that reuses a trusted anchor's Subject DN without verifying its signature (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-4c2f-96cf-f5fc"/>
-<id>urn:bug-hou:GHSA-4c2f-96cf-f5fc</id>
-<updated>2026-11-19T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @openeudi/openid4vpで偽の証明書を受け入れてしまうHIGH&lt;br&gt;→ 使っていれば0.8.1に更新&lt;/p&gt;&lt;p&gt;@openeudi/openid4vp &amp;lt;= 0.8.0 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-75522&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: mssql-mcp-core: SQL injection in mssql-mcp write tools via unparameterized table names and WHERE clauses (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-2m9m-6cr5-9x25"/>
-<id>urn:bug-hou:GHSA-2m9m-6cr5-9x25</id>
-<updated>2026-11-19T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mssql-mcpの書き込み用ツールでSQLインジェクション。利用者の少ないパッケージ&lt;br&gt;→ core・serverは0.6.0、reader・writerは0.5.0に更新&lt;/p&gt;&lt;p&gt;@connorbritain/mssql-mcp-core &amp;lt;= 0.5.0 → 0.6.0, @connorbritain/mssql-mcp-reader &amp;lt;= 0.4.2 → 0.5.0, @connorbritain/mssql-mcp-writer &amp;lt;= 0.4.2 → 0.5.0, @connorbritain/mssql-mcp-server &amp;lt;= 0.5.2 → 0.6.0&lt;/p&gt;&lt;p&gt;CVE-2026-63129&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: augment-virShell allows Command Injection in `grep()` via Unsanitized `searchPattern` (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-xvcc-vqjv-phqh"/>
-<id>urn:bug-hou:GHSA-xvcc-vqjv-phqh</id>
-<updated>2026-11-18T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @augment-vir/nodeのgrep()でコマンド注入。利用者の少ないパッケージのHIGH&lt;br&gt;→ 使っていれば31.73.5以降に更新&lt;/p&gt;&lt;p&gt;@augment-vir/node &amp;lt; 31.73.5 → 31.73.5&lt;/p&gt;&lt;p&gt;CVE-2026-63496&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: libp2p: gossipsub creates a permanent topics-map entry per distinct subscription with no cap in the default config (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-x2vm-cf3p-m2w8"/>
-<id>urn:bug-hou:GHSA-x2vm-cf3p-m2w8</id>
-<updated>2026-11-18T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @libp2p/gossipsubで購読ごとに記録が上限なく増える（標準設定）&lt;br&gt;→ 17.0.0以降に更新&lt;/p&gt;&lt;p&gt;@libp2p/gossipsub &amp;lt; 17.0.0 → 17.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-119793&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: libp2p: ASN.1 DER decoder drives an unbounded synchronous loop on attacker-controlled length fields, stalling the Node event loop pre-auth (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-rvfr-cqwq-rc4j"/>
-<id>urn:bug-hou:GHSA-rvfr-cqwq-rc4j</id>
-<updated>2026-11-18T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @libp2p/cryptoで細工した長さの値によりログイン前にイベントループが止まる&lt;br&gt;→ 5.1.22以降に更新&lt;/p&gt;&lt;p&gt;@libp2p/crypto &amp;lt;= 5.1.21 → 5.1.22&lt;/p&gt;&lt;p&gt;CVE-2026-110789&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Next.js: Cache leak across root param values in nested 'use cache' functions via delayed inner stream metadata (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-vc7v-qv4w-wrv8"/>
-<id>urn:bug-hou:GHSA-vc7v-qv4w-wrv8</id>
-<updated>2026-11-17T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Next.jsの入れ子の'use cache'でルートパラメータ間にキャッシュが漏れる。MEDIUM&lt;br&gt;→ 16.2〜16.4.4を使っているなら16.4.5に更新&lt;/p&gt;&lt;p&gt;next &amp;gt;= 16.2.0, &amp;lt;= 16.4.4 → 16.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-119351&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: code-review-mcp-server: Command injection via unsanitized folderPath/baseBranch parameters (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-jq3q-62jc-fqq9"/>
-<id>urn:bug-hou:GHSA-jq3q-62jc-fqq9</id>
-<updated>2026-11-17T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; code-review-mcp-serverのHIGH。folderPath等の引数からコマンド注入&lt;br&gt;→ code-review-mcp-serverを1.5.3に更新&lt;/p&gt;&lt;p&gt;code-review-mcp-server &amp;lt; 1.5.3 → 1.5.3&lt;/p&gt;&lt;p&gt;CVE-2026-68934&lt;/p&gt;</content>
 </entry>
 </feed>
