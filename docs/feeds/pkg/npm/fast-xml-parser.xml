@@ -7,17 +7,17 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (MEDIUM)</title>
+<title>[様子見] npm: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-7cfw-w2rf-f3jc"/>
 <id>urn:bug-hou:GHSA-7cfw-w2rf-f3jc</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;fast-xml-parser &amp;lt;= 5.12.0 → 5.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-141469&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; fast-xml-parserのXMLValidatorが既定の設定で極端に遅くなるDoS。MEDIUM&lt;br&gt;→ fast-xml-parserを5.12.1に更新&lt;/p&gt;&lt;p&gt;fast-xml-parser &amp;lt;= 5.12.0 → 5.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-141469&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[様子見] npm: fast-xml-parser: Quadratic CPU consumption scanning unterminated stop-node tags (LOW)</title>
+<title>npm: fast-xml-parser: Quadratic CPU consumption scanning unterminated stop-node tags (LOW)</title>
 <link href="https://github.com/advisories/GHSA-474x-hrwr-fgx4"/>
 <id>urn:bug-hou:GHSA-474x-hrwr-fgx4</id>
 <updated>2026-11-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; fast-xml-parserで閉じていないタグの処理が遅くなる。LOW&lt;br&gt;→ fast-xml-parserを5.12.0に更新&lt;/p&gt;&lt;p&gt;fast-xml-parser &amp;lt;= 5.11.2 → 5.12.0&lt;/p&gt;&lt;p&gt;CVE-2026-126066&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;fast-xml-parser &amp;lt;= 5.11.2 → 5.12.0&lt;/p&gt;&lt;p&gt;CVE-2026-126066&lt;/p&gt;</content>
 </entry>
 </feed>

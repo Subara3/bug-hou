@@ -7,10 +7,10 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Terser: Input sourcemap sourcesContent leaks, revealing input source code (MEDIUM)</title>
+<title>[様子見] npm: Terser: Input sourcemap sourcesContent leaks, revealing input source code (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-6jpm-p5cq-9q44"/>
 <id>urn:bug-hou:GHSA-6jpm-p5cq-9q44</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;terser &amp;lt; 4.8.2 → 4.8.2, terser &amp;gt;= 5.0.0, &amp;lt; 5.51.3 → 5.51.3&lt;/p&gt;&lt;p&gt;CVE-2026-140012&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Terserで入力のソースマップのsourcesContentが残り、元のコードが漏れる。MEDIUM&lt;br&gt;→ terserを4.8.2 / 5.51.3に更新&lt;/p&gt;&lt;p&gt;terser &amp;lt; 4.8.2 → 4.8.2, terser &amp;gt;= 5.0.0, &amp;lt; 5.51.3 → 5.51.3&lt;/p&gt;&lt;p&gt;CVE-2026-140012&lt;/p&gt;</content>
 </entry>
 </feed>

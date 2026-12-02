@@ -7,319 +7,319 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Node.js: React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling (HIGH)</title>
+<title>[要確認] Node.js: React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-x8j4-g9rr-8j87"/>
 <id>urn:bug-hou:GHSA-x8j4-g9rr-8j87</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;react-router &amp;gt;= 6.0.0, &amp;lt; 7.18.3 → 7.18.3, react-router &amp;gt;= 8.0.0, &amp;lt; 8.3.1 → 8.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-139998&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; React RouterのmatchPathとmatchRoutesで末尾スラッシュの処理がReDoS。HIGH&lt;br&gt;→ react-routerを7.18.3 / 8.3.1に更新&lt;/p&gt;&lt;p&gt;react-router &amp;gt;= 6.0.0, &amp;lt; 7.18.3 → 7.18.3, react-router &amp;gt;= 8.0.0, &amp;lt; 8.3.1 → 8.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-139998&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes (HIGH)</title>
+<title>[要確認] Node.js: node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-wpwg-r92p-fjjh"/>
 <id>urn:bug-hou:GHSA-wpwg-r92p-fjjh</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140234&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarでNULバイトの扱いが不完全で名前の食い違いやクラッシュ。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140234&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus (LOW)</title>
+<title>[様子見] Node.js: Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus (LOW)</title>
 <link href="https://github.com/advisories/GHSA-w73w-hhm4-q25p"/>
 <id>urn:bug-hou:GHSA-w73w-hhm4-q25p</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.3 → 1.4.4&lt;/p&gt;&lt;p&gt;CVE-2026-140099&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; node-forgeでマルチプライムのRSA鍵を誤って読み、署名から因数が漏れる。LOW&lt;br&gt;→ node-forgeを1.4.4に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt;= 1.4.3 → 1.4.4&lt;/p&gt;&lt;p&gt;CVE-2026-140099&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival (MEDIUM)</title>
+<title>[様子見] Node.js: http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-vp89-2qrg-8fwc"/>
 <id>urn:bug-hou:GHSA-vp89-2qrg-8fwc</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;http-proxy-middleware &amp;gt;= 4.0.0-beta.0, &amp;lt;= 4.2.0 → 4.2.1, http-proxy-middleware &amp;gt;= 3.0.5, &amp;lt;= 3.0.7 → 3.0.10, http-proxy-middleware &amp;gt;= 2.0.9, &amp;lt;= 2.0.10 → 2.0.11&lt;/p&gt;&lt;p&gt;CVE-2026-140103&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; http-proxy-middlewareでfixRequestBodyが本文の前に動くと別のリクエストが紛れ込む&lt;br&gt;→ http-proxy-middlewareを2.0.11 / 3.0.10 / 4.2.1に更新&lt;/p&gt;&lt;p&gt;http-proxy-middleware &amp;gt;= 4.0.0-beta.0, &amp;lt;= 4.2.0 → 4.2.1, http-proxy-middleware &amp;gt;= 3.0.5, &amp;lt;= 3.0.7 → 3.0.10, http-proxy-middleware &amp;gt;= 2.0.9, &amp;lt;= 2.0.10 → 2.0.11&lt;/p&gt;&lt;p&gt;CVE-2026-140103&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Socket.IO: Engine.IO DoS via unhandled upgrade error (HIGH)</title>
+<title>[要確認] Node.js: Socket.IO: Engine.IO DoS via unhandled upgrade error (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-v775-f652-7rv6"/>
 <id>urn:bug-hou:GHSA-v775-f652-7rv6</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;engine.io &amp;lt; 6.6.12 → 6.6.12&lt;/p&gt;&lt;p&gt;CVE-2026-137200&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Socket.IOのengine.ioでアップグレード時のエラーが処理されずDoS。HIGH&lt;br&gt;→ engine.ioを6.6.12に更新&lt;/p&gt;&lt;p&gt;engine.io &amp;lt; 6.6.12 → 6.6.12&lt;/p&gt;&lt;p&gt;CVE-2026-137200&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed (HIGH)</title>
+<title>[要確認] Node.js: websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-v674-7268-hvqh"/>
 <id>urn:bug-hou:GHSA-v674-7268-hvqh</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.1 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-140002&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; websocket-driverで切断後に届いたデータをため込みメモリを使い切る。HIGH&lt;br&gt;→ websocket-driverを0.8.1に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.1 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-140002&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: websocket-driver: Message corruption and denial of service triggered by crafted client message (CRITICAL)</title>
+<title>[要対応] Node.js: websocket-driver: Message corruption and denial of service triggered by crafted client message (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-v36f-rjg3-3v46"/>
 <id>urn:bug-hou:GHSA-v36f-rjg3-3v46</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.0 → 0.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-140004&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; websocket-driverで細工したメッセージによりデータが壊れ、DoSになる。CRITICAL&lt;br&gt;→ websocket-driverを0.8.0以降に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.0 → 0.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-140004&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection (HIGH)</title>
+<title>[要確認] Node.js: node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-rgjp-p5j7-w36x"/>
 <id>urn:bug-hou:GHSA-rgjp-p5j7-w36x</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.0, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140235&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarがPAXヘッダーを改行で区切り、項目を偽装される。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.0, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140235&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies (HIGH)</title>
+<title>[要確認] Node.js: node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-qv2w-fc3h-pm27"/>
 <id>urn:bug-hou:GHSA-qv2w-fc3h-pm27</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140236&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarでPAXのサイズの扱いが食い違い、アーカイブの区切りがずれる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140236&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker` (MEDIUM)</title>
+<title>[様子見] Node.js: Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker` (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-qppr-rxr4-jjq2"/>
 <id>urn:bug-hou:GHSA-qppr-rxr4-jjq2</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;vite = 8.4.0-beta.1 → 8.4.0-beta.2&lt;/p&gt;&lt;p&gt;CVE-2026-140098&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Vite 8.4.0-beta.1のみ。?workerでserver.fs.allowの外のファイルが読める&lt;br&gt;→ viteを8.4.0-beta.2に更新&lt;/p&gt;&lt;p&gt;vite = 8.4.0-beta.1 → 8.4.0-beta.2&lt;/p&gt;&lt;p&gt;CVE-2026-140098&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: React Router: Prototype Pollution via Vendored turbo-stream Deserializer (HIGH)</title>
+<title>[要確認] Node.js: React Router: Prototype Pollution via Vendored turbo-stream Deserializer (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-qhgm-jj2j-75wj"/>
 <id>urn:bug-hou:GHSA-qhgm-jj2j-75wj</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;react-router &amp;gt;= 7.0.0, &amp;lt; 7.18.5 → 7.18.5, react-router &amp;gt;= 8.0.0, &amp;lt; 8.5.1 → 8.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-139996&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; React Routerに同梱のturbo-streamの復元処理でプロトタイプ汚染。HIGH&lt;br&gt;→ react-routerを7.18.5 / 8.5.1に更新&lt;/p&gt;&lt;p&gt;react-router &amp;gt;= 7.0.0, &amp;lt; 7.18.5 → 7.18.5, react-router &amp;gt;= 8.0.0, &amp;lt; 8.5.1 → 8.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-139996&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler (MEDIUM)</title>
+<title>[様子見] Node.js: Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-pj28-6c95-2682"/>
 <id>urn:bug-hou:GHSA-pj28-6c95-2682</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;bootstrap &amp;gt;= 6.0.0-alpha.1, &amp;lt; 6.0.0-alpha.2 → 6.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-141468&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Bootstrap 6.0.0-alpha.1のTogglerでdata-*属性からXSS。MEDIUM&lt;br&gt;→ bootstrapを6.0.0-alpha.2に更新&lt;/p&gt;&lt;p&gt;bootstrap &amp;gt;= 6.0.0-alpha.1, &amp;lt; 6.0.0-alpha.2 → 6.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-141468&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing (HIGH)</title>
+<title>[要確認] Node.js: node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-ph3c-p786-j4rp"/>
 <id>urn:bug-hou:GHSA-ph3c-p786-j4rp</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;gt;= 7.0.0, &amp;lt; 7.5.24 → 7.5.24&lt;/p&gt;&lt;p&gt;CVE-2026-140242&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarでPAXサイズにInfinityを入れると確認をすり抜け、例外で落ちる。HIGH&lt;br&gt;→ tarを7.5.24以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.0.0, &amp;lt; 7.5.24 → 7.5.24&lt;/p&gt;&lt;p&gt;CVE-2026-140242&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling  (MEDIUM)</title>
+<title>[様子見] Node.js: node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling  (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-p96f-8xj2-g85p"/>
 <id>urn:bug-hou:GHSA-p96f-8xj2-g85p</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;gt;= 7.0.0, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140237&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; node-tarでPAXのサイズの再適用により中身を紛れ込ませられる。MEDIUM&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.0.0, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140237&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows) (HIGH)</title>
+<title>[要確認] Node.js: node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-mpg7-vg3p-wc3m"/>
 <id>urn:bug-hou:GHSA-mpg7-vg3p-wc3m</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140238&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarのPAXヘッダーに改行を入れて属性を偽装。WindowsではnpmでRCEにつながる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140238&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes (MEDIUM)</title>
+<title>[様子見] Node.js: React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-mjj8-rxh9-q8f5"/>
 <id>urn:bug-hou:GHSA-mjj8-rxh9-q8f5</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;react-router &amp;gt;= 8.0.0, &amp;lt; 8.4.0 → 8.4.0, react-router &amp;gt;= 7.11.0, &amp;lt; 7.18.4 → 7.18.4&lt;/p&gt;&lt;p&gt;CVE-2026-139994&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; React Routerのmeta refreshの属性でエスケープが足りずXSS。MEDIUM&lt;br&gt;→ react-routerを7.18.4 / 8.4.0に更新&lt;/p&gt;&lt;p&gt;react-router &amp;gt;= 8.0.0, &amp;lt; 8.4.0 → 8.4.0, react-router &amp;gt;= 7.11.0, &amp;lt; 7.18.4 → 7.18.4&lt;/p&gt;&lt;p&gt;CVE-2026-139994&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check) (HIGH)</title>
+<title>[要確認] Node.js: node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-mhqm-9wj8-w7r4"/>
 <id>urn:bug-hou:GHSA-mhqm-9wj8-w7r4</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140244&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで入れ子のシンボリックリンクと..で展開先の外を指せる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140244&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: Symlink linkpath containment bypass via entry paths ending in '/.' (HIGH)</title>
+<title>[要確認] Node.js: node-tar: Symlink linkpath containment bypass via entry paths ending in '/.' (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-jmj2-9c5q-vw73"/>
 <id>urn:bug-hou:GHSA-jmj2-9c5q-vw73</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140245&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで/.で終わるパスによりシンボリックリンクの制限をすり抜け。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140245&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true) (HIGH)</title>
+<title>[要確認] Node.js: http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-hvp5-3mrg-q5hg"/>
 <id>urn:bug-hou:GHSA-hvp5-3mrg-q5hg</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;http-proxy-middleware &amp;gt;= 0.8.0, &amp;lt; 2.0.12 → 2.0.12, http-proxy-middleware &amp;gt;= 3.0.0-beta.0, &amp;lt; 3.0.11 → 3.0.11, http-proxy-middleware &amp;gt;= 4.0.0-beta.0, &amp;lt; 4.2.2 → 4.2.2&lt;/p&gt;&lt;p&gt;CVE-2026-140102&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; http-proxy-middlewareでws: trueのとき、ログインなしで外からプロセスを落とせる。HIGH&lt;br&gt;→ http-proxy-middlewareを2.0.12 / 3.0.11 / 4.2.2に更新&lt;/p&gt;&lt;p&gt;http-proxy-middleware &amp;gt;= 0.8.0, &amp;lt; 2.0.12 → 2.0.12, http-proxy-middleware &amp;gt;= 3.0.0-beta.0, &amp;lt; 3.0.11 → 3.0.11, http-proxy-middleware &amp;gt;= 4.0.0-beta.0, &amp;lt; 4.2.2 → 4.2.2&lt;/p&gt;&lt;p&gt;CVE-2026-140102&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: minimatch: Global pattern cache retains large expansions, enabling memory exhaustion (MEDIUM)</title>
+<title>[様子見] Node.js: minimatch: Global pattern cache retains large expansions, enabling memory exhaustion (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-hqmv-qgp3-jx75"/>
 <id>urn:bug-hou:GHSA-hqmv-qgp3-jx75</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;minimatch &amp;gt;= 11.0.3, &amp;lt;= 11.0.7 → 11.0.8&lt;/p&gt;&lt;p&gt;CVE-2026-140007&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; minimatchのパターンのキャッシュが大きな展開を抱え続けメモリを使い切る。MEDIUM&lt;br&gt;→ minimatchを11.0.8に更新&lt;/p&gt;&lt;p&gt;minimatch &amp;gt;= 11.0.3, &amp;lt;= 11.0.7 → 11.0.8&lt;/p&gt;&lt;p&gt;CVE-2026-140007&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential (HIGH)</title>
+<title>[要確認] Node.js: node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-hqgx-p3r3-2cfg"/>
 <id>urn:bug-hou:GHSA-hqgx-p3r3-2cfg</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140246&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarでWindows以外の環境でバックスラッシュにより展開先の外へリンクを作られる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140246&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML (MEDIUM)</title>
+<title>[様子見] Node.js: Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-hhp5-vh47-5858"/>
 <id>urn:bug-hou:GHSA-hhp5-vh47-5858</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;bootstrap &amp;gt;= 6.0.0-alpha.1, &amp;lt; 6.0.0-alpha.2 → 6.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-141416&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Bootstrap 6.0.0-alpha.1のDatepickerでdata属性からXSS。MEDIUM&lt;br&gt;→ bootstrapを6.0.0-alpha.2に更新&lt;/p&gt;&lt;p&gt;bootstrap &amp;gt;= 6.0.0-alpha.1, &amp;lt; 6.0.0-alpha.2 → 6.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-141416&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory (HIGH)</title>
+<title>[要確認] Node.js: node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-gvrf-jx37-rjv5"/>
 <id>urn:bug-hou:GHSA-gvrf-jx37-rjv5</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140247&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarでアーカイブ内のリンクの後の..により展開先の外にリンクを作られる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140247&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: cross-spawn: Command injection on Windows when spawning batch files (CRITICAL)</title>
+<title>[要確認] Node.js: cross-spawn: Command injection on Windows when spawning batch files (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-ghv9-86vm-4v8m"/>
 <id>urn:bug-hou:GHSA-ghv9-86vm-4v8m</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;cross-spawn &amp;gt;= 7.0.0, &amp;lt; 7.1.0 → 7.1.0, cross-spawn &amp;lt; 6.0.7 → 6.0.7&lt;/p&gt;&lt;p&gt;CVE-2026-137199&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; cross-spawnでWindowsのバッチファイルを起動するときコマンドを差し込める。CRITICAL&lt;br&gt;→ cross-spawnを6.0.7 / 7.1.0に更新&lt;/p&gt;&lt;p&gt;cross-spawn &amp;gt;= 7.0.0, &amp;lt; 7.1.0 → 7.1.0, cross-spawn &amp;lt; 6.0.7 → 6.0.7&lt;/p&gt;&lt;p&gt;CVE-2026-137199&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation (HIGH)</title>
+<title>[要確認] Node.js: node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-ffhw-4r4q-5cwv"/>
 <id>urn:bug-hou:GHSA-ffhw-4r4q-5cwv</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140239&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarのグローバルPAXヘッダーでリンク先を差し込み、strictモードの確認をすり抜け。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140239&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`) (HIGH)</title>
+<title>[要確認] Node.js: minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-cf2h-pxjq-68xw"/>
 <id>urn:bug-hou:GHSA-cf2h-pxjq-68xw</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;minimatch &amp;gt;= 11.0.0, &amp;lt;= 11.0.6 → 11.0.7&lt;/p&gt;&lt;p&gt;CVE-2026-140008&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; minimatchで長いワイルドカードのパターンの処理が極端に遅くなる。11.0.0からの退行。HIGH&lt;br&gt;→ minimatchを11.0.7以降に更新&lt;/p&gt;&lt;p&gt;minimatch &amp;gt;= 11.0.0, &amp;lt;= 11.0.6 → 11.0.7&lt;/p&gt;&lt;p&gt;CVE-2026-140008&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: minimatch: minimatch.escape() output matches more or less than the literal input (MEDIUM)</title>
+<title>[様子見] Node.js: minimatch: minimatch.escape() output matches more or less than the literal input (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-c859-jr93-m5j4"/>
 <id>urn:bug-hou:GHSA-c859-jr93-m5j4</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;minimatch &amp;gt;= 7.4.0, &amp;lt;= 11.0.7 → 11.0.8&lt;/p&gt;&lt;p&gt;CVE-2026-140006&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; minimatch.escape()の結果が元の文字列と違うものに一致する。MEDIUM&lt;br&gt;→ minimatchを11.0.8に更新&lt;/p&gt;&lt;p&gt;minimatch &amp;gt;= 7.4.0, &amp;lt;= 11.0.7 → 11.0.8&lt;/p&gt;&lt;p&gt;CVE-2026-140006&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header (HIGH)</title>
+<title>[要確認] Node.js: websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-c4gv-fww2-jp3r"/>
 <id>urn:bug-hou:GHSA-c4gv-fww2-jp3r</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.0 → 0.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-140003&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; websocket-driverで細工したSec-WebSocket-Key1ヘッダーによるDoS。HIGH&lt;br&gt;→ websocket-driverを0.8.0に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.0 → 0.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-140003&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content (HIGH)</title>
+<title>[要確認] Node.js: HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-9wmg-23wv-h297"/>
 <id>urn:bug-hou:GHSA-9wmg-23wv-h297</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;html-minifier-next &amp;lt;= 9.1.1 → 9.1.2, html-minifier &amp;gt;= 3.1.1, &amp;lt; 5.0.1 → 5.0.1&lt;/p&gt;&lt;p&gt;CVE-2026-140010&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; html-minifier(-next)のminify()で正規表現の処理が極端に遅くなる。HIGH&lt;br&gt;→ html-minifier-nextを9.1.2、html-minifierを5.0.1に更新&lt;/p&gt;&lt;p&gt;html-minifier-next &amp;lt;= 9.1.1 → 9.1.2, html-minifier &amp;gt;= 3.1.1, &amp;lt; 5.0.1 → 5.0.1&lt;/p&gt;&lt;p&gt;CVE-2026-140010&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: websocket-driver: Denial of service triggered by client sending a single pong frame (HIGH)</title>
+<title>[要確認] Node.js: websocket-driver: Denial of service triggered by client sending a single pong frame (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-9g4r-f5gq-qjrr"/>
 <id>urn:bug-hou:GHSA-9g4r-f5gq-qjrr</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.0 → 0.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-140005&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; websocket-driverでpongフレーム1つでDoS。HIGH&lt;br&gt;→ websocket-driverを0.8.0に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.0 → 0.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-140005&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path (HIGH)</title>
+<title>[要確認] Node.js: node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-98v3-7xjr-fg83"/>
 <id>urn:bug-hou:GHSA-98v3-7xjr-fg83</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140251&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarの非同期展開で、リンク先が自分のパスの親子だと永久に止まる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140251&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: React Router: Cross-scheme CSRF bypass in Origin validation (MEDIUM)</title>
+<title>[様子見] Node.js: React Router: Cross-scheme CSRF bypass in Origin validation (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-8wpx-2pj4-ggvx"/>
 <id>urn:bug-hou:GHSA-8wpx-2pj4-ggvx</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;react-router &amp;gt;= 7.12.0, &amp;lt; 7.18.3 → 7.18.3, react-router &amp;gt;= 8.0.0, &amp;lt; 8.3.1 → 8.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-139999&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; React RouterのOrigin確認でスキームの違いを見落としCSRF対策をすり抜け。MEDIUM&lt;br&gt;→ react-routerを7.18.3 / 8.3.1に更新&lt;/p&gt;&lt;p&gt;react-router &amp;gt;= 7.12.0, &amp;lt; 7.18.3 → 7.18.3, react-router &amp;gt;= 8.0.0, &amp;lt; 8.3.1 → 8.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-139999&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization (MEDIUM)</title>
+<title>[様子見] Node.js: React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-7m2v-44vx-v55w"/>
 <id>urn:bug-hou:GHSA-7m2v-44vx-v55w</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;react-router &amp;gt;= 6.4.0, &amp;lt; 7.18.3 → 7.18.3, react-router &amp;gt;= 8.0.0, &amp;lt; 8.3.1 → 8.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-139997&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; React Routerのredirect()でタブ文字によるオープンリダイレクト。以前の修正のすり抜け。MEDIUM&lt;br&gt;→ react-routerを7.18.3 / 8.3.1に更新&lt;/p&gt;&lt;p&gt;react-router &amp;gt;= 6.4.0, &amp;lt; 7.18.3 → 7.18.3, react-router &amp;gt;= 8.0.0, &amp;lt; 8.3.1 → 8.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-139997&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (MEDIUM)</title>
+<title>[様子見] Node.js: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-7cfw-w2rf-f3jc"/>
 <id>urn:bug-hou:GHSA-7cfw-w2rf-f3jc</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;fast-xml-parser &amp;lt;= 5.12.0 → 5.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-141469&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; fast-xml-parserのXMLValidatorが既定の設定で極端に遅くなるDoS。MEDIUM&lt;br&gt;→ fast-xml-parserを5.12.1に更新&lt;/p&gt;&lt;p&gt;fast-xml-parser &amp;lt;= 5.12.0 → 5.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-141469&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping (HIGH)</title>
+<title>[要確認] Node.js: node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-7c32-79xj-j3jp"/>
 <id>urn:bug-hou:GHSA-7c32-79xj-j3jp</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.0.2 → 8.0.2&lt;/p&gt;&lt;p&gt;CVE-2026-140240&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで小さなアーカイブからメモリやCPUを使い切らされる。HIGH&lt;br&gt;→ tarを8.0.2以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.2 → 8.0.2&lt;/p&gt;&lt;p&gt;CVE-2026-140240&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames (HIGH)</title>
+<title>[要確認] Node.js: websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-7487-9gcw-9w8w"/>
 <id>urn:bug-hou:GHSA-7487-9gcw-9w8w</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.1 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-140001&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; websocket-driverで長さ0の分割フレームをため込みメモリを使い切る。HIGH&lt;br&gt;→ websocket-driverを0.8.1に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.1 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-140001&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd (HIGH)</title>
+<title>[要確認] Node.js: node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-72fp-85cc-g945"/>
 <id>urn:bug-hou:GHSA-72fp-85cc-g945</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140241&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで、zstd非対応のNodeだと4バイトのヘッダーでプロセスが落ちる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140241&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: Nested symlink target can escape node-tar extraction root (HIGH)</title>
+<title>[要確認] Node.js: node-tar: Nested symlink target can escape node-tar extraction root (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-6wwr-g865-f46r"/>
 <id>urn:bug-hou:GHSA-6wwr-g865-f46r</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140248&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで入れ子のシンボリックリンクの先が展開先の外に出る。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140248&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Terser: Input sourcemap sourcesContent leaks, revealing input source code (MEDIUM)</title>
+<title>[様子見] Node.js: Terser: Input sourcemap sourcesContent leaks, revealing input source code (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-6jpm-p5cq-9q44"/>
 <id>urn:bug-hou:GHSA-6jpm-p5cq-9q44</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;terser &amp;lt; 4.8.2 → 4.8.2, terser &amp;gt;= 5.0.0, &amp;lt; 5.51.3 → 5.51.3&lt;/p&gt;&lt;p&gt;CVE-2026-140012&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Terserで入力のソースマップのsourcesContentが残り、元のコードが漏れる。MEDIUM&lt;br&gt;→ terserを4.8.2 / 5.51.3に更新&lt;/p&gt;&lt;p&gt;terser &amp;lt; 4.8.2 → 4.8.2, terser &amp;gt;= 5.0.0, &amp;lt; 5.51.3 → 5.51.3&lt;/p&gt;&lt;p&gt;CVE-2026-140012&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain (HIGH)</title>
+<title>[要確認] Node.js: node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-4pf9-5fpx-xmr6"/>
 <id>urn:bug-hou:GHSA-4pf9-5fpx-xmr6</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140249&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarでアーカイブ内のリンクの連鎖により展開先の外を指せる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140249&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5) (HIGH)</title>
+<title>[要確認] Node.js: node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-3wwj-8j6r-q339"/>
 <id>urn:bug-hou:GHSA-3wwj-8j6r-q339</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140250&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarのtar.x()で連鎖したリンクが展開先の外を指す。7.5.5からの退行。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140250&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: ws: Memory exhaustion DoS via unbounded automatic pong responses (HIGH)</title>
+<title>[要確認] Node.js: ws: Memory exhaustion DoS via unbounded automatic pong responses (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-37g9-w4hg-h9qr"/>
 <id>urn:bug-hou:GHSA-37g9-w4hg-h9qr</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;ws &amp;lt; 5.2.8 → 5.2.8, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.7 → 6.2.7, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.14 → 7.5.14, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.0 → 8.23.0&lt;/p&gt;&lt;p&gt;CVE-2026-140009&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; wsで自動のpong応答が際限なくたまりメモリを使い切る。HIGH&lt;br&gt;→ wsを5.2.8 / 6.2.7 / 7.5.14 / 8.23.0に更新&lt;/p&gt;&lt;p&gt;ws &amp;lt; 5.2.8 → 5.2.8, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.7 → 6.2.7, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.14 → 7.5.14, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.0 → 8.23.0&lt;/p&gt;&lt;p&gt;CVE-2026-140009&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering (HIGH)</title>
+<title>[要確認] Node.js: React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-2rq8-3rm6-2w8f"/>
 <id>urn:bug-hou:GHSA-2rq8-3rm6-2w8f</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;react-router &amp;gt;= 7.0.0, &amp;lt; 7.18.5 → 7.18.5, react-router &amp;gt;= 8.0.0, &amp;lt; 8.5.1 → 8.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-139995&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; React RouterのSSRでルートの展開に上限がなく、ログインなしでDoS。HIGH&lt;br&gt;→ react-routerを7.18.5 / 8.5.1に更新&lt;/p&gt;&lt;p&gt;react-router &amp;gt;= 7.0.0, &amp;lt; 7.18.5 → 7.18.5, react-router &amp;gt;= 8.0.0, &amp;lt; 8.5.1 → 8.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-139995&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm (HIGH)</title>
+<title>[要確認] Node.js: node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-2g46-22mc-6gwp"/>
 <id>urn:bug-hou:GHSA-2g46-22mc-6gwp</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.0 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-85393&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-forgeでRSA PKCS#1 v1.5の署名を偽造できる。HIGH&lt;br&gt;→ node-forgeを1.4.1以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt;= 1.4.0 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-85393&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (HIGH)</title>
+<title>[要確認] Node.js: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-25mm-r35j-6hgm"/>
 <id>urn:bug-hou:GHSA-25mm-r35j-6hgm</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140252&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarのUnpackSyncが失敗した項目のあと展開を終えなくなる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140252&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items (HIGH)</title>

@@ -7,10 +7,10 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content (HIGH)</title>
+<title>[要確認] npm: HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-9wmg-23wv-h297"/>
 <id>urn:bug-hou:GHSA-9wmg-23wv-h297</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;html-minifier-next &amp;lt;= 9.1.1 → 9.1.2, html-minifier &amp;gt;= 3.1.1, &amp;lt; 5.0.1 → 5.0.1&lt;/p&gt;&lt;p&gt;CVE-2026-140010&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; html-minifier(-next)のminify()で正規表現の処理が極端に遅くなる。HIGH&lt;br&gt;→ html-minifier-nextを9.1.2、html-minifierを5.0.1に更新&lt;/p&gt;&lt;p&gt;html-minifier-next &amp;lt;= 9.1.1 → 9.1.2, html-minifier &amp;gt;= 3.1.1, &amp;lt; 5.0.1 → 5.0.1&lt;/p&gt;&lt;p&gt;CVE-2026-140010&lt;/p&gt;</content>
 </entry>
 </feed>

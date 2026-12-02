@@ -7,10 +7,10 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: Malicious code in executor-engine (PyPI) (HIGH)</title>
+<title>[要確認] pip: Malicious code in executor-engine (PyPI) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-jwjq-c2gw-w78m"/>
 <id>urn:bug-hou:GHSA-jwjq-c2gw-w78m</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;executor-engine = 0.3.4, executor-engine = 0.3.5&lt;/p&gt;&lt;p&gt;GHSA-jwjq-c2gw-w78m&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PyPIのexecutor-engineに悪意のあるコードが入っている。HIGH&lt;br&gt;→ executor-engine 0.3.4 / 0.3.5が入っていないか確認し、あれば削除&lt;/p&gt;&lt;p&gt;executor-engine = 0.3.4, executor-engine = 0.3.5&lt;/p&gt;&lt;p&gt;GHSA-jwjq-c2gw-w78m&lt;/p&gt;</content>
 </entry>
 </feed>

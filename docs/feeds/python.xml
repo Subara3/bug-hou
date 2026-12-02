@@ -7,32 +7,32 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Python: Malicious code in executor-engine (PyPI) (HIGH)</title>
+<title>[要確認] Python: Malicious code in executor-engine (PyPI) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-jwjq-c2gw-w78m"/>
 <id>urn:bug-hou:GHSA-jwjq-c2gw-w78m</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;executor-engine = 0.3.4, executor-engine = 0.3.5&lt;/p&gt;&lt;p&gt;GHSA-jwjq-c2gw-w78m&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PyPIのexecutor-engineに悪意のあるコードが入っている。HIGH&lt;br&gt;→ executor-engine 0.3.4 / 0.3.5が入っていないか確認し、あれば削除&lt;/p&gt;&lt;p&gt;executor-engine = 0.3.4, executor-engine = 0.3.5&lt;/p&gt;&lt;p&gt;GHSA-jwjq-c2gw-w78m&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec (HIGH)</title>
+<title>[要確認] Python: FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-f858-585q-v7xp"/>
 <id>urn:bug-hou:GHSA-f858-585q-v7xp</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;flexviz &amp;gt;= 0.1.0b1, &amp;lt;= 0.1.0b4 → 0.1.0b5&lt;/p&gt;&lt;p&gt;GHSA-f858-585q-v7xp&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; FlexVizで共有や読み込みのダッシュボードの地図スタイルからXSS。HIGH&lt;br&gt;→ flexvizを0.1.0b5に更新&lt;/p&gt;&lt;p&gt;flexviz &amp;gt;= 0.1.0b1, &amp;lt;= 0.1.0b4 → 0.1.0b5&lt;/p&gt;&lt;p&gt;GHSA-f858-585q-v7xp&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings (HIGH)</title>
+<title>[要確認] Python: python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-3qgw-g8j9-rcg4"/>
 <id>urn:bug-hou:GHSA-3qgw-g8j9-rcg4</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;semver &amp;lt;= 3.1.2 → 3.1.3&lt;/p&gt;&lt;p&gt;CVE-2026-140095&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; python-semverでバージョン文字列の処理が極端に遅くなるReDoS。HIGH&lt;br&gt;→ semverを3.1.3に更新&lt;/p&gt;&lt;p&gt;semver &amp;lt;= 3.1.2 → 3.1.3&lt;/p&gt;&lt;p&gt;CVE-2026-140095&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Malicious code in funcdesc (PyPI) (HIGH)</title>
+<title>[要確認] Python: Malicious code in funcdesc (PyPI) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-2cv2-jjxv-85fg"/>
 <id>urn:bug-hou:GHSA-2cv2-jjxv-85fg</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;funcdesc = 0.2.2, funcdesc = 0.2.3&lt;/p&gt;&lt;p&gt;GHSA-2cv2-jjxv-85fg&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PyPIのfuncdescに悪意のあるコードが入っている。HIGH&lt;br&gt;→ funcdesc 0.2.2 / 0.2.3が入っていないか確認し、あれば削除&lt;/p&gt;&lt;p&gt;funcdesc = 0.2.2, funcdesc = 0.2.3&lt;/p&gt;&lt;p&gt;GHSA-2cv2-jjxv-85fg&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Python: codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items (HIGH)</title>

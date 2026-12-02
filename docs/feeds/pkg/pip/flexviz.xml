@@ -7,10 +7,10 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec (HIGH)</title>
+<title>[要確認] pip: FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-f858-585q-v7xp"/>
 <id>urn:bug-hou:GHSA-f858-585q-v7xp</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;flexviz &amp;gt;= 0.1.0b1, &amp;lt;= 0.1.0b4 → 0.1.0b5&lt;/p&gt;&lt;p&gt;GHSA-f858-585q-v7xp&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; FlexVizで共有や読み込みのダッシュボードの地図スタイルからXSS。HIGH&lt;br&gt;→ flexvizを0.1.0b5に更新&lt;/p&gt;&lt;p&gt;flexviz &amp;gt;= 0.1.0b1, &amp;lt;= 0.1.0b4 → 0.1.0b5&lt;/p&gt;&lt;p&gt;GHSA-f858-585q-v7xp&lt;/p&gt;</content>
 </entry>
 </feed>

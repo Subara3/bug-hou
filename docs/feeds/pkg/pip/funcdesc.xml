@@ -7,10 +7,10 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: Malicious code in funcdesc (PyPI) (HIGH)</title>
+<title>[要確認] pip: Malicious code in funcdesc (PyPI) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-2cv2-jjxv-85fg"/>
 <id>urn:bug-hou:GHSA-2cv2-jjxv-85fg</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;funcdesc = 0.2.2, funcdesc = 0.2.3&lt;/p&gt;&lt;p&gt;GHSA-2cv2-jjxv-85fg&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PyPIのfuncdescに悪意のあるコードが入っている。HIGH&lt;br&gt;→ funcdesc 0.2.2 / 0.2.3が入っていないか確認し、あれば削除&lt;/p&gt;&lt;p&gt;funcdesc = 0.2.2, funcdesc = 0.2.3&lt;/p&gt;&lt;p&gt;GHSA-2cv2-jjxv-85fg&lt;/p&gt;</content>
 </entry>
 </feed>
