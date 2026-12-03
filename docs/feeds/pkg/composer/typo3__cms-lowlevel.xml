@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜typo3/cms-lowlevel（composer）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/composer/typo3__cms-lowlevel.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/composer/typo3__cms-lowlevel.xml</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>composer: TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-8jw7-8qw5-gqr3"/>
+<id>urn:bug-hou:GHSA-8jw7-8qw5-gqr3</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;typo3/cms-lowlevel &amp;gt;= 14.2.0, &amp;lt; 14.3.7 → 14.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-85400&lt;/p&gt;</content>
+</entry>
+</feed>

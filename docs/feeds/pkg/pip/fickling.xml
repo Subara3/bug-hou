@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜fickling（pip）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/fickling.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/pip/fickling.xml</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>pip: Fickling safety checks can miss dangerous standard-library imports (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-m6fh-58r7-x697"/>
+<id>urn:bug-hou:GHSA-m6fh-58r7-x697</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;fickling &amp;lt; 0.1.11 → 0.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-14534&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: Fickling MLAllowlist analysis can miss non-allowlisted imports (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-cffv-grgg-g429"/>
+<id>urn:bug-hou:GHSA-cffv-grgg-g429</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;fickling &amp;gt;= 0.1.4, &amp;lt; 0.1.12 → 0.1.12&lt;/p&gt;&lt;p&gt;CVE-2026-14535&lt;/p&gt;</content>
+</entry>
+</feed>

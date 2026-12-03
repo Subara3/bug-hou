@@ -4,8 +4,22 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/composer/laravel__framework.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/composer/laravel__framework.xml</id>
-<updated>2026-11-13T00:00:00Z</updated>
+<updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>composer: Laravel: Empty array key validation bypass (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-cq3g-fj94-c8p3"/>
+<id>urn:bug-hou:GHSA-cq3g-fj94-c8p3</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142611&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Denial of service via crafted JSON request body (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-8h64-cpq2-9h2g"/>
+<id>urn:bug-hou:GHSA-8h64-cpq2-9h2g</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.38.0 → 13.38.0, laravel/framework &amp;lt; 12.74.0 → 12.74.0&lt;/p&gt;&lt;p&gt;CVE-2026-142612&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] composer: Laravel: Task Output Injection - Concurrency Process (LOW)</title>
 <link href="https://github.com/advisories/GHSA-63hm-g96r-2m2q"/>

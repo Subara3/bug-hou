@@ -4,8 +4,43 @@
 <link href="https://subara3.github.io/bug-hou/#php"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/php.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/php.xml</id>
-<updated>2026-12-02T00:00:00Z</updated>
+<updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>PHP: TYPO3 CMS backend exposes restricted page information through the localization wizard (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-x5pg-547h-6r2p"/>
+<id>urn:bug-hou:GHSA-x5pg-547h-6r2p</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;typo3/cms-backend &amp;gt;= 10.0.0, &amp;lt;= 10.4.37, typo3/cms-backend &amp;gt;= 11.0.0, &amp;lt;= 11.5.41, typo3/cms-backend &amp;gt;= 12.0.0, &amp;lt;= 12.4.45, typo3/cms-backend &amp;gt;= 13.0.0, &amp;lt; 13.4.35 → 13.4.35, typo3/cms-backend &amp;gt;= 14.0.0, &amp;lt; 14.3.7 → 14.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-77132&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-v7c9-gjc9-fv7g"/>
+<id>urn:bug-hou:GHSA-v7c9-gjc9-fv7g</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tastyigniter/ti-ext-payregister &amp;gt;= 4.0.0, &amp;lt; 4.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-69180&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: Laravel: Empty array key validation bypass (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-cq3g-fj94-c8p3"/>
+<id>urn:bug-hou:GHSA-cq3g-fj94-c8p3</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142611&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-8jw7-8qw5-gqr3"/>
+<id>urn:bug-hou:GHSA-8jw7-8qw5-gqr3</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;typo3/cms-lowlevel &amp;gt;= 14.2.0, &amp;lt; 14.3.7 → 14.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-85400&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: Laravel: Denial of service via crafted JSON request body (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-8h64-cpq2-9h2g"/>
+<id>urn:bug-hou:GHSA-8h64-cpq2-9h2g</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.38.0 → 13.38.0, laravel/framework &amp;lt; 12.74.0 → 12.74.0&lt;/p&gt;&lt;p&gt;CVE-2026-142612&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] PHP: Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-xqw3-x93m-887x"/>
@@ -320,40 +355,5 @@
 <id>urn:bug-hou:GHSA-wgvx-x5g3-9v29</id>
 <updated>2026-11-20T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; baserCMSの管理APIでセッション経由の認可回避。MEDIUM&lt;/p&gt;&lt;p&gt;baserproject/baser-core &amp;lt;= 5.2.3 → 5.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-63012&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Bolt ListFormatHelper SQL injection (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-r7h9-qx4h-77j5"/>
-<id>urn:bug-hou:GHSA-r7h9-qx4h-77j5</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; BoltのListFormatHelperでSQLインジェクション。MEDIUM&lt;/p&gt;&lt;p&gt;bolt/core &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-77378&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: Paymenter: Unauthenticated arbitrary method invocation in Livewire components (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-prhx-9q2h-ph2x"/>
-<id>urn:bug-hou:GHSA-prhx-9q2h-ph2x</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Paymenterでログインなしに任意のメソッドを呼び出せる&lt;br&gt;→ Paymenterを1.5.7に更新&lt;/p&gt;&lt;p&gt;paymenter/paymenter &amp;lt;= 1.5.6 → 1.5.7&lt;/p&gt;&lt;p&gt;CVE-2026-103026&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: October: Media Library Crop Handler Bypasses Upload Extension Allowlist (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-mqwx-84vv-mp26"/>
-<id>urn:bug-hou:GHSA-mqwx-84vv-mp26</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; October CMSのメディア切り抜きで拡張子制限を回避。MEDIUM&lt;/p&gt;&lt;p&gt;october/october &amp;lt;= 3.7.13, october/october &amp;gt;= 4.0.0, &amp;lt;= 4.3.1 → 4.3.2&lt;/p&gt;&lt;p&gt;CVE-2026-63193&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: Jane: $ref resolution performs SSRF + LFI (path traversal) at code-generation time (jane-php) (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-c3cj-3p6p-j822"/>
-<id>urn:bug-hou:GHSA-c3cj-3p6p-j822</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Janeのコード生成時に$refの解決でSSRFとファイル読み出し&lt;br&gt;→ jane-php/open-api-3を7.12.0に更新&lt;/p&gt;&lt;p&gt;jane-php/open-api-3 &amp;lt; 7.12.0 → 7.12.0&lt;/p&gt;&lt;p&gt;CVE-2026-63415&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: Poweradmin: The email second factor is an mt_rand() six-digit code verified with no attempt limit or lockout, so an attacker holding the password can brute-force it within the validity window (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-9657-8vc2-7g2p"/>
-<id>urn:bug-hou:GHSA-9657-8vc2-7g2p</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Poweradminのメール2段階認証が回数制限なしで総当たりできる。パスワードが知られている場合&lt;br&gt;→ 4.2.6 / 4.3.5 / 4.4.1 に更新&lt;/p&gt;&lt;p&gt;poweradmin/poweradmin &amp;gt;= 4.0.0, &amp;lt; 4.2.6 → 4.2.6, poweradmin/poweradmin &amp;gt;= 4.3.0, &amp;lt; 4.3.5 → 4.3.5, poweradmin/poweradmin &amp;gt;= 4.4.0, &amp;lt; 4.4.1 → 4.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-115463&lt;/p&gt;</content>
 </entry>
 </feed>

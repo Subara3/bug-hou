@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜@theia/core（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/@theia__core.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/@theia__core.xml</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-78g8-vm3p-97c6"/>
+<id>urn:bug-hou:GHSA-78g8-vm3p-97c6</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@theia/core &amp;gt;= 1.8.1, &amp;lt; 1.73.0 → 1.73.0, @theia/terminal &amp;gt;= 1.8.1, &amp;lt; 1.73.0 → 1.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-10054&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Eclipse Theia: SSRF and internal response disclosure via request-service RPC (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-2m57-xxmh-v696"/>
+<id>urn:bug-hou:GHSA-2m57-xxmh-v696</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@theia/core &amp;gt;= 1.26.0, &amp;lt; 1.73.0 → 1.73.0, @theia/request &amp;gt;= 1.26.0, &amp;lt; 1.73.0 → 1.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-10055&lt;/p&gt;</content>
+</entry>
+</feed>

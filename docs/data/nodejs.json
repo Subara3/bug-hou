@@ -52,6 +52,176 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-j7r2-xppq-m353",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140000",
+   "summary": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-j7r2-xppq-m353",
+   "kev": false,
+   "packages": [
+    {
+     "name": "websocket-driver",
+     "range": "< 0.8.2",
+     "fixed": "0.8.2"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "GHSA-2m57-xxmh-v696",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-10055",
+   "summary": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+   "severity": "HIGH",
+   "score": 8.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@theia/core",
+     "range": ">= 1.26.0, < 1.73.0",
+     "fixed": "1.73.0"
+    },
+    {
+     "name": "@theia/request",
+     "range": ">= 1.26.0, < 1.73.0",
+     "fixed": "1.73.0"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "GHSA-78g8-vm3p-97c6",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-10054",
+   "summary": "Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
+   "severity": "HIGH",
+   "score": 8.8,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-78g8-vm3p-97c6",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@theia/core",
+     "range": ">= 1.8.1, < 1.73.0",
+     "fixed": "1.73.0"
+    },
+    {
+     "name": "@theia/terminal",
+     "range": ">= 1.8.1, < 1.73.0",
+     "fixed": "1.73.0"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "GHSA-rxm2-55pg-68q6",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-142608",
+   "summary": "Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command",
+   "severity": "LOW",
+   "score": null,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-rxm2-55pg-68q6",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mongoose",
+     "range": ">= 6.3.5, < 6.13.13",
+     "fixed": "6.13.13"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "GHSA-7w94-hxwm-gg99",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-64671",
+   "summary": "Waline: UserList stored XSS via unescaped commenter fields",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-7w94-hxwm-gg99",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@waline/client",
+     "range": "<= 3.16.3",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "GHSA-c3rg-jwq9-3233",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-141544",
+   "summary": "Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
+   "severity": "HIGH",
+   "score": 7.4,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-c3rg-jwq9-3233",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@convex-dev/auth",
+     "range": "< 0.0.95",
+     "fixed": "0.0.95"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "GHSA-xm6h-2993-3ch9",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140230",
+   "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
+   "severity": "HIGH",
+   "score": 7.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-xm6h-2993-3ch9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": "< 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "GHSA-9hmx-4f52-v64x",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140231",
+   "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+   "severity": "HIGH",
+   "score": 7.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-9hmx-4f52-v64x",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": "< 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "GHSA-wpwg-r92p-fjjh",
    "ecosystem": "npm",
    "cve": "CVE-2026-140234",
@@ -2050,186 +2220,6 @@
     }
    ],
    "first_seen": "2026-11-18"
-  },
-  {
-   "id": "GHSA-rvfr-cqwq-rc4j",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-110789",
-   "summary": "libp2p: ASN.1 DER decoder drives an unbounded synchronous loop on attacker-controlled length fields, stalling the Node event loop pre-auth",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-17",
-   "url": "https://github.com/advisories/GHSA-rvfr-cqwq-rc4j",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@libp2p/crypto",
-     "range": "<= 5.1.21",
-     "fixed": "5.1.22"
-    }
-   ],
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "GHSA-vc7v-qv4w-wrv8",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-119351",
-   "summary": "Next.js: Cache leak across root param values in nested 'use cache' functions via delayed inner stream metadata",
-   "severity": "MEDIUM",
-   "score": 6.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-11-17",
-   "url": "https://github.com/advisories/GHSA-vc7v-qv4w-wrv8",
-   "kev": false,
-   "packages": [
-    {
-     "name": "next",
-     "range": ">= 16.2.0, <= 16.4.4",
-     "fixed": "16.4.5"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-7h45-q5jx-7r87",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-129239",
-   "summary": "Directus: Share update allows reassigning user_created and role",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-7h45-q5jx-7r87",
-   "kev": false,
-   "packages": [
-    {
-     "name": "directus",
-     "range": "< 12.3.1",
-     "fixed": "12.3.1"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-jq3q-62jc-fqq9",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-68934",
-   "summary": "code-review-mcp-server: Command injection via unsanitized folderPath/baseBranch parameters",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-jq3q-62jc-fqq9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "code-review-mcp-server",
-     "range": "< 1.5.3",
-     "fixed": "1.5.3"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-mfr8-8qww-v76h",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-119790",
-   "summary": "Next.js: Information disclosure across root params when a 'use cache' function is called through unstable_cache()",
-   "severity": "MEDIUM",
-   "score": 6.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-mfr8-8qww-v76h",
-   "kev": false,
-   "packages": [
-    {
-     "name": "next",
-     "range": ">= 16.3.0, <= 16.4.4",
-     "fixed": "16.4.5"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-hf59-9xwc-2g4p",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128076",
-   "summary": "Nuxt: Colliding island props can share one `/__nuxt_island` path (incomplete fix for CVE-2026-46342)",
-   "severity": "LOW",
-   "score": 3.1,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-hf59-9xwc-2g4p",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nuxt",
-     "range": ">= 4.4.6, < 4.6.4",
-     "fixed": "4.6.4"
-    },
-    {
-     "name": "nuxt",
-     "range": ">= 3.21.6, < 4.0.0",
-     "fixed": null
-    },
-    {
-     "name": "@nuxt/nitro-server",
-     "range": ">= 4.4.6, < 4.6.4",
-     "fixed": "4.6.4"
-    },
-    {
-     "name": "@nuxt/nitro-server",
-     "range": ">= 3.21.6, < 4.0.0",
-     "fixed": null
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-96x6-fvhx-49hg",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128075",
-   "summary": "Nuxt exposes the message and data of unhandled errors thrown during server rendering",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-96x6-fvhx-49hg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nuxt",
-     "range": ">= 4.0.0, < 4.6.4",
-     "fixed": "4.6.4"
-    },
-    {
-     "name": "nuxt",
-     "range": ">= 3.0.0, < 4.0.0",
-     "fixed": null
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-r9jc-w898-3fv6",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-128074",
-   "summary": "Nuxt payload URL generation has quadratic cost for repeated slashes in the request path",
-   "severity": "MEDIUM",
-   "score": 6.9,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-r9jc-w898-3fv6",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nuxt",
-     "range": ">= 4.6.0, < 4.6.4",
-     "fixed": "4.6.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
   }
  ],
  "eol": {

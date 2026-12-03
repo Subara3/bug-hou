@@ -4,8 +4,64 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/npm.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/npm.xml</id>
-<updated>2026-12-02T00:00:00Z</updated>
+<updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Node.js: node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-xm6h-2993-3ch9"/>
+<id>urn:bug-hou:GHSA-xm6h-2993-3ch9</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140230&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command (LOW)</title>
+<link href="https://github.com/advisories/GHSA-rxm2-55pg-68q6"/>
+<id>urn:bug-hou:GHSA-rxm2-55pg-68q6</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mongoose &amp;gt;= 6.3.5, &amp;lt; 6.13.13 → 6.13.13&lt;/p&gt;&lt;p&gt;CVE-2026-142608&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-j7r2-xppq-m353"/>
+<id>urn:bug-hou:GHSA-j7r2-xppq-m353</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-140000&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Convex Auth: Sign-in rate limiting bypass allows verification code brute force (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-c3rg-jwq9-3233"/>
+<id>urn:bug-hou:GHSA-c3rg-jwq9-3233</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.95 → 0.0.95&lt;/p&gt;&lt;p&gt;CVE-2026-141544&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-9hmx-4f52-v64x"/>
+<id>urn:bug-hou:GHSA-9hmx-4f52-v64x</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140231&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Waline: UserList stored XSS via unescaped commenter fields (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-7w94-hxwm-gg99"/>
+<id>urn:bug-hou:GHSA-7w94-hxwm-gg99</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@waline/client &amp;lt;= 3.16.3&lt;/p&gt;&lt;p&gt;CVE-2026-64671&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-78g8-vm3p-97c6"/>
+<id>urn:bug-hou:GHSA-78g8-vm3p-97c6</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@theia/core &amp;gt;= 1.8.1, &amp;lt; 1.73.0 → 1.73.0, @theia/terminal &amp;gt;= 1.8.1, &amp;lt; 1.73.0 → 1.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-10054&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Eclipse Theia: SSRF and internal response disclosure via request-service RPC (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-2m57-xxmh-v696"/>
+<id>urn:bug-hou:GHSA-2m57-xxmh-v696</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@theia/core &amp;gt;= 1.26.0, &amp;lt; 1.73.0 → 1.73.0, @theia/request &amp;gt;= 1.26.0, &amp;lt; 1.73.0 → 1.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-10055&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] Node.js: React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-x8j4-g9rr-8j87"/>
@@ -299,61 +355,5 @@
 <id>urn:bug-hou:GHSA-37g9-w4hg-h9qr</id>
 <updated>2026-12-02T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; wsで自動のpong応答が際限なくたまりメモリを使い切る。HIGH&lt;br&gt;→ wsを5.2.8 / 6.2.7 / 7.5.14 / 8.23.0に更新&lt;/p&gt;&lt;p&gt;ws &amp;lt; 5.2.8 → 5.2.8, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.7 → 6.2.7, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.14 → 7.5.14, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.0 → 8.23.0&lt;/p&gt;&lt;p&gt;CVE-2026-140009&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-2rq8-3rm6-2w8f"/>
-<id>urn:bug-hou:GHSA-2rq8-3rm6-2w8f</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; React RouterのSSRでルートの展開に上限がなく、ログインなしでDoS。HIGH&lt;br&gt;→ react-routerを7.18.5 / 8.5.1に更新&lt;/p&gt;&lt;p&gt;react-router &amp;gt;= 7.0.0, &amp;lt; 7.18.5 → 7.18.5, react-router &amp;gt;= 8.0.0, &amp;lt; 8.5.1 → 8.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-139995&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-2g46-22mc-6gwp"/>
-<id>urn:bug-hou:GHSA-2g46-22mc-6gwp</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-forgeでRSA PKCS#1 v1.5の署名を偽造できる。HIGH&lt;br&gt;→ node-forgeを1.4.1以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt;= 1.4.0 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-85393&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-25mm-r35j-6hgm"/>
-<id>urn:bug-hou:GHSA-25mm-r35j-6hgm</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarのUnpackSyncが失敗した項目のあと展開を終えなくなる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140252&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-vpgh-g3jg-ggx9"/>
-<id>urn:bug-hou:GHSA-vpgh-g3jg-ggx9</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; codebase-memory-mcpのquery_graphでスタックの範囲外書き込み。HIGH&lt;br&gt;→ codebase-memory-mcpを0.9.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0, codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-114494&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: PinePaper MCP: Server-side request forgery in URL fetching (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-r32g-3hfv-h4jj"/>
-<id>urn:bug-hou:GHSA-r32g-3hfv-h4jj</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。PinePaper MCPのURL取得でのSSRF&lt;br&gt;→ @pinepaper.studio/mcp-serverを1.6.22に更新&lt;/p&gt;&lt;p&gt;@pinepaper.studio/mcp-server &amp;gt;= 1.6.13, &amp;lt;= 1.6.21 → 1.6.22&lt;/p&gt;&lt;p&gt;CVE-2026-137188&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-r2qv-x3rg-p49m"/>
-<id>urn:bug-hou:GHSA-r2qv-x3rg-p49m</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。Windowsで画面のプロセス終了機能が所有者を確かめない&lt;br&gt;→ codebase-memory-mcpを0.10.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.1-rc.1 → 0.9.1-rc.1, codebase-memory-mcp &amp;lt; 0.10.0 → 0.10.0&lt;/p&gt;&lt;p&gt;CVE-2026-114497&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern` (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-qxr8-q827-836c"/>
-<id>urn:bug-hou:GHSA-qxr8-q827-836c</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。globのignoreパターンに波かっこ展開の上限がかからない&lt;br&gt;→ globを14.0.6に更新&lt;/p&gt;&lt;p&gt;glob &amp;gt;= 13.0.5, &amp;lt;= 14.0.5 → 14.0.6&lt;/p&gt;&lt;p&gt;CVE-2026-137196&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: mcp-ssh-manager: Remote code execution (RCE) via command injection in the backup subsystem (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-qwwm-vrm9-4mw8"/>
-<id>urn:bug-hou:GHSA-qwwm-vrm9-4mw8</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mcp-ssh-managerのバックアップ機能でコマンド注入からコード実行。HIGH&lt;br&gt;→ mcp-ssh-managerを3.8.5に更新&lt;/p&gt;&lt;p&gt;mcp-ssh-manager &amp;lt; 3.8.5 → 3.8.5&lt;/p&gt;&lt;p&gt;CVE-2026-129995&lt;/p&gt;</content>
 </entry>
 </feed>
