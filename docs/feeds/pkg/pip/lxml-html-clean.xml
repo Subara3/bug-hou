@@ -7,17 +7,17 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: lxml_html_clean: Cleaner(comments=False) keeps a comment that closes &lt;noscript&gt; in the browser, which allows XSS (MEDIUM)</title>
+<title>[様子見] pip: lxml_html_clean: Cleaner(comments=False) keeps a comment that closes &lt;noscript&gt; in the browser, which allows XSS (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-vfhw-gfwp-vxfj"/>
 <id>urn:bug-hou:GHSA-vfhw-gfwp-vxfj</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;lxml-html-clean &amp;lt;= 0.4.6 → 0.4.7&lt;/p&gt;&lt;p&gt;CVE-2026-141555&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; lxml_html_cleanでcomments=False時にnoscriptを閉じるコメントでXSS。MEDIUM&lt;br&gt;→ lxml-html-cleanを0.4.7に更新&lt;/p&gt;&lt;p&gt;lxml-html-clean &amp;lt;= 0.4.6 → 0.4.7&lt;/p&gt;&lt;p&gt;CVE-2026-141555&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values (MEDIUM)</title>
+<title>[様子見] pip: lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5gvf-7wqf-r4cv"/>
 <id>urn:bug-hou:GHSA-5gvf-7wqf-r4cv</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;lxml-html-clean &amp;lt;= 0.4.6 → 0.4.7&lt;/p&gt;&lt;p&gt;CVE-2026-141556&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; lxml_html_cleanでsafe_attrs_only=False時にjavascript:が残る。MEDIUM&lt;br&gt;→ lxml-html-cleanを0.4.7に更新&lt;/p&gt;&lt;p&gt;lxml-html-clean &amp;lt;= 0.4.6 → 0.4.7&lt;/p&gt;&lt;p&gt;CVE-2026-141556&lt;/p&gt;</content>
 </entry>
 </feed>

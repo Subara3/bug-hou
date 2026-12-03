@@ -7,18 +7,18 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill (HIGH)</title>
+<title>[要確認] npm: node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-xm6h-2993-3ch9"/>
 <id>urn:bug-hou:GHSA-xm6h-2993-3ch9</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140230&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで深いシンボリックリンクによりメモリを使い切りプロセスが落ちる。HIGH&lt;br&gt;→ tarを8.0.0に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140230&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound (HIGH)</title>
+<title>[要確認] npm: node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-9hmx-4f52-v64x"/>
 <id>urn:bug-hou:GHSA-9hmx-4f52-v64x</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140231&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで展開中のデータや空の項目が溜まり続けメモリを使い切る。HIGH&lt;br&gt;→ tarを8.0.0に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140231&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] npm: node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes (HIGH)</title>

@@ -7,10 +7,10 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: Malicious code in magique (PyPI) (HIGH)</title>
+<title>[要確認] pip: Malicious code in magique (PyPI) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-qmjc-65wp-7v34"/>
 <id>urn:bug-hou:GHSA-qmjc-65wp-7v34</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;magique = 0.6.8, magique = 0.6.9&lt;/p&gt;&lt;p&gt;GHSA-qmjc-65wp-7v34&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PyPIのmagiqueに悪意のあるコードが入っている。HIGH&lt;br&gt;→ magique 0.6.8 / 0.6.9が入っていないか確認し、あれば削除&lt;/p&gt;&lt;p&gt;magique = 0.6.8, magique = 0.6.9&lt;/p&gt;&lt;p&gt;GHSA-qmjc-65wp-7v34&lt;/p&gt;</content>
 </entry>
 </feed>

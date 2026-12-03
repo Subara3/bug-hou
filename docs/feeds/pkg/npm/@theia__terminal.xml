@@ -7,10 +7,10 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution (HIGH)</title>
+<title>[要確認] npm: Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-78g8-vm3p-97c6"/>
 <id>urn:bug-hou:GHSA-78g8-vm3p-97c6</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@theia/core &amp;gt;= 1.8.1, &amp;lt; 1.73.0 → 1.73.0, @theia/terminal &amp;gt;= 1.8.1, &amp;lt; 1.73.0 → 1.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-10054&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; TheiaでWebSocketのOrigin確認をすり抜け、端末でコマンド実行。HIGH&lt;br&gt;→ 使っていれば@theia/core・@theia/terminalを1.73.0に更新&lt;/p&gt;&lt;p&gt;@theia/core &amp;gt;= 1.8.1, &amp;lt; 1.73.0 → 1.73.0, @theia/terminal &amp;gt;= 1.8.1, &amp;lt; 1.73.0 → 1.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-10054&lt;/p&gt;</content>
 </entry>
 </feed>

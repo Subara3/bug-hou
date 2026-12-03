@@ -7,11 +7,11 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode (LOW)</title>
+<title>[様子見] pip: AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode (LOW)</title>
 <link href="https://github.com/advisories/GHSA-xhqj-2fcc-8vf7"/>
 <id>urn:bug-hou:GHSA-xhqj-2fcc-8vf7</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;ag2 &amp;gt;= 0.13.3, &amp;lt;= 1.3.3 → 1.3.4, autogen &amp;gt;= 0.13.3, &amp;lt;= 0.14.1&lt;/p&gt;&lt;p&gt;CVE-2026-141554&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; AG2のSandboxShellToolで隠したファイルがgrepやdiffで読める。LOW&lt;br&gt;→ ag2を1.3.4に更新（autogenは修正版の記載なし）&lt;/p&gt;&lt;p&gt;ag2 &amp;gt;= 0.13.3, &amp;lt;= 1.3.3 → 1.3.4, autogen &amp;gt;= 0.13.3, &amp;lt;= 0.14.1&lt;/p&gt;&lt;p&gt;CVE-2026-141554&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>pip: AG2: Newline injection in SandboxShellTool bypasses allowed=[...] and readonly=True, enabling arbitrary command execution (HIGH)</title>

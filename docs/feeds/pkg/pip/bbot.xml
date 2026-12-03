@@ -7,10 +7,10 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: BBOT workflow downloads can write outside of the configured output directory (LOW)</title>
+<title>[様子見] pip: BBOT workflow downloads can write outside of the configured output directory (LOW)</title>
 <link href="https://github.com/advisories/GHSA-h359-45mw-f872"/>
 <id>urn:bug-hou:GHSA-h359-45mw-f872</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;bbot &amp;gt;= 1.1.7, &amp;lt; 3.0.0 → 3.0.0, bbot &amp;gt;= 3.0.0.647rc0, &amp;lt; 3.0.0.1407rc0 → 3.0.0.1407rc0&lt;/p&gt;&lt;p&gt;CVE-2026-14967&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; BBOTのダウンロードが出力先フォルダの外に書き込める。LOW&lt;br&gt;→ bbotを3.0.0に更新&lt;/p&gt;&lt;p&gt;bbot &amp;gt;= 1.1.7, &amp;lt; 3.0.0 → 3.0.0, bbot &amp;gt;= 3.0.0.647rc0, &amp;lt; 3.0.0.1407rc0 → 3.0.0.1407rc0&lt;/p&gt;&lt;p&gt;CVE-2026-14967&lt;/p&gt;</content>
 </entry>
 </feed>

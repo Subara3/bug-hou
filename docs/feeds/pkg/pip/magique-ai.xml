@@ -7,10 +7,10 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: Malicious code in magique-ai (PyPI) (HIGH)</title>
+<title>[要確認] pip: Malicious code in magique-ai (PyPI) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-298x-3jqf-3wvc"/>
 <id>urn:bug-hou:GHSA-298x-3jqf-3wvc</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;magique-ai = 0.4.4, magique-ai = 0.4.5&lt;/p&gt;&lt;p&gt;GHSA-298x-3jqf-3wvc&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PyPIのmagique-aiに悪意のあるコードが入っている。HIGH&lt;br&gt;→ magique-ai 0.4.4 / 0.4.5が入っていないか確認し、あれば削除&lt;/p&gt;&lt;p&gt;magique-ai = 0.4.4, magique-ai = 0.4.5&lt;/p&gt;&lt;p&gt;GHSA-298x-3jqf-3wvc&lt;/p&gt;</content>
 </entry>
 </feed>

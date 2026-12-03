@@ -7,10 +7,10 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: Malicious code in mrbios (PyPI) (HIGH)</title>
+<title>[要確認] pip: Malicious code in mrbios (PyPI) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-m6xr-c2x3-g93f"/>
 <id>urn:bug-hou:GHSA-m6xr-c2x3-g93f</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mrbios = 0.1.1, mrbios = 0.1.2&lt;/p&gt;&lt;p&gt;GHSA-m6xr-c2x3-g93f&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PyPIのmrbiosに悪意のあるコードが入っている。HIGH&lt;br&gt;→ mrbios 0.1.1 / 0.1.2が入っていないか確認し、あれば削除&lt;/p&gt;&lt;p&gt;mrbios = 0.1.1, mrbios = 0.1.2&lt;/p&gt;&lt;p&gt;GHSA-m6xr-c2x3-g93f&lt;/p&gt;</content>
 </entry>
 </feed>

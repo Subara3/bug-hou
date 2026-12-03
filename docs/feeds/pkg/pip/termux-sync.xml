@@ -7,11 +7,11 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root (MEDIUM)</title>
+<title>[様子見] pip: termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-x9x8-xcv7-5x5g"/>
 <id>urn:bug-hou:GHSA-x9x8-xcv7-5x5g</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;termux-sync &amp;lt;= 1.3.7 → 1.3.8&lt;/p&gt;&lt;p&gt;CVE-2026-141553&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; termux-syncの復元でバックアップ先の外にファイルが展開される。MEDIUM&lt;br&gt;→ termux-syncを1.3.8に更新&lt;/p&gt;&lt;p&gt;termux-sync &amp;lt;= 1.3.7 → 1.3.8&lt;/p&gt;&lt;p&gt;CVE-2026-141553&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] pip: termux-sync: Arbitrary file write during restore via attacker-controlled manifest source path (HIGH)</title>

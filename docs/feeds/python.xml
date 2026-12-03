@@ -7,81 +7,81 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Python: AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode (LOW)</title>
+<title>[様子見] Python: AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode (LOW)</title>
 <link href="https://github.com/advisories/GHSA-xhqj-2fcc-8vf7"/>
 <id>urn:bug-hou:GHSA-xhqj-2fcc-8vf7</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;ag2 &amp;gt;= 0.13.3, &amp;lt;= 1.3.3 → 1.3.4, autogen &amp;gt;= 0.13.3, &amp;lt;= 0.14.1&lt;/p&gt;&lt;p&gt;CVE-2026-141554&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; AG2のSandboxShellToolで隠したファイルがgrepやdiffで読める。LOW&lt;br&gt;→ ag2を1.3.4に更新（autogenは修正版の記載なし）&lt;/p&gt;&lt;p&gt;ag2 &amp;gt;= 0.13.3, &amp;lt;= 1.3.3 → 1.3.4, autogen &amp;gt;= 0.13.3, &amp;lt;= 0.14.1&lt;/p&gt;&lt;p&gt;CVE-2026-141554&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root (MEDIUM)</title>
+<title>[様子見] Python: termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-x9x8-xcv7-5x5g"/>
 <id>urn:bug-hou:GHSA-x9x8-xcv7-5x5g</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;termux-sync &amp;lt;= 1.3.7 → 1.3.8&lt;/p&gt;&lt;p&gt;CVE-2026-141553&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; termux-syncの復元でバックアップ先の外にファイルが展開される。MEDIUM&lt;br&gt;→ termux-syncを1.3.8に更新&lt;/p&gt;&lt;p&gt;termux-sync &amp;lt;= 1.3.7 → 1.3.8&lt;/p&gt;&lt;p&gt;CVE-2026-141553&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: KiCad MCP Pro: Variant export tools write outside KICAD_MCP_WORKSPACE_ROOT via unvalidated variant and output_name arguments (MEDIUM)</title>
+<title>[様子見] Python: KiCad MCP Pro: Variant export tools write outside KICAD_MCP_WORKSPACE_ROOT via unvalidated variant and output_name arguments (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-wfmg-598x-58c5"/>
 <id>urn:bug-hou:GHSA-wfmg-598x-58c5</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;kicad-mcp-pro &amp;lt;= 4.20.0 → 4.20.1&lt;/p&gt;&lt;p&gt;CVE-2026-141546&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; KiCad MCP Proの出力ツールが作業フォルダの外に書き込める。MEDIUM&lt;br&gt;→ kicad-mcp-proを4.20.1に更新&lt;/p&gt;&lt;p&gt;kicad-mcp-pro &amp;lt;= 4.20.0 → 4.20.1&lt;/p&gt;&lt;p&gt;CVE-2026-141546&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: lxml_html_clean: Cleaner(comments=False) keeps a comment that closes &lt;noscript&gt; in the browser, which allows XSS (MEDIUM)</title>
+<title>[様子見] Python: lxml_html_clean: Cleaner(comments=False) keeps a comment that closes &lt;noscript&gt; in the browser, which allows XSS (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-vfhw-gfwp-vxfj"/>
 <id>urn:bug-hou:GHSA-vfhw-gfwp-vxfj</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;lxml-html-clean &amp;lt;= 0.4.6 → 0.4.7&lt;/p&gt;&lt;p&gt;CVE-2026-141555&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; lxml_html_cleanでcomments=False時にnoscriptを閉じるコメントでXSS。MEDIUM&lt;br&gt;→ lxml-html-cleanを0.4.7に更新&lt;/p&gt;&lt;p&gt;lxml-html-clean &amp;lt;= 0.4.6 → 0.4.7&lt;/p&gt;&lt;p&gt;CVE-2026-141555&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Malicious code in magique (PyPI) (HIGH)</title>
+<title>[要確認] Python: Malicious code in magique (PyPI) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-qmjc-65wp-7v34"/>
 <id>urn:bug-hou:GHSA-qmjc-65wp-7v34</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;magique = 0.6.8, magique = 0.6.9&lt;/p&gt;&lt;p&gt;GHSA-qmjc-65wp-7v34&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PyPIのmagiqueに悪意のあるコードが入っている。HIGH&lt;br&gt;→ magique 0.6.8 / 0.6.9が入っていないか確認し、あれば削除&lt;/p&gt;&lt;p&gt;magique = 0.6.8, magique = 0.6.9&lt;/p&gt;&lt;p&gt;GHSA-qmjc-65wp-7v34&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Malicious code in mrbios (PyPI) (HIGH)</title>
+<title>[要確認] Python: Malicious code in mrbios (PyPI) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-m6xr-c2x3-g93f"/>
 <id>urn:bug-hou:GHSA-m6xr-c2x3-g93f</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mrbios = 0.1.1, mrbios = 0.1.2&lt;/p&gt;&lt;p&gt;GHSA-m6xr-c2x3-g93f&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PyPIのmrbiosに悪意のあるコードが入っている。HIGH&lt;br&gt;→ mrbios 0.1.1 / 0.1.2が入っていないか確認し、あれば削除&lt;/p&gt;&lt;p&gt;mrbios = 0.1.1, mrbios = 0.1.2&lt;/p&gt;&lt;p&gt;GHSA-m6xr-c2x3-g93f&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Fickling safety checks can miss dangerous standard-library imports (HIGH)</title>
+<title>[要確認] Python: Fickling safety checks can miss dangerous standard-library imports (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-m6fh-58r7-x697"/>
 <id>urn:bug-hou:GHSA-m6fh-58r7-x697</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;fickling &amp;lt; 0.1.11 → 0.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-14534&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Ficklingの安全チェックが危険な標準ライブラリの読み込みを見逃す。HIGH&lt;br&gt;→ ficklingを0.1.11に更新&lt;/p&gt;&lt;p&gt;fickling &amp;lt; 0.1.11 → 0.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-14534&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: BBOT workflow downloads can write outside of the configured output directory (LOW)</title>
+<title>[様子見] Python: BBOT workflow downloads can write outside of the configured output directory (LOW)</title>
 <link href="https://github.com/advisories/GHSA-h359-45mw-f872"/>
 <id>urn:bug-hou:GHSA-h359-45mw-f872</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;bbot &amp;gt;= 1.1.7, &amp;lt; 3.0.0 → 3.0.0, bbot &amp;gt;= 3.0.0.647rc0, &amp;lt; 3.0.0.1407rc0 → 3.0.0.1407rc0&lt;/p&gt;&lt;p&gt;CVE-2026-14967&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; BBOTのダウンロードが出力先フォルダの外に書き込める。LOW&lt;br&gt;→ bbotを3.0.0に更新&lt;/p&gt;&lt;p&gt;bbot &amp;gt;= 1.1.7, &amp;lt; 3.0.0 → 3.0.0, bbot &amp;gt;= 3.0.0.647rc0, &amp;lt; 3.0.0.1407rc0 → 3.0.0.1407rc0&lt;/p&gt;&lt;p&gt;CVE-2026-14967&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Fickling MLAllowlist analysis can miss non-allowlisted imports (HIGH)</title>
+<title>[要確認] Python: Fickling MLAllowlist analysis can miss non-allowlisted imports (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-cffv-grgg-g429"/>
 <id>urn:bug-hou:GHSA-cffv-grgg-g429</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;fickling &amp;gt;= 0.1.4, &amp;lt; 0.1.12 → 0.1.12&lt;/p&gt;&lt;p&gt;CVE-2026-14535&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; FicklingのMLAllowlist解析が許可外の読み込みを見逃す。HIGH&lt;br&gt;→ ficklingを0.1.12に更新&lt;/p&gt;&lt;p&gt;fickling &amp;gt;= 0.1.4, &amp;lt; 0.1.12 → 0.1.12&lt;/p&gt;&lt;p&gt;CVE-2026-14535&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values (MEDIUM)</title>
+<title>[様子見] Python: lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5gvf-7wqf-r4cv"/>
 <id>urn:bug-hou:GHSA-5gvf-7wqf-r4cv</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;lxml-html-clean &amp;lt;= 0.4.6 → 0.4.7&lt;/p&gt;&lt;p&gt;CVE-2026-141556&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; lxml_html_cleanでsafe_attrs_only=False時にjavascript:が残る。MEDIUM&lt;br&gt;→ lxml-html-cleanを0.4.7に更新&lt;/p&gt;&lt;p&gt;lxml-html-clean &amp;lt;= 0.4.6 → 0.4.7&lt;/p&gt;&lt;p&gt;CVE-2026-141556&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Malicious code in magique-ai (PyPI) (HIGH)</title>
+<title>[要確認] Python: Malicious code in magique-ai (PyPI) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-298x-3jqf-3wvc"/>
 <id>urn:bug-hou:GHSA-298x-3jqf-3wvc</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;magique-ai = 0.4.4, magique-ai = 0.4.5&lt;/p&gt;&lt;p&gt;GHSA-298x-3jqf-3wvc&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PyPIのmagique-aiに悪意のあるコードが入っている。HIGH&lt;br&gt;→ magique-ai 0.4.4 / 0.4.5が入っていないか確認し、あれば削除&lt;/p&gt;&lt;p&gt;magique-ai = 0.4.4, magique-ai = 0.4.5&lt;/p&gt;&lt;p&gt;GHSA-298x-3jqf-3wvc&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Python: Malicious code in executor-engine (PyPI) (HIGH)</title>

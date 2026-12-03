@@ -7,11 +7,11 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command (LOW)</title>
+<title>[様子見] npm: Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command (LOW)</title>
 <link href="https://github.com/advisories/GHSA-rxm2-55pg-68q6"/>
 <id>urn:bug-hou:GHSA-rxm2-55pg-68q6</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mongoose &amp;gt;= 6.3.5, &amp;lt; 6.13.13 → 6.13.13&lt;/p&gt;&lt;p&gt;CVE-2026-142608&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Mongooseで偽の_bsontypeにより型変換をすり抜け、他の命令のデータが漏れる。LOW&lt;br&gt;→ mongooseを6.13.13に更新&lt;/p&gt;&lt;p&gt;mongoose &amp;gt;= 6.3.5, &amp;lt; 6.13.13 → 6.13.13&lt;/p&gt;&lt;p&gt;CVE-2026-142608&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>npm: Mongoose: Discriminator key values matching inherited properties (e.g. __t: 'constructor') bypass schema casting and can poison collections (MEDIUM)</title>

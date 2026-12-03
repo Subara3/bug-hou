@@ -7,39 +7,39 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>PHP: TYPO3 CMS backend exposes restricted page information through the localization wizard (MEDIUM)</title>
+<title>[様子見] PHP: TYPO3 CMS backend exposes restricted page information through the localization wizard (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-x5pg-547h-6r2p"/>
 <id>urn:bug-hou:GHSA-x5pg-547h-6r2p</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;typo3/cms-backend &amp;gt;= 10.0.0, &amp;lt;= 10.4.37, typo3/cms-backend &amp;gt;= 11.0.0, &amp;lt;= 11.5.41, typo3/cms-backend &amp;gt;= 12.0.0, &amp;lt;= 12.4.45, typo3/cms-backend &amp;gt;= 13.0.0, &amp;lt; 13.4.35 → 13.4.35, typo3/cms-backend &amp;gt;= 14.0.0, &amp;lt; 14.3.7 → 14.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-77132&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; TYPO3の翻訳ウィザードで制限されたページ情報が見える。MEDIUM&lt;br&gt;→ typo3/cms-backendを13.4.35 / 14.3.7に更新（10〜12系は修正版の記載なし）&lt;/p&gt;&lt;p&gt;typo3/cms-backend &amp;gt;= 10.0.0, &amp;lt;= 10.4.37, typo3/cms-backend &amp;gt;= 11.0.0, &amp;lt;= 11.5.41, typo3/cms-backend &amp;gt;= 12.0.0, &amp;lt;= 12.4.45, typo3/cms-backend &amp;gt;= 13.0.0, &amp;lt; 13.4.35 → 13.4.35, typo3/cms-backend &amp;gt;= 14.0.0, &amp;lt; 14.3.7 → 14.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-77132&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment (HIGH)</title>
+<title>[要確認] PHP: TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-v7c9-gjc9-fv7g"/>
 <id>urn:bug-hou:GHSA-v7c9-gjc9-fv7g</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tastyigniter/ti-ext-payregister &amp;gt;= 4.0.0, &amp;lt; 4.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-69180&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; TastyIgniterの決済拡張で偽のWebhookにより未払い注文が通る。利用者の少ないパッケージのHIGH&lt;br&gt;→ ti-ext-payregisterの4.3.1未満が影響。修正版の記載はないので配布元を確認&lt;/p&gt;&lt;p&gt;tastyigniter/ti-ext-payregister &amp;gt;= 4.0.0, &amp;lt; 4.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-69180&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Empty array key validation bypass (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: Empty array key validation bypass (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-cq3g-fj94-c8p3"/>
 <id>urn:bug-hou:GHSA-cq3g-fj94-c8p3</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142611&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Laravelで空の配列キーにより入力チェックをすり抜ける。MEDIUM&lt;br&gt;→ laravel/frameworkを13.43.0 / 12.73.0に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142611&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler (HIGH)</title>
+<title>[要確認] PHP: TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-8jw7-8qw5-gqr3"/>
 <id>urn:bug-hou:GHSA-8jw7-8qw5-gqr3</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;typo3/cms-lowlevel &amp;gt;= 14.2.0, &amp;lt; 14.3.7 → 14.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-85400&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; TYPO3のLowlevelでSchedulerを通じて許可のない設定変更ができる。HIGH&lt;br&gt;→ typo3/cms-lowlevelを14.3.7に更新&lt;/p&gt;&lt;p&gt;typo3/cms-lowlevel &amp;gt;= 14.2.0, &amp;lt; 14.3.7 → 14.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-85400&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Denial of service via crafted JSON request body (HIGH)</title>
+<title>[要確認] PHP: Laravel: Denial of service via crafted JSON request body (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-8h64-cpq2-9h2g"/>
 <id>urn:bug-hou:GHSA-8h64-cpq2-9h2g</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.38.0 → 13.38.0, laravel/framework &amp;lt; 12.74.0 → 12.74.0&lt;/p&gt;&lt;p&gt;CVE-2026-142612&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Laravelで細工したJSONの送信によりサービス停止。HIGHだがCRITICALではない&lt;br&gt;→ laravel/frameworkを13.38.0 / 12.74.0に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.38.0 → 13.38.0, laravel/framework &amp;lt; 12.74.0 → 12.74.0&lt;/p&gt;&lt;p&gt;CVE-2026-142612&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] PHP: Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control (MEDIUM)</title>

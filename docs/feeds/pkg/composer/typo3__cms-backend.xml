@@ -7,10 +7,10 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>composer: TYPO3 CMS backend exposes restricted page information through the localization wizard (MEDIUM)</title>
+<title>[様子見] composer: TYPO3 CMS backend exposes restricted page information through the localization wizard (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-x5pg-547h-6r2p"/>
 <id>urn:bug-hou:GHSA-x5pg-547h-6r2p</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;typo3/cms-backend &amp;gt;= 10.0.0, &amp;lt;= 10.4.37, typo3/cms-backend &amp;gt;= 11.0.0, &amp;lt;= 11.5.41, typo3/cms-backend &amp;gt;= 12.0.0, &amp;lt;= 12.4.45, typo3/cms-backend &amp;gt;= 13.0.0, &amp;lt; 13.4.35 → 13.4.35, typo3/cms-backend &amp;gt;= 14.0.0, &amp;lt; 14.3.7 → 14.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-77132&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; TYPO3の翻訳ウィザードで制限されたページ情報が見える。MEDIUM&lt;br&gt;→ typo3/cms-backendを13.4.35 / 14.3.7に更新（10〜12系は修正版の記載なし）&lt;/p&gt;&lt;p&gt;typo3/cms-backend &amp;gt;= 10.0.0, &amp;lt;= 10.4.37, typo3/cms-backend &amp;gt;= 11.0.0, &amp;lt;= 11.5.41, typo3/cms-backend &amp;gt;= 12.0.0, &amp;lt;= 12.4.45, typo3/cms-backend &amp;gt;= 13.0.0, &amp;lt; 13.4.35 → 13.4.35, typo3/cms-backend &amp;gt;= 14.0.0, &amp;lt; 14.3.7 → 14.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-77132&lt;/p&gt;</content>
 </entry>
 </feed>

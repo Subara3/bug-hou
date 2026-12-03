@@ -7,11 +7,11 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Waline: UserList stored XSS via unescaped commenter fields (HIGH)</title>
+<title>[要確認] npm: Waline: UserList stored XSS via unescaped commenter fields (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-7w94-hxwm-gg99"/>
 <id>urn:bug-hou:GHSA-7w94-hxwm-gg99</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@waline/client &amp;lt;= 3.16.3&lt;/p&gt;&lt;p&gt;CVE-2026-64671&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Walineのユーザー一覧で投稿者の項目からXSS。HIGH&lt;br&gt;→ @waline/client 3.16.3以前が影響。修正版の記載なし&lt;/p&gt;&lt;p&gt;@waline/client &amp;lt;= 3.16.3&lt;/p&gt;&lt;p&gt;CVE-2026-64671&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] npm: @waline/client vulnerable to stored XSS through unsanitized comment edit previews (CRITICAL)</title>
