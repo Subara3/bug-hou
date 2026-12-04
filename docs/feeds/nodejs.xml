@@ -14,6 +14,13 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; MongooseのsanitizeProjectionで隠した項目が見えるHIGH&lt;br&gt;→ 8.24.10 / 9.12.2 以降に更新&lt;/p&gt;&lt;p&gt;mongoose &amp;gt;= 8.5.0, &amp;lt; 8.24.10 → 8.24.10, mongoose &amp;gt;= 9.0.0, &amp;lt; 9.12.2 → 9.12.2&lt;/p&gt;&lt;p&gt;CVE-2026-142596&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Node.js: cross-spawn: Command injection on Windows when the command is not a plain program name or path (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-w3gc-668g-rf8f"/>
+<id>urn:bug-hou:GHSA-w3gc-668g-rf8f</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;cross-spawn &amp;gt;= 7.0.0, &amp;lt; 7.1.1 → 7.1.1, cross-spawn &amp;lt; 6.0.8 → 6.0.8&lt;/p&gt;&lt;p&gt;CVE-2026-137197&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>[様子見] Node.js: DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested &lt;form&gt; and orphaned end tags) (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-qm7q-q8h9-jg8q"/>
 <id>urn:bug-hou:GHSA-qm7q-q8h9-jg8q</id>
@@ -348,12 +355,5 @@
 <id>urn:bug-hou:GHSA-7c32-79xj-j3jp</id>
 <updated>2026-12-02T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで小さなアーカイブからメモリやCPUを使い切らされる。HIGH&lt;br&gt;→ tarを8.0.2以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.2 → 8.0.2&lt;/p&gt;&lt;p&gt;CVE-2026-140240&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-7487-9gcw-9w8w"/>
-<id>urn:bug-hou:GHSA-7487-9gcw-9w8w</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; websocket-driverで長さ0の分割フレームをため込みメモリを使い切る。HIGH&lt;br&gt;→ websocket-driverを0.8.1に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.1 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-140001&lt;/p&gt;</content>
 </entry>
 </feed>

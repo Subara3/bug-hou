@@ -1207,6 +1207,14 @@
   },
   "checked": "2026-12-01"
  },
+ "CVE-2026-137197": {
+  "ssvc": {
+   "exploitation": "none",
+   "automatable": "no",
+   "impact": "total"
+  },
+  "checked": "2026-12-04"
+ },
  "CVE-2026-137198": {
   "ssvc": {
    "exploitation": "none",
@@ -2418,14 +2426,6 @@
    "impact": "partial"
   },
   "checked": "2026-12-04"
- },
- "CVE-2026-75522": {
-  "ssvc": {
-   "exploitation": "poc",
-   "automatable": "yes",
-   "impact": "partial"
-  },
-  "checked": "2026-12-03"
  },
  "CVE-2026-76807": {
   "ssvc": {
