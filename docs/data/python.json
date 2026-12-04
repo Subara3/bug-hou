@@ -298,6 +298,66 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-p9g8-wvh4-2jmx",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-74870",
+   "summary": "openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+   "severity": "LOW",
+   "score": 2.4,
+   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-p9g8-wvh4-2jmx",
+   "kev": false,
+   "packages": [
+    {
+     "name": "openssl-encrypt",
+     "range": "< 1.4.8",
+     "fixed": "1.4.8"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-vxf9-vwp6-2w43",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-74871",
+   "summary": "openssl-encrypt sequential XOR cancels the last key-derivation stage",
+   "severity": "MEDIUM",
+   "score": 6.2,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43",
+   "kev": false,
+   "packages": [
+    {
+     "name": "openssl_encrypt",
+     "range": "< 1.4.8",
+     "fixed": "1.4.8"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-96p7-33vc-xgf2",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-142652",
+   "summary": "Agenta: SQL injection in tracing full-text content filter",
+   "severity": "HIGH",
+   "score": 7.7,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-96p7-33vc-xgf2",
+   "kev": false,
+   "packages": [
+    {
+     "name": "agenta",
+     "range": "<= 0.122.4",
+     "fixed": "0.122.5"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "GHSA-5gvf-7wqf-r4cv",
    "ecosystem": "pip",
    "cve": "CVE-2026-141556",
@@ -2306,66 +2366,6 @@
     }
    ],
    "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-89p3-fcch-88ph",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-126299",
-   "summary": "NLTK: Quadratic-time CPU denial of service in CCG lexicon parser (fromstring) on wide bracket bodies and operator chains",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-14",
-   "url": "https://github.com/advisories/GHSA-89p3-fcch-88ph",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-14"
-  },
-  {
-   "id": "GHSA-r53h-rw34-8h97",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-126298",
-   "summary": "NLTK: Quadratic-time CPU denial of service in Tree.chomsky_normal_form right-factor binarization via list.pop(0)",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-14",
-   "url": "https://github.com/advisories/GHSA-r53h-rw34-8h97",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-14"
-  },
-  {
-   "id": "GHSA-v8f3-6phw-6mh9",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-126297",
-   "summary": "NLTK: Quadratic-time CPU denial of service in ConllCorpusReader SRL instance builder via nested span rescan",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-14",
-   "url": "https://github.com/advisories/GHSA-v8f3-6phw-6mh9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-14"
   }
  ],
  "eol": {

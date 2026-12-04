@@ -1,5 +1,111 @@
 [
  {
+  "id": "GHSA-c25c-x5r7-2v5m",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142610",
+  "summary": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-c25c-x5r7-2v5m",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": "< 12.74.0",
+    "fixed": "12.74.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.44.1",
+    "fixed": "13.44.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-m6qr-m48x-3xhh",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-137198",
+  "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+  "severity": "HIGH",
+  "score": 8.3,
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+  "kev": false,
+  "packages": [
+   {
+    "name": "cross-spawn",
+    "range": ">= 7.0.4, < 7.1.0",
+    "fixed": "7.1.0"
+   },
+   {
+    "name": "cross-spawn",
+    "range": "= 6.0.6",
+    "fixed": "6.0.7"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-25v4-hrwm-qj9f",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-142595",
+  "summary": "Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+  "severity": "MEDIUM",
+  "score": 6.5,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
+  "kev": false,
+  "packages": [
+   {
+    "name": "mongoose",
+    "range": "< 6.13.13",
+    "fixed": "6.13.13"
+   },
+   {
+    "name": "mongoose",
+    "range": ">= 7.0.0, < 7.8.14",
+    "fixed": "7.8.14"
+   },
+   {
+    "name": "mongoose",
+    "range": ">= 8.0.0, < 8.24.10",
+    "fixed": "8.24.10"
+   },
+   {
+    "name": "mongoose",
+    "range": ">= 9.0.0, < 9.12.2",
+    "fixed": "9.12.2"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-xfcm-rmv3-crmq",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-142596",
+  "summary": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
+  "kev": false,
+  "packages": [
+   {
+    "name": "mongoose",
+    "range": ">= 8.5.0, < 8.24.10",
+    "fixed": "8.24.10"
+   },
+   {
+    "name": "mongoose",
+    "range": ">= 9.0.0, < 9.12.2",
+    "fixed": "9.12.2"
+   }
+  ]
+ },
+ {
   "id": "GHSA-x5pg-547h-6r2p",
   "ecosystem": "composer",
   "cve": "CVE-2026-77132",
@@ -302,6 +408,667 @@
     "name": "fickling",
     "range": ">= 0.1.4, < 0.1.12",
     "fixed": "0.1.12"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-ww2c-pqp9-rvrq",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142622",
+  "summary": "Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback",
+  "severity": "LOW",
+  "score": 3.1,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-ww2c-pqp9-rvrq",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": "< 12.53.0",
+    "fixed": "12.53.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-ch34-gjmh-c4hp",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142637",
+  "summary": "Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
+  "severity": "MEDIUM",
+  "score": 4.8,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-ch34-gjmh-c4hp",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.43.0",
+    "fixed": "13.43.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": "< 12.73.0",
+    "fixed": "12.73.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-xp2r-69xx-wgx3",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-91111",
+  "summary": "silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
+  "severity": "MEDIUM",
+  "score": 6.1,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-xp2r-69xx-wgx3",
+  "kev": false,
+  "packages": [
+   {
+    "name": "silverstripe/userforms",
+    "range": "< 7.1.4",
+    "fixed": "7.1.4"
+   },
+   {
+    "name": "silverstripe/assets",
+    "range": "< 3.2.3",
+    "fixed": "3.2.3"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-m5w3-5gq7-2crg",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-91110",
+  "summary": "silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
+  "severity": "MEDIUM",
+  "score": 5.4,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-m5w3-5gq7-2crg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "silverstripe/framework",
+    "range": "< 6.2.13",
+    "fixed": "6.2.13"
+   },
+   {
+    "name": "silverstripe/framework",
+    "range": ">= 6.3.0-beta1, < 6.3.0",
+    "fixed": "6.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c7hh-3mcg-3rjx",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-88992",
+  "summary": "silverstripe/userforms exposes restricted uploaded files through CSV export",
+  "severity": "MEDIUM",
+  "score": 4.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-c7hh-3mcg-3rjx",
+  "kev": false,
+  "packages": [
+   {
+    "name": "silverstripe/userforms",
+    "range": "< 7.1.4",
+    "fixed": "7.1.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-h84h-g58v-xg2h",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142644",
+  "summary": "Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-h84h-g58v-xg2h",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.43.0",
+    "fixed": "13.43.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": "< 12.73.0",
+    "fixed": "12.73.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-h2hg-mfj4-rg7q",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142649",
+  "summary": "Laravel: `in` / `Rule::in` validation rule bypass via loose comparison",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-h2hg-mfj4-rg7q",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": "< 12.67.0",
+    "fixed": "12.67.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.26.0",
+    "fixed": "13.26.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-wwq3-m3j5-wv66",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142643",
+  "summary": "Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-wwq3-m3j5-wv66",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.43.0",
+    "fixed": "13.43.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": "< 12.73.0",
+    "fixed": "12.73.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-f3ph-5p6j-34xr",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142624",
+  "summary": " Laravel: Nested sometimes validation rules skipped when value is __missing__",
+  "severity": "MEDIUM",
+  "score": 6.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-f3ph-5p6j-34xr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.43.0",
+    "fixed": "13.43.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": "< 12.72.0",
+    "fixed": "12.72.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-cgwv-q695-mj8g",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142623",
+  "summary": "Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-cgwv-q695-mj8g",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": "< 12.73.0",
+    "fixed": "12.73.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.43.0",
+    "fixed": "13.43.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hv67-wfqj-w9xv",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142642",
+  "summary": "Laravel: XSS via unescaped Stringable values in Blade component attribute bag",
+  "severity": "MEDIUM",
+  "score": 5.4,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-hv67-wfqj-w9xv",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.43.0",
+    "fixed": "13.43.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": "< 12.73.0",
+    "fixed": "12.73.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hxc4-wvjf-r59p",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142641",
+  "summary": "Laravel: File validation bypass via empty input field colliding with an upload in Request::all()",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-hxc4-wvjf-r59p",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.43.0",
+    "fixed": "13.43.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": "< 12.73.0",
+    "fixed": "12.73.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-9966-43cq-4mpr",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142638",
+  "summary": "Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components",
+  "severity": "MEDIUM",
+  "score": 4.2,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-9966-43cq-4mpr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.43.0",
+    "fixed": "13.43.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": "< 12.73.0",
+    "fixed": "12.73.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-gvpq-g4gw-8p4x",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142648",
+  "summary": "Laravel: Storage Signed URL Mode Confusion",
+  "severity": "MEDIUM",
+  "score": 4.9,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-gvpq-g4gw-8p4x",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.26.0",
+    "fixed": "13.26.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": "< 12.67.0",
+    "fixed": "12.67.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-cvfq-f547-rv2g",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142625",
+  "summary": "Laravel: Denial of service in email validation via oversized Unicode domains",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-cvfq-f547-rv2g",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": "< 12.72.0",
+    "fixed": "12.72.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.43.0",
+    "fixed": "13.43.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hmj2-jgmw-v4m4",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142650",
+  "summary": "Laravel: SQL Injection in Laravel PostgreSQL Query Grammar",
+  "severity": "MEDIUM",
+  "score": 5.9,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-hmj2-jgmw-v4m4",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.24.0",
+    "fixed": "13.24.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": "< 12.67.0",
+    "fixed": "12.67.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-559m-v249-7qw2",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142635",
+  "summary": "Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection",
+  "severity": "MEDIUM",
+  "score": 6.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-559m-v249-7qw2",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.43.0",
+    "fixed": "13.43.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": "< 12.73.0",
+    "fixed": "12.73.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-5xc4-gpwg-p8wq",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142626",
+  "summary": "Laravel: Markdown secured encoding bypassed when Blade views are cached",
+  "severity": "LOW",
+  "score": 3.1,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-5xc4-gpwg-p8wq",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.43.0",
+    "fixed": "13.43.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": "< 12.73.0",
+    "fixed": "12.73.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-6pxv-c29g-cc5h",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142634",
+  "summary": "Laravel: Eloquent mass-assignment guard bypass via attribute-name normalization mismatch",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-6pxv-c29g-cc5h",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.43.0",
+    "fixed": "13.43.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": "< 12.73.0",
+    "fixed": "12.73.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-vfxr-r8f8-gfmp",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142636",
+  "summary": "Laravel: Sanctum guard can resolve the lowest-ID user when evaluated inside an eager-loaded Eloquent relation definition",
+  "severity": "MEDIUM",
+  "score": 6.8,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-vfxr-r8f8-gfmp",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": "< 12.73.0",
+    "fixed": "12.73.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-v5ch-g375-82r6",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142645",
+  "summary": "Laravel: Temporary signed URL expiration bypass",
+  "severity": "MEDIUM",
+  "score": 4.8,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-v5ch-g375-82r6",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": "< 12.72.0",
+    "fixed": "12.72.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.41.0",
+    "fixed": "13.41.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-6rv8-qj5v-p8ch",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-142647",
+  "summary": "Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters",
+  "severity": "MEDIUM",
+  "score": 4.8,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-6rv8-qj5v-p8ch",
+  "kev": false,
+  "packages": [
+   {
+    "name": "laravel/framework",
+    "range": "< 12.72.0",
+    "fixed": "12.72.0"
+   },
+   {
+    "name": "laravel/framework",
+    "range": ">= 13.0.0, < 13.41.0",
+    "fixed": "13.41.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8f3c-h6mw-83ch",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-88991",
+  "summary": "silverstripe/userforms allows server-side template injection in email subjects",
+  "severity": "HIGH",
+  "score": 8.8,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-8f3c-h6mw-83ch",
+  "kev": false,
+  "packages": [
+   {
+    "name": "silverstripe/userforms",
+    "range": "< 6.4.10",
+    "fixed": "6.4.10"
+   },
+   {
+    "name": "silverstripe/userforms",
+    "range": ">= 7.0.0-alpha1, < 7.1.4",
+    "fixed": "7.1.4"
+   },
+   {
+    "name": "silverstripe/userforms",
+    "range": "= 8.x-dev",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-32cf-mp5x-gv7j",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-88990",
+  "summary": "symbiote/silverstripe-advancedworkflow allows server-side code execution through Notify Users email templates",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-32cf-mp5x-gv7j",
+  "kev": false,
+  "packages": [
+   {
+    "name": "symbiote/silverstripe-advancedworkflow",
+    "range": "< 6.4.6",
+    "fixed": "6.4.6"
+   },
+   {
+    "name": "symbiote/silverstripe-advancedworkflow",
+    "range": ">= 7.0.0-alpha1, < 7.2.4",
+    "fixed": "7.2.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hrxw-jjj6-2g2j",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-144292",
+  "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+  "severity": "HIGH",
+  "score": 7.6,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j",
+  "kev": false,
+  "packages": [
+   {
+    "name": "dompurify",
+    "range": "< 3.5.0",
+    "fixed": "3.5.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-qm7q-q8h9-jg8q",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140391",
+  "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+  "severity": "MEDIUM",
+  "score": 5.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-qm7q-q8h9-jg8q",
+  "kev": false,
+  "packages": [
+   {
+    "name": "dompurify",
+    "range": "< 3.4.18",
+    "fixed": "3.4.18"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-p9g8-wvh4-2jmx",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-74870",
+  "summary": "openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+  "severity": "LOW",
+  "score": 2.4,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-p9g8-wvh4-2jmx",
+  "kev": false,
+  "packages": [
+   {
+    "name": "openssl-encrypt",
+    "range": "< 1.4.8",
+    "fixed": "1.4.8"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-vxf9-vwp6-2w43",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-74871",
+  "summary": "openssl-encrypt sequential XOR cancels the last key-derivation stage",
+  "severity": "MEDIUM",
+  "score": 6.2,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43",
+  "kev": false,
+  "packages": [
+   {
+    "name": "openssl_encrypt",
+    "range": "< 1.4.8",
+    "fixed": "1.4.8"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-96p7-33vc-xgf2",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-142652",
+  "summary": "Agenta: SQL injection in tracing full-text content filter",
+  "severity": "HIGH",
+  "score": 7.7,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+  "published": "2026-12-03",
+  "url": "https://github.com/advisories/GHSA-96p7-33vc-xgf2",
+  "kev": false,
+  "packages": [
+   {
+    "name": "agenta",
+    "range": "<= 0.122.4",
+    "fixed": "0.122.5"
    }
   ]
  },
@@ -2435,6 +3202,25 @@
     "name": "flexviz",
     "range": ">= 0.1.0b1, <= 0.1.0b4",
     "fixed": "0.1.0b5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-94h2-9755-qfgp",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+  "severity": "MEDIUM",
+  "score": 5.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "published": "2026-12-01",
+  "url": "https://github.com/advisories/GHSA-94h2-9755-qfgp",
+  "kev": false,
+  "packages": [
+   {
+    "name": "dompurify",
+    "range": "< 3.4.18",
+    "fixed": null
    }
   ]
  },

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜dompurify（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/dompurify.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/dompurify.xml</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested &lt;form&gt; and orphaned end tags) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-qm7q-q8h9-jg8q"/>
+<id>urn:bug-hou:GHSA-qm7q-q8h9-jg8q</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;dompurify &amp;lt; 3.4.18 → 3.4.18&lt;/p&gt;&lt;p&gt;CVE-2026-140391&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: DOMPurify SAFE_FOR_TEMPLATES bypass: nested &lt;form&gt; makes a template expression reassemble when sanitized output is reparsed (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-hrxw-jjj6-2g2j"/>
+<id>urn:bug-hou:GHSA-hrxw-jjj6-2g2j</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;dompurify &amp;lt; 3.5.0 → 3.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-144292&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested &lt;form&gt; and orphaned end tags) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-94h2-9755-qfgp"/>
+<id>urn:bug-hou:GHSA-94h2-9755-qfgp</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;dompurify &amp;lt; 3.4.18&lt;/p&gt;&lt;p&gt;GHSA-94h2-9755-qfgp&lt;/p&gt;</content>
+</entry>
+</feed>

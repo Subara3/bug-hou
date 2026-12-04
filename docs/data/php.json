@@ -955,6 +955,621 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-c25c-x5r7-2v5m",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142610",
+   "summary": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-c25c-x5r7-2v5m",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": "< 12.74.0",
+     "fixed": "12.74.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.44.1",
+     "fixed": "13.44.1"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-ww2c-pqp9-rvrq",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142622",
+   "summary": "Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback",
+   "severity": "LOW",
+   "score": 3.1,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-ww2c-pqp9-rvrq",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": "< 12.53.0",
+     "fixed": "12.53.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-ch34-gjmh-c4hp",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142637",
+   "summary": "Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
+   "severity": "MEDIUM",
+   "score": 4.8,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-ch34-gjmh-c4hp",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.43.0",
+     "fixed": "13.43.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": "< 12.73.0",
+     "fixed": "12.73.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-xp2r-69xx-wgx3",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-91111",
+   "summary": "silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
+   "severity": "MEDIUM",
+   "score": 6.1,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-xp2r-69xx-wgx3",
+   "kev": false,
+   "packages": [
+    {
+     "name": "silverstripe/userforms",
+     "range": "< 7.1.4",
+     "fixed": "7.1.4"
+    },
+    {
+     "name": "silverstripe/assets",
+     "range": "< 3.2.3",
+     "fixed": "3.2.3"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-m5w3-5gq7-2crg",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-91110",
+   "summary": "silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
+   "severity": "MEDIUM",
+   "score": 5.4,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-m5w3-5gq7-2crg",
+   "kev": false,
+   "packages": [
+    {
+     "name": "silverstripe/framework",
+     "range": "< 6.2.13",
+     "fixed": "6.2.13"
+    },
+    {
+     "name": "silverstripe/framework",
+     "range": ">= 6.3.0-beta1, < 6.3.0",
+     "fixed": "6.3.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-c7hh-3mcg-3rjx",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-88992",
+   "summary": "silverstripe/userforms exposes restricted uploaded files through CSV export",
+   "severity": "MEDIUM",
+   "score": 4.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-c7hh-3mcg-3rjx",
+   "kev": false,
+   "packages": [
+    {
+     "name": "silverstripe/userforms",
+     "range": "< 7.1.4",
+     "fixed": "7.1.4"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-h84h-g58v-xg2h",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142644",
+   "summary": "Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-h84h-g58v-xg2h",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.43.0",
+     "fixed": "13.43.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": "< 12.73.0",
+     "fixed": "12.73.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-h2hg-mfj4-rg7q",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142649",
+   "summary": "Laravel: `in` / `Rule::in` validation rule bypass via loose comparison",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-h2hg-mfj4-rg7q",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": "< 12.67.0",
+     "fixed": "12.67.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.26.0",
+     "fixed": "13.26.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-wwq3-m3j5-wv66",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142643",
+   "summary": "Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-wwq3-m3j5-wv66",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.43.0",
+     "fixed": "13.43.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": "< 12.73.0",
+     "fixed": "12.73.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-f3ph-5p6j-34xr",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142624",
+   "summary": " Laravel: Nested sometimes validation rules skipped when value is __missing__",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-f3ph-5p6j-34xr",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.43.0",
+     "fixed": "13.43.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": "< 12.72.0",
+     "fixed": "12.72.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-cgwv-q695-mj8g",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142623",
+   "summary": "Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-cgwv-q695-mj8g",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": "< 12.73.0",
+     "fixed": "12.73.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.43.0",
+     "fixed": "13.43.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-hv67-wfqj-w9xv",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142642",
+   "summary": "Laravel: XSS via unescaped Stringable values in Blade component attribute bag",
+   "severity": "MEDIUM",
+   "score": 5.4,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-hv67-wfqj-w9xv",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.43.0",
+     "fixed": "13.43.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": "< 12.73.0",
+     "fixed": "12.73.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-hxc4-wvjf-r59p",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142641",
+   "summary": "Laravel: File validation bypass via empty input field colliding with an upload in Request::all()",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-hxc4-wvjf-r59p",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.43.0",
+     "fixed": "13.43.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": "< 12.73.0",
+     "fixed": "12.73.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-9966-43cq-4mpr",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142638",
+   "summary": "Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components",
+   "severity": "MEDIUM",
+   "score": 4.2,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-9966-43cq-4mpr",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.43.0",
+     "fixed": "13.43.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": "< 12.73.0",
+     "fixed": "12.73.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-gvpq-g4gw-8p4x",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142648",
+   "summary": "Laravel: Storage Signed URL Mode Confusion",
+   "severity": "MEDIUM",
+   "score": 4.9,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-gvpq-g4gw-8p4x",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.26.0",
+     "fixed": "13.26.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": "< 12.67.0",
+     "fixed": "12.67.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-cvfq-f547-rv2g",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142625",
+   "summary": "Laravel: Denial of service in email validation via oversized Unicode domains",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-cvfq-f547-rv2g",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": "< 12.72.0",
+     "fixed": "12.72.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.43.0",
+     "fixed": "13.43.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-hmj2-jgmw-v4m4",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142650",
+   "summary": "Laravel: SQL Injection in Laravel PostgreSQL Query Grammar",
+   "severity": "MEDIUM",
+   "score": 5.9,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-hmj2-jgmw-v4m4",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.24.0",
+     "fixed": "13.24.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": "< 12.67.0",
+     "fixed": "12.67.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-559m-v249-7qw2",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142635",
+   "summary": "Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-559m-v249-7qw2",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.43.0",
+     "fixed": "13.43.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": "< 12.73.0",
+     "fixed": "12.73.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-5xc4-gpwg-p8wq",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142626",
+   "summary": "Laravel: Markdown secured encoding bypassed when Blade views are cached",
+   "severity": "LOW",
+   "score": 3.1,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-5xc4-gpwg-p8wq",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.43.0",
+     "fixed": "13.43.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": "< 12.73.0",
+     "fixed": "12.73.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-6pxv-c29g-cc5h",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142634",
+   "summary": "Laravel: Eloquent mass-assignment guard bypass via attribute-name normalization mismatch",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-6pxv-c29g-cc5h",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.43.0",
+     "fixed": "13.43.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": "< 12.73.0",
+     "fixed": "12.73.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-vfxr-r8f8-gfmp",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142636",
+   "summary": "Laravel: Sanctum guard can resolve the lowest-ID user when evaluated inside an eager-loaded Eloquent relation definition",
+   "severity": "MEDIUM",
+   "score": 6.8,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-vfxr-r8f8-gfmp",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": "< 12.73.0",
+     "fixed": "12.73.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-v5ch-g375-82r6",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142645",
+   "summary": "Laravel: Temporary signed URL expiration bypass",
+   "severity": "MEDIUM",
+   "score": 4.8,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-v5ch-g375-82r6",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": "< 12.72.0",
+     "fixed": "12.72.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.41.0",
+     "fixed": "13.41.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-6rv8-qj5v-p8ch",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-142647",
+   "summary": "Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters",
+   "severity": "MEDIUM",
+   "score": 4.8,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-6rv8-qj5v-p8ch",
+   "kev": false,
+   "packages": [
+    {
+     "name": "laravel/framework",
+     "range": "< 12.72.0",
+     "fixed": "12.72.0"
+    },
+    {
+     "name": "laravel/framework",
+     "range": ">= 13.0.0, < 13.41.0",
+     "fixed": "13.41.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-8f3c-h6mw-83ch",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-88991",
+   "summary": "silverstripe/userforms allows server-side template injection in email subjects",
+   "severity": "HIGH",
+   "score": 8.8,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-8f3c-h6mw-83ch",
+   "kev": false,
+   "packages": [
+    {
+     "name": "silverstripe/userforms",
+     "range": "< 6.4.10",
+     "fixed": "6.4.10"
+    },
+    {
+     "name": "silverstripe/userforms",
+     "range": ">= 7.0.0-alpha1, < 7.1.4",
+     "fixed": "7.1.4"
+    },
+    {
+     "name": "silverstripe/userforms",
+     "range": "= 8.x-dev",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-32cf-mp5x-gv7j",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-88990",
+   "summary": "symbiote/silverstripe-advancedworkflow allows server-side code execution through Notify Users email templates",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-32cf-mp5x-gv7j",
+   "kev": false,
+   "packages": [
+    {
+     "name": "symbiote/silverstripe-advancedworkflow",
+     "range": "< 6.4.6",
+     "fixed": "6.4.6"
+    },
+    {
+     "name": "symbiote/silverstripe-advancedworkflow",
+     "range": ">= 7.0.0-alpha1, < 7.2.4",
+     "fixed": "7.2.4"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "GHSA-x5pg-547h-6r2p",
    "ecosystem": "composer",
    "cve": "CVE-2026-77132",
@@ -3028,736 +3643,6 @@
     }
    ],
    "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GHSA-g6f8-c3x9-jv7f",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-84987",
-   "summary": "code16/sharp: Server-side request forgery through an unanchored autocomplete endpoint check",
-   "severity": "MEDIUM",
-   "score": 5.4,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-g6f8-c3x9-jv7f",
-   "kev": false,
-   "packages": [
-    {
-     "name": "code16/sharp",
-     "range": "< 9.23.0",
-     "fixed": "9.23.0"
-    },
-    {
-     "name": "code16/sharp",
-     "range": ">= 10.0.0-beta.1, < 10.0.0-beta.4",
-     "fixed": "10.0.0-beta.4"
-    }
-   ],
-   "first_seen": "2026-11-12"
-  },
-  {
-   "id": "GHSA-h24v-f482-8cwf",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-84974",
-   "summary": "code16/sharp: Arbitrary class instantiation through the embed_key API parameter",
-   "severity": "MEDIUM",
-   "score": 5.4,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
-   "published": "2026-11-12",
-   "url": "https://github.com/advisories/GHSA-h24v-f482-8cwf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "code16/sharp",
-     "range": "< 9.23.0",
-     "fixed": "9.23.0"
-    },
-    {
-     "name": "code16/sharp",
-     "range": ">= 10.0.0-beta.1, < 10.0.0-beta.4",
-     "fixed": "10.0.0-beta.4"
-    }
-   ],
-   "first_seen": "2026-11-12"
-  },
-  {
-   "id": "GHSA-44r8-3p76-84mw",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-94619",
-   "summary": "FileGator: Missing authorization in POST /upload allows cross-user read and deletion of temporary files",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:L/A:L",
-   "published": "2026-11-09",
-   "url": "https://github.com/advisories/GHSA-44r8-3p76-84mw",
-   "kev": false,
-   "packages": [
-    {
-     "name": "filegator/filegator",
-     "range": "<= 7.14.4",
-     "fixed": "7.15.0"
-    }
-   ],
-   "first_seen": "2026-11-09"
-  },
-  {
-   "id": "GHSA-f74m-x83r-c4v4",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-94618",
-   "summary": "FileGator: Missing authorization in GET /batchdownload allows cross-user retrieval of another user's archive",
-   "severity": "MEDIUM",
-   "score": 5.4,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:N/A:L",
-   "published": "2026-11-09",
-   "url": "https://github.com/advisories/GHSA-f74m-x83r-c4v4",
-   "kev": false,
-   "packages": [
-    {
-     "name": "filegator/filegator",
-     "range": "<= 7.14.4",
-     "fixed": "7.15.0"
-    }
-   ],
-   "first_seen": "2026-11-09"
-  },
-  {
-   "id": "GHSA-wgw5-9p87-vhvp",
-   "ecosystem": "composer",
-   "cve": null,
-   "summary": "Duplicate Advisory: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
-   "severity": "HIGH",
-   "score": 8.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "published": "2026-11-04",
-   "url": "https://github.com/advisories/GHSA-wgw5-9p87-vhvp",
-   "kev": false,
-   "packages": [
-    {
-     "name": "symfony/http-client",
-     "range": ">= 4.3.0, < 5.4.56",
-     "fixed": "5.4.56"
-    },
-    {
-     "name": "symfony/http-client",
-     "range": ">= 6.0.0, < 6.4.50",
-     "fixed": "6.4.50"
-    },
-    {
-     "name": "symfony/http-client",
-     "range": ">= 7.0.0, < 7.4.23",
-     "fixed": "7.4.23"
-    },
-    {
-     "name": "symfony/http-client",
-     "range": ">= 8.0.0, < 8.1.11",
-     "fixed": "8.1.11"
-    },
-    {
-     "name": "symfony/symfony",
-     "range": ">= 4.3.0, < 5.4.56",
-     "fixed": "5.4.56"
-    },
-    {
-     "name": "symfony/symfony",
-     "range": ">= 6.0.0, < 6.4.50",
-     "fixed": "6.4.50"
-    },
-    {
-     "name": "symfony/symfony",
-     "range": ">= 7.0.0, < 7.4.23",
-     "fixed": "7.4.23"
-    },
-    {
-     "name": "symfony/symfony",
-     "range": ">= 8.0.0, < 8.1.11",
-     "fixed": "8.1.11"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-9vw2-f4vp-x7gf",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-119193",
-   "summary": "PHPUnit vulnerable to code execution by other local users via shared temporary directory in PHPT code coverage handling",
-   "severity": "MEDIUM",
-   "score": 5.4,
-   "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-10-30",
-   "url": "https://github.com/advisories/GHSA-9vw2-f4vp-x7gf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "phpunit/phpunit",
-     "range": ">= 13.4.0, < 13.4.4",
-     "fixed": "13.4.4"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-p96f-p2p2-2g3h",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-96634",
-   "summary": "AdminNeo SQLite: multi_query Incorrect Check of Function Return Value RCE",
-   "severity": "MEDIUM",
-   "score": 6.9,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-10-30",
-   "url": "https://github.com/advisories/GHSA-p96f-p2p2-2g3h",
-   "kev": false,
-   "packages": [
-    {
-     "name": "adminneo-org/adminneo",
-     "range": "< 5.5.1",
-     "fixed": "5.5.1"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-6vfx-w7q3-42gq",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-96633",
-   "summary": "AdminNeo SQLite Database-List Drop Arbitrary File Deletion",
-   "severity": "HIGH",
-   "score": 8.1,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
-   "published": "2026-10-30",
-   "url": "https://github.com/advisories/GHSA-6vfx-w7q3-42gq",
-   "kev": false,
-   "packages": [
-    {
-     "name": "adminneo-org/adminneo",
-     "range": "< 5.5.1",
-     "fixed": "5.5.1"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-79wv-8rh2-9vp2",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-96631",
-   "summary": "AdminNeo has Cookie Attribute Injection via Unsanitized X-Forwarded-Prefix in Set-Cookie Headers",
-   "severity": "HIGH",
-   "score": 8.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
-   "published": "2026-10-30",
-   "url": "https://github.com/advisories/GHSA-79wv-8rh2-9vp2",
-   "kev": false,
-   "packages": [
-    {
-     "name": "adminneo-org/adminneo",
-     "range": ">= 4.6.0, < 5.5.1",
-     "fixed": "5.5.1"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-rx7m-wxwq-vxr9",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-96632",
-   "summary": "AdminNeo Vulnerable to XSS via Rogue MySQL Server Version String (CSP Nonce Bypass)",
-   "severity": "HIGH",
-   "score": 8.2,
-   "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-10-30",
-   "url": "https://github.com/advisories/GHSA-rx7m-wxwq-vxr9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "adminneo-org/adminneo",
-     "range": "< 5.5.1",
-     "fixed": "5.5.1"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-q5mp-gfjf-cf2j",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-96630",
-   "summary": "AdminNeo: RCE via SQLite VACUUM INTO (ATTACH Blocklist Bypass)",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-10-30",
-   "url": "https://github.com/advisories/GHSA-q5mp-gfjf-cf2j",
-   "kev": false,
-   "packages": [
-    {
-     "name": "adminneo-org/adminneo",
-     "range": "< 5.5.1",
-     "fixed": "5.5.1"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-wm25-49w3-5qrg",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-96629",
-   "summary": "AdminNeo: CSRF Token Secret Recoverable from Single Observed Token, Enabling Cross-Site Request Forgery",
-   "severity": "MEDIUM",
-   "score": 6.8,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:H",
-   "published": "2026-10-30",
-   "url": "https://github.com/advisories/GHSA-wm25-49w3-5qrg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "adminneo-org/adminneo",
-     "range": "< 5.5.1",
-     "fixed": "5.5.1"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-jm85-8cpp-9cjc",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-59978",
-   "summary": "AdminNeo: version-cache array injection causes persistent denial of service",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-10-30",
-   "url": "https://github.com/advisories/GHSA-jm85-8cpp-9cjc",
-   "kev": false,
-   "packages": [
-    {
-     "name": "adminneo-org/adminneo",
-     "range": ">= 4.6.2, < 5.5.0",
-     "fixed": "5.5.0"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-pg53-p7qp-65cv",
-   "ecosystem": "composer",
-   "cve": null,
-   "summary": "PocketMine-MP has potential memory/network vulnerability from repeated ResourcePackClientResponsePacket packets",
-   "severity": "LOW",
-   "score": 2.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-10-29",
-   "url": "https://github.com/advisories/GHSA-pg53-p7qp-65cv",
-   "kev": false,
-   "packages": [
-    {
-     "name": "pocketmine/pocketmine-mp",
-     "range": "< 5.44.2",
-     "fixed": "5.44.2"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-68wq-phq7-p2vg",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-55186",
-   "summary": "MultiFactor Authentication for SilverStripe can bypass MFA during password reset flow",
-   "severity": "MEDIUM",
-   "score": 4.2,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N",
-   "published": "2026-10-29",
-   "url": "https://github.com/advisories/GHSA-68wq-phq7-p2vg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "silverstripe/mfa",
-     "range": "< 6.0.0",
-     "fixed": "6.0.0"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-mf2p-h6hf-fcwm",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-116675",
-   "summary": "TinyMCE Cross-Site Scripting (XSS) vulnerability using media plugin `data-mce-object` serialization",
-   "severity": "HIGH",
-   "score": 8.5,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-10-27",
-   "url": "https://github.com/advisories/GHSA-mf2p-h6hf-fcwm",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tinymce",
-     "range": ">= 8.5.1, < 8.9.3",
-     "fixed": "8.9.3"
-    },
-    {
-     "name": "TinyMCE",
-     "range": ">= 8.5.1, < 8.9.3",
-     "fixed": "8.9.3"
-    },
-    {
-     "name": "tinymce/tinymce",
-     "range": ">= 8.5.1, < 8.9.3",
-     "fixed": "8.9.3"
-    },
-    {
-     "name": "tinymce",
-     "range": "= 7.9.3",
-     "fixed": "7.9.4"
-    },
-    {
-     "name": "TinyMCE",
-     "range": "= 7.9.3",
-     "fixed": "7.9.4"
-    },
-    {
-     "name": "tinymce/tinymce",
-     "range": "= 7.9.3",
-     "fixed": "7.9.4"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-2v3c-qxhr-7vpv",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-109413",
-   "summary": "Symfony: Unbounded Recursion in the YAML Inline Lexer Lets a Single Document Crash the Process",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-10-27",
-   "url": "https://github.com/advisories/GHSA-2v3c-qxhr-7vpv",
-   "kev": false,
-   "packages": [
-    {
-     "name": "symfony/symfony",
-     "range": ">= 2.0.0, < 5.4.54",
-     "fixed": "5.4.54"
-    },
-    {
-     "name": "symfony/symfony",
-     "range": ">= 6.0.0, < 6.4.45",
-     "fixed": "6.4.45"
-    },
-    {
-     "name": "symfony/symfony",
-     "range": ">= 7.0.0, < 7.4.18",
-     "fixed": "7.4.18"
-    },
-    {
-     "name": "symfony/symfony",
-     "range": ">= 8.0.0, < 8.1.6",
-     "fixed": "8.1.6"
-    },
-    {
-     "name": "symfony/yaml",
-     "range": ">= 2.0.0, < 5.4.54",
-     "fixed": "5.4.54"
-    },
-    {
-     "name": "symfony/yaml",
-     "range": ">= 6.0.0, < 6.4.45",
-     "fixed": "6.4.45"
-    },
-    {
-     "name": "symfony/yaml",
-     "range": ">= 7.0.0, < 7.4.18",
-     "fixed": "7.4.18"
-    },
-    {
-     "name": "symfony/yaml",
-     "range": ">= 8.0.0, < 8.1.6",
-     "fixed": "8.1.6"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-r925-mgvr-h9cc",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-108082",
-   "summary": "Symfony: ReDoS in HeaderUtils::split() Reachable Through the Cache-Control Request Header",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-10-27",
-   "url": "https://github.com/advisories/GHSA-r925-mgvr-h9cc",
-   "kev": false,
-   "packages": [
-    {
-     "name": "symfony/http-foundation",
-     "range": ">= 6.0.1, < 6.4.46",
-     "fixed": "6.4.46"
-    },
-    {
-     "name": "symfony/http-foundation",
-     "range": ">= 7.0.0, < 7.4.19",
-     "fixed": "7.4.19"
-    },
-    {
-     "name": "symfony/http-foundation",
-     "range": ">= 8.0.0, < 8.1.7",
-     "fixed": "8.1.7"
-    },
-    {
-     "name": "symfony/symfony",
-     "range": ">= 6.0.1, < 6.4.46",
-     "fixed": "6.4.46"
-    },
-    {
-     "name": "symfony/symfony",
-     "range": ">= 7.0.0, < 7.4.19",
-     "fixed": "7.4.19"
-    },
-    {
-     "name": "symfony/symfony",
-     "range": ">= 8.0.0, < 8.1.7",
-     "fixed": "8.1.7"
-    },
-    {
-     "name": "symfony/http-foundation",
-     "range": ">= 4.1.0, < 5.4.54",
-     "fixed": "5.4.54"
-    },
-    {
-     "name": "symfony/symfony",
-     "range": ">= 4.1.0, < 5.4.54",
-     "fixed": "5.4.54"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-2phh-27fw-q4gc",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-108360",
-   "summary": "PhpSpreadsheet: SSRF whitelist bypass via unre-validated HTTP redirect in Drawing::setPath external image loading",
-   "severity": "MEDIUM",
-   "score": 6.4,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
-   "published": "2026-10-27",
-   "url": "https://github.com/advisories/GHSA-2phh-27fw-q4gc",
-   "kev": false,
-   "packages": [
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 4.0.0, <= 5.9.0",
-     "fixed": "5.10.0"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 3.3.0, <= 3.10.7",
-     "fixed": "3.10.8"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 2.2.0, <= 2.4.7",
-     "fixed": "2.4.8"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 2.0.0, <= 2.1.18",
-     "fixed": "2.1.19"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": "<= 1.30.6",
-     "fixed": "1.30.7"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-j2w7-387v-m2rq",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-108359",
-   "summary": "PhpSpreadsheet ODS Reader: Unbounded number-rows-repeated → CPU & Memory Exhaustion (DoS)",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-10-27",
-   "url": "https://github.com/advisories/GHSA-j2w7-387v-m2rq",
-   "kev": false,
-   "packages": [
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 4.0.0, <= 5.9.0",
-     "fixed": "5.10.0"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 3.3.0, <= 3.10.7",
-     "fixed": "3.10.8"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 2.2.0, <= 2.4.7",
-     "fixed": "2.4.8"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 2.0.0, <= 2.1.18",
-     "fixed": "2.1.19"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": "<= 1.30.6",
-     "fixed": "1.30.7"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-3x94-m842-937c",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-108358",
-   "summary": "PhpSpreadsheet: XmlScanner Bypass via ISO-2022 Escape Sequences Allows XXE and Denial of Service",
-   "severity": "HIGH",
-   "score": 8.8,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:L/SI:N/SA:N",
-   "published": "2026-10-27",
-   "url": "https://github.com/advisories/GHSA-3x94-m842-937c",
-   "kev": false,
-   "packages": [
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 4.0.0, <= 5.9.0",
-     "fixed": "5.10.0"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 3.3.0, <= 3.10.7",
-     "fixed": "3.10.8"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 2.2.0, <= 2.4.7",
-     "fixed": "2.4.8"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 2.0.0, <= 2.1.18",
-     "fixed": "2.1.19"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": "<= 1.30.6",
-     "fixed": "1.30.7"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-rxj4-h86g-25gc",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-108357",
-   "summary": "PhpSpreadsheet: XmlScanner Bypass via Double-Encoded unentity() TOCTOU Allows XXE and Denial of Service",
-   "severity": "HIGH",
-   "score": 8.8,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:L/SI:N/SA:N",
-   "published": "2026-10-27",
-   "url": "https://github.com/advisories/GHSA-rxj4-h86g-25gc",
-   "kev": false,
-   "packages": [
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 4.0.0, <= 5.9.0",
-     "fixed": "5.10.0"
-    },
-    {
-     "name": "phpoffice/phpspreadsheet",
-     "range": ">= 3.3.0, <= 3.10.7",
-     "fixed": "3.10.8"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-v5fq-cf5m-vwv7",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-33944",
-   "summary": "Dolibarr has SQL Injection in societe/class/societe.class.php via localtax1_value parameter",
-   "severity": "HIGH",
-   "score": 8.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-10-27",
-   "url": "https://github.com/advisories/GHSA-v5fq-cf5m-vwv7",
-   "kev": false,
-   "packages": [
-    {
-     "name": "dolibarr/dolibarr",
-     "range": "< 22.0.5",
-     "fixed": "22.0.5"
-    },
-    {
-     "name": "dolibarr/dolibarr",
-     "range": ">= 23.0.0, < 23.0.2",
-     "fixed": "23.0.2"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-f9x3-7vq9-cph6",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-114509",
-   "summary": "Laravel TokenGuard authentication bypass through non-string API credentials",
-   "severity": "CRITICAL",
-   "score": 9.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-10-23",
-   "url": "https://github.com/advisories/GHSA-f9x3-7vq9-cph6",
-   "kev": false,
-   "packages": [
-    {
-     "name": "laravel/framework",
-     "range": ">= 13.0.0, < 13.27.0",
-     "fixed": "13.27.0"
-    },
-    {
-     "name": "laravel/framework",
-     "range": ">= 12.0.0, < 12.68.0",
-     "fixed": "12.68.0"
-    },
-    {
-     "name": "laravel/framework",
-     "range": ">= 11.0.0, < 11.56.1",
-     "fixed": "11.56.1"
-    },
-    {
-     "name": "laravel/framework",
-     "range": "< 10.50.4",
-     "fixed": "10.50.4"
-    }
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "GHSA-5wcm-3v2w-8362",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-114508",
-   "summary": "Laravel relationship inclusion can trigger unauthorized data destruction",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
-   "published": "2026-10-23",
-   "url": "https://github.com/advisories/GHSA-5wcm-3v2w-8362",
-   "kev": false,
-   "packages": [
-    {
-     "name": "laravel/framework",
-     "range": ">= 12.45.0, < 12.68.0",
-     "fixed": "12.68.0"
-    },
-    {
-     "name": "laravel/framework",
-     "range": ">= 13.0.0, < 13.27.0",
-     "fixed": "13.27.0"
-    }
-   ],
-   "first_seen": "0000-00-00"
   }
  ],
  "eol": {

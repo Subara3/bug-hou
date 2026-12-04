@@ -19,7 +19,7 @@
   {
    "id": "CVE-2026-111497",
    "published": "2026-10-22",
-   "modified": "2026-11-27",
+   "modified": "2026-12-03",
    "status": "Analyzed",
    "score": 9.2,
    "severity": "CRITICAL",
@@ -51,6 +51,131 @@
   }
  ],
  "ghsa": [
+  {
+   "id": "GHSA-m6qr-m48x-3xhh",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-137198",
+   "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+   "severity": "HIGH",
+   "score": 8.3,
+   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+   "kev": false,
+   "packages": [
+    {
+     "name": "cross-spawn",
+     "range": ">= 7.0.4, < 7.1.0",
+     "fixed": "7.1.0"
+    },
+    {
+     "name": "cross-spawn",
+     "range": "= 6.0.6",
+     "fixed": "6.0.7"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-25v4-hrwm-qj9f",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-142595",
+   "summary": "Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mongoose",
+     "range": "< 6.13.13",
+     "fixed": "6.13.13"
+    },
+    {
+     "name": "mongoose",
+     "range": ">= 7.0.0, < 7.8.14",
+     "fixed": "7.8.14"
+    },
+    {
+     "name": "mongoose",
+     "range": ">= 8.0.0, < 8.24.10",
+     "fixed": "8.24.10"
+    },
+    {
+     "name": "mongoose",
+     "range": ">= 9.0.0, < 9.12.2",
+     "fixed": "9.12.2"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-xfcm-rmv3-crmq",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-142596",
+   "summary": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mongoose",
+     "range": ">= 8.5.0, < 8.24.10",
+     "fixed": "8.24.10"
+    },
+    {
+     "name": "mongoose",
+     "range": ">= 9.0.0, < 9.12.2",
+     "fixed": "9.12.2"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-hrxw-jjj6-2g2j",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-144292",
+   "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+   "severity": "HIGH",
+   "score": 7.6,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j",
+   "kev": false,
+   "packages": [
+    {
+     "name": "dompurify",
+     "range": "< 3.5.0",
+     "fixed": "3.5.0"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "GHSA-qm7q-q8h9-jg8q",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140391",
+   "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+   "severity": "MEDIUM",
+   "score": 5.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+   "published": "2026-12-03",
+   "url": "https://github.com/advisories/GHSA-qm7q-q8h9-jg8q",
+   "kev": false,
+   "packages": [
+    {
+     "name": "dompurify",
+     "range": "< 3.4.18",
+     "fixed": "3.4.18"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
   {
    "id": "GHSA-j7r2-xppq-m353",
    "ecosystem": "npm",
@@ -1082,6 +1207,26 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "GHSA-94h2-9755-qfgp",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+   "severity": "MEDIUM",
+   "score": 5.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "published": "2026-12-01",
+   "url": "https://github.com/advisories/GHSA-94h2-9755-qfgp",
+   "kev": false,
+   "packages": [
+    {
+     "name": "dompurify",
+     "range": "< 3.4.18",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "GHSA-ghv9-86vm-4v8m",
    "ecosystem": "npm",
    "cve": "CVE-2026-137199",
@@ -2085,141 +2230,6 @@
     }
    ],
    "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-vg83-hcp4-5qcc",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-75518",
-   "summary": "DOMShell: domshell_eval classified as read-tier can execute side-effecting JavaScript without --allow-write",
-   "severity": "MEDIUM",
-   "score": 4.8,
-   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-vg83-hcp4-5qcc",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@apireno/domshell",
-     "range": "< 2.0.8",
-     "fixed": "2.0.8"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-2m9m-6cr5-9x25",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-63129",
-   "summary": "mssql-mcp-core: SQL injection in mssql-mcp write tools via unparameterized table names and WHERE clauses",
-   "severity": "HIGH",
-   "score": 8.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-2m9m-6cr5-9x25",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@connorbritain/mssql-mcp-core",
-     "range": "<= 0.5.0",
-     "fixed": "0.6.0"
-    },
-    {
-     "name": "@connorbritain/mssql-mcp-reader",
-     "range": "<= 0.4.2",
-     "fixed": "0.5.0"
-    },
-    {
-     "name": "@connorbritain/mssql-mcp-writer",
-     "range": "<= 0.4.2",
-     "fixed": "0.5.0"
-    },
-    {
-     "name": "@connorbritain/mssql-mcp-server",
-     "range": "<= 0.5.2",
-     "fixed": "0.6.0"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-88q3-gch3-5396",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-73864",
-   "summary": "install-artifact-from-github loads downloaded native artifacts without integrity verification",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-   "published": "2026-11-18",
-   "url": "https://github.com/advisories/GHSA-88q3-gch3-5396",
-   "kev": false,
-   "packages": [
-    {
-     "name": "install-artifact-from-github",
-     "range": "<= 1.6.0",
-     "fixed": "1.7.0"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-7jvc-9xq8-frff",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-71425",
-   "summary": "Outstatic: Authenticated GitHub REST proxy can send OAuth token to non-GitHub origins",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-11-18",
-   "url": "https://github.com/advisories/GHSA-7jvc-9xq8-frff",
-   "kev": false,
-   "packages": [
-    {
-     "name": "outstatic",
-     "range": "<= 2.2.0",
-     "fixed": "2.2.1"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-xvcc-vqjv-phqh",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-63496",
-   "summary": "augment-virShell allows Command Injection in `grep()` via Unsanitized `searchPattern`",
-   "severity": "HIGH",
-   "score": 7.8,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-   "published": "2026-11-18",
-   "url": "https://github.com/advisories/GHSA-xvcc-vqjv-phqh",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@augment-vir/node",
-     "range": "< 31.73.5",
-     "fixed": "31.73.5"
-    }
-   ],
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "GHSA-x2vm-cf3p-m2w8",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-119793",
-   "summary": "libp2p: gossipsub creates a permanent topics-map entry per distinct subscription with no cap in the default config",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-17",
-   "url": "https://github.com/advisories/GHSA-x2vm-cf3p-m2w8",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@libp2p/gossipsub",
-     "range": "< 17.0.0",
-     "fixed": "17.0.0"
-    }
-   ],
-   "first_seen": "2026-11-18"
   }
  ],
  "eol": {

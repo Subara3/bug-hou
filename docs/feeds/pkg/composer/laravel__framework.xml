@@ -4,8 +4,148 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/composer/laravel__framework.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/composer/laravel__framework.xml</id>
-<updated>2026-12-03T00:00:00Z</updated>
+<updated>2026-12-04T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>composer: Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-wwq3-m3j5-wv66"/>
+<id>urn:bug-hou:GHSA-wwq3-m3j5-wv66</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142643&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback (LOW)</title>
+<link href="https://github.com/advisories/GHSA-ww2c-pqp9-rvrq"/>
+<id>urn:bug-hou:GHSA-ww2c-pqp9-rvrq</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.53.0 → 12.53.0&lt;/p&gt;&lt;p&gt;CVE-2026-142622&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Sanctum guard can resolve the lowest-ID user when evaluated inside an eager-loaded Eloquent relation definition (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-vfxr-r8f8-gfmp"/>
+<id>urn:bug-hou:GHSA-vfxr-r8f8-gfmp</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142636&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Temporary signed URL expiration bypass (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-v5ch-g375-82r6"/>
+<id>urn:bug-hou:GHSA-v5ch-g375-82r6</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.72.0 → 12.72.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.41.0 → 13.41.0&lt;/p&gt;&lt;p&gt;CVE-2026-142645&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: File validation bypass via empty input field colliding with an upload in Request::all() (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-hxc4-wvjf-r59p"/>
+<id>urn:bug-hou:GHSA-hxc4-wvjf-r59p</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142641&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: XSS via unescaped Stringable values in Blade component attribute bag (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-hv67-wfqj-w9xv"/>
+<id>urn:bug-hou:GHSA-hv67-wfqj-w9xv</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142642&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: SQL Injection in Laravel PostgreSQL Query Grammar (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-hmj2-jgmw-v4m4"/>
+<id>urn:bug-hou:GHSA-hmj2-jgmw-v4m4</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.24.0 → 13.24.0, laravel/framework &amp;lt; 12.67.0 → 12.67.0&lt;/p&gt;&lt;p&gt;CVE-2026-142650&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-h84h-g58v-xg2h"/>
+<id>urn:bug-hou:GHSA-h84h-g58v-xg2h</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142644&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: `in` / `Rule::in` validation rule bypass via loose comparison (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-h2hg-mfj4-rg7q"/>
+<id>urn:bug-hou:GHSA-h2hg-mfj4-rg7q</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.67.0 → 12.67.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.26.0 → 13.26.0&lt;/p&gt;&lt;p&gt;CVE-2026-142649&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Storage Signed URL Mode Confusion (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-gvpq-g4gw-8p4x"/>
+<id>urn:bug-hou:GHSA-gvpq-g4gw-8p4x</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.26.0 → 13.26.0, laravel/framework &amp;lt; 12.67.0 → 12.67.0&lt;/p&gt;&lt;p&gt;CVE-2026-142648&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer:  Laravel: Nested sometimes validation rules skipped when value is __missing__ (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-f3ph-5p6j-34xr"/>
+<id>urn:bug-hou:GHSA-f3ph-5p6j-34xr</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.72.0 → 12.72.0&lt;/p&gt;&lt;p&gt;CVE-2026-142624&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Denial of service in email validation via oversized Unicode domains (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-cvfq-f547-rv2g"/>
+<id>urn:bug-hou:GHSA-cvfq-f547-rv2g</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.72.0 → 12.72.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0&lt;/p&gt;&lt;p&gt;CVE-2026-142625&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-ch34-gjmh-c4hp"/>
+<id>urn:bug-hou:GHSA-ch34-gjmh-c4hp</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142637&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Unbounded $ref chain resolution in Illuminate\JsonSchema\Deserializer allows denial of service (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-cgwv-q695-mj8g"/>
+<id>urn:bug-hou:GHSA-cgwv-q695-mj8g</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.73.0 → 12.73.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0&lt;/p&gt;&lt;p&gt;CVE-2026-142623&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Numeric validation can exhaust resources via extreme exponent input (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-c25c-x5r7-2v5m"/>
+<id>urn:bug-hou:GHSA-c25c-x5r7-2v5m</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.74.0 → 12.74.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.44.1 → 13.44.1&lt;/p&gt;&lt;p&gt;CVE-2026-142610&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-9966-43cq-4mpr"/>
+<id>urn:bug-hou:GHSA-9966-43cq-4mpr</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142638&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-6rv8-qj5v-p8ch"/>
+<id>urn:bug-hou:GHSA-6rv8-qj5v-p8ch</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.72.0 → 12.72.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.41.0 → 13.41.0&lt;/p&gt;&lt;p&gt;CVE-2026-142647&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Eloquent mass-assignment guard bypass via attribute-name normalization mismatch (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-6pxv-c29g-cc5h"/>
+<id>urn:bug-hou:GHSA-6pxv-c29g-cc5h</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142634&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: Markdown secured encoding bypassed when Blade views are cached (LOW)</title>
+<link href="https://github.com/advisories/GHSA-5xc4-gpwg-p8wq"/>
+<id>urn:bug-hou:GHSA-5xc4-gpwg-p8wq</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142626&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-559m-v249-7qw2"/>
+<id>urn:bug-hou:GHSA-559m-v249-7qw2</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142635&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] composer: Laravel: Empty array key validation bypass (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-cq3g-fj94-c8p3"/>

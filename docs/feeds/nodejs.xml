@@ -4,8 +4,50 @@
 <link href="https://subara3.github.io/bug-hou/#nodejs"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/nodejs.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/nodejs.xml</id>
-<updated>2026-12-03T00:00:00Z</updated>
+<updated>2026-12-04T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Node.js: Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false` (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-xfcm-rmv3-crmq"/>
+<id>urn:bug-hou:GHSA-xfcm-rmv3-crmq</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mongoose &amp;gt;= 8.5.0, &amp;lt; 8.24.10 → 8.24.10, mongoose &amp;gt;= 9.0.0, &amp;lt; 9.12.2 → 9.12.2&lt;/p&gt;&lt;p&gt;CVE-2026-142596&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested &lt;form&gt; and orphaned end tags) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-qm7q-q8h9-jg8q"/>
+<id>urn:bug-hou:GHSA-qm7q-q8h9-jg8q</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;dompurify &amp;lt; 3.4.18 → 3.4.18&lt;/p&gt;&lt;p&gt;CVE-2026-140391&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: cross-spawn: Argument injection on Windows via backslashes before a double quote (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-m6qr-m48x-3xhh"/>
+<id>urn:bug-hou:GHSA-m6qr-m48x-3xhh</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;cross-spawn &amp;gt;= 7.0.4, &amp;lt; 7.1.0 → 7.1.0, cross-spawn = 6.0.6 → 6.0.7&lt;/p&gt;&lt;p&gt;CVE-2026-137198&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: DOMPurify SAFE_FOR_TEMPLATES bypass: nested &lt;form&gt; makes a template expression reassemble when sanitized output is reparsed (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-hrxw-jjj6-2g2j"/>
+<id>urn:bug-hou:GHSA-hrxw-jjj6-2g2j</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;dompurify &amp;lt; 3.5.0 → 3.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-144292&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested &lt;form&gt; and orphaned end tags) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-94h2-9755-qfgp"/>
+<id>urn:bug-hou:GHSA-94h2-9755-qfgp</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;dompurify &amp;lt; 3.4.18&lt;/p&gt;&lt;p&gt;GHSA-94h2-9755-qfgp&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor` (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-25v4-hrwm-qj9f"/>
+<id>urn:bug-hou:GHSA-25v4-hrwm-qj9f</id>
+<updated>2026-12-04T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mongoose &amp;lt; 6.13.13 → 6.13.13, mongoose &amp;gt;= 7.0.0, &amp;lt; 7.8.14 → 7.8.14, mongoose &amp;gt;= 8.0.0, &amp;lt; 8.24.10 → 8.24.10, mongoose &amp;gt;= 9.0.0, &amp;lt; 9.12.2 → 9.12.2&lt;/p&gt;&lt;p&gt;CVE-2026-142595&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] Node.js: node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-xm6h-2993-3ch9"/>
@@ -313,47 +355,5 @@
 <id>urn:bug-hou:GHSA-7487-9gcw-9w8w</id>
 <updated>2026-12-02T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; websocket-driverで長さ0の分割フレームをため込みメモリを使い切る。HIGH&lt;br&gt;→ websocket-driverを0.8.1に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.1 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-140001&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-72fp-85cc-g945"/>
-<id>urn:bug-hou:GHSA-72fp-85cc-g945</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで、zstd非対応のNodeだと4バイトのヘッダーでプロセスが落ちる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140241&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: node-tar: Nested symlink target can escape node-tar extraction root (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-6wwr-g865-f46r"/>
-<id>urn:bug-hou:GHSA-6wwr-g865-f46r</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで入れ子のシンボリックリンクの先が展開先の外に出る。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140248&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Terser: Input sourcemap sourcesContent leaks, revealing input source code (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-6jpm-p5cq-9q44"/>
-<id>urn:bug-hou:GHSA-6jpm-p5cq-9q44</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Terserで入力のソースマップのsourcesContentが残り、元のコードが漏れる。MEDIUM&lt;br&gt;→ terserを4.8.2 / 5.51.3に更新&lt;/p&gt;&lt;p&gt;terser &amp;lt; 4.8.2 → 4.8.2, terser &amp;gt;= 5.0.0, &amp;lt; 5.51.3 → 5.51.3&lt;/p&gt;&lt;p&gt;CVE-2026-140012&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-4pf9-5fpx-xmr6"/>
-<id>urn:bug-hou:GHSA-4pf9-5fpx-xmr6</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarでアーカイブ内のリンクの連鎖により展開先の外を指せる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140249&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5) (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-3wwj-8j6r-q339"/>
-<id>urn:bug-hou:GHSA-3wwj-8j6r-q339</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarのtar.x()で連鎖したリンクが展開先の外を指す。7.5.5からの退行。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140250&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: ws: Memory exhaustion DoS via unbounded automatic pong responses (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-37g9-w4hg-h9qr"/>
-<id>urn:bug-hou:GHSA-37g9-w4hg-h9qr</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; wsで自動のpong応答が際限なくたまりメモリを使い切る。HIGH&lt;br&gt;→ wsを5.2.8 / 6.2.7 / 7.5.14 / 8.23.0に更新&lt;/p&gt;&lt;p&gt;ws &amp;lt; 5.2.8 → 5.2.8, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.7 → 6.2.7, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.14 → 7.5.14, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.0 → 8.23.0&lt;/p&gt;&lt;p&gt;CVE-2026-140009&lt;/p&gt;</content>
 </entry>
 </feed>
