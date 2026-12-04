@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T12:46:50Z",
+ "updated_at": "2026-12-04T12:46:30Z",
  "items": {
   "CVE-2025-1218": {
    "level": "watch",
@@ -776,6 +776,13 @@
    "kev": false,
    "at": "2026-11-21"
   },
+  "GHSA-25v4-hrwm-qj9f": {
+   "level": "watch",
+   "reason": "MEDIUM。MongooseのsanitizeFilterを内部演算子ですり抜ける",
+   "todo": "6.13.13 / 7.8.14 / 8.24.10 / 9.12.2 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-28qf-cpwq-vmc2": {
    "level": "check",
    "reason": "HIGH。Python版パーサーでupgradeを断ったあとにリクエスト再送とバッファ増加",
@@ -825,26 +832,12 @@
    "kev": false,
    "at": "2026-12-03"
   },
-  "GHSA-2m9m-6cr5-9x25": {
-   "level": "check",
-   "reason": "mssql-mcpの書き込み用ツールでSQLインジェクション。利用者の少ないパッケージ",
-   "todo": "core・serverは0.6.0、reader・writerは0.5.0に更新",
-   "kev": false,
-   "at": "2026-11-19"
-  },
   "GHSA-2mr3-rxrq-238c": {
    "level": "check",
    "reason": "Flyto2 Coreのページ送りで次のURLを確かめずSSRF",
    "todo": "flyto-coreを2.26.8に更新",
    "kev": false,
    "at": "2026-11-20"
-  },
-  "GHSA-2phh-27fw-q4gc": {
-   "level": "watch",
-   "reason": "PhpSpreadsheetの外部画像読込でSSRF許可リスト回避。MEDIUM",
-   "todo": "PhpSpreadsheet 5.10.0などに更新",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "GHSA-2pj4-v76f-wjvx": {
    "level": "check",
@@ -877,19 +870,19 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-2v3c-qxhr-7vpv": {
-   "level": "check",
-   "reason": "Symfony YAMLの再帰でプロセスがクラッシュ。HIGH",
-   "todo": "symfony/yaml 5.4.54/6.4.45/7.4.18/8.1.6に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
   "GHSA-2vj2-hwgx-6f23": {
    "level": "watch",
    "reason": "MEDIUM。base_branchからgitのオプションを注入してプロジェクト外に書き込める",
    "todo": "codebase-memory-mcpを0.9.0に更新",
    "kev": false,
    "at": "2026-12-01"
+  },
+  "GHSA-32cf-mp5x-gv7j": {
+   "level": "check",
+   "reason": "advancedworkflowの通知メールテンプレートでコード実行できるHIGH",
+   "todo": "6.4.6 / 7.2.4 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
   },
   "GHSA-32p6-cwhc-8r78": {
    "level": "check",
@@ -975,13 +968,6 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-3x94-m842-937c": {
-   "level": "check",
-   "reason": "PhpSpreadsheetのXmlScanner回避でXXE。HIGH",
-   "todo": "PhpSpreadsheet 5.10.0/3.10.8などに更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
   "GHSA-3xjf-9q55-vxw4": {
    "level": "watch",
    "reason": "Boltでリダイレクト先を確かめずSSRF。MEDIUM",
@@ -995,13 +981,6 @@
    "todo": "memtomem-stmを0.1.34に更新",
    "kev": false,
    "at": "2026-11-21"
-  },
-  "GHSA-44r8-3p76-84mw": {
-   "level": "watch",
-   "reason": "MEDIUM。FileGatorで他の利用者の一時ファイルを読めたり消せたりする",
-   "todo": "filegator/filegator を 7.15.0 以降に更新",
-   "kev": false,
-   "at": "2026-11-10"
   },
   "GHSA-46f8-hgf3-9p6m": {
    "level": "check",
@@ -1080,6 +1059,13 @@
    "kev": false,
    "at": "2026-11-21"
   },
+  "GHSA-559m-v249-7qw2": {
+   "level": "watch",
+   "reason": "MEDIUM。TrustProxiesのForge/Vapor自動判定でIPを偽れる",
+   "todo": "12.73.0 / 13.43.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-56v3-jrq2-4q9m": {
    "level": "watch",
    "reason": "iSponsorBlockTVの機器探索で偽の応答からSSRF。LOW",
@@ -1143,12 +1129,12 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-5wcm-3v2w-8362": {
+  "GHSA-5xc4-gpwg-p8wq": {
    "level": "watch",
-   "reason": "Laravelのリレーション指定で意図しないデータ削除。MEDIUM",
-   "todo": "laravel/framework 12.68.0/13.27.0に更新",
+   "reason": "LOW。Bladeのキャッシュ時にMarkdownの安全な変換が効かない",
+   "todo": "12.73.0 / 13.43.0 以降に更新",
    "kev": false,
-   "at": "2026-11-02"
+   "at": "2026-12-04"
   },
   "GHSA-5xhm-p3jx-2fmc": {
    "level": "watch",
@@ -1199,13 +1185,6 @@
    "kev": false,
    "at": "2026-11-21"
   },
-  "GHSA-68wq-phq7-p2vg": {
-   "level": "watch",
-   "reason": "SilverStripe MFAがパスワードリセットで回避可能。MEDIUM",
-   "todo": "silverstripe/mfa 6.0.0に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
   "GHSA-6fxm-h49m-4fg3": {
    "level": "check",
    "reason": "isomorphic-gitでNTFSの別名を使い.gitの中に書き込めるHIGH",
@@ -1234,12 +1213,19 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-6vfx-w7q3-42gq": {
-   "level": "check",
-   "reason": "AdminNeoのSQLite一覧から任意ファイル削除。HIGH",
-   "todo": "AdminNeo 5.5.1に更新",
+  "GHSA-6pxv-c29g-cc5h": {
+   "level": "watch",
+   "reason": "MEDIUM。Eloquentの一括代入の保護を属性名の違いですり抜ける",
+   "todo": "12.73.0 / 13.43.0 以降に更新",
    "kev": false,
-   "at": "2026-11-02"
+   "at": "2026-12-04"
+  },
+  "GHSA-6rv8-qj5v-p8ch": {
+   "level": "watch",
+   "reason": "MEDIUM。数値キーのルートパラメータで署名URLの期限をすり抜ける",
+   "todo": "12.72.0 / 13.41.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
   },
   "GHSA-6wwr-g865-f46r": {
    "level": "check",
@@ -1297,13 +1283,6 @@
    "kev": false,
    "at": "2026-12-03"
   },
-  "GHSA-79wv-8rh2-9vp2": {
-   "level": "check",
-   "reason": "AdminNeoのX-Forwarded-PrefixでCookie属性注入。HIGH",
-   "todo": "AdminNeo 5.5.1に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
   "GHSA-7c32-79xj-j3jp": {
    "level": "check",
    "reason": "node-tarで小さなアーカイブからメモリやCPUを使い切らされる。HIGH",
@@ -1324,13 +1303,6 @@
    "todo": "使っていれば6.10.4に更新",
    "kev": false,
    "at": "2026-11-26"
-  },
-  "GHSA-7jvc-9xq8-frff": {
-   "level": "watch",
-   "reason": "MEDIUM。ログイン済みの人がOAuthトークンをGitHub以外へ送らせられる",
-   "todo": "outstaticを2.2.1に更新",
-   "kev": false,
-   "at": "2026-11-19"
   },
   "GHSA-7m2v-44vx-v55w": {
    "level": "watch",
@@ -1423,26 +1395,19 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-88q3-gch3-5396": {
-   "level": "check",
-   "reason": "ダウンロードしたネイティブ部品を改ざんの確認なしで読み込む",
-   "todo": "install-artifact-from-githubを1.7.0に更新",
-   "kev": false,
-   "at": "2026-11-19"
-  },
-  "GHSA-89p3-fcch-88ph": {
-   "level": "check",
-   "reason": "NLTKのCCG辞書の解析でCPUを使い切る。HIGH",
-   "todo": "NLTKの利用を確認し、3.10.4に更新",
-   "kev": false,
-   "at": "2026-11-14"
-  },
   "GHSA-8cgq-x343-p74c": {
    "level": "watch",
    "reason": "MEDIUM。悪意ある添付1つでwrite_attachments()が止まり残りが保存されない",
    "todo": "mail-parserを4.6.3に更新",
    "kev": false,
    "at": "2026-11-17"
+  },
+  "GHSA-8f3c-h6mw-83ch": {
+   "level": "check",
+   "reason": "userformsのメール件名でテンプレートを注入できるHIGH",
+   "todo": "6.4.10 / 7.1.4 以降に更新。8.x-devは修正版なし",
+   "kev": false,
+   "at": "2026-12-04"
   },
   "GHSA-8f57-m8wj-x65w": {
    "level": "watch",
@@ -1500,6 +1465,13 @@
    "kev": false,
    "at": "2026-12-01"
   },
+  "GHSA-94h2-9755-qfgp": {
+   "level": "watch",
+   "reason": "MEDIUM。重複した登録で、内容はDOMPurifyのSAFE_FOR_TEMPLATESの件",
+   "todo": "3.4.18 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-9657-8vc2-7g2p": {
    "level": "check",
    "reason": "Poweradminのメール2段階認証が回数制限なしで総当たりできる。パスワードが知られている場合",
@@ -1507,12 +1479,26 @@
    "kev": false,
    "at": "2026-11-21"
   },
+  "GHSA-96p7-33vc-xgf2": {
+   "level": "check",
+   "reason": "Agentaのトレース検索でSQLインジェクションのHIGH",
+   "todo": "0.122.5 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-98v3-7xjr-fg83": {
    "level": "check",
    "reason": "node-tarの非同期展開で、リンク先が自分のパスの親子だと永久に止まる。HIGH",
    "todo": "tarを8.0.0以降に更新",
    "kev": false,
    "at": "2026-12-02"
+  },
+  "GHSA-9966-43cq-4mpr": {
+   "level": "watch",
+   "reason": "MEDIUM。Bladeの動的コンポーネントで属性がエスケープされない",
+   "todo": "12.73.0 / 13.43.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
   },
   "GHSA-9ffx-rrgx-mhgx": {
    "level": "watch",
@@ -1534,13 +1520,6 @@
    "todo": "tarを8.0.0に更新",
    "kev": false,
    "at": "2026-12-03"
-  },
-  "GHSA-9vw2-f4vp-x7gf": {
-   "level": "watch",
-   "reason": "共有一時ディレクトリ経由のローカル攻撃。MEDIUM",
-   "todo": "PHPUnit 13.4.4に更新",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "GHSA-9wmg-23wv-h297": {
    "level": "check",
@@ -1569,6 +1548,13 @@
    "todo": "4.6.00に更新",
    "kev": false,
    "at": "2026-12-01"
+  },
+  "GHSA-c25c-x5r7-2v5m": {
+   "level": "check",
+   "reason": "Laravelの数値チェックに極端な指数を渡すと負荷が上がるHIGH",
+   "todo": "12.74.0 / 13.44.1 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
   },
   "GHSA-c3cj-3p6p-j822": {
    "level": "check",
@@ -1611,6 +1597,13 @@
    "todo": "symfony/html-sanitizer 6.4.50/7.4.23/8.1.11に更新",
    "kev": false,
    "at": "2026-12-02"
+  },
+  "GHSA-c7hh-3mcg-3rjx": {
+   "level": "watch",
+   "reason": "MEDIUM。CSV出力から制限付きのアップロードファイルが見える",
+   "todo": "7.1.4 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
   },
   "GHSA-c7hm-wqwp-f9v8": {
    "level": "watch",
@@ -1661,6 +1654,20 @@
    "kev": false,
    "at": "2026-12-03"
   },
+  "GHSA-cgwv-q695-mj8g": {
+   "level": "watch",
+   "reason": "MEDIUM。JsonSchemaの$ref連鎖でサービス停止のおそれ",
+   "todo": "12.73.0 / 13.43.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
+  "GHSA-ch34-gjmh-c4hp": {
+   "level": "watch",
+   "reason": "MEDIUM。Rule::exists/uniqueのwhere値が特別扱いされる",
+   "todo": "12.73.0 / 13.43.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-cj8f-5fp3-6m88": {
    "level": "watch",
    "reason": "NLTKのXMLCorpusViewで深い入れ子のタグに時間がかかる。MEDIUM",
@@ -1703,6 +1710,13 @@
    "kev": false,
    "at": "2026-12-01"
   },
+  "GHSA-cvfq-f547-rv2g": {
+   "level": "watch",
+   "reason": "MEDIUM。長いUnicodeドメインでメールチェックが重くなる",
+   "todo": "12.72.0 / 13.43.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-f2h2-f4fc-p978": {
    "level": "watch",
    "reason": "NLTKのToolbox設定処理で深い再帰。MEDIUM",
@@ -1717,12 +1731,12 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-f74m-x83r-c4v4": {
+  "GHSA-f3ph-5p6j-34xr": {
    "level": "watch",
-   "reason": "MEDIUM。FileGatorで他の利用者のまとめてダウンロードを取得できる",
-   "todo": "filegator/filegator を 7.15.0 以降に更新",
+   "reason": "MEDIUM。入れ子のsometimesルールが飛ばされることがある",
+   "todo": "12.72.0 / 13.43.0 以降に更新",
    "kev": false,
-   "at": "2026-11-10"
+   "at": "2026-12-04"
   },
   "GHSA-f858-585q-v7xp": {
    "level": "check",
@@ -1737,15 +1751,6 @@
    "todo": "jupyter-mcp-serverを2.1.3に更新",
    "kev": false,
    "at": "2026-12-01"
-  },
-  "GHSA-f9x3-7vq9-cph6": {
-   "level": "action",
-   "reason": "LaravelのTokenGuardで認証をすり抜けられるCRITICAL",
-   "todo": "laravel/framework を 13.29.0 / 12.68.0 以降に上げる",
-   "kev": false,
-   "at": "2026-11-02",
-   "urgency": "later",
-   "comment": "APIトークン認証を使っていなければ次の更新で大丈夫"
   },
   "GHSA-ffhw-4r4q-5cwv": {
    "level": "check",
@@ -1767,13 +1772,6 @@
    "todo": "",
    "kev": false,
    "at": "2026-11-20"
-  },
-  "GHSA-g6f8-c3x9-jv7f": {
-   "level": "watch",
-   "reason": "MEDIUM。code16/sharpのautocomplete経由のSSRF",
-   "todo": "code16/sharpを9.23.0（10系は10.0.0-beta.4）以降に更新",
-   "kev": false,
-   "at": "2026-11-13"
   },
   "GHSA-g9x9-q7qj-6mv5": {
    "level": "check",
@@ -1810,6 +1808,13 @@
    "kev": false,
    "at": "2026-12-02"
   },
+  "GHSA-gvpq-g4gw-8p4x": {
+   "level": "watch",
+   "reason": "MEDIUM。Storageの署名付きURLのモード取り違え",
+   "todo": "12.67.0 / 13.26.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-gvrf-jx37-rjv5": {
    "level": "check",
    "reason": "node-tarでアーカイブ内のリンクの後の..により展開先の外にリンクを作られる。HIGH",
@@ -1817,12 +1822,12 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-h24v-f482-8cwf": {
+  "GHSA-h2hg-mfj4-rg7q": {
    "level": "watch",
-   "reason": "MEDIUM。code16/sharpのembed_keyで任意クラスを生成できる",
-   "todo": "code16/sharpを9.23.0（10系は10.0.0-beta.4）以降に更新",
+   "reason": "MEDIUM。in / Rule::in のチェックがゆるい比較ですり抜ける",
+   "todo": "12.67.0 / 13.26.0 以降に更新",
    "kev": false,
-   "at": "2026-11-13"
+   "at": "2026-12-04"
   },
   "GHSA-h359-45mw-f872": {
    "level": "watch",
@@ -1859,6 +1864,13 @@
    "kev": false,
    "at": "2026-11-26"
   },
+  "GHSA-h84h-g58v-xg2h": {
+   "level": "watch",
+   "reason": "MEDIUM。decimalチェックの正規表現でサービス停止のおそれ",
+   "todo": "12.73.0 / 13.43.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-hhp5-vh47-5858": {
    "level": "watch",
    "reason": "Bootstrap 6.0.0-alpha.1のDatepickerでdata属性からXSS。MEDIUM",
@@ -1879,6 +1891,13 @@
    "todo": "4.6.01に更新",
    "kev": false,
    "at": "2026-12-01"
+  },
+  "GHSA-hmj2-jgmw-v4m4": {
+   "level": "watch",
+   "reason": "MEDIUM。PostgreSQLのクエリ組み立てでSQLインジェクション",
+   "todo": "12.67.0 / 13.24.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
   },
   "GHSA-hq9r-72jq-2pxp": {
    "level": "watch",
@@ -1908,6 +1927,20 @@
    "kev": false,
    "at": "2026-12-02"
   },
+  "GHSA-hrxw-jjj6-2g2j": {
+   "level": "check",
+   "reason": "DOMPurifyのSAFE_FOR_TEMPLATESを使う場合のみ影響するHIGH",
+   "todo": "3.5.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
+  "GHSA-hv67-wfqj-w9xv": {
+   "level": "watch",
+   "reason": "MEDIUM。Bladeコンポーネント属性のStringableでXSS",
+   "todo": "12.73.0 / 13.43.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-hvp5-3mrg-q5hg": {
    "level": "check",
    "reason": "http-proxy-middlewareでws: trueのとき、ログインなしで外からプロセスを落とせる。HIGH",
@@ -1915,19 +1948,19 @@
    "kev": false,
    "at": "2026-12-02"
   },
+  "GHSA-hxc4-wvjf-r59p": {
+   "level": "watch",
+   "reason": "MEDIUM。空の入力欄とアップロードが重なるとファイルチェックをすり抜ける",
+   "todo": "12.73.0 / 13.43.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-hxh5-gp44-rc6p": {
    "level": "check",
    "reason": "mareformaのverify_bundleが主張ごとの署名を確かめない。HIGH",
    "todo": "使っていれば0.3.8に更新",
    "kev": false,
    "at": "2026-11-20"
-  },
-  "GHSA-j2w7-387v-m2rq": {
-   "level": "check",
-   "reason": "PhpSpreadsheetのODS読込でCPU・メモリ枯渇。HIGH",
-   "todo": "PhpSpreadsheet 5.10.0/3.10.8などに更新",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "GHSA-j44m-77cc-p3cc": {
    "level": "check",
@@ -1963,13 +1996,6 @@
    "todo": "aiohttp 3.14.4に更新",
    "kev": false,
    "at": "2026-11-17"
-  },
-  "GHSA-jm85-8cpp-9cjc": {
-   "level": "check",
-   "reason": "AdminNeoのバージョンキャッシュで持続的DoS。HIGH",
-   "todo": "AdminNeo 5.5.0以降に更新",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "GHSA-jmj2-9c5q-vw73": {
    "level": "check",
@@ -2013,12 +2039,26 @@
    "kev": false,
    "at": "2026-11-20"
   },
+  "GHSA-m5w3-5gq7-2crg": {
+   "level": "watch",
+   "reason": "MEDIUM。URLスキームの制御文字で保存型XSS",
+   "todo": "6.2.13 / 6.3.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-m6fh-58r7-x697": {
    "level": "check",
    "reason": "Ficklingの安全チェックが危険な標準ライブラリの読み込みを見逃す。HIGH",
    "todo": "ficklingを0.1.11に更新",
    "kev": false,
    "at": "2026-12-03"
+  },
+  "GHSA-m6qr-m48x-3xhh": {
+   "level": "check",
+   "reason": "cross-spawnのWindowsでの引数注入。Windowsで動かす場合のみ",
+   "todo": "7.1.0（6系は6.0.7）以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
   },
   "GHSA-m6xr-c2x3-g93f": {
    "level": "check",
@@ -2035,13 +2075,6 @@
    "at": "2026-11-20",
    "urgency": "soon",
    "comment": "Etherpadを外に公開しているなら今週中に更新を"
-  },
-  "GHSA-mf2p-h6hf-fcwm": {
-   "level": "check",
-   "reason": "TinyMCEのmediaプラグインでXSS。HIGH",
-   "todo": "TinyMCE 8.9.3または7.9.4に更新",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "GHSA-mf4q-589h-8gwx": {
    "level": "check",
@@ -2120,12 +2153,12 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-p96f-p2p2-2g3h": {
+  "GHSA-p9g8-wvh4-2jmx": {
    "level": "watch",
-   "reason": "AdminNeoのSQLite関連RCE。MEDIUM",
-   "todo": "AdminNeo 5.5.1に更新",
+   "reason": "LOW。HSM診断やデバッグログにハードウェア由来の情報が出る",
+   "todo": "1.4.8 以降に更新",
    "kev": false,
-   "at": "2026-11-02"
+   "at": "2026-12-04"
   },
   "GHSA-pc58-hwjq-p385": {
    "level": "watch",
@@ -2147,13 +2180,6 @@
    "todo": "flyto-coreを2.26.8に更新",
    "kev": false,
    "at": "2026-11-20"
-  },
-  "GHSA-pg53-p7qp-65cv": {
-   "level": "watch",
-   "reason": "PocketMine-MPの繰り返しパケットによる負荷。LOW",
-   "todo": "5.44.2に更新",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "GHSA-ph3c-p786-j4rp": {
    "level": "check",
@@ -2218,13 +2244,6 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-q5mp-gfjf-cf2j": {
-   "level": "check",
-   "reason": "AdminNeoでSQLiteのVACUUM INTOによるRCE。HIGH",
-   "todo": "AdminNeo 5.5.1に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
   "GHSA-q87h-c5m7-659j": {
    "level": "watch",
    "reason": "Inscriptisでtableが並ぶHTMLを渡すとメモリが増える。深刻度は中",
@@ -2252,6 +2271,13 @@
    "todo": "react-routerを7.18.5 / 8.5.1に更新",
    "kev": false,
    "at": "2026-12-02"
+  },
+  "GHSA-qm7q-q8h9-jg8q": {
+   "level": "watch",
+   "reason": "MEDIUM。DOMPurifyのSAFE_FOR_TEMPLATESのすり抜け",
+   "todo": "3.4.18 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
   },
   "GHSA-qmjc-65wp-7v34": {
    "level": "check",
@@ -2323,13 +2349,6 @@
    "kev": false,
    "at": "2026-12-01"
   },
-  "GHSA-r53h-rw34-8h97": {
-   "level": "check",
-   "reason": "NLTKのTree.chomsky_normal_formでCPUを使い切る。HIGH",
-   "todo": "NLTKの利用を確認し、3.10.4に更新",
-   "kev": false,
-   "at": "2026-11-14"
-  },
   "GHSA-r7h9-qx4h-77j5": {
    "level": "watch",
    "reason": "BoltのListFormatHelperでSQLインジェクション。MEDIUM",
@@ -2364,13 +2383,6 @@
    "todo": "修正版なし。使っていれば利用を見直す",
    "kev": false,
    "at": "2026-11-20"
-  },
-  "GHSA-r925-mgvr-h9cc": {
-   "level": "check",
-   "reason": "SymfonyのCache-ControlヘッダーでReDoS。HIGH",
-   "todo": "http-foundation 6.4.46/7.4.19/8.1.7に更新",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "GHSA-r9qp-pqx5-8369": {
    "level": "check",
@@ -2428,20 +2440,6 @@
    "kev": false,
    "at": "2026-11-26"
   },
-  "GHSA-rx7m-wxwq-vxr9": {
-   "level": "check",
-   "reason": "AdminNeoで不正MySQLサーバーのバージョン文字列からXSS。HIGH",
-   "todo": "AdminNeo 5.5.1に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "GHSA-rxj4-h86g-25gc": {
-   "level": "check",
-   "reason": "PhpSpreadsheetのXmlScanner回避でXXE。HIGH",
-   "todo": "PhpSpreadsheet 5.10.0/3.10.8に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
   "GHSA-rxm2-55pg-68q6": {
    "level": "watch",
    "reason": "Mongooseで偽の_bsontypeにより型変換をすり抜け、他の命令のデータが漏れる。LOW",
@@ -2458,12 +2456,12 @@
    "urgency": "later",
    "comment": "データ上は手が空いたらでいい。WebSocketを外に出しているなら次の更新で上げて"
   },
-  "GHSA-v5fq-cf5m-vwv7": {
-   "level": "check",
-   "reason": "DolibarrのSQLインジェクション。HIGH",
-   "todo": "修正版なし。更新情報を確認",
+  "GHSA-v5ch-g375-82r6": {
+   "level": "watch",
+   "reason": "MEDIUM。期限付き署名URLの期限をすり抜けられる",
+   "todo": "12.72.0 / 13.41.0 以降に更新",
    "kev": false,
-   "at": "2026-11-02"
+   "at": "2026-12-04"
   },
   "GHSA-v674-7268-hvqh": {
    "level": "check",
@@ -2493,13 +2491,6 @@
    "kev": false,
    "at": "2026-11-18"
   },
-  "GHSA-v8f3-6phw-6mh9": {
-   "level": "check",
-   "reason": "NLTKのConllCorpusReaderでCPUを使い切る。HIGH",
-   "todo": "NLTKの利用を確認し、3.10.4に更新",
-   "kev": false,
-   "at": "2026-11-14"
-  },
   "GHSA-vcx7-pfrh-mcfg": {
    "level": "watch",
    "reason": "storyblok-backupのパストラバーサル。MEDIUM",
@@ -2521,12 +2512,12 @@
    "kev": false,
    "at": "2026-12-03"
   },
-  "GHSA-vg83-hcp4-5qcc": {
+  "GHSA-vfxr-r8f8-gfmp": {
    "level": "watch",
-   "reason": "MEDIUM。DOMShellで読み取り専用のはずのevalが書き込みできる",
-   "todo": "使っていれば2.0.8に更新",
+   "reason": "MEDIUM。特定の書き方でSanctumがIDの一番小さいユーザーになる",
+   "todo": "12.73.0 以降に更新",
    "kev": false,
-   "at": "2026-11-20"
+   "at": "2026-12-04"
   },
   "GHSA-vp89-2qrg-8fwc": {
    "level": "watch",
@@ -2548,6 +2539,13 @@
    "todo": "",
    "kev": false,
    "at": "2026-11-20"
+  },
+  "GHSA-vxf9-vwp6-2w43": {
+   "level": "watch",
+   "reason": "MEDIUM。XORの重ねがけで鍵導出の最後の段が打ち消される",
+   "todo": "1.4.8 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
   },
   "GHSA-w3pv-xfw4-ghr7": {
    "level": "watch",
@@ -2619,26 +2617,12 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-wgw5-9p87-vhvp": {
-   "level": "check",
-   "reason": "GHSA-gq53-v8w2-gjhjの重複。ScopingHttpClientが認証情報を別の宛先に送る。HIGH",
-   "todo": "symfony/http-client 5.4.56/6.4.50/7.4.23/8.1.11に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
   "GHSA-whc7-2g23-hfwj": {
    "level": "check",
    "reason": "TastyIgniterのMollie決済で注文と金額を確かめず、注文状態を偽れるHIGH",
    "todo": "ti-ext-payregisterを4.3.1に更新",
    "kev": false,
    "at": "2026-12-01"
-  },
-  "GHSA-wm25-49w3-5qrg": {
-   "level": "watch",
-   "reason": "AdminNeoのCSRFトークン秘密が推測可能。MEDIUM",
-   "todo": "AdminNeo 5.5.1に更新",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "GHSA-wm2w-4mgj-vw33": {
    "level": "watch",
@@ -2661,6 +2645,13 @@
    "kev": false,
    "at": "2026-11-20"
   },
+  "GHSA-ww2c-pqp9-rvrq": {
+   "level": "watch",
+   "reason": "LOW。BroadcastingのJSONPで認証トークンが漏れるおそれ",
+   "todo": "12.53.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-ww7q-mxrj-5ffg": {
    "level": "check",
    "reason": "Mistuneの画像解析で処理が重くなりサービス停止",
@@ -2668,12 +2659,12 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-x2vm-cf3p-m2w8": {
-   "level": "check",
-   "reason": "@libp2p/gossipsubで購読ごとに記録が上限なく増える（標準設定）",
-   "todo": "17.0.0以降に更新",
+  "GHSA-wwq3-m3j5-wv66": {
+   "level": "watch",
+   "reason": "MEDIUM。MySQL/MariaDBでexistsチェックをすり抜けられる",
+   "todo": "12.73.0 / 13.43.0 以降に更新",
    "kev": false,
-   "at": "2026-11-18"
+   "at": "2026-12-04"
   },
   "GHSA-x5pg-547h-6r2p": {
    "level": "watch",
@@ -2709,6 +2700,13 @@
    "todo": "使っていれば7.12.0に更新",
    "kev": false,
    "at": "2026-11-20"
+  },
+  "GHSA-xfcm-rmv3-crmq": {
+   "level": "check",
+   "reason": "MongooseのsanitizeProjectionで隠した項目が見えるHIGH",
+   "todo": "8.24.10 / 9.12.2 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
   },
   "GHSA-xfcv-m889-fmqg": {
    "level": "watch",
@@ -2759,6 +2757,13 @@
    "kev": false,
    "at": "2026-11-17"
   },
+  "GHSA-xp2r-69xx-wgx3": {
+   "level": "watch",
+   "reason": "MEDIUM。アップロードしたXML系ファイルでXSS",
+   "todo": "userforms 7.1.4、assets 3.2.3 以降に更新",
+   "kev": false,
+   "at": "2026-12-04"
+  },
   "GHSA-xqw3-x93m-887x": {
    "level": "watch",
    "reason": "Symfonyのルーティングでホストの置き換えがパスに掛かり、パスでの制限をすり抜け。MEDIUM",
@@ -2772,13 +2777,6 @@
    "todo": "",
    "kev": false,
    "at": "2026-11-20"
-  },
-  "GHSA-xvcc-vqjv-phqh": {
-   "level": "check",
-   "reason": "@augment-vir/nodeのgrep()でコマンド注入。利用者の少ないパッケージのHIGH",
-   "todo": "使っていれば31.73.5以降に更新",
-   "kev": false,
-   "at": "2026-11-19"
   },
   "GHSA-xwcw-j52r-34x4": {
    "level": "check",
