@@ -7,11 +7,11 @@
 <updated>2026-12-04T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>composer: silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes (MEDIUM)</title>
+<title>[様子見] composer: silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-m5w3-5gq7-2crg"/>
 <id>urn:bug-hou:GHSA-m5w3-5gq7-2crg</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;silverstripe/framework &amp;lt; 6.2.13 → 6.2.13, silverstripe/framework &amp;gt;= 6.3.0-beta1, &amp;lt; 6.3.0 → 6.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-91110&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。URLスキームの制御文字で保存型XSS&lt;br&gt;→ 6.2.13 / 6.3.0 以降に更新&lt;/p&gt;&lt;p&gt;silverstripe/framework &amp;lt; 6.2.13 → 6.2.13, silverstripe/framework &amp;gt;= 6.3.0-beta1, &amp;lt; 6.3.0 → 6.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-91110&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] composer: Silverstripe Framework: XSS via SVG data URI (MEDIUM)</title>

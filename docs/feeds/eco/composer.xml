@@ -7,179 +7,179 @@
 <updated>2026-12-04T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>PHP: silverstripe/userforms allows cross-site scripting through uploaded XML-based files (MEDIUM)</title>
+<title>[様子見] PHP: silverstripe/userforms allows cross-site scripting through uploaded XML-based files (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-xp2r-69xx-wgx3"/>
 <id>urn:bug-hou:GHSA-xp2r-69xx-wgx3</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;silverstripe/userforms &amp;lt; 7.1.4 → 7.1.4, silverstripe/assets &amp;lt; 3.2.3 → 3.2.3&lt;/p&gt;&lt;p&gt;CVE-2026-91111&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。アップロードしたXML系ファイルでXSS&lt;br&gt;→ userforms 7.1.4、assets 3.2.3 以降に更新&lt;/p&gt;&lt;p&gt;silverstripe/userforms &amp;lt; 7.1.4 → 7.1.4, silverstripe/assets &amp;lt; 3.2.3 → 3.2.3&lt;/p&gt;&lt;p&gt;CVE-2026-91111&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-wwq3-m3j5-wv66"/>
 <id>urn:bug-hou:GHSA-wwq3-m3j5-wv66</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142643&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。MySQL/MariaDBでexistsチェックをすり抜けられる&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142643&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback (LOW)</title>
+<title>[様子見] PHP: Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback (LOW)</title>
 <link href="https://github.com/advisories/GHSA-ww2c-pqp9-rvrq"/>
 <id>urn:bug-hou:GHSA-ww2c-pqp9-rvrq</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.53.0 → 12.53.0&lt;/p&gt;&lt;p&gt;CVE-2026-142622&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。BroadcastingのJSONPで認証トークンが漏れるおそれ&lt;br&gt;→ 12.53.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.53.0 → 12.53.0&lt;/p&gt;&lt;p&gt;CVE-2026-142622&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Sanctum guard can resolve the lowest-ID user when evaluated inside an eager-loaded Eloquent relation definition (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: Sanctum guard can resolve the lowest-ID user when evaluated inside an eager-loaded Eloquent relation definition (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-vfxr-r8f8-gfmp"/>
 <id>urn:bug-hou:GHSA-vfxr-r8f8-gfmp</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142636&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。特定の書き方でSanctumがIDの一番小さいユーザーになる&lt;br&gt;→ 12.73.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142636&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Temporary signed URL expiration bypass (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: Temporary signed URL expiration bypass (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-v5ch-g375-82r6"/>
 <id>urn:bug-hou:GHSA-v5ch-g375-82r6</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.72.0 → 12.72.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.41.0 → 13.41.0&lt;/p&gt;&lt;p&gt;CVE-2026-142645&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。期限付き署名URLの期限をすり抜けられる&lt;br&gt;→ 12.72.0 / 13.41.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.72.0 → 12.72.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.41.0 → 13.41.0&lt;/p&gt;&lt;p&gt;CVE-2026-142645&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes (MEDIUM)</title>
+<title>[様子見] PHP: silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-m5w3-5gq7-2crg"/>
 <id>urn:bug-hou:GHSA-m5w3-5gq7-2crg</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;silverstripe/framework &amp;lt; 6.2.13 → 6.2.13, silverstripe/framework &amp;gt;= 6.3.0-beta1, &amp;lt; 6.3.0 → 6.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-91110&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。URLスキームの制御文字で保存型XSS&lt;br&gt;→ 6.2.13 / 6.3.0 以降に更新&lt;/p&gt;&lt;p&gt;silverstripe/framework &amp;lt; 6.2.13 → 6.2.13, silverstripe/framework &amp;gt;= 6.3.0-beta1, &amp;lt; 6.3.0 → 6.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-91110&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: File validation bypass via empty input field colliding with an upload in Request::all() (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: File validation bypass via empty input field colliding with an upload in Request::all() (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-hxc4-wvjf-r59p"/>
 <id>urn:bug-hou:GHSA-hxc4-wvjf-r59p</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142641&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。空の入力欄とアップロードが重なるとファイルチェックをすり抜ける&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142641&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: XSS via unescaped Stringable values in Blade component attribute bag (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: XSS via unescaped Stringable values in Blade component attribute bag (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-hv67-wfqj-w9xv"/>
 <id>urn:bug-hou:GHSA-hv67-wfqj-w9xv</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142642&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。Bladeコンポーネント属性のStringableでXSS&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142642&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: SQL Injection in Laravel PostgreSQL Query Grammar (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: SQL Injection in Laravel PostgreSQL Query Grammar (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-hmj2-jgmw-v4m4"/>
 <id>urn:bug-hou:GHSA-hmj2-jgmw-v4m4</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.24.0 → 13.24.0, laravel/framework &amp;lt; 12.67.0 → 12.67.0&lt;/p&gt;&lt;p&gt;CVE-2026-142650&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。PostgreSQLのクエリ組み立てでSQLインジェクション&lt;br&gt;→ 12.67.0 / 13.24.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.24.0 → 13.24.0, laravel/framework &amp;lt; 12.67.0 → 12.67.0&lt;/p&gt;&lt;p&gt;CVE-2026-142650&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-h84h-g58v-xg2h"/>
 <id>urn:bug-hou:GHSA-h84h-g58v-xg2h</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142644&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。decimalチェックの正規表現でサービス停止のおそれ&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142644&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: `in` / `Rule::in` validation rule bypass via loose comparison (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: `in` / `Rule::in` validation rule bypass via loose comparison (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-h2hg-mfj4-rg7q"/>
 <id>urn:bug-hou:GHSA-h2hg-mfj4-rg7q</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.67.0 → 12.67.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.26.0 → 13.26.0&lt;/p&gt;&lt;p&gt;CVE-2026-142649&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。in / Rule::in のチェックがゆるい比較ですり抜ける&lt;br&gt;→ 12.67.0 / 13.26.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.67.0 → 12.67.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.26.0 → 13.26.0&lt;/p&gt;&lt;p&gt;CVE-2026-142649&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Storage Signed URL Mode Confusion (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: Storage Signed URL Mode Confusion (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-gvpq-g4gw-8p4x"/>
 <id>urn:bug-hou:GHSA-gvpq-g4gw-8p4x</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.26.0 → 13.26.0, laravel/framework &amp;lt; 12.67.0 → 12.67.0&lt;/p&gt;&lt;p&gt;CVE-2026-142648&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。Storageの署名付きURLのモード取り違え&lt;br&gt;→ 12.67.0 / 13.26.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.26.0 → 13.26.0, laravel/framework &amp;lt; 12.67.0 → 12.67.0&lt;/p&gt;&lt;p&gt;CVE-2026-142648&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP:  Laravel: Nested sometimes validation rules skipped when value is __missing__ (MEDIUM)</title>
+<title>[様子見] PHP:  Laravel: Nested sometimes validation rules skipped when value is __missing__ (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-f3ph-5p6j-34xr"/>
 <id>urn:bug-hou:GHSA-f3ph-5p6j-34xr</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.72.0 → 12.72.0&lt;/p&gt;&lt;p&gt;CVE-2026-142624&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。入れ子のsometimesルールが飛ばされることがある&lt;br&gt;→ 12.72.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.72.0 → 12.72.0&lt;/p&gt;&lt;p&gt;CVE-2026-142624&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Denial of service in email validation via oversized Unicode domains (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: Denial of service in email validation via oversized Unicode domains (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-cvfq-f547-rv2g"/>
 <id>urn:bug-hou:GHSA-cvfq-f547-rv2g</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.72.0 → 12.72.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0&lt;/p&gt;&lt;p&gt;CVE-2026-142625&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。長いUnicodeドメインでメールチェックが重くなる&lt;br&gt;→ 12.72.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.72.0 → 12.72.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0&lt;/p&gt;&lt;p&gt;CVE-2026-142625&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-ch34-gjmh-c4hp"/>
 <id>urn:bug-hou:GHSA-ch34-gjmh-c4hp</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142637&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。Rule::exists/uniqueのwhere値が特別扱いされる&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142637&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Unbounded $ref chain resolution in Illuminate\JsonSchema\Deserializer allows denial of service (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: Unbounded $ref chain resolution in Illuminate\JsonSchema\Deserializer allows denial of service (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-cgwv-q695-mj8g"/>
 <id>urn:bug-hou:GHSA-cgwv-q695-mj8g</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.73.0 → 12.73.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0&lt;/p&gt;&lt;p&gt;CVE-2026-142623&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。JsonSchemaの$ref連鎖でサービス停止のおそれ&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.73.0 → 12.73.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0&lt;/p&gt;&lt;p&gt;CVE-2026-142623&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: silverstripe/userforms exposes restricted uploaded files through CSV export (MEDIUM)</title>
+<title>[様子見] PHP: silverstripe/userforms exposes restricted uploaded files through CSV export (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-c7hh-3mcg-3rjx"/>
 <id>urn:bug-hou:GHSA-c7hh-3mcg-3rjx</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;silverstripe/userforms &amp;lt; 7.1.4 → 7.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-88992&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。CSV出力から制限付きのアップロードファイルが見える&lt;br&gt;→ 7.1.4 以降に更新&lt;/p&gt;&lt;p&gt;silverstripe/userforms &amp;lt; 7.1.4 → 7.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-88992&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Numeric validation can exhaust resources via extreme exponent input (HIGH)</title>
+<title>[要確認] PHP: Laravel: Numeric validation can exhaust resources via extreme exponent input (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-c25c-x5r7-2v5m"/>
 <id>urn:bug-hou:GHSA-c25c-x5r7-2v5m</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.74.0 → 12.74.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.44.1 → 13.44.1&lt;/p&gt;&lt;p&gt;CVE-2026-142610&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Laravelの数値チェックに極端な指数を渡すと負荷が上がるHIGH&lt;br&gt;→ 12.74.0 / 13.44.1 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.74.0 → 12.74.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.44.1 → 13.44.1&lt;/p&gt;&lt;p&gt;CVE-2026-142610&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-9966-43cq-4mpr"/>
 <id>urn:bug-hou:GHSA-9966-43cq-4mpr</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142638&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。Bladeの動的コンポーネントで属性がエスケープされない&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142638&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: silverstripe/userforms allows server-side template injection in email subjects (HIGH)</title>
+<title>[要確認] PHP: silverstripe/userforms allows server-side template injection in email subjects (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-8f3c-h6mw-83ch"/>
 <id>urn:bug-hou:GHSA-8f3c-h6mw-83ch</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;silverstripe/userforms &amp;lt; 6.4.10 → 6.4.10, silverstripe/userforms &amp;gt;= 7.0.0-alpha1, &amp;lt; 7.1.4 → 7.1.4, silverstripe/userforms = 8.x-dev&lt;/p&gt;&lt;p&gt;CVE-2026-88991&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; userformsのメール件名でテンプレートを注入できるHIGH&lt;br&gt;→ 6.4.10 / 7.1.4 以降に更新。8.x-devは修正版なし&lt;/p&gt;&lt;p&gt;silverstripe/userforms &amp;lt; 6.4.10 → 6.4.10, silverstripe/userforms &amp;gt;= 7.0.0-alpha1, &amp;lt; 7.1.4 → 7.1.4, silverstripe/userforms = 8.x-dev&lt;/p&gt;&lt;p&gt;CVE-2026-88991&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-6rv8-qj5v-p8ch"/>
 <id>urn:bug-hou:GHSA-6rv8-qj5v-p8ch</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;lt; 12.72.0 → 12.72.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.41.0 → 13.41.0&lt;/p&gt;&lt;p&gt;CVE-2026-142647&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。数値キーのルートパラメータで署名URLの期限をすり抜ける&lt;br&gt;→ 12.72.0 / 13.41.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.72.0 → 12.72.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.41.0 → 13.41.0&lt;/p&gt;&lt;p&gt;CVE-2026-142647&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Eloquent mass-assignment guard bypass via attribute-name normalization mismatch (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: Eloquent mass-assignment guard bypass via attribute-name normalization mismatch (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-6pxv-c29g-cc5h"/>
 <id>urn:bug-hou:GHSA-6pxv-c29g-cc5h</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142634&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。Eloquentの一括代入の保護を属性名の違いですり抜ける&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142634&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: Markdown secured encoding bypassed when Blade views are cached (LOW)</title>
+<title>[様子見] PHP: Laravel: Markdown secured encoding bypassed when Blade views are cached (LOW)</title>
 <link href="https://github.com/advisories/GHSA-5xc4-gpwg-p8wq"/>
 <id>urn:bug-hou:GHSA-5xc4-gpwg-p8wq</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142626&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。Bladeのキャッシュ時にMarkdownの安全な変換が効かない&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142626&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection (MEDIUM)</title>
+<title>[様子見] PHP: Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-559m-v249-7qw2"/>
 <id>urn:bug-hou:GHSA-559m-v249-7qw2</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142635&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。TrustProxiesのForge/Vapor自動判定でIPを偽れる&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142635&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: symbiote/silverstripe-advancedworkflow allows server-side code execution through Notify Users email templates (HIGH)</title>
+<title>[要確認] PHP: symbiote/silverstripe-advancedworkflow allows server-side code execution through Notify Users email templates (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-32cf-mp5x-gv7j"/>
 <id>urn:bug-hou:GHSA-32cf-mp5x-gv7j</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;symbiote/silverstripe-advancedworkflow &amp;lt; 6.4.6 → 6.4.6, symbiote/silverstripe-advancedworkflow &amp;gt;= 7.0.0-alpha1, &amp;lt; 7.2.4 → 7.2.4&lt;/p&gt;&lt;p&gt;CVE-2026-88990&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; advancedworkflowの通知メールテンプレートでコード実行できるHIGH&lt;br&gt;→ 6.4.6 / 7.2.4 以降に更新&lt;/p&gt;&lt;p&gt;symbiote/silverstripe-advancedworkflow &amp;lt; 6.4.6 → 6.4.6, symbiote/silverstripe-advancedworkflow &amp;gt;= 7.0.0-alpha1, &amp;lt; 7.2.4 → 7.2.4&lt;/p&gt;&lt;p&gt;CVE-2026-88990&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] PHP: TYPO3 CMS backend exposes restricted page information through the localization wizard (MEDIUM)</title>

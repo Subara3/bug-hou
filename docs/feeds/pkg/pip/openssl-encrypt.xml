@@ -7,10 +7,10 @@
 <updated>2026-12-04T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data (LOW)</title>
+<title>[様子見] pip: openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data (LOW)</title>
 <link href="https://github.com/advisories/GHSA-p9g8-wvh4-2jmx"/>
 <id>urn:bug-hou:GHSA-p9g8-wvh4-2jmx</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;openssl-encrypt &amp;lt; 1.4.8 → 1.4.8&lt;/p&gt;&lt;p&gt;CVE-2026-74870&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。HSM診断やデバッグログにハードウェア由来の情報が出る&lt;br&gt;→ 1.4.8 以降に更新&lt;/p&gt;&lt;p&gt;openssl-encrypt &amp;lt; 1.4.8 → 1.4.8&lt;/p&gt;&lt;p&gt;CVE-2026-74870&lt;/p&gt;</content>
 </entry>
 </feed>

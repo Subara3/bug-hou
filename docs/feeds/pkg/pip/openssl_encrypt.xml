@@ -7,10 +7,10 @@
 <updated>2026-12-04T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: openssl-encrypt sequential XOR cancels the last key-derivation stage (MEDIUM)</title>
+<title>[様子見] pip: openssl-encrypt sequential XOR cancels the last key-derivation stage (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-vxf9-vwp6-2w43"/>
 <id>urn:bug-hou:GHSA-vxf9-vwp6-2w43</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;openssl_encrypt &amp;lt; 1.4.8 → 1.4.8&lt;/p&gt;&lt;p&gt;CVE-2026-74871&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。XORの重ねがけで鍵導出の最後の段が打ち消される&lt;br&gt;→ 1.4.8 以降に更新&lt;/p&gt;&lt;p&gt;openssl_encrypt &amp;lt; 1.4.8 → 1.4.8&lt;/p&gt;&lt;p&gt;CVE-2026-74871&lt;/p&gt;</content>
 </entry>
 </feed>

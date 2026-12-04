@@ -21,11 +21,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; SymfonyのHtmlSanitizerでmeta refreshの判定漏れ。以前の修正漏れ。MEDIUM&lt;br&gt;→ symfony/html-sanitizer 6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/html-sanitizer &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/html-sanitizer &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/html-sanitizer &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-121373&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] composer: Duplicate Advisory: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References (HIGH)</title>
+<title>composer: Duplicate Advisory: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-wgw5-9p87-vhvp"/>
 <id>urn:bug-hou:GHSA-wgw5-9p87-vhvp</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; GHSA-gq53-v8w2-gjhjの重複。ScopingHttpClientが認証情報を別の宛先に送る。HIGH&lt;br&gt;→ symfony/http-client 5.4.56/6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/http-client &amp;gt;= 4.3.0, &amp;lt; 5.4.56 → 5.4.56, symfony/http-client &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/http-client &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/http-client &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;gt;= 4.3.0, &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;GHSA-wgw5-9p87-vhvp&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;symfony/http-client &amp;gt;= 4.3.0, &amp;lt; 5.4.56 → 5.4.56, symfony/http-client &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/http-client &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/http-client &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;gt;= 4.3.0, &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;GHSA-wgw5-9p87-vhvp&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] composer: Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request (LOW)</title>
@@ -105,17 +105,17 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; SymfonyのIp制約がIPv4射影のIPv6を通し、SSRF対策をすり抜け。MEDIUM&lt;br&gt;→ symfony/validator 5.4.56/6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/symfony &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/validator &amp;lt; 5.4.56 → 5.4.56, symfony/validator &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/validator &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/validator &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-123125&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] composer: Symfony: ReDoS in HeaderUtils::split() Reachable Through the Cache-Control Request Header (HIGH)</title>
+<title>composer: Symfony: ReDoS in HeaderUtils::split() Reachable Through the Cache-Control Request Header (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-r925-mgvr-h9cc"/>
 <id>urn:bug-hou:GHSA-r925-mgvr-h9cc</id>
 <updated>2026-10-27T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; SymfonyのCache-ControlヘッダーでReDoS。HIGH&lt;br&gt;→ http-foundation 6.4.46/7.4.19/8.1.7に更新&lt;/p&gt;&lt;p&gt;symfony/http-foundation &amp;gt;= 6.0.1, &amp;lt; 6.4.46 → 6.4.46, symfony/http-foundation &amp;gt;= 7.0.0, &amp;lt; 7.4.19 → 7.4.19, symfony/http-foundation &amp;gt;= 8.0.0, &amp;lt; 8.1.7 → 8.1.7, symfony/symfony &amp;gt;= 6.0.1, &amp;lt; 6.4.46 → 6.4.46, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.19 → 7.4.19, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.7 → 8.1.7, symfony/http-foundation &amp;gt;= 4.1.0, &amp;lt; 5.4.54 → 5.4.54, symfony/symfony &amp;gt;= 4.1.0, &amp;lt; 5.4.54 → 5.4.54&lt;/p&gt;&lt;p&gt;CVE-2026-108082&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;symfony/http-foundation &amp;gt;= 6.0.1, &amp;lt; 6.4.46 → 6.4.46, symfony/http-foundation &amp;gt;= 7.0.0, &amp;lt; 7.4.19 → 7.4.19, symfony/http-foundation &amp;gt;= 8.0.0, &amp;lt; 8.1.7 → 8.1.7, symfony/symfony &amp;gt;= 6.0.1, &amp;lt; 6.4.46 → 6.4.46, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.19 → 7.4.19, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.7 → 8.1.7, symfony/http-foundation &amp;gt;= 4.1.0, &amp;lt; 5.4.54 → 5.4.54, symfony/symfony &amp;gt;= 4.1.0, &amp;lt; 5.4.54 → 5.4.54&lt;/p&gt;&lt;p&gt;CVE-2026-108082&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] composer: Symfony: Unbounded Recursion in the YAML Inline Lexer Lets a Single Document Crash the Process (HIGH)</title>
+<title>composer: Symfony: Unbounded Recursion in the YAML Inline Lexer Lets a Single Document Crash the Process (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-2v3c-qxhr-7vpv"/>
 <id>urn:bug-hou:GHSA-2v3c-qxhr-7vpv</id>
 <updated>2026-10-27T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Symfony YAMLの再帰でプロセスがクラッシュ。HIGH&lt;br&gt;→ symfony/yaml 5.4.54/6.4.45/7.4.18/8.1.6に更新&lt;/p&gt;&lt;p&gt;symfony/symfony &amp;gt;= 2.0.0, &amp;lt; 5.4.54 → 5.4.54, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.45 → 6.4.45, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.18 → 7.4.18, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.6 → 8.1.6, symfony/yaml &amp;gt;= 2.0.0, &amp;lt; 5.4.54 → 5.4.54, symfony/yaml &amp;gt;= 6.0.0, &amp;lt; 6.4.45 → 6.4.45, symfony/yaml &amp;gt;= 7.0.0, &amp;lt; 7.4.18 → 7.4.18, symfony/yaml &amp;gt;= 8.0.0, &amp;lt; 8.1.6 → 8.1.6&lt;/p&gt;&lt;p&gt;CVE-2026-109413&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;symfony/symfony &amp;gt;= 2.0.0, &amp;lt; 5.4.54 → 5.4.54, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.45 → 6.4.45, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.18 → 7.4.18, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.6 → 8.1.6, symfony/yaml &amp;gt;= 2.0.0, &amp;lt; 5.4.54 → 5.4.54, symfony/yaml &amp;gt;= 6.0.0, &amp;lt; 6.4.45 → 6.4.45, symfony/yaml &amp;gt;= 7.0.0, &amp;lt; 7.4.18 → 7.4.18, symfony/yaml &amp;gt;= 8.0.0, &amp;lt; 8.1.6 → 8.1.6&lt;/p&gt;&lt;p&gt;CVE-2026-109413&lt;/p&gt;</content>
 </entry>
 </feed>

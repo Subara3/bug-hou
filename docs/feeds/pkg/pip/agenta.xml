@@ -7,10 +7,10 @@
 <updated>2026-12-04T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: Agenta: SQL injection in tracing full-text content filter (HIGH)</title>
+<title>[要確認] pip: Agenta: SQL injection in tracing full-text content filter (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-96p7-33vc-xgf2"/>
 <id>urn:bug-hou:GHSA-96p7-33vc-xgf2</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;agenta &amp;lt;= 0.122.4 → 0.122.5&lt;/p&gt;&lt;p&gt;CVE-2026-142652&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Agentaのトレース検索でSQLインジェクションのHIGH&lt;br&gt;→ 0.122.5 以降に更新&lt;/p&gt;&lt;p&gt;agenta &amp;lt;= 0.122.4 → 0.122.5&lt;/p&gt;&lt;p&gt;CVE-2026-142652&lt;/p&gt;</content>
 </entry>
 </feed>
