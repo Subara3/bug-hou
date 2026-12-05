@@ -7,11 +7,11 @@
 <updated>2026-12-05T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces (MEDIUM)</title>
+<title>[様子見] npm: Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-c6wh-w8c3-cv3g"/>
 <id>urn:bug-hou:GHSA-c6wh-w8c3-cv3g</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;glob &amp;lt;= 14.0.5 → 14.0.6&lt;/p&gt;&lt;p&gt;CVE-2026-144291&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。パスに波かっこがあるとignore指定が効かない&lt;br&gt;→ glob 14.0.6に更新&lt;/p&gt;&lt;p&gt;glob &amp;lt;= 14.0.5 → 14.0.6&lt;/p&gt;&lt;p&gt;CVE-2026-144291&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] npm: Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern` (MEDIUM)</title>

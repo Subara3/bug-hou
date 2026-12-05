@@ -7,221 +7,221 @@
 <updated>2026-12-05T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: filelock: Readable database oplock delays async cancellation on Windows (LOW)</title>
+<title>[様子見] pip: filelock: Readable database oplock delays async cancellation on Windows (LOW)</title>
 <link href="https://github.com/advisories/GHSA-x9cq-qqfm-8972"/>
 <id>urn:bug-hou:GHSA-x9cq-qqfm-8972</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock = 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144341&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock = 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144341&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse (LOW)</title>
+<title>[様子見] pip: filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse (LOW)</title>
 <link href="https://github.com/advisories/GHSA-x3f4-g3q6-f985"/>
 <id>urn:bug-hou:GHSA-x3f4-g3q6-f985</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144386&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144386&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: ReadWriteLock write holds overlap after WAL header race (LOW)</title>
+<title>[様子見] pip: filelock: ReadWriteLock write holds overlap after WAL header race (LOW)</title>
 <link href="https://github.com/advisories/GHSA-vggp-mrgc-7g8j"/>
 <id>urn:bug-hou:GHSA-vggp-mrgc-7g8j</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144385&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144385&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: ReadWriteLock write holds overlap on read-only SQLite header (LOW)</title>
+<title>[様子見] pip: filelock: ReadWriteLock write holds overlap on read-only SQLite header (LOW)</title>
 <link href="https://github.com/advisories/GHSA-v72p-9mx4-gh3c"/>
 <id>urn:bug-hou:GHSA-v72p-9mx4-gh3c</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144352&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144352&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Read-only handles can strand strict lock claims on Windows (LOW)</title>
+<title>[様子見] pip: filelock: Read-only handles can strand strict lock claims on Windows (LOW)</title>
 <link href="https://github.com/advisories/GHSA-qhq2-c99f-cqjv"/>
 <id>urn:bug-hou:GHSA-qhq2-c99f-cqjv</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144404&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144404&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Crafted lock database delays free ReadWriteLock acquisition (LOW)</title>
+<title>[様子見] pip: filelock: Crafted lock database delays free ReadWriteLock acquisition (LOW)</title>
 <link href="https://github.com/advisories/GHSA-qg3h-xpfc-449f"/>
 <id>urn:bug-hou:GHSA-qg3h-xpfc-449f</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144336&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144336&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Writable strict sentinel can admit a soft lock beside its holder (LOW)</title>
+<title>[様子見] pip: filelock: Writable strict sentinel can admit a soft lock beside its holder (LOW)</title>
 <link href="https://github.com/advisories/GHSA-q5j8-xrw5-8mhf"/>
 <id>urn:bug-hou:GHSA-q5j8-xrw5-8mhf</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144391&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144391&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree (LOW)</title>
+<title>[様子見] pip: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree (LOW)</title>
 <link href="https://github.com/advisories/GHSA-jw9g-h6rh-jp8v"/>
 <id>urn:bug-hou:GHSA-jw9g-h6rh-jp8v</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144393&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144393&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Read-only local account can stall strict lock acquisition on Windows (LOW)</title>
+<title>[様子見] pip: filelock: Read-only local account can stall strict lock acquisition on Windows (LOW)</title>
 <link href="https://github.com/advisories/GHSA-jcqr-c9r9-vgjh"/>
 <id>urn:bug-hou:GHSA-jcqr-c9r9-vgjh</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144342&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144342&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: ReadWriteLock can remove unrelated empty directories (MEDIUM)</title>
+<title>[様子見] pip: filelock: ReadWriteLock can remove unrelated empty directories (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-jcf5-mpj4-xfg8"/>
 <id>urn:bug-hou:GHSA-jcf5-mpj4-xfg8</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;gt;= 4.2.1, &amp;lt;= 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144349&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;gt;= 4.2.1, &amp;lt;= 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144349&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: SoftReadWriteLock timeout overrun on growing generation log (LOW)</title>
+<title>[様子見] pip: filelock: SoftReadWriteLock timeout overrun on growing generation log (LOW)</title>
 <link href="https://github.com/advisories/GHSA-j77v-qg7h-37qr"/>
 <id>urn:bug-hou:GHSA-j77v-qg7h-37qr</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144387&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144387&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal (LOW)</title>
+<title>[様子見] pip: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal (LOW)</title>
 <link href="https://github.com/advisories/GHSA-hjx8-83j4-9x3q"/>
 <id>urn:bug-hou:GHSA-hjx8-83j4-9x3q</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144353&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144353&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Soft locks admit overlapping holders with a foreign procfs mount (LOW)</title>
+<title>[様子見] pip: filelock: Soft locks admit overlapping holders with a foreign procfs mount (LOW)</title>
 <link href="https://github.com/advisories/GHSA-h4mc-mqxc-5vrm"/>
 <id>urn:bug-hou:GHSA-h4mc-mqxc-5vrm</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144384&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144384&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: SoftFileLock recovery can admit two holders through a live break name (LOW)</title>
+<title>[様子見] pip: filelock: SoftFileLock recovery can admit two holders through a live break name (LOW)</title>
 <link href="https://github.com/advisories/GHSA-gvhc-qmqx-22pq"/>
 <id>urn:bug-hou:GHSA-gvhc-qmqx-22pq</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;gt;= 4.2.1, &amp;lt;= 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144350&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;gt;= 4.2.1, &amp;lt;= 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144350&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Strict soft lock can chmod unrelated directory (LOW)</title>
+<title>[様子見] pip: filelock: Strict soft lock can chmod unrelated directory (LOW)</title>
 <link href="https://github.com/advisories/GHSA-gqj6-5294-r46r"/>
 <id>urn:bug-hou:GHSA-gqj6-5294-r46r</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144381&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144381&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Planted Windows path prevents private soft-lock recovery (MEDIUM)</title>
+<title>[様子見] pip: filelock: Planted Windows path prevents private soft-lock recovery (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-fmp2-7mgr-gp5h"/>
 <id>urn:bug-hou:GHSA-fmp2-7mgr-gp5h</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144334&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144334&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse (LOW)</title>
+<title>[様子見] pip: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse (LOW)</title>
 <link href="https://github.com/advisories/GHSA-fff3-xpx8-wvvv"/>
 <id>urn:bug-hou:GHSA-fff3-xpx8-wvvv</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144394&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144394&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Planted claims delay bounded StrictSoftFileLock acquires (LOW)</title>
+<title>[様子見] pip: filelock: Planted claims delay bounded StrictSoftFileLock acquires (LOW)</title>
 <link href="https://github.com/advisories/GHSA-f65c-c2qh-wf3m"/>
 <id>urn:bug-hou:GHSA-f65c-c2qh-wf3m</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144333&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144333&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Read-only oplock can hold strict lock acquisition past its timeout (LOW)</title>
+<title>[様子見] pip: filelock: Read-only oplock can hold strict lock acquisition past its timeout (LOW)</title>
 <link href="https://github.com/advisories/GHSA-f37p-fqrx-f498"/>
 <id>urn:bug-hou:GHSA-f37p-fqrx-f498</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144392&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144392&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Failed async lock construction disables fork resets for other locks (MEDIUM)</title>
+<title>[様子見] pip: filelock: Failed async lock construction disables fork resets for other locks (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-cx2x-xp53-fq3w"/>
 <id>urn:bug-hou:GHSA-cx2x-xp53-fq3w</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144335&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144335&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Untrusted lock waits can stall release of private async locks (MEDIUM)</title>
+<title>[様子見] pip: filelock: Untrusted lock waits can stall release of private async locks (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-c7vg-7rqj-fjhq"/>
 <id>urn:bug-hou:GHSA-c7vg-7rqj-fjhq</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144340&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144340&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Failed async release can unlock under a later holder (LOW)</title>
+<title>[様子見] pip: filelock: Failed async release can unlock under a later holder (LOW)</title>
 <link href="https://github.com/advisories/GHSA-8gxc-gmm5-cjc4"/>
 <id>urn:bug-hou:GHSA-8gxc-gmm5-cjc4</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144383&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144383&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Temporary-directory exhaustion can expose files through strict lock publication (LOW)</title>
+<title>[様子見] pip: filelock: Temporary-directory exhaustion can expose files through strict lock publication (LOW)</title>
 <link href="https://github.com/advisories/GHSA-8f2v-28m2-26xx"/>
 <id>urn:bug-hou:GHSA-8f2v-28m2-26xx</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144388&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144388&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Linux overflow UID can admit attacker-owned lock trees (LOW)</title>
+<title>[様子見] pip: filelock: Linux overflow UID can admit attacker-owned lock trees (LOW)</title>
 <link href="https://github.com/advisories/GHSA-7mx6-8qvh-pvc4"/>
 <id>urn:bug-hou:GHSA-7mx6-8qvh-pvc4</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144382&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144382&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal (LOW)</title>
+<title>[様子見] pip: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal (LOW)</title>
 <link href="https://github.com/advisories/GHSA-6w8w-m5rc-xhvp"/>
 <id>urn:bug-hou:GHSA-6w8w-m5rc-xhvp</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144403&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144403&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout (LOW)</title>
+<title>[様子見] pip: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout (LOW)</title>
 <link href="https://github.com/advisories/GHSA-6hxh-7x44-pwfg"/>
 <id>urn:bug-hou:GHSA-6hxh-7x44-pwfg</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144389&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144389&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: SoftFileLock recovery can admit two holders through a foreign-owned record (LOW)</title>
+<title>[様子見] pip: filelock: SoftFileLock recovery can admit two holders through a foreign-owned record (LOW)</title>
 <link href="https://github.com/advisories/GHSA-69rv-9gxw-r2jh"/>
 <id>urn:bug-hou:GHSA-69rv-9gxw-r2jh</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;gt;= 4.2.1, &amp;lt;= 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144351&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;gt;= 4.2.1, &amp;lt;= 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144351&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Shared-directory entries delay read-write locks beyond timeout (LOW)</title>
+<title>[様子見] pip: filelock: Shared-directory entries delay read-write locks beyond timeout (LOW)</title>
 <link href="https://github.com/advisories/GHSA-5qxg-3g64-7g62"/>
 <id>urn:bug-hou:GHSA-5qxg-3g64-7g62</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144338&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144338&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: Read-handle oplock stalls unrelated async tasks on Windows (LOW)</title>
+<title>[様子見] pip: filelock: Read-handle oplock stalls unrelated async tasks on Windows (LOW)</title>
 <link href="https://github.com/advisories/GHSA-57mc-wxv7-332q"/>
 <id>urn:bug-hou:GHSA-57mc-wxv7-332q</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144339&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144339&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: FileLock on Unix lets two processes hold one lock after another user removes the lock file (LOW)</title>
+<title>[様子見] pip: FileLock on Unix lets two processes hold one lock after another user removes the lock file (LOW)</title>
 <link href="https://github.com/advisories/GHSA-386w-3w6q-9c53"/>
 <id>urn:bug-hou:GHSA-386w-3w6q-9c53</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;gt;= 3.13.2, &amp;lt;= 4.2.11 → 4.2.12&lt;/p&gt;&lt;p&gt;CVE-2026-144405&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。ほかのユーザーがロックファイルを消せる環境だけ&lt;br&gt;→ filelock 4.2.12に更新&lt;/p&gt;&lt;p&gt;filelock &amp;gt;= 3.13.2, &amp;lt;= 4.2.11 → 4.2.12&lt;/p&gt;&lt;p&gt;CVE-2026-144405&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: filelock: ReadWriteLock can overwrite victim-owned files through a directory swap (MEDIUM)</title>
+<title>[様子見] pip: filelock: ReadWriteLock can overwrite victim-owned files through a directory swap (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-22wc-j8c9-7gxg"/>
 <id>urn:bug-hou:GHSA-22wc-j8c9-7gxg</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144395&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144395&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>pip: filelock: ReadWriteLock on the hard-link route deletes any directory another user renames onto its .filelock-* link directory name (MEDIUM)</title>

@@ -7,11 +7,11 @@
 <updated>2026-12-05T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio (HIGH)</title>
+<title>[要確認] npm: node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-9239-v992-p74f"/>
 <id>urn:bug-hou:GHSA-9239-v992-p74f</id>
 <updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140229&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; tarの展開でメモリを使い切らせるDoS。HIGH&lt;br&gt;→ tar 8.0.0に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140229&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] npm: node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill (HIGH)</title>
