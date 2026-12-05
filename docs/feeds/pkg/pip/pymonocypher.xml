@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜pymonocypher（pip）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/pymonocypher.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/pip/pymonocypher.xml</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>pip: pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks &gt;= 2**22 (work area size wraps) (LOW)</title>
+<link href="https://github.com/advisories/GHSA-q7gf-2v9f-xq2p"/>
+<id>urn:bug-hou:GHSA-q7gf-2v9f-xq2p</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;pymonocypher &amp;gt;= 4.0.2.4, &amp;lt; 4.0.3.6 → 4.0.3.6&lt;/p&gt;&lt;p&gt;CVE-2026-141548&lt;/p&gt;</content>
+</entry>
+</feed>

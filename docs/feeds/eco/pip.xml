@@ -4,8 +4,246 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/pip.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/pip.xml</id>
-<updated>2026-12-04T00:00:00Z</updated>
+<updated>2026-12-05T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Python: filelock: Readable database oplock delays async cancellation on Windows (LOW)</title>
+<link href="https://github.com/advisories/GHSA-x9cq-qqfm-8972"/>
+<id>urn:bug-hou:GHSA-x9cq-qqfm-8972</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock = 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144341&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse (LOW)</title>
+<link href="https://github.com/advisories/GHSA-x3f4-g3q6-f985"/>
+<id>urn:bug-hou:GHSA-x3f4-g3q6-f985</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144386&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: ReadWriteLock write holds overlap after WAL header race (LOW)</title>
+<link href="https://github.com/advisories/GHSA-vggp-mrgc-7g8j"/>
+<id>urn:bug-hou:GHSA-vggp-mrgc-7g8j</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144385&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: ReadWriteLock write holds overlap on read-only SQLite header (LOW)</title>
+<link href="https://github.com/advisories/GHSA-v72p-9mx4-gh3c"/>
+<id>urn:bug-hou:GHSA-v72p-9mx4-gh3c</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144352&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Read-only handles can strand strict lock claims on Windows (LOW)</title>
+<link href="https://github.com/advisories/GHSA-qhq2-c99f-cqjv"/>
+<id>urn:bug-hou:GHSA-qhq2-c99f-cqjv</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144404&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Crafted lock database delays free ReadWriteLock acquisition (LOW)</title>
+<link href="https://github.com/advisories/GHSA-qg3h-xpfc-449f"/>
+<id>urn:bug-hou:GHSA-qg3h-xpfc-449f</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144336&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks &gt;= 2**22 (work area size wraps) (LOW)</title>
+<link href="https://github.com/advisories/GHSA-q7gf-2v9f-xq2p"/>
+<id>urn:bug-hou:GHSA-q7gf-2v9f-xq2p</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;pymonocypher &amp;gt;= 4.0.2.4, &amp;lt; 4.0.3.6 → 4.0.3.6&lt;/p&gt;&lt;p&gt;CVE-2026-141548&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Writable strict sentinel can admit a soft lock beside its holder (LOW)</title>
+<link href="https://github.com/advisories/GHSA-q5j8-xrw5-8mhf"/>
+<id>urn:bug-hou:GHSA-q5j8-xrw5-8mhf</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144391&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree (LOW)</title>
+<link href="https://github.com/advisories/GHSA-jw9g-h6rh-jp8v"/>
+<id>urn:bug-hou:GHSA-jw9g-h6rh-jp8v</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144393&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Read-only local account can stall strict lock acquisition on Windows (LOW)</title>
+<link href="https://github.com/advisories/GHSA-jcqr-c9r9-vgjh"/>
+<id>urn:bug-hou:GHSA-jcqr-c9r9-vgjh</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144342&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: ReadWriteLock can remove unrelated empty directories (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-jcf5-mpj4-xfg8"/>
+<id>urn:bug-hou:GHSA-jcf5-mpj4-xfg8</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;gt;= 4.2.1, &amp;lt;= 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144349&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: SoftReadWriteLock timeout overrun on growing generation log (LOW)</title>
+<link href="https://github.com/advisories/GHSA-j77v-qg7h-37qr"/>
+<id>urn:bug-hou:GHSA-j77v-qg7h-37qr</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144387&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal (LOW)</title>
+<link href="https://github.com/advisories/GHSA-hjx8-83j4-9x3q"/>
+<id>urn:bug-hou:GHSA-hjx8-83j4-9x3q</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144353&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Potato: SSRF protection in /api/web_agent/proxy can be bypassed with a redirect or a backslash in the URL (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-hh7f-fmp2-c679"/>
+<id>urn:bug-hou:GHSA-hh7f-fmp2-c679</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;potato-annotation &amp;gt;= 2.4.0, &amp;lt;= 2.14.0 → 2.14.1&lt;/p&gt;&lt;p&gt;CVE-2026-141557&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Soft locks admit overlapping holders with a foreign procfs mount (LOW)</title>
+<link href="https://github.com/advisories/GHSA-h4mc-mqxc-5vrm"/>
+<id>urn:bug-hou:GHSA-h4mc-mqxc-5vrm</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144384&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: SoftFileLock recovery can admit two holders through a live break name (LOW)</title>
+<link href="https://github.com/advisories/GHSA-gvhc-qmqx-22pq"/>
+<id>urn:bug-hou:GHSA-gvhc-qmqx-22pq</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;gt;= 4.2.1, &amp;lt;= 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144350&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Strict soft lock can chmod unrelated directory (LOW)</title>
+<link href="https://github.com/advisories/GHSA-gqj6-5294-r46r"/>
+<id>urn:bug-hou:GHSA-gqj6-5294-r46r</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144381&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: PDM: A project pdm.toml can still set cache_dir, which brings back project-controlled plugin code at pdm startup (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-fv38-chg5-6pg2"/>
+<id>urn:bug-hou:GHSA-fv38-chg5-6pg2</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;pdm &amp;gt;= 2.27.0, &amp;lt; 2.29.8 → 2.29.8&lt;/p&gt;&lt;p&gt;CVE-2026-141547&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Planted Windows path prevents private soft-lock recovery (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-fmp2-7mgr-gp5h"/>
+<id>urn:bug-hou:GHSA-fmp2-7mgr-gp5h</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144334&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse (LOW)</title>
+<link href="https://github.com/advisories/GHSA-fff3-xpx8-wvvv"/>
+<id>urn:bug-hou:GHSA-fff3-xpx8-wvvv</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144394&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Planted claims delay bounded StrictSoftFileLock acquires (LOW)</title>
+<link href="https://github.com/advisories/GHSA-f65c-c2qh-wf3m"/>
+<id>urn:bug-hou:GHSA-f65c-c2qh-wf3m</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144333&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Read-only oplock can hold strict lock acquisition past its timeout (LOW)</title>
+<link href="https://github.com/advisories/GHSA-f37p-fqrx-f498"/>
+<id>urn:bug-hou:GHSA-f37p-fqrx-f498</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144392&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Failed async lock construction disables fork resets for other locks (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-cx2x-xp53-fq3w"/>
+<id>urn:bug-hou:GHSA-cx2x-xp53-fq3w</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144335&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Untrusted lock waits can stall release of private async locks (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-c7vg-7rqj-fjhq"/>
+<id>urn:bug-hou:GHSA-c7vg-7rqj-fjhq</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144340&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Failed async release can unlock under a later holder (LOW)</title>
+<link href="https://github.com/advisories/GHSA-8gxc-gmm5-cjc4"/>
+<id>urn:bug-hou:GHSA-8gxc-gmm5-cjc4</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144383&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Temporary-directory exhaustion can expose files through strict lock publication (LOW)</title>
+<link href="https://github.com/advisories/GHSA-8f2v-28m2-26xx"/>
+<id>urn:bug-hou:GHSA-8f2v-28m2-26xx</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144388&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Linux overflow UID can admit attacker-owned lock trees (LOW)</title>
+<link href="https://github.com/advisories/GHSA-7mx6-8qvh-pvc4"/>
+<id>urn:bug-hou:GHSA-7mx6-8qvh-pvc4</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144382&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal (LOW)</title>
+<link href="https://github.com/advisories/GHSA-6w8w-m5rc-xhvp"/>
+<id>urn:bug-hou:GHSA-6w8w-m5rc-xhvp</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144403&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout (LOW)</title>
+<link href="https://github.com/advisories/GHSA-6hxh-7x44-pwfg"/>
+<id>urn:bug-hou:GHSA-6hxh-7x44-pwfg</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144389&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: SoftFileLock recovery can admit two holders through a foreign-owned record (LOW)</title>
+<link href="https://github.com/advisories/GHSA-69rv-9gxw-r2jh"/>
+<id>urn:bug-hou:GHSA-69rv-9gxw-r2jh</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;gt;= 4.2.1, &amp;lt;= 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144351&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Shared-directory entries delay read-write locks beyond timeout (LOW)</title>
+<link href="https://github.com/advisories/GHSA-5qxg-3g64-7g62"/>
+<id>urn:bug-hou:GHSA-5qxg-3g64-7g62</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144338&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: Read-handle oplock stalls unrelated async tasks on Windows (LOW)</title>
+<link href="https://github.com/advisories/GHSA-57mc-wxv7-332q"/>
+<id>urn:bug-hou:GHSA-57mc-wxv7-332q</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144339&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: FileLock on Unix lets two processes hold one lock after another user removes the lock file (LOW)</title>
+<link href="https://github.com/advisories/GHSA-386w-3w6q-9c53"/>
+<id>urn:bug-hou:GHSA-386w-3w6q-9c53</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;gt;= 3.13.2, &amp;lt;= 4.2.11 → 4.2.12&lt;/p&gt;&lt;p&gt;CVE-2026-144405&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: filelock: ReadWriteLock can overwrite victim-owned files through a directory swap (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-22wc-j8c9-7gxg"/>
+<id>urn:bug-hou:GHSA-22wc-j8c9-7gxg</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144395&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] Python: openssl-encrypt sequential XOR cancels the last key-derivation stage (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-vxf9-vwp6-2w43"/>
@@ -117,243 +355,5 @@
 <id>urn:bug-hou:GHSA-f858-585q-v7xp</id>
 <updated>2026-12-02T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; FlexVizで共有や読み込みのダッシュボードの地図スタイルからXSS。HIGH&lt;br&gt;→ flexvizを0.1.0b5に更新&lt;/p&gt;&lt;p&gt;flexviz &amp;gt;= 0.1.0b1, &amp;lt;= 0.1.0b4 → 0.1.0b5&lt;/p&gt;&lt;p&gt;GHSA-f858-585q-v7xp&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-3qgw-g8j9-rcg4"/>
-<id>urn:bug-hou:GHSA-3qgw-g8j9-rcg4</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; python-semverでバージョン文字列の処理が極端に遅くなるReDoS。HIGH&lt;br&gt;→ semverを3.1.3に更新&lt;/p&gt;&lt;p&gt;semver &amp;lt;= 3.1.2 → 3.1.3&lt;/p&gt;&lt;p&gt;CVE-2026-140095&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: Malicious code in funcdesc (PyPI) (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-2cv2-jjxv-85fg"/>
-<id>urn:bug-hou:GHSA-2cv2-jjxv-85fg</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PyPIのfuncdescに悪意のあるコードが入っている。HIGH&lt;br&gt;→ funcdesc 0.2.2 / 0.2.3が入っていないか確認し、あれば削除&lt;/p&gt;&lt;p&gt;funcdesc = 0.2.2, funcdesc = 0.2.3&lt;/p&gt;&lt;p&gt;GHSA-2cv2-jjxv-85fg&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-vpgh-g3jg-ggx9"/>
-<id>urn:bug-hou:GHSA-vpgh-g3jg-ggx9</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; codebase-memory-mcpのquery_graphでスタックの範囲外書き込み。HIGH&lt;br&gt;→ codebase-memory-mcpを0.9.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0, codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-114494&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-r2qv-x3rg-p49m"/>
-<id>urn:bug-hou:GHSA-r2qv-x3rg-p49m</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。Windowsで画面のプロセス終了機能が所有者を確かめない&lt;br&gt;→ codebase-memory-mcpを0.10.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.1-rc.1 → 0.9.1-rc.1, codebase-memory-mcp &amp;lt; 0.10.0 → 0.10.0&lt;/p&gt;&lt;p&gt;CVE-2026-114497&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"/>
-<id>urn:bug-hou:GHSA-f8rf-rcrx-h6r9</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Jupyter MCP ServerでHostヘッダーの偽装により以前の修正をすり抜けるCRITICAL&lt;br&gt;→ jupyter-mcp-serverを2.1.3に更新&lt;/p&gt;&lt;p&gt;jupyter-mcp-server &amp;lt; 2.1.3 → 2.1.3&lt;/p&gt;&lt;p&gt;CVE-2026-137189&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-cjhf-76h2-4hwg"/>
-<id>urn:bug-hou:GHSA-cjhf-76h2-4hwg</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。.gitignoreの照合が極端に遅くなりインデックス作成が止まる&lt;br&gt;→ codebase-memory-mcpを0.10.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.10.0 → 0.10.0, codebase-memory-mcp &amp;lt; 0.10.0 → 0.10.0&lt;/p&gt;&lt;p&gt;CVE-2026-114499&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-8xwq-xv2x-853r"/>
-<id>urn:bug-hou:GHSA-8xwq-xv2x-853r</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; codebase-memory-mcpの取り込み処理でヒープのバッファあふれ。HIGH&lt;br&gt;→ codebase-memory-mcpを0.9.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0, codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-114495&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: PyTables: Remote code execution via auto-unpickled HDF5 attributes (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-3r7g-mq96-7hhc"/>
-<id>urn:bug-hou:GHSA-3r7g-mq96-7hhc</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PyTablesでHDF5の属性を自動でunpickleしてコード実行。利用者の少ないパッケージのCRITICAL&lt;br&gt;→ 修正版の記載なし。信頼できないHDF5ファイルを開かない&lt;/p&gt;&lt;p&gt;tables &amp;lt;= 3.11.1&lt;/p&gt;&lt;p&gt;CVE-2026-134019&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-2vj2-hwgx-6f23"/>
-<id>urn:bug-hou:GHSA-2vj2-hwgx-6f23</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。base_branchからgitのオプションを注入してプロジェクト外に書き込める&lt;br&gt;→ codebase-memory-mcpを0.9.0に更新&lt;/p&gt;&lt;p&gt;codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0, codebase-memory-mcp &amp;lt; 0.9.0 → 0.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-114496&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: soapbar: verify_envelope_bsp accepts an unauthenticated embedded certificate (signature forgery / authentication bypass) (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-859w-52fx-hcm6"/>
-<id>urn:bug-hou:GHSA-859w-52fx-hcm6</id>
-<updated>2026-11-25T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。soapbarの署名検証で埋め込み証明書を信じてしまい、署名の偽造や認証のすり抜けが起きる&lt;br&gt;→ soapbar を 0.13.0 以降に更新&lt;/p&gt;&lt;p&gt;soapbar &amp;lt; 0.13.0 → 0.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-64855&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: Inscriptis: Quadratic memory growth from sibling &lt;table&gt; elements in get_text() (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-q87h-c5m7-659j"/>
-<id>urn:bug-hou:GHSA-q87h-c5m7-659j</id>
-<updated>2026-11-21T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Inscriptisでtableが並ぶHTMLを渡すとメモリが増える。深刻度は中&lt;br&gt;→ inscriptisを2.7.6に更新&lt;/p&gt;&lt;p&gt;inscriptis &amp;gt;= 2.0.0, &amp;lt;= 2.7.5 → 2.7.6&lt;/p&gt;&lt;p&gt;CVE-2026-132277&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: AIT-GUI route chain allows unauthenticated Python execution in server process (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-jrjx-9jjw-747m"/>
-<id>urn:bug-hou:GHSA-jrjx-9jjw-747m</id>
-<updated>2026-11-21T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; AIT-GUIでログインなしにPythonを実行できるHIGH。利用者の少ないパッケージ&lt;br&gt;→ ait-guiを2.5.1に更新&lt;/p&gt;&lt;p&gt;ait-gui &amp;gt;= 1.0.0, &amp;lt;= 2.5.0 → 2.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-77309&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: memtomem-stm: Concurrent LTM recovery can duplicate reconnects or reuse a cancelled transport session (LOW)</title>
-<link href="https://github.com/advisories/GHSA-72jh-722p-rqr3"/>
-<id>urn:bug-hou:GHSA-72jh-722p-rqr3</id>
-<updated>2026-11-21T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; memtomem-stmの再接続まわりの不具合で深刻度は低&lt;br&gt;→ memtomem-stmを0.1.34に更新&lt;/p&gt;&lt;p&gt;memtomem-stm &amp;gt;= 0.1.2, &amp;lt;= 0.1.33 → 0.1.34&lt;/p&gt;&lt;p&gt;CVE-2026-77331&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: svglib: Exponential resource consumption via nested &lt;use&gt; references in svg2rlg (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-555j-qj3j-c8jv"/>
-<id>urn:bug-hou:GHSA-555j-qj3j-c8jv</id>
-<updated>2026-11-21T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; svglibで入れ子のuse参照を含むSVGを変換すると資源を使い切るHIGH&lt;br&gt;→ svglibを2.3.1に更新&lt;/p&gt;&lt;p&gt;svglib &amp;lt;= 2.3.0 → 2.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-132275&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: wcmatch: Polynomial-time ReDoS when matching untrusted names against multi-star patterns (default flags) (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-53pm-wgxf-c6qf"/>
-<id>urn:bug-hou:GHSA-53pm-wgxf-c6qf</id>
-<updated>2026-11-21T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; wcmatchで外から来た名前を照合すると処理が重くなる。深刻度は中&lt;br&gt;→ wcmatchを11.2に更新&lt;/p&gt;&lt;p&gt;wcmatch &amp;lt;= 11.1 → 11.2&lt;/p&gt;&lt;p&gt;CVE-2026-132276&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: memtomem-stm: Surfaced memory data can escape the Markdown compatibility boundary (LOW)</title>
-<link href="https://github.com/advisories/GHSA-43hx-xm7w-3mhj"/>
-<id>urn:bug-hou:GHSA-43hx-xm7w-3mhj</id>
-<updated>2026-11-21T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; memtomem-stmでMarkdownの区切りを越えてデータが出る。深刻度は低&lt;br&gt;→ memtomem-stmを0.1.34に更新&lt;/p&gt;&lt;p&gt;memtomem-stm &amp;gt;= 0.1.0, &amp;lt;= 0.1.33 → 0.1.34&lt;/p&gt;&lt;p&gt;CVE-2026-77332&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: NLTK: Uncontrolled recursion in DependencyGraph traversal causes denial of service via deep dependency chains (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-xfcv-m889-fmqg"/>
-<id>urn:bug-hou:GHSA-xfcv-m889-fmqg</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKのDependencyGraphの走査で深い再帰。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129225&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: NLTK incomplete fix: additional JVM/JAR sandbox bypass through unvalidated launcher tokens in java() command arguments (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-x8q7-6c7m-52gw"/>
-<id>urn:bug-hou:GHSA-x8q7-6c7m-52gw</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NLTKのjava()呼び出しでサンドボックス回避。Java連携を使う場合&lt;br&gt;→ nltkを3.10.4に更新&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.10.3, &amp;lt; 3.10.4 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128138&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: Mistune: Quadratic-time DoS in inline image parsing (precedence_scan) bypasses not-is-image guards (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-ww7q-mxrj-5ffg"/>
-<id>urn:bug-hou:GHSA-ww7q-mxrj-5ffg</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Mistuneの画像解析で処理が重くなりサービス停止&lt;br&gt;→ mistuneを3.3.4に更新&lt;/p&gt;&lt;p&gt;mistune &amp;lt; 3.3.4 → 3.3.4&lt;/p&gt;&lt;p&gt;CVE-2026-97699&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: NLTK: ZIP package extraction follows in-root hardlinks and overwrites files outside the NLTK data root (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-wr3g-j6qj-xpgh"/>
-<id>urn:bug-hou:GHSA-wr3g-j6qj-xpgh</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NLTKのZIP展開でデータ置き場の外のファイルを上書き&lt;br&gt;→ nltkを3.10.4に更新&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.9.4, &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128135&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: aMQTT: Denial of Service (DoS) via Memory Leak in Unmanaged QoS 2 Session Handshakes (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-wcqj-wx85-c75p"/>
-<id>urn:bug-hou:GHSA-wcqj-wx85-c75p</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; aMQTTでQoS 2のやりとりがメモリを食いつぶしサービスが止まる&lt;br&gt;→ amqttを0.12.1に更新&lt;/p&gt;&lt;p&gt;amqtt &amp;gt;= 0.11.0, &amp;lt;= 0.12.0 → 0.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-130176&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: Guard Core: Whitespace-collapse preprocessing permanently disables the CRLF-anchored http-splitting and command-injection detectors in the default detection mode (LOW)</title>
-<link href="https://github.com/advisories/GHSA-w7wg-6q7v-44f2"/>
-<id>urn:bug-hou:GHSA-w7wg-6q7v-44f2</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Guard Coreの初期設定で一部の検知が効かない。LOW&lt;/p&gt;&lt;p&gt;guard-core &amp;gt;= 1.0.0, &amp;lt; 3.13.0 → 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-129303&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: NLTK: StreamBackedCorpusView constructor os.stat leaks out-of-root file existence, size, and mtime bypassing pathsec ENFORCE (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-w674-vqhw-g3pg"/>
-<id>urn:bug-hou:GHSA-w674-vqhw-g3pg</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKで制限の外のファイルの有無やサイズが分かる。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.10.0, &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129233&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: NLTK: Uncontrolled recursion in semantic-logic type parser causes denial of service via nested type strings (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-w3pv-xfw4-ghr7"/>
-<id>urn:bug-hou:GHSA-w3pv-xfw4-ghr7</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKの意味論の型解析で深い再帰。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129226&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: Natural Language Toolkit (NLTK): Uncontrolled recursion (crash DoS) in DependencyGraph.tree()/triples() (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-rh8m-wqhc-qmrf"/>
-<id>urn:bug-hou:GHSA-rh8m-wqhc-qmrf</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NLTKのDependencyGraphで深い再帰によりクラッシュ&lt;br&gt;→ nltkを3.10.4に更新&lt;/p&gt;&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129222&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: Guard Core: Quadratic ReDoS in built-in detection pattern freezes the event loop with a single request (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-r7hm-rjvg-xx7j"/>
-<id>urn:bug-hou:GHSA-r7hm-rjvg-xx7j</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Guard Coreの検知パターンでReDoS。1回のリクエストで止まる&lt;br&gt;→ guard-coreを3.13.0に更新&lt;/p&gt;&lt;p&gt;guard-core &amp;gt;= 3.5.0, &amp;lt;= 3.12.0 → 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-129302&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: Model Context Protocol Python SDK: OAuth client could send credentials to an authorization server chosen by the MCP server (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-qx49-fqc8-xw99"/>
-<id>urn:bug-hou:GHSA-qx49-fqc8-xw99</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; MCP Python SDKのOAuthで認証情報が別のサーバーに送られる&lt;br&gt;→ mcpを1.30.0 / 2.2.0に更新&lt;/p&gt;&lt;p&gt;mcp &amp;gt;= 2.0.0a1, &amp;lt; 2.2.0 → 2.2.0, mcp &amp;gt;= 1.9.1, &amp;lt; 1.30.0 → 1.30.0&lt;/p&gt;&lt;p&gt;CVE-2026-115563&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: NLTK: Quadratic-time DoS in SeekableUnicodeStreamReader.readline on an unterminated corpus line via per-iteration full-buffer rescan (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-q4c8-9gwf-255x"/>
-<id>urn:bug-hou:GHSA-q4c8-9gwf-255x</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKの行読み込みで終わりのない行に時間がかかる。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129231&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: Mistune: Quadratic-time DoS in parse_link_href via unbounded parenthesis scan on empty-label links (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-phmp-hrw4-r36r"/>
-<id>urn:bug-hou:GHSA-phmp-hrw4-r36r</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Mistuneのリンク解析で処理が重くなりサービス停止&lt;br&gt;→ mistuneを3.3.4に更新&lt;/p&gt;&lt;p&gt;mistune &amp;lt; 3.3.4 → 3.3.4&lt;/p&gt;&lt;p&gt;CVE-2026-97698&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: Flyto2 Core: SSRF guard validates the resolved IP but connects by hostname, allowing DNS-rebinding TOCTOU (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-pfg2-w999-497v"/>
-<id>urn:bug-hou:GHSA-pfg2-w999-497v</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Flyto2 CoreのSSRF対策で確認と接続の間にすり替えできる&lt;br&gt;→ flyto-coreを2.26.8に更新&lt;/p&gt;&lt;p&gt;flyto-core &amp;lt;= 2.26.7 → 2.26.8&lt;/p&gt;&lt;p&gt;CVE-2026-77313&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: NLTK: Downloader cyclic collection indices cause an infinite closure walk (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-pcm8-fqjx-rvx8"/>
-<id>urn:bug-hou:GHSA-pcm8-fqjx-rvx8</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKのダウンローダーが循環した索引で止まらなくなる。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.6.7, &amp;lt; 3.10.4 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128140&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: Flyto2 Core: Arbitrary file write via unguarded data.*/file.* modules (incomplete fix of CVE-2026-67429) (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-p34x-fmph-9fjx"/>
-<id>urn:bug-hou:GHSA-p34x-fmph-9fjx</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Flyto2 Coreで任意のファイルを書き込める。過去の修正が不完全。CRITICAL&lt;br&gt;→ flyto-coreを2.26.8に更新&lt;/p&gt;&lt;p&gt;flyto-core &amp;lt;= 2.26.7 → 2.26.8&lt;/p&gt;&lt;p&gt;CVE-2026-77312&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: eml_parser: Algorithmic-complexity DoS (O(n^4) regex backtracking) in Received-header parsing (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-m4g8-47f9-h588"/>
-<id>urn:bug-hou:GHSA-m4g8-47f9-h588</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; eml_parserのReceivedヘッダー解析が重くなる。MEDIUM&lt;/p&gt;&lt;p&gt;eml-parser &amp;lt;= 3.0.3 → 3.0.4&lt;/p&gt;&lt;p&gt;CVE-2026-129307&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: NLTK: XMLCorpusView comment and CDATA parsing permits quadratic CPU denial of service (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-j8g8-j4j7-8j54"/>
-<id>urn:bug-hou:GHSA-j8g8-j4j7-8j54</id>
-<updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NLTKのXMLCorpusViewで処理が重くなりサービス停止&lt;br&gt;→ nltkを3.10.4に更新&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.6, &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128139&lt;/p&gt;</content>
 </entry>
 </feed>

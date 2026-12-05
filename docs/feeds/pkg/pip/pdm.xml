@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜pdm（pip）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/pdm.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/pip/pdm.xml</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>pip: PDM: A project pdm.toml can still set cache_dir, which brings back project-controlled plugin code at pdm startup (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-fv38-chg5-6pg2"/>
+<id>urn:bug-hou:GHSA-fv38-chg5-6pg2</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;pdm &amp;gt;= 2.27.0, &amp;lt; 2.29.8 → 2.29.8&lt;/p&gt;&lt;p&gt;CVE-2026-141547&lt;/p&gt;</content>
+</entry>
+</feed>

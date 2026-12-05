@@ -4,8 +4,71 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/npm.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/npm.xml</id>
-<updated>2026-12-04T00:00:00Z</updated>
+<updated>2026-12-05T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Node.js: websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-pgmr-8h6h-x8vv"/>
+<id>urn:bug-hou:GHSA-pgmr-8h6h-x8vv</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.3 → 0.8.3&lt;/p&gt;&lt;p&gt;CVE-2026-144302&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-mxfr-rg9v-vp3c"/>
+<id>urn:bug-hou:GHSA-mxfr-rg9v-vp3c</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.3 → 0.8.3&lt;/p&gt;&lt;p&gt;CVE-2026-144303&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat` (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-mp7h-j8pr-w35w"/>
+<id>urn:bug-hou:GHSA-mp7h-j8pr-w35w</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;vue-i18n &amp;gt;= 7.0.0, &amp;lt; 9.0.0, vue-i18n &amp;gt;= 9.0.0, &amp;lt;= 11.4.13 → 11.4.14, vue-i18n &amp;gt;= 12.0.0-alpha.1, &amp;lt;= 12.0.0-alpha.4 → 12.0.0-alpha.5, petite-vue-i18n &amp;gt;= 9.2.0-alpha.7, &amp;lt;= 11.4.13 → 11.4.14, petite-vue-i18n &amp;gt;= 12.0.0-alpha.1, &amp;lt;= 12.0.0-alpha.4 → 12.0.0-alpha.5, @intlify/vue-i18n-core &amp;gt;= 9.2.0-alpha.7, &amp;lt;= 11.4.13 → 11.4.14, @intlify/vue-i18n-core &amp;gt;= 12.0.0-alpha.1, &amp;lt;= 12.0.0-alpha.4 → 12.0.0-alpha.5, vue-i18n-bridge &amp;lt;= 10.0.0-alpha.1&lt;/p&gt;&lt;p&gt;CVE-2026-144409&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Socket.IO: Engine.IO DoS via memory exhaustion (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-c8pq-854x-25q2"/>
+<id>urn:bug-hou:GHSA-c8pq-854x-25q2</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;engine.io &amp;lt; 6.6.13 → 6.6.13&lt;/p&gt;&lt;p&gt;CVE-2026-144306&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-c6wh-w8c3-cv3g"/>
+<id>urn:bug-hou:GHSA-c6wh-w8c3-cv3g</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;glob &amp;lt;= 14.0.5 → 14.0.6&lt;/p&gt;&lt;p&gt;CVE-2026-144291&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-9qc3-h48f-7h96"/>
+<id>urn:bug-hou:GHSA-9qc3-h48f-7h96</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;vue-i18n = 9.14.5, vue-i18n = 10.0.8, vue-i18n &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, vue-i18n &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, petite-vue-i18n = 9.14.5, petite-vue-i18n = 10.0.8, petite-vue-i18n &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, petite-vue-i18n &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, @intlify/core-base = 9.14.5, @intlify/core-base = 10.0.8, @intlify/core-base &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, @intlify/core-base &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, @intlify/core = 9.14.5, @intlify/core = 10.0.8, @intlify/core &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, @intlify/core &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, @intlify/vue-i18n-core = 9.14.5, @intlify/vue-i18n-core = 10.0.8, @intlify/vue-i18n-core &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, @intlify/vue-i18n-core &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, @intlify/shared = 9.14.5, @intlify/shared = 10.0.8, @intlify/shared &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, @intlify/shared &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10&lt;/p&gt;&lt;p&gt;CVE-2026-144408&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-9239-v992-p74f"/>
+<id>urn:bug-hou:GHSA-9239-v992-p74f</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140229&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-786j-gfwp-vhm5"/>
+<id>urn:bug-hou:GHSA-786j-gfwp-vhm5</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;vue-i18n = 9.14.5, vue-i18n = 10.0.8, vue-i18n &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, vue-i18n &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, petite-vue-i18n = 9.14.5, petite-vue-i18n = 10.0.8, petite-vue-i18n &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, petite-vue-i18n &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, @intlify/core-base = 9.14.5, @intlify/core-base = 10.0.8, @intlify/core-base &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, @intlify/core-base &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, @intlify/core = 9.14.5, @intlify/core = 10.0.8, @intlify/core &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, @intlify/core &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, @intlify/vue-i18n-core = 9.14.5, @intlify/vue-i18n-core = 10.0.8, @intlify/vue-i18n-core &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, @intlify/vue-i18n-core &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, @intlify/shared = 9.14.5, @intlify/shared = 10.0.8, @intlify/shared &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, @intlify/shared &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13&lt;/p&gt;&lt;p&gt;CVE-2026-144406&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache (LOW)</title>
+<link href="https://github.com/advisories/GHSA-3924-r96c-gp9w"/>
+<id>urn:bug-hou:GHSA-3924-r96c-gp9w</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;minimatch &amp;gt;= 11.0.6, &amp;lt;= 11.0.9 → 11.0.10&lt;/p&gt;&lt;p&gt;CVE-2026-141514&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] Node.js: Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false` (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-xfcm-rmv3-crmq"/>
@@ -292,68 +355,5 @@
 <id>urn:bug-hou:GHSA-cf2h-pxjq-68xw</id>
 <updated>2026-12-02T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; minimatchで長いワイルドカードのパターンの処理が極端に遅くなる。11.0.0からの退行。HIGH&lt;br&gt;→ minimatchを11.0.7以降に更新&lt;/p&gt;&lt;p&gt;minimatch &amp;gt;= 11.0.0, &amp;lt;= 11.0.6 → 11.0.7&lt;/p&gt;&lt;p&gt;CVE-2026-140008&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: minimatch: minimatch.escape() output matches more or less than the literal input (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-c859-jr93-m5j4"/>
-<id>urn:bug-hou:GHSA-c859-jr93-m5j4</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; minimatch.escape()の結果が元の文字列と違うものに一致する。MEDIUM&lt;br&gt;→ minimatchを11.0.8に更新&lt;/p&gt;&lt;p&gt;minimatch &amp;gt;= 7.4.0, &amp;lt;= 11.0.7 → 11.0.8&lt;/p&gt;&lt;p&gt;CVE-2026-140006&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-c4gv-fww2-jp3r"/>
-<id>urn:bug-hou:GHSA-c4gv-fww2-jp3r</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; websocket-driverで細工したSec-WebSocket-Key1ヘッダーによるDoS。HIGH&lt;br&gt;→ websocket-driverを0.8.0に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.0 → 0.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-140003&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-9wmg-23wv-h297"/>
-<id>urn:bug-hou:GHSA-9wmg-23wv-h297</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; html-minifier(-next)のminify()で正規表現の処理が極端に遅くなる。HIGH&lt;br&gt;→ html-minifier-nextを9.1.2、html-minifierを5.0.1に更新&lt;/p&gt;&lt;p&gt;html-minifier-next &amp;lt;= 9.1.1 → 9.1.2, html-minifier &amp;gt;= 3.1.1, &amp;lt; 5.0.1 → 5.0.1&lt;/p&gt;&lt;p&gt;CVE-2026-140010&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: websocket-driver: Denial of service triggered by client sending a single pong frame (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-9g4r-f5gq-qjrr"/>
-<id>urn:bug-hou:GHSA-9g4r-f5gq-qjrr</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; websocket-driverでpongフレーム1つでDoS。HIGH&lt;br&gt;→ websocket-driverを0.8.0に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.0 → 0.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-140005&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-98v3-7xjr-fg83"/>
-<id>urn:bug-hou:GHSA-98v3-7xjr-fg83</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarの非同期展開で、リンク先が自分のパスの親子だと永久に止まる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140251&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: React Router: Cross-scheme CSRF bypass in Origin validation (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-8wpx-2pj4-ggvx"/>
-<id>urn:bug-hou:GHSA-8wpx-2pj4-ggvx</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; React RouterのOrigin確認でスキームの違いを見落としCSRF対策をすり抜け。MEDIUM&lt;br&gt;→ react-routerを7.18.3 / 8.3.1に更新&lt;/p&gt;&lt;p&gt;react-router &amp;gt;= 7.12.0, &amp;lt; 7.18.3 → 7.18.3, react-router &amp;gt;= 8.0.0, &amp;lt; 8.3.1 → 8.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-139999&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-7m2v-44vx-v55w"/>
-<id>urn:bug-hou:GHSA-7m2v-44vx-v55w</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; React Routerのredirect()でタブ文字によるオープンリダイレクト。以前の修正のすり抜け。MEDIUM&lt;br&gt;→ react-routerを7.18.3 / 8.3.1に更新&lt;/p&gt;&lt;p&gt;react-router &amp;gt;= 6.4.0, &amp;lt; 7.18.3 → 7.18.3, react-router &amp;gt;= 8.0.0, &amp;lt; 8.3.1 → 8.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-139997&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-7cfw-w2rf-f3jc"/>
-<id>urn:bug-hou:GHSA-7cfw-w2rf-f3jc</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; fast-xml-parserのXMLValidatorが既定の設定で極端に遅くなるDoS。MEDIUM&lt;br&gt;→ fast-xml-parserを5.12.1に更新&lt;/p&gt;&lt;p&gt;fast-xml-parser &amp;lt;= 5.12.0 → 5.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-141469&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-7c32-79xj-j3jp"/>
-<id>urn:bug-hou:GHSA-7c32-79xj-j3jp</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで小さなアーカイブからメモリやCPUを使い切らされる。HIGH&lt;br&gt;→ tarを8.0.2以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.2 → 8.0.2&lt;/p&gt;&lt;p&gt;CVE-2026-140240&lt;/p&gt;</content>
 </entry>
 </feed>

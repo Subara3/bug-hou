@@ -298,6 +298,686 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-jcqr-c9r9-vgjh",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144342",
+   "summary": "filelock: Read-only local account can stall strict lock acquisition on Windows",
+   "severity": "LOW",
+   "score": 2.5,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-5qxg-3g64-7g62",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144338",
+   "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+   "severity": "LOW",
+   "score": 3.3,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-fmp2-7mgr-gp5h",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144334",
+   "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+   "severity": "MEDIUM",
+   "score": 4.7,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-x9cq-qqfm-8972",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144341",
+   "summary": "filelock: Readable database oplock delays async cancellation on Windows",
+   "severity": "LOW",
+   "score": 2.5,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-x9cq-qqfm-8972",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "= 4.2.12",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-7mx6-8qvh-pvc4",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144382",
+   "summary": "filelock: Linux overflow UID can admit attacker-owned lock trees",
+   "severity": "LOW",
+   "score": 3.6,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-gqj6-5294-r46r",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144381",
+   "summary": "filelock: Strict soft lock can chmod unrelated directory",
+   "severity": "LOW",
+   "score": 3.6,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-gqj6-5294-r46r",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-hjx8-83j4-9x3q",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144353",
+   "summary": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+   "severity": "LOW",
+   "score": 3.3,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-hjx8-83j4-9x3q",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-x3f4-g3q6-f985",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144386",
+   "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+   "severity": "LOW",
+   "score": 2.5,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-x3f4-g3q6-f985",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-69rv-9gxw-r2jh",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144351",
+   "summary": "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
+   "severity": "LOW",
+   "score": 3.6,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-69rv-9gxw-r2jh",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": ">= 4.2.1, <= 4.2.12",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-gvhc-qmqx-22pq",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144350",
+   "summary": "filelock: SoftFileLock recovery can admit two holders through a live break name",
+   "severity": "LOW",
+   "score": 3.6,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-gvhc-qmqx-22pq",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": ">= 4.2.1, <= 4.2.12",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-vggp-mrgc-7g8j",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144385",
+   "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+   "severity": "LOW",
+   "score": 3.6,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-vggp-mrgc-7g8j",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-j77v-qg7h-37qr",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144387",
+   "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+   "severity": "LOW",
+   "score": 3.3,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-j77v-qg7h-37qr",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-v72p-9mx4-gh3c",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144352",
+   "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+   "severity": "LOW",
+   "score": 3.6,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-v72p-9mx4-gh3c",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-h4mc-mqxc-5vrm",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144384",
+   "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+   "severity": "LOW",
+   "score": 2.5,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-6hxh-7x44-pwfg",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144389",
+   "summary": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+   "severity": "LOW",
+   "score": 2.5,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-6hxh-7x44-pwfg",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-8f2v-28m2-26xx",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144388",
+   "summary": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+   "severity": "LOW",
+   "score": 2.5,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-8f2v-28m2-26xx",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-f37p-fqrx-f498",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144392",
+   "summary": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+   "severity": "LOW",
+   "score": 3.3,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-f37p-fqrx-f498",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-q5j8-xrw5-8mhf",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144391",
+   "summary": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
+   "severity": "LOW",
+   "score": 3.6,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-8gxc-gmm5-cjc4",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144383",
+   "summary": "filelock: Failed async release can unlock under a later holder",
+   "severity": "LOW",
+   "score": 3.6,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-jw9g-h6rh-jp8v",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144393",
+   "summary": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+   "severity": "LOW",
+   "score": 2.5,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-jw9g-h6rh-jp8v",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-6w8w-m5rc-xhvp",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144403",
+   "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+   "severity": "LOW",
+   "score": 2.5,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-6w8w-m5rc-xhvp",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-fff3-xpx8-wvvv",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144394",
+   "summary": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+   "severity": "LOW",
+   "score": 2.2,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-fff3-xpx8-wvvv",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-22wc-j8c9-7gxg",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144395",
+   "summary": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+   "severity": "MEDIUM",
+   "score": 4.4,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:H/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-22wc-j8c9-7gxg",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-qhq2-c99f-cqjv",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144404",
+   "summary": "filelock: Read-only handles can strand strict lock claims on Windows",
+   "severity": "LOW",
+   "score": 3.3,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-qhq2-c99f-cqjv",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-386w-3w6q-9c53",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144405",
+   "summary": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
+   "severity": "LOW",
+   "score": 2.5,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-386w-3w6q-9c53",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": ">= 3.13.2, <= 4.2.11",
+     "fixed": "4.2.12"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-q7gf-2v9f-xq2p",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-141548",
+   "summary": "pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
+   "severity": "LOW",
+   "score": 3.3,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-q7gf-2v9f-xq2p",
+   "kev": false,
+   "packages": [
+    {
+     "name": "pymonocypher",
+     "range": ">= 4.0.2.4, < 4.0.3.6",
+     "fixed": "4.0.3.6"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-hh7f-fmp2-c679",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-141557",
+   "summary": "Potato: SSRF protection in /api/web_agent/proxy can be bypassed with a redirect or a backslash in the URL",
+   "severity": "MEDIUM",
+   "score": 4.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-hh7f-fmp2-c679",
+   "kev": false,
+   "packages": [
+    {
+     "name": "potato-annotation",
+     "range": ">= 2.4.0, <= 2.14.0",
+     "fixed": "2.14.1"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-fv38-chg5-6pg2",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-141547",
+   "summary": "PDM: A project pdm.toml can still set cache_dir, which brings back project-controlled plugin code at pdm startup",
+   "severity": "HIGH",
+   "score": 7.0,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-fv38-chg5-6pg2",
+   "kev": false,
+   "packages": [
+    {
+     "name": "pdm",
+     "range": ">= 2.27.0, < 2.29.8",
+     "fixed": "2.29.8"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-qg3h-xpfc-449f",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144336",
+   "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+   "severity": "LOW",
+   "score": 3.3,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-qg3h-xpfc-449f",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-cx2x-xp53-fq3w",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144335",
+   "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+   "severity": "MEDIUM",
+   "score": 4.7,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-cx2x-xp53-fq3w",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-f65c-c2qh-wf3m",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144333",
+   "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+   "severity": "LOW",
+   "score": 3.3,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-f65c-c2qh-wf3m",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-c7vg-7rqj-fjhq",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144340",
+   "summary": "filelock: Untrusted lock waits can stall release of private async locks",
+   "severity": "MEDIUM",
+   "score": 4.7,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-c7vg-7rqj-fjhq",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-57mc-wxv7-332q",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144339",
+   "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
+   "severity": "LOW",
+   "score": 2.5,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-57mc-wxv7-332q",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": "< 4.3.0",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-jcf5-mpj4-xfg8",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144349",
+   "summary": "filelock: ReadWriteLock can remove unrelated empty directories",
+   "severity": "MEDIUM",
+   "score": 4.4,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-jcf5-mpj4-xfg8",
+   "kev": false,
+   "packages": [
+    {
+     "name": "filelock",
+     "range": ">= 4.2.1, <= 4.2.12",
+     "fixed": "4.3.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
    "id": "GHSA-p9g8-wvh4-2jmx",
    "ecosystem": "pip",
    "cve": "CVE-2026-74870",
@@ -1681,691 +2361,6 @@
     }
    ],
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-qx49-fqc8-xw99",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-115563",
-   "summary": "Model Context Protocol Python SDK: OAuth client could send credentials to an authorization server chosen by the MCP server",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-qx49-fqc8-xw99",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mcp",
-     "range": ">= 2.0.0a1, < 2.2.0",
-     "fixed": "2.2.0"
-    },
-    {
-     "name": "mcp",
-     "range": ">= 1.9.1, < 1.30.0",
-     "fixed": "1.30.0"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-phmp-hrw4-r36r",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-97698",
-   "summary": "Mistune: Quadratic-time DoS in parse_link_href via unbounded parenthesis scan on empty-label links",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-phmp-hrw4-r36r",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mistune",
-     "range": "< 3.3.4",
-     "fixed": "3.3.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-ww7q-mxrj-5ffg",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-97699",
-   "summary": "Mistune: Quadratic-time DoS in inline image parsing (precedence_scan) bypasses not-is-image guards",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-ww7q-mxrj-5ffg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mistune",
-     "range": "< 3.3.4",
-     "fixed": "3.3.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-56v3-jrq2-4q9m",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-77597",
-   "summary": "iSponsorBlockTV: SSRF via Malicious SSDP Response Spoofing in Local Device Discovery",
-   "severity": "LOW",
-   "score": 3.5,
-   "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-56v3-jrq2-4q9m",
-   "kev": false,
-   "packages": [
-    {
-     "name": "iSponsorBlockTV",
-     "range": "<= 2.10.0",
-     "fixed": "2.11.0"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-r7wg-f7r2-8wf7",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-76818",
-   "summary": "Axon: Download of Code Without Integrity Check in axon-mcp",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-r7wg-f7r2-8wf7",
-   "kev": false,
-   "packages": [
-    {
-     "name": "axon-mcp",
-     "range": "<= 0.1.0",
-     "fixed": null
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-pj7p-238h-76pv",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-69139",
-   "summary": "djangocms-moderation: Moderation comments disclosed to non-participant staff via the admin changelist",
-   "severity": "MEDIUM",
-   "score": 4.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-pj7p-238h-76pv",
-   "kev": false,
-   "packages": [
-    {
-     "name": "djangocms-moderation",
-     "range": "<= 2.3.0",
-     "fixed": "2.4.0"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-8776-qf3h-26r3",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-71535",
-   "summary": "Mareforma: Unsigned Claims Can Be Promoted to REPLICATED via Missing Signature Enforcement in Convergence Path",
-   "severity": "HIGH",
-   "score": 7.1,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-8776-qf3h-26r3",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mareforma",
-     "range": ">= 0.3.0, < 0.3.7",
-     "fixed": "0.3.7"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-xfq4-8hf9-5h43",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-71534",
-   "summary": "Mareforma: transparency_logged trusts the unsigned rekor block",
-   "severity": "MEDIUM",
-   "score": 6.9,
-   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-xfq4-8hf9-5h43",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mareforma",
-     "range": ">= 0.3.0, < 0.3.8",
-     "fixed": "0.3.8"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-rgg9-956j-3378",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-71500",
-   "summary": "Mareforma: invalidated claims still promote to REPLICATED",
-   "severity": "MEDIUM",
-   "score": 6.8,
-   "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:H/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-rgg9-956j-3378",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mareforma",
-     "range": ">= 0.3.0, < 0.3.8",
-     "fixed": "0.3.8"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-hxh5-gp44-rc6p",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-71536",
-   "summary": "Mareforma: verify_bundle never checks a per-claim signature",
-   "severity": "HIGH",
-   "score": 7.0,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:H/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-hxh5-gp44-rc6p",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mareforma",
-     "range": ">= 0.3.0, < 0.3.8",
-     "fixed": "0.3.8"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-m29v-3g7g-9c63",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-71533",
-   "summary": "Mareforma: search_claims skips verify-on-read, serving forged rows",
-   "severity": "MEDIUM",
-   "score": 6.8,
-   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-m29v-3g7g-9c63",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mareforma",
-     "range": "= 0.3.7",
-     "fixed": "0.3.8"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-vf85-8ff2-3r9w",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-69131",
-   "summary": "django-filer: Missing per-object authorization on `discard` and `edit_redirect` version transitions",
-   "severity": "MEDIUM",
-   "score": 4.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
-   "published": "2026-11-18",
-   "url": "https://github.com/advisories/GHSA-vf85-8ff2-3r9w",
-   "kev": false,
-   "packages": [
-    {
-     "name": "django-filer",
-     "range": "<= 3.4.4",
-     "fixed": "3.5.0"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-5g9x-qwh5-33x4",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-69138",
-   "summary": "djangocms-versioning: Authorization Bypass Through User-Controlled Key and Missing Authorization",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H",
-   "published": "2026-11-18",
-   "url": "https://github.com/advisories/GHSA-5g9x-qwh5-33x4",
-   "kev": false,
-   "packages": [
-    {
-     "name": "djangocms-versioning",
-     "range": "<= 2.6.0",
-     "fixed": "2.6.1"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-v858-xh7w-8jr5",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-63634",
-   "summary": "pympp allows excessive sponsored transaction fees through padded calldata",
-   "severity": "MEDIUM",
-   "score": 6.9,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-11-17",
-   "url": "https://github.com/advisories/GHSA-v858-xh7w-8jr5",
-   "kev": false,
-   "packages": [
-    {
-     "name": "pympp",
-     "range": "< 0.9.1",
-     "fixed": "0.9.1"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-gfv3-m769-5xm3",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-53998",
-   "summary": "Phoenix: Format String Injection in applyChatTemplate",
-   "severity": "CRITICAL",
-   "score": 10.0,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
-   "published": "2026-11-17",
-   "url": "https://github.com/advisories/GHSA-gfv3-m769-5xm3",
-   "kev": false,
-   "packages": [
-    {
-     "name": "arize-phoenix",
-     "range": ">= 13.0.0, < 15.7.0",
-     "fixed": "15.7.0"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-8cgq-x343-p74c",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129301",
-   "summary": "mail-parser: One hostile attachment aborts `write_attachments()` and silently drops the rest of the batch",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-8cgq-x343-p74c",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mail-parser",
-     "range": ">= 4.6.0, < 4.6.3",
-     "fixed": "4.6.3"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-xhrq-2mqv-q8wx",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129300",
-   "summary": "mail-parser: Uncaught `OverflowError` / `OSError` on an out-of-range `Received` date",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-xhrq-2mqv-q8wx",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mail-parser",
-     "range": ">= 3.7.0, < 4.6.3",
-     "fixed": "4.6.3"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-24mq-4vc6-2prf",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129299",
-   "summary": "mail-parser: Uncaught exceptions and silent header loss in mail-parser on attacker-controlled input",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-24mq-4vc6-2prf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mail-parser",
-     "range": "<= 4.6.1",
-     "fixed": "4.6.2"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-72px-j8gh-p79x",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129297",
-   "summary": "mail-parser: Sender IP address spoofing in get_server_ipaddress()",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-72px-j8gh-p79x",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mail-parser",
-     "range": "<= 4.6.1",
-     "fixed": "4.6.2"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-r7w7-vpq8-c5vv",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129295",
-   "summary": "mail-parser is vulnerable to polynomial ReDoS in email header parsing",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-r7w7-vpq8-c5vv",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mail-parser",
-     "range": ">= 4.2.0, < 4.6.1",
-     "fixed": "4.6.1"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-fr3h-cpq2-9496",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129296",
-   "summary": "mail-parser: Path Traversal vulnerability in attachment extraction",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-fr3h-cpq2-9496",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mail-parser",
-     "range": ">= 3.8.0, < 4.6.0",
-     "fixed": "4.6.0"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-259w-wmqg-fp76",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-86046",
-   "summary": "termux-sync: Arbitrary file write during restore via attacker-controlled manifest source path",
-   "severity": "HIGH",
-   "score": 7.1,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-259w-wmqg-fp76",
-   "kev": false,
-   "packages": [
-    {
-     "name": "termux-sync",
-     "range": "<= 1.2.3",
-     "fixed": "1.2.4"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-7mxv-7h3q-9324",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128134",
-   "summary": "NLTK dot2img runs Graphviz 'dot' without the trusted-exec chokepoint, enabling local code execution via a writable PATH element",
-   "severity": "HIGH",
-   "score": 7.8,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-7mxv-7h3q-9324",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-jm3w-gw2p-xjfj",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128124",
-   "summary": "AIOHTTP: Event loop stall in add_domain() wildcard matching",
-   "severity": "HIGH",
-   "score": 8.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-jm3w-gw2p-xjfj",
-   "kev": false,
-   "packages": [
-    {
-     "name": "aiohttp",
-     "range": "<= 3.14.3",
-     "fixed": "3.14.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-5pv8-vvhc-h7jv",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128125",
-   "summary": "AIOHTTP: Unbounded cookie storage in client CookieJar",
-   "severity": "MEDIUM",
-   "score": 6.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-5pv8-vvhc-h7jv",
-   "kev": false,
-   "packages": [
-    {
-     "name": "aiohttp",
-     "range": "<= 3.14.3",
-     "fixed": "3.14.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-xgw8-8ccx-rmqh",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128126",
-   "summary": "AIOHTTP: Too many URL-encoded form fields block the event loop",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-xgw8-8ccx-rmqh",
-   "kev": false,
-   "packages": [
-    {
-     "name": "aiohttp",
-     "range": "<= 3.14.3",
-     "fixed": "3.14.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-24c4-3p7v-29cm",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128127",
-   "summary": "AIOHTTP: Base64 multipart parts bypass client_max_size",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-24c4-3p7v-29cm",
-   "kev": false,
-   "packages": [
-    {
-     "name": "aiohttp",
-     "range": "<= 3.14.3",
-     "fixed": "3.14.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-3rp8-rxj8-mvjw",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128128",
-   "summary": "AIOHTTP: WebSocket max_msg_size bypass via integer overflow",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-3rp8-rxj8-mvjw",
-   "kev": false,
-   "packages": [
-    {
-     "name": "aiohttp",
-     "range": "<= 3.14.3",
-     "fixed": "3.14.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-pw86-h8fm-j323",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128129",
-   "summary": "AIOHTTP: Unbounded buffering of data received during an upgrade request",
-   "severity": "HIGH",
-   "score": 8.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-pw86-h8fm-j323",
-   "kev": false,
-   "packages": [
-    {
-     "name": "aiohttp",
-     "range": "<= 3.14.3",
-     "fixed": "3.14.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-28qf-cpwq-vmc2",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128130",
-   "summary": "AIOHTTP: Pure-Python parser request replay and buffer growth behind a declined upgrade",
-   "severity": "HIGH",
-   "score": 8.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-28qf-cpwq-vmc2",
-   "kev": false,
-   "packages": [
-    {
-     "name": "aiohttp",
-     "range": "<= 3.14.3",
-     "fixed": "3.14.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-h4cc-hm5h-fmm9",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128131",
-   "summary": "AIOHTTP: Concatenated compressed streams cause excessive CPU use",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-h4cc-hm5h-fmm9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "aiohttp",
-     "range": "<= 3.14.3",
-     "fixed": "3.14.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-5rmc-48h2-hvcm",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128132",
-   "summary": "AIOHTTP: WebSocket receive queue limits bypassed by small or compressed messages",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-5rmc-48h2-hvcm",
-   "kev": false,
-   "packages": [
-    {
-     "name": "aiohttp",
-     "range": "<= 3.14.3",
-     "fixed": "3.14.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-xmfg-f9cm-w86q",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-126302",
-   "summary": "NLTK: Symlink escape in chat80.sql_query bypasses the pathsec data-root sandbox to read out-of-root SQLite databases",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-xmfg-f9cm-w86q",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": ">= 3.9.4, <= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "GHSA-59f9-gqg8-mqpj",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-126296",
-   "summary": "NLTK: Path Traversal in save_maxent_params / load_maxent_params Allow Arbitrary File READ/WRITE",
-   "severity": "MEDIUM",
-   "score": 6.3,
-   "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-59f9-gqg8-mqpj",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-16"
   }
  ],
  "eol": {

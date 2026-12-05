@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T20:53:58Z",
+ "updated_at": "2026-12-05T07:51:16Z",
  "items": {
   "CVE-2025-1218": {
    "u": "later",
@@ -1123,6 +1123,17 @@
    "epss": 0.0039,
    "pct": 0.3576
   },
+  "GHSA-22wc-j8c9-7gxg": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.002,
+   "pct": 0.1065
+  },
   "GHSA-23w9-4pg3-xwm3": {
    "u": "later",
    "exp": "none",
@@ -1131,28 +1142,6 @@
    "auto_src": "CVSS",
    "imp": "partial",
    "imp_src": "CVSS"
-  },
-  "GHSA-24c4-3p7v-29cm": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0081,
-   "pct": 0.5817
-  },
-  "GHSA-24mq-4vc6-2prf": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0036,
-   "pct": 0.312
   },
   "GHSA-24pw-rf5p-mgp7": {
    "u": "later",
@@ -1175,17 +1164,6 @@
    "imp_src": "CISA",
    "epss": 0.0035,
    "pct": 0.3048
-  },
-  "GHSA-259w-wmqg-fp76": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0027,
-   "pct": 0.1975
   },
   "GHSA-25mm-r35j-6hgm": {
    "u": "later",
@@ -1219,17 +1197,6 @@
    "imp_src": "CISA",
    "epss": 0.0083,
    "pct": 0.5899
-  },
-  "GHSA-28qf-cpwq-vmc2": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0059,
-   "pct": 0.4938
   },
   "GHSA-298x-3jqf-3wvc": {
    "u": "later",
@@ -1410,6 +1377,28 @@
    "epss": 0.0077,
    "pct": 0.5695
   },
+  "GHSA-386w-3w6q-9c53": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0017,
+   "pct": 0.0613
+  },
+  "GHSA-3924-r96c-gp9w": {
+   "u": "later",
+   "exp": "poc",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0057,
+   "pct": 0.4891
+  },
   "GHSA-3g82-77xr-68x5": {
    "u": "soon",
    "exp": "poc",
@@ -1506,17 +1495,6 @@
    "auto_src": "CVSS",
    "imp": "partial",
    "imp_src": "CVSS"
-  },
-  "GHSA-3rp8-rxj8-mvjw": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0059,
-   "pct": 0.4938
   },
   "GHSA-3wwj-8j6r-q339": {
    "u": "later",
@@ -1617,15 +1595,6 @@
    "epss": 0.0027,
    "pct": 0.1958
   },
-  "GHSA-4rj4-rcrq-gr92": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "",
-   "auto": "no",
-   "auto_src": "CVSS",
-   "imp": "partial",
-   "imp_src": "CVSS"
-  },
   "GHSA-53pg-5qp8-mhvr": {
    "u": "later",
    "exp": "poc",
@@ -1670,7 +1639,7 @@
    "epss": 0.0021,
    "pct": 0.112
   },
-  "GHSA-56v3-jrq2-4q9m": {
+  "GHSA-57mc-wxv7-332q": {
    "u": "later",
    "exp": "none",
    "exp_src": "CISA",
@@ -1678,10 +1647,10 @@
    "auto_src": "CISA",
    "imp": "partial",
    "imp_src": "CISA",
-   "epss": 0.0019,
-   "pct": 0.0948
+   "epss": 0.0026,
+   "pct": 0.1905
   },
-  "GHSA-59f9-gqg8-mqpj": {
+  "GHSA-5gvf-7wqf-r4cv": {
    "u": "later",
    "exp": "poc",
    "exp_src": "CISA",
@@ -1689,28 +1658,6 @@
    "auto_src": "CISA",
    "imp": "partial",
    "imp_src": "CISA",
-   "epss": 0.0038,
-   "pct": 0.3366
-  },
-  "GHSA-5g9x-qwh5-33x4": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0047,
-   "pct": 0.4235
-  },
-  "GHSA-5gvf-7wqf-r4cv": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "",
-   "auto": "no",
-   "auto_src": "CVSS",
-   "imp": "partial",
-   "imp_src": "CVSS",
    "epss": 0.0039,
    "pct": 0.3516
   },
@@ -1724,17 +1671,6 @@
    "imp_src": "CISA",
    "epss": 0.0027,
    "pct": 0.209
-  },
-  "GHSA-5pv8-vvhc-h7jv": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0052,
-   "pct": 0.4548
   },
   "GHSA-5qr3-w62x-jmwx": {
    "u": "soon",
@@ -1758,16 +1694,16 @@
     }
    ]
   },
-  "GHSA-5rmc-48h2-hvcm": {
+  "GHSA-5qxg-3g64-7g62": {
    "u": "later",
    "exp": "none",
    "exp_src": "CISA",
-   "auto": "yes",
+   "auto": "no",
    "auto_src": "CISA",
    "imp": "partial",
    "imp_src": "CISA",
-   "epss": 0.0061,
-   "pct": 0.5077
+   "epss": 0.0028,
+   "pct": 0.215
   },
   "GHSA-5w3m-mfwg-9f8r": {
    "u": "later",
@@ -1868,6 +1804,17 @@
    "epss": 0.0037,
    "pct": 0.3347
   },
+  "GHSA-69rv-9gxw-r2jh": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.002,
+   "pct": 0.1095
+  },
   "GHSA-6fxm-h49m-4fg3": {
    "u": "soon",
    "exp": "poc",
@@ -1878,6 +1825,17 @@
    "imp_src": "CISA",
    "epss": 0.0088,
    "pct": 0.6034
+  },
+  "GHSA-6hxh-7x44-pwfg": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0021,
+   "pct": 0.1168
   },
   "GHSA-6jcc-5g8w-32mx": {
    "u": "later",
@@ -1934,7 +1892,7 @@
    "epss": 0.0038,
    "pct": 0.3465
   },
-  "GHSA-6wwr-g865-f46r": {
+  "GHSA-6w8w-m5rc-xhvp": {
    "u": "later",
    "exp": "none",
    "exp_src": "",
@@ -1942,8 +1900,31 @@
    "auto_src": "CVSS",
    "imp": "partial",
    "imp_src": "CVSS",
+   "epss": 0.0018,
+   "pct": 0.0761
+  },
+  "GHSA-6wwr-g865-f46r": {
+   "u": "soon",
+   "exp": "poc",
+   "exp_src": "CISA",
+   "auto": "yes",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
    "epss": 0.0092,
-   "pct": 0.6144
+   "pct": 0.6144,
+   "hist": [
+    {
+     "at": "2026-12-05",
+     "from": "later",
+     "to": "soon",
+     "why": [
+      "exp:none>poc",
+      "auto:no>yes"
+     ],
+     "src": "CISA"
+    }
+   ]
   },
   "GHSA-72fp-85cc-g945": {
    "u": "later",
@@ -1967,27 +1948,27 @@
    "epss": 0.0027,
    "pct": 0.2086
   },
-  "GHSA-72px-j8gh-p79x": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.002,
-   "pct": 0.1066
-  },
   "GHSA-743w-g9pf-8p94": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "",
+   "u": "soon",
+   "exp": "poc",
+   "exp_src": "CISA",
    "auto": "no",
-   "auto_src": "CVSS",
+   "auto_src": "CISA",
    "imp": "total",
-   "imp_src": "CVSS",
+   "imp_src": "CISA",
    "epss": 0.0087,
-   "pct": 0.6015
+   "pct": 0.6015,
+   "hist": [
+    {
+     "at": "2026-12-05",
+     "from": "later",
+     "to": "soon",
+     "why": [
+      "exp:none>poc"
+     ],
+     "src": "CISA"
+    }
+   ]
   },
   "GHSA-7487-9gcw-9w8w": {
    "u": "later",
@@ -2000,16 +1981,16 @@
    "epss": 0.0052,
    "pct": 0.4585
   },
-  "GHSA-7589-6fvf-x4pw": {
+  "GHSA-786j-gfwp-vhm5": {
    "u": "later",
-   "exp": "none",
+   "exp": "poc",
    "exp_src": "CISA",
-   "auto": "yes",
+   "auto": "no",
    "auto_src": "CISA",
    "imp": "partial",
    "imp_src": "CISA",
-   "epss": 0.0049,
-   "pct": 0.4367
+   "epss": 0.0065,
+   "pct": 0.5243
   },
   "GHSA-78g8-vm3p-97c6": {
    "u": "later",
@@ -2066,16 +2047,16 @@
    "epss": 0.0097,
    "pct": 0.6325
   },
-  "GHSA-7mxv-7h3q-9324": {
-   "u": "soon",
-   "exp": "poc",
-   "exp_src": "CISA",
+  "GHSA-7mx6-8qvh-pvc4": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "",
    "auto": "no",
-   "auto_src": "CISA",
-   "imp": "total",
-   "imp_src": "CISA",
-   "epss": 0.0022,
-   "pct": 0.1406
+   "auto_src": "CVSS",
+   "imp": "partial",
+   "imp_src": "CVSS",
+   "epss": 0.0019,
+   "pct": 0.0869
   },
   "GHSA-7pv3-g7fw-7xhq": {
    "u": "later",
@@ -2087,17 +2068,6 @@
    "imp_src": "CISA",
    "epss": 0.006,
    "pct": 0.499
-  },
-  "GHSA-7qx7-33qx-rqx2": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0044,
-   "pct": 0.4039
   },
   "GHSA-7w94-hxwm-gg99": {
    "u": "soon",
@@ -2143,17 +2113,6 @@
    "epss": 0.0028,
    "pct": 0.2223
   },
-  "GHSA-833v-v58w-294h": {
-   "u": "soon",
-   "exp": "poc",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "total",
-   "imp_src": "CISA",
-   "epss": 0.0022,
-   "pct": 0.1352
-  },
   "GHSA-859w-52fx-hcm6": {
    "u": "later",
    "exp": "none",
@@ -2187,17 +2146,6 @@
     }
    ]
   },
-  "GHSA-8776-qf3h-26r3": {
-   "u": "later",
-   "exp": "poc",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0015,
-   "pct": 0.0419
-  },
   "GHSA-8846-p9w9-5frf": {
    "u": "later",
    "exp": "none",
@@ -2209,16 +2157,16 @@
    "epss": 0.0054,
    "pct": 0.4708
   },
-  "GHSA-8cgq-x343-p74c": {
+  "GHSA-8f2v-28m2-26xx": {
    "u": "later",
    "exp": "none",
    "exp_src": "CISA",
-   "auto": "yes",
+   "auto": "no",
    "auto_src": "CISA",
    "imp": "partial",
    "imp_src": "CISA",
-   "epss": 0.0036,
-   "pct": 0.3198
+   "epss": 0.0022,
+   "pct": 0.1256
   },
   "GHSA-8f3c-h6mw-83ch": {
    "u": "later",
@@ -2239,6 +2187,17 @@
    "imp_src": "CISA",
    "epss": 0.0034,
    "pct": 0.2905
+  },
+  "GHSA-8gxc-gmm5-cjc4": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0021,
+   "pct": 0.1129
   },
   "GHSA-8h64-cpq2-9h2g": {
    "u": "later",
@@ -2316,6 +2275,17 @@
    "imp_src": "CISA",
    "epss": 0.0024,
    "pct": 0.1572
+  },
+  "GHSA-9239-v992-p74f": {
+   "u": "later",
+   "exp": "poc",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.008,
+   "pct": 0.579
   },
   "GHSA-94h2-9755-qfgp": {
    "u": "later",
@@ -2402,6 +2372,17 @@
    "imp_src": "CISA",
    "epss": 0.0065,
    "pct": 0.5245
+  },
+  "GHSA-9qc3-h48f-7h96": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "",
+   "auto": "yes",
+   "auto_src": "CVSS",
+   "imp": "partial",
+   "imp_src": "CVSS",
+   "epss": 0.0049,
+   "pct": 0.4379
   },
   "GHSA-9wmg-23wv-h297": {
    "u": "soon",
@@ -2522,6 +2503,17 @@
    "epss": 0.0035,
    "pct": 0.309
   },
+  "GHSA-c6wh-w8c3-cv3g": {
+   "u": "later",
+   "exp": "poc",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.009,
+   "pct": 0.6101
+  },
   "GHSA-c76g-9c4c-gxrw": {
    "u": "later",
    "exp": "poc",
@@ -2553,6 +2545,17 @@
    "epss": 0.0023,
    "pct": 0.1449
   },
+  "GHSA-c7vg-7rqj-fjhq": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "",
+   "auto": "no",
+   "auto_src": "CVSS",
+   "imp": "partial",
+   "imp_src": "CVSS",
+   "epss": 0.0021,
+   "pct": 0.1213
+  },
   "GHSA-c859-jr93-m5j4": {
    "u": "later",
    "exp": "poc",
@@ -2563,6 +2566,17 @@
    "imp_src": "CISA",
    "epss": 0.0043,
    "pct": 0.3909
+  },
+  "GHSA-c8pq-854x-25q2": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "yes",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0081,
+   "pct": 0.5828
   },
   "GHSA-c94f-87xg-65wf": {
    "u": "later",
@@ -2688,11 +2702,11 @@
   "GHSA-cq3g-fj94-c8p3": {
    "u": "later",
    "exp": "none",
-   "exp_src": "",
+   "exp_src": "CISA",
    "auto": "no",
-   "auto_src": "CVSS",
+   "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CVSS",
+   "imp_src": "CISA",
    "epss": 0.0043,
    "pct": 0.3878
   },
@@ -2729,6 +2743,17 @@
    "epss": 0.0054,
    "pct": 0.468
   },
+  "GHSA-cx2x-xp53-fq3w": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0027,
+   "pct": 0.2017
+  },
   "GHSA-f2h2-f4fc-p978": {
    "u": "soon",
    "exp": "poc",
@@ -2740,7 +2765,29 @@
    "epss": 0.0054,
    "pct": 0.4671
   },
-  "GHSA-f3mh-rxg3-f5g2": {
+  "GHSA-f37p-fqrx-f498": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "",
+   "auto": "no",
+   "auto_src": "CVSS",
+   "imp": "partial",
+   "imp_src": "CVSS",
+   "epss": 0.0016,
+   "pct": 0.0564
+  },
+  "GHSA-f3ph-5p6j-34xr": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "yes",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.004,
+   "pct": 0.3587
+  },
+  "GHSA-f65c-c2qh-wf3m": {
    "u": "later",
    "exp": "none",
    "exp_src": "CISA",
@@ -2748,19 +2795,8 @@
    "auto_src": "CISA",
    "imp": "partial",
    "imp_src": "CISA",
-   "epss": 0.0041,
-   "pct": 0.372
-  },
-  "GHSA-f3ph-5p6j-34xr": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "",
-   "auto": "yes",
-   "auto_src": "CVSS",
-   "imp": "partial",
-   "imp_src": "CVSS",
-   "epss": 0.004,
-   "pct": 0.3587
+   "epss": 0.0028,
+   "pct": 0.215
   },
   "GHSA-f858-585q-v7xp": {
    "u": "later",
@@ -2782,18 +2818,7 @@
    "epss": 0.0044,
    "pct": 0.4015
   },
-  "GHSA-ffhw-4r4q-5cwv": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "",
-   "auto": "no",
-   "auto_src": "CVSS",
-   "imp": "partial",
-   "imp_src": "CVSS",
-   "epss": 0.0044,
-   "pct": 0.3984
-  },
-  "GHSA-fr3h-cpq2-9496": {
+  "GHSA-fff3-xpx8-wvvv": {
    "u": "later",
    "exp": "none",
    "exp_src": "CISA",
@@ -2801,8 +2826,54 @@
    "auto_src": "CISA",
    "imp": "partial",
    "imp_src": "CISA",
-   "epss": 0.0056,
-   "pct": 0.4797
+   "epss": 0.0022,
+   "pct": 0.1324
+  },
+  "GHSA-ffhw-4r4q-5cwv": {
+   "u": "soon",
+   "exp": "poc",
+   "exp_src": "CISA",
+   "auto": "yes",
+   "auto_src": "CISA",
+   "imp": "total",
+   "imp_src": "CISA",
+   "epss": 0.0044,
+   "pct": 0.3984,
+   "hist": [
+    {
+     "at": "2026-12-05",
+     "from": "later",
+     "to": "soon",
+     "why": [
+      "exp:none>poc",
+      "auto:no>yes",
+      "imp:partial>total"
+     ],
+     "src": "CISA"
+    }
+   ]
+  },
+  "GHSA-fmp2-7mgr-gp5h": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "",
+   "auto": "no",
+   "auto_src": "CVSS",
+   "imp": "partial",
+   "imp_src": "CVSS",
+   "epss": 0.0021,
+   "pct": 0.1213
+  },
+  "GHSA-fv38-chg5-6pg2": {
+   "u": "soon",
+   "exp": "poc",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "total",
+   "imp_src": "CISA",
+   "epss": 0.0047,
+   "pct": 0.4234
   },
   "GHSA-g58v-j9g9-5gfg": {
    "u": "later",
@@ -2825,17 +2896,6 @@
    "imp_src": "CISA",
    "epss": 0.0177,
    "pct": 0.7887
-  },
-  "GHSA-gfv3-m769-5xm3": {
-   "u": "soon",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "total",
-   "imp_src": "CISA",
-   "epss": 0.0172,
-   "pct": 0.7826
   },
   "GHSA-ghv9-86vm-4v8m": {
    "u": "later",
@@ -2870,7 +2930,18 @@
    "epss": 0.0039,
    "pct": 0.3557
   },
-  "GHSA-gvpq-g4gw-8p4x": {
+  "GHSA-gqj6-5294-r46r": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0024,
+   "pct": 0.161
+  },
+  "GHSA-gvhc-qmqx-22pq": {
    "u": "later",
    "exp": "none",
    "exp_src": "",
@@ -2878,6 +2949,17 @@
    "auto_src": "CVSS",
    "imp": "partial",
    "imp_src": "CVSS",
+   "epss": 0.0015,
+   "pct": 0.0427
+  },
+  "GHSA-gvpq-g4gw-8p4x": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
    "epss": 0.0059,
    "pct": 0.4939
   },
@@ -2925,16 +3007,16 @@
    "epss": 0.0054,
    "pct": 0.4707
   },
-  "GHSA-h4cc-hm5h-fmm9": {
+  "GHSA-h4mc-mqxc-5vrm": {
    "u": "later",
    "exp": "none",
    "exp_src": "CISA",
-   "auto": "yes",
+   "auto": "no",
    "auto_src": "CISA",
    "imp": "partial",
    "imp_src": "CISA",
-   "epss": 0.007,
-   "pct": 0.547
+   "epss": 0.0021,
+   "pct": 0.1107
   },
   "GHSA-h57j-5f5m-789v": {
    "u": "later",
@@ -2967,16 +3049,39 @@
    "epss": 0.0059,
    "pct": 0.4965
   },
-  "GHSA-hhp5-vh47-5858": {
+  "GHSA-hh7f-fmp2-c679": {
    "u": "later",
-   "exp": "none",
-   "exp_src": "",
+   "exp": "poc",
+   "exp_src": "CISA",
    "auto": "no",
-   "auto_src": "CVSS",
+   "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CVSS",
+   "imp_src": "CISA",
+   "epss": 0.0057,
+   "pct": 0.4891
+  },
+  "GHSA-hhp5-vh47-5858": {
+   "u": "soon",
+   "exp": "poc",
+   "exp_src": "CISA",
+   "auto": "yes",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
    "epss": 0.006,
-   "pct": 0.5039
+   "pct": 0.5039,
+   "hist": [
+    {
+     "at": "2026-12-05",
+     "from": "later",
+     "to": "soon",
+     "why": [
+      "exp:none>poc",
+      "auto:no>yes"
+     ],
+     "src": "CISA"
+    }
+   ]
   },
   "GHSA-hj9c-qx2w-g7mh": {
    "u": "later",
@@ -2988,6 +3093,17 @@
    "imp_src": "CISA",
    "epss": 0.0046,
    "pct": 0.4173
+  },
+  "GHSA-hjx8-83j4-9x3q": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0024,
+   "pct": 0.1684
   },
   "GHSA-hjxg-4v29-j33c": {
    "u": "later",
@@ -3069,11 +3185,11 @@
   "GHSA-hv67-wfqj-w9xv": {
    "u": "later",
    "exp": "none",
-   "exp_src": "",
+   "exp_src": "CISA",
    "auto": "no",
-   "auto_src": "CVSS",
+   "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CVSS",
+   "imp_src": "CISA",
    "epss": 0.003,
    "pct": 0.2429
   },
@@ -3099,17 +3215,6 @@
    "epss": 0.0043,
    "pct": 0.3891
   },
-  "GHSA-hxh5-gp44-rc6p": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0024,
-   "pct": 0.1639
-  },
   "GHSA-j44m-77cc-p3cc": {
    "u": "soon",
    "exp": "poc",
@@ -3131,6 +3236,17 @@
      "src": "CISA"
     }
    ]
+  },
+  "GHSA-j77v-qg7h-37qr": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0028,
+   "pct": 0.2151
   },
   "GHSA-j79f-jrwm-2f2h": {
    "u": "later",
@@ -3176,7 +3292,7 @@
     }
    ]
   },
-  "GHSA-jm3w-gw2p-xjfj": {
+  "GHSA-jcf5-mpj4-xfg8": {
    "u": "later",
    "exp": "none",
    "exp_src": "CISA",
@@ -3184,8 +3300,19 @@
    "auto_src": "CISA",
    "imp": "partial",
    "imp_src": "CISA",
-   "epss": 0.0072,
-   "pct": 0.5525
+   "epss": 0.0028,
+   "pct": 0.215
+  },
+  "GHSA-jcqr-c9r9-vgjh": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0026,
+   "pct": 0.1905
   },
   "GHSA-jmj2-9c5q-vw73": {
    "u": "later",
@@ -3209,6 +3336,17 @@
    "epss": 0.0105,
    "pct": 0.654
   },
+  "GHSA-jw9g-h6rh-jp8v": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0018,
+   "pct": 0.0761
+  },
   "GHSA-jwgx-mp9m-jwcr": {
    "u": "soon",
    "exp": "poc",
@@ -3228,29 +3366,6 @@
    "auto_src": "CVSS",
    "imp": "total",
    "imp_src": "CVSS"
-  },
-  "GHSA-m29v-3g7g-9c63": {
-   "u": "soon",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "total",
-   "imp_src": "CISA",
-   "epss": 0.001,
-   "pct": 0.0099,
-   "hist": [
-    {
-     "at": "2026-11-24",
-     "from": "later",
-     "to": "soon",
-     "why": [
-      "auto:no>yes",
-      "imp:partial>total"
-     ],
-     "src": ""
-    }
-   ]
   },
   "GHSA-m4g8-47f9-h588": {
    "u": "later",
@@ -3328,15 +3443,28 @@
    "pct": 0.2148
   },
   "GHSA-mhqm-9wj8-w7r4": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "",
-   "auto": "no",
-   "auto_src": "CVSS",
-   "imp": "partial",
-   "imp_src": "CVSS",
+   "u": "soon",
+   "exp": "poc",
+   "exp_src": "CISA",
+   "auto": "yes",
+   "auto_src": "CISA",
+   "imp": "total",
+   "imp_src": "CISA",
    "epss": 0.0092,
-   "pct": 0.6144
+   "pct": 0.6144,
+   "hist": [
+    {
+     "at": "2026-12-05",
+     "from": "later",
+     "to": "soon",
+     "why": [
+      "exp:none>poc",
+      "auto:no>yes",
+      "imp:partial>total"
+     ],
+     "src": "CISA"
+    }
+   ]
   },
   "GHSA-mjj8-rxh9-q8f5": {
    "u": "later",
@@ -3348,6 +3476,17 @@
    "imp_src": "CISA",
    "epss": 0.0063,
    "pct": 0.5151
+  },
+  "GHSA-mp7h-j8pr-w35w": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "yes",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0062,
+   "pct": 0.5108
   },
   "GHSA-mpg7-vg3p-wc3m": {
    "u": "later",
@@ -3382,16 +3521,16 @@
    "epss": 0.0057,
    "pct": 0.4884
   },
-  "GHSA-mx6p-3fg7-v6pj": {
+  "GHSA-mxfr-rg9v-vp3c": {
    "u": "soon",
    "exp": "poc",
    "exp_src": "CISA",
-   "auto": "no",
+   "auto": "yes",
    "auto_src": "CISA",
-   "imp": "total",
+   "imp": "partial",
    "imp_src": "CISA",
-   "epss": 0.0061,
-   "pct": 0.5046
+   "epss": 0.0092,
+   "pct": 0.6152
   },
   "GHSA-p34x-fmph-9fjx": {
    "u": "soon",
@@ -3470,17 +3609,6 @@
    "epss": 0.0019,
    "pct": 0.0875
   },
-  "GHSA-pc58-hwjq-p385": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0048,
-   "pct": 0.4299
-  },
   "GHSA-pcm8-fqjx-rvx8": {
    "u": "later",
    "exp": "poc",
@@ -3503,6 +3631,17 @@
    "epss": 0.003,
    "pct": 0.2397
   },
+  "GHSA-pgmr-8h6h-x8vv": {
+   "u": "soon",
+   "exp": "poc",
+   "exp_src": "CISA",
+   "auto": "yes",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0092,
+   "pct": 0.6152
+  },
   "GHSA-ph3c-p786-j4rp": {
    "u": "later",
    "exp": "poc",
@@ -3514,17 +3653,6 @@
    "epss": 0.0089,
    "pct": 0.6058
   },
-  "GHSA-phmp-hrw4-r36r": {
-   "u": "soon",
-   "exp": "poc",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0059,
-   "pct": 0.4971
-  },
   "GHSA-pj28-6c95-2682": {
    "u": "later",
    "exp": "none",
@@ -3535,17 +3663,6 @@
    "imp_src": "CISA",
    "epss": 0.006,
    "pct": 0.5039
-  },
-  "GHSA-pj7p-238h-76pv": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0028,
-   "pct": 0.2157
   },
   "GHSA-pr4x-6fj4-gm4h": {
    "u": "later",
@@ -3580,17 +3697,6 @@
    "epss": 0.0094,
    "pct": 0.6212
   },
-  "GHSA-pw86-h8fm-j323": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.007,
-   "pct": 0.547
-  },
   "GHSA-q4c8-9gwf-255x": {
    "u": "soon",
    "exp": "poc",
@@ -3612,6 +3718,28 @@
      "src": "CISA"
     }
    ]
+  },
+  "GHSA-q5j8-xrw5-8mhf": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0023,
+   "pct": 0.1459
+  },
+  "GHSA-q7gf-2v9f-xq2p": {
+   "u": "later",
+   "exp": "poc",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0021,
+   "pct": 0.1111
   },
   "GHSA-q87h-c5m7-659j": {
    "u": "soon",
@@ -3657,6 +3785,17 @@
    "epss": 0.0051,
    "pct": 0.4486
   },
+  "GHSA-qg3h-xpfc-449f": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0022,
+   "pct": 0.1314
+  },
   "GHSA-qhgm-jj2j-75wj": {
    "u": "later",
    "exp": "none",
@@ -3667,6 +3806,17 @@
    "imp_src": "CISA",
    "epss": 0.0096,
    "pct": 0.6281
+  },
+  "GHSA-qhq2-c99f-cqjv": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0031,
+   "pct": 0.2535
   },
   "GHSA-qm7q-q8h9-jg8q": {
    "u": "later",
@@ -3731,17 +3881,6 @@
    "imp_src": "CISA",
    "epss": 0.0123,
    "pct": 0.7005
-  },
-  "GHSA-qx49-fqc8-xw99": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0033,
-   "pct": 0.2862
   },
   "GHSA-qxr8-q827-836c": {
    "u": "soon",
@@ -3820,28 +3959,6 @@
    "epss": 0.0032,
    "pct": 0.2687
   },
-  "GHSA-r7w7-vpq8-c5vv": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0052,
-   "pct": 0.4591
-  },
-  "GHSA-r7wg-f7r2-8wf7": {
-   "u": "soon",
-   "exp": "poc",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.002,
-   "pct": 0.1092
-  },
   "GHSA-r9qp-pqx5-8369": {
    "u": "later",
    "exp": "none",
@@ -3873,27 +3990,28 @@
    "epss": 0.003,
    "pct": 0.2488
   },
-  "GHSA-rgg9-956j-3378": {
-   "u": "later",
-   "exp": "none",
+  "GHSA-rgjp-p5j7-w36x": {
+   "u": "soon",
+   "exp": "poc",
    "exp_src": "CISA",
-   "auto": "no",
+   "auto": "yes",
    "auto_src": "CISA",
    "imp": "partial",
    "imp_src": "CISA",
-   "epss": 0.0017,
-   "pct": 0.0663
-  },
-  "GHSA-rgjp-p5j7-w36x": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "",
-   "auto": "no",
-   "auto_src": "CVSS",
-   "imp": "partial",
-   "imp_src": "CVSS",
    "epss": 0.0083,
-   "pct": 0.5872
+   "pct": 0.5872,
+   "hist": [
+    {
+     "at": "2026-12-05",
+     "from": "later",
+     "to": "soon",
+     "why": [
+      "exp:none>poc",
+      "auto:no>yes"
+     ],
+     "src": "CISA"
+    }
+   ]
   },
   "GHSA-rh8m-wqhc-qmrf": {
    "u": "later",
@@ -3905,17 +4023,6 @@
    "imp_src": "CISA",
    "epss": 0.0056,
    "pct": 0.4811
-  },
-  "GHSA-rhh4-g77r-r9qj": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0041,
-   "pct": 0.3774
   },
   "GHSA-rj59-9f77-mvg5": {
    "u": "later",
@@ -3972,6 +4079,17 @@
    "epss": 0.0062,
    "pct": 0.5122
   },
+  "GHSA-v72p-9mx4-gh3c": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0016,
+   "pct": 0.055
+  },
   "GHSA-v775-f652-7rv6": {
    "u": "soon",
    "exp": "poc",
@@ -4016,17 +4134,6 @@
     }
    ]
   },
-  "GHSA-v858-xh7w-8jr5": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.004,
-   "pct": 0.3582
-  },
   "GHSA-vcx7-pfrh-mcfg": {
    "u": "later",
    "exp": "poc",
@@ -4037,17 +4144,6 @@
    "imp_src": "CISA",
    "epss": 0.0036,
    "pct": 0.3184
-  },
-  "GHSA-vf85-8ff2-3r9w": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.003,
-   "pct": 0.2456
   },
   "GHSA-vfhw-gfwp-vxfj": {
    "u": "later",
@@ -4063,13 +4159,24 @@
   "GHSA-vfxr-r8f8-gfmp": {
    "u": "later",
    "exp": "none",
-   "exp_src": "",
+   "exp_src": "CISA",
    "auto": "no",
-   "auto_src": "CVSS",
+   "auto_src": "CISA",
    "imp": "total",
-   "imp_src": "CVSS",
+   "imp_src": "CISA",
    "epss": 0.0042,
    "pct": 0.3865
+  },
+  "GHSA-vggp-mrgc-7g8j": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.002,
+   "pct": 0.1094
   },
   "GHSA-vp89-2qrg-8fwc": {
    "u": "later",
@@ -4092,17 +4199,6 @@
    "imp_src": "CISA",
    "epss": 0.0039,
    "pct": 0.3515
-  },
-  "GHSA-vvgp-ww4w-46vf": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0022,
-   "pct": 0.1404
   },
   "GHSA-vxf9-vwp6-2w43": {
    "u": "later",
@@ -4291,17 +4387,6 @@
    "epss": 0.0022,
    "pct": 0.1364
   },
-  "GHSA-ww7q-mxrj-5ffg": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0054,
-   "pct": 0.4708
-  },
   "GHSA-wwq3-m3j5-wv66": {
    "u": "later",
    "exp": "none",
@@ -4312,6 +4397,17 @@
    "imp_src": "CISA",
    "epss": 0.0044,
    "pct": 0.4
+  },
+  "GHSA-x3f4-g3q6-f985": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "",
+   "auto": "no",
+   "auto_src": "CVSS",
+   "imp": "partial",
+   "imp_src": "CVSS",
+   "epss": 0.0016,
+   "pct": 0.056
   },
   "GHSA-x5pg-547h-6r2p": {
    "u": "later",
@@ -4345,6 +4441,17 @@
    "imp_src": "CISA",
    "epss": 0.0069,
    "pct": 0.5412
+  },
+  "GHSA-x9cq-qqfm-8972": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0021,
+   "pct": 0.1129
   },
   "GHSA-x9x8-xcv7-5x5g": {
    "u": "later",
@@ -4390,28 +4497,6 @@
    "epss": 0.0048,
    "pct": 0.4305
   },
-  "GHSA-xfq4-8hf9-5h43": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.001,
-   "pct": 0.0108
-  },
-  "GHSA-xgw8-8ccx-rmqh": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.007,
-   "pct": 0.547
-  },
   "GHSA-xhqj-2fcc-8vf7": {
    "u": "later",
    "exp": "poc",
@@ -4423,17 +4508,6 @@
    "epss": 0.0057,
    "pct": 0.4893
   },
-  "GHSA-xhrq-2mqv-q8wx": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0043,
-   "pct": 0.3893
-  },
   "GHSA-xm6h-2993-3ch9": {
    "u": "later",
    "exp": "poc",
@@ -4444,17 +4518,6 @@
    "imp_src": "CISA",
    "epss": 0.0081,
    "pct": 0.5824
-  },
-  "GHSA-xmfg-f9cm-w86q": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.002,
-   "pct": 0.1028
   },
   "GHSA-xp2r-69xx-wgx3": {
    "u": "later",

@@ -1,5 +1,24 @@
 [
  {
+  "id": "GHSA-9239-v992-p74f",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140229",
+  "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+  "severity": "HIGH",
+  "score": 7.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-05",
+  "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "< 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
   "id": "GHSA-c25c-x5r7-2v5m",
   "ecosystem": "composer",
   "cve": "CVE-2026-142610",
@@ -126,6 +145,1069 @@
     "name": "cross-spawn",
     "range": "< 6.0.8",
     "fixed": "6.0.8"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-786j-gfwp-vhm5",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-144406",
+  "summary": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+  "severity": "MEDIUM",
+  "score": 5.4,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+  "kev": false,
+  "packages": [
+   {
+    "name": "vue-i18n",
+    "range": "= 9.14.5",
+    "fixed": null
+   },
+   {
+    "name": "vue-i18n",
+    "range": "= 10.0.8",
+    "fixed": null
+   },
+   {
+    "name": "vue-i18n",
+    "range": ">= 11.1.10, < 11.4.22",
+    "fixed": "11.4.22"
+   },
+   {
+    "name": "vue-i18n",
+    "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
+    "fixed": "12.0.0-alpha.13"
+   },
+   {
+    "name": "petite-vue-i18n",
+    "range": "= 9.14.5",
+    "fixed": null
+   },
+   {
+    "name": "petite-vue-i18n",
+    "range": "= 10.0.8",
+    "fixed": null
+   },
+   {
+    "name": "petite-vue-i18n",
+    "range": ">= 11.1.10, < 11.4.22",
+    "fixed": "11.4.22"
+   },
+   {
+    "name": "petite-vue-i18n",
+    "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
+    "fixed": "12.0.0-alpha.13"
+   },
+   {
+    "name": "@intlify/core-base",
+    "range": "= 9.14.5",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/core-base",
+    "range": "= 10.0.8",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/core-base",
+    "range": ">= 11.1.10, < 11.4.22",
+    "fixed": "11.4.22"
+   },
+   {
+    "name": "@intlify/core-base",
+    "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
+    "fixed": "12.0.0-alpha.13"
+   },
+   {
+    "name": "@intlify/core",
+    "range": "= 9.14.5",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/core",
+    "range": "= 10.0.8",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/core",
+    "range": ">= 11.1.10, < 11.4.22",
+    "fixed": "11.4.22"
+   },
+   {
+    "name": "@intlify/core",
+    "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
+    "fixed": "12.0.0-alpha.13"
+   },
+   {
+    "name": "@intlify/vue-i18n-core",
+    "range": "= 9.14.5",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/vue-i18n-core",
+    "range": "= 10.0.8",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/vue-i18n-core",
+    "range": ">= 11.1.10, < 11.4.22",
+    "fixed": "11.4.22"
+   },
+   {
+    "name": "@intlify/vue-i18n-core",
+    "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
+    "fixed": "12.0.0-alpha.13"
+   },
+   {
+    "name": "@intlify/shared",
+    "range": "= 9.14.5",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/shared",
+    "range": "= 10.0.8",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/shared",
+    "range": ">= 11.1.10, < 11.4.22",
+    "fixed": "11.4.22"
+   },
+   {
+    "name": "@intlify/shared",
+    "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
+    "fixed": "12.0.0-alpha.13"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-9qc3-h48f-7h96",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-144408",
+  "summary": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
+  "severity": "HIGH",
+  "score": 7.2,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-9qc3-h48f-7h96",
+  "kev": false,
+  "packages": [
+   {
+    "name": "vue-i18n",
+    "range": "= 9.14.5",
+    "fixed": null
+   },
+   {
+    "name": "vue-i18n",
+    "range": "= 10.0.8",
+    "fixed": null
+   },
+   {
+    "name": "vue-i18n",
+    "range": ">= 11.1.10, < 11.4.19",
+    "fixed": "11.4.19"
+   },
+   {
+    "name": "vue-i18n",
+    "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+    "fixed": "12.0.0-alpha.10"
+   },
+   {
+    "name": "petite-vue-i18n",
+    "range": "= 9.14.5",
+    "fixed": null
+   },
+   {
+    "name": "petite-vue-i18n",
+    "range": "= 10.0.8",
+    "fixed": null
+   },
+   {
+    "name": "petite-vue-i18n",
+    "range": ">= 11.1.10, < 11.4.19",
+    "fixed": "11.4.19"
+   },
+   {
+    "name": "petite-vue-i18n",
+    "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+    "fixed": "12.0.0-alpha.10"
+   },
+   {
+    "name": "@intlify/core-base",
+    "range": "= 9.14.5",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/core-base",
+    "range": "= 10.0.8",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/core-base",
+    "range": ">= 11.1.10, < 11.4.19",
+    "fixed": "11.4.19"
+   },
+   {
+    "name": "@intlify/core-base",
+    "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+    "fixed": "12.0.0-alpha.10"
+   },
+   {
+    "name": "@intlify/core",
+    "range": "= 9.14.5",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/core",
+    "range": "= 10.0.8",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/core",
+    "range": ">= 11.1.10, < 11.4.19",
+    "fixed": "11.4.19"
+   },
+   {
+    "name": "@intlify/core",
+    "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+    "fixed": "12.0.0-alpha.10"
+   },
+   {
+    "name": "@intlify/vue-i18n-core",
+    "range": "= 9.14.5",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/vue-i18n-core",
+    "range": "= 10.0.8",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/vue-i18n-core",
+    "range": ">= 11.1.10, < 11.4.19",
+    "fixed": "11.4.19"
+   },
+   {
+    "name": "@intlify/vue-i18n-core",
+    "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+    "fixed": "12.0.0-alpha.10"
+   },
+   {
+    "name": "@intlify/shared",
+    "range": "= 9.14.5",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/shared",
+    "range": "= 10.0.8",
+    "fixed": null
+   },
+   {
+    "name": "@intlify/shared",
+    "range": ">= 11.1.10, < 11.4.19",
+    "fixed": "11.4.19"
+   },
+   {
+    "name": "@intlify/shared",
+    "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+    "fixed": "12.0.0-alpha.10"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-mxfr-rg9v-vp3c",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-144303",
+  "summary": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-mxfr-rg9v-vp3c",
+  "kev": false,
+  "packages": [
+   {
+    "name": "websocket-driver",
+    "range": "< 0.8.3",
+    "fixed": "0.8.3"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-pgmr-8h6h-x8vv",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-144302",
+  "summary": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-pgmr-8h6h-x8vv",
+  "kev": false,
+  "packages": [
+   {
+    "name": "websocket-driver",
+    "range": "< 0.8.3",
+    "fixed": "0.8.3"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c8pq-854x-25q2",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-144306",
+  "summary": "Socket.IO: Engine.IO DoS via memory exhaustion",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-c8pq-854x-25q2",
+  "kev": false,
+  "packages": [
+   {
+    "name": "engine.io",
+    "range": "< 6.6.13",
+    "fixed": "6.6.13"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-3924-r96c-gp9w",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-141514",
+  "summary": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-3924-r96c-gp9w",
+  "kev": false,
+  "packages": [
+   {
+    "name": "minimatch",
+    "range": ">= 11.0.6, <= 11.0.9",
+    "fixed": "11.0.10"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c6wh-w8c3-cv3g",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-144291",
+  "summary": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+  "severity": "MEDIUM",
+  "score": 6.3,
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+  "kev": false,
+  "packages": [
+   {
+    "name": "glob",
+    "range": "<= 14.0.5",
+    "fixed": "14.0.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-mp7h-j8pr-w35w",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-144409",
+  "summary": "Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat`",
+  "severity": "HIGH",
+  "score": 7.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-mp7h-j8pr-w35w",
+  "kev": false,
+  "packages": [
+   {
+    "name": "vue-i18n",
+    "range": ">= 7.0.0, < 9.0.0",
+    "fixed": null
+   },
+   {
+    "name": "vue-i18n",
+    "range": ">= 9.0.0, <= 11.4.13",
+    "fixed": "11.4.14"
+   },
+   {
+    "name": "vue-i18n",
+    "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4",
+    "fixed": "12.0.0-alpha.5"
+   },
+   {
+    "name": "petite-vue-i18n",
+    "range": ">= 9.2.0-alpha.7, <= 11.4.13",
+    "fixed": "11.4.14"
+   },
+   {
+    "name": "petite-vue-i18n",
+    "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4",
+    "fixed": "12.0.0-alpha.5"
+   },
+   {
+    "name": "@intlify/vue-i18n-core",
+    "range": ">= 9.2.0-alpha.7, <= 11.4.13",
+    "fixed": "11.4.14"
+   },
+   {
+    "name": "@intlify/vue-i18n-core",
+    "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4",
+    "fixed": "12.0.0-alpha.5"
+   },
+   {
+    "name": "vue-i18n-bridge",
+    "range": "<= 10.0.0-alpha.1",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-jcqr-c9r9-vgjh",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144342",
+  "summary": "filelock: Read-only local account can stall strict lock acquisition on Windows",
+  "severity": "LOW",
+  "score": 2.5,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-5qxg-3g64-7g62",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144338",
+  "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+  "severity": "LOW",
+  "score": 3.3,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-fmp2-7mgr-gp5h",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144334",
+  "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+  "severity": "MEDIUM",
+  "score": 4.7,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-x9cq-qqfm-8972",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144341",
+  "summary": "filelock: Readable database oplock delays async cancellation on Windows",
+  "severity": "LOW",
+  "score": 2.5,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-x9cq-qqfm-8972",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "= 4.2.12",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-7mx6-8qvh-pvc4",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144382",
+  "summary": "filelock: Linux overflow UID can admit attacker-owned lock trees",
+  "severity": "LOW",
+  "score": 3.6,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-gqj6-5294-r46r",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144381",
+  "summary": "filelock: Strict soft lock can chmod unrelated directory",
+  "severity": "LOW",
+  "score": 3.6,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-gqj6-5294-r46r",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hjx8-83j4-9x3q",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144353",
+  "summary": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+  "severity": "LOW",
+  "score": 3.3,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-hjx8-83j4-9x3q",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-x3f4-g3q6-f985",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144386",
+  "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+  "severity": "LOW",
+  "score": 2.5,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-x3f4-g3q6-f985",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-69rv-9gxw-r2jh",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144351",
+  "summary": "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
+  "severity": "LOW",
+  "score": 3.6,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-69rv-9gxw-r2jh",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": ">= 4.2.1, <= 4.2.12",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-gvhc-qmqx-22pq",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144350",
+  "summary": "filelock: SoftFileLock recovery can admit two holders through a live break name",
+  "severity": "LOW",
+  "score": 3.6,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-gvhc-qmqx-22pq",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": ">= 4.2.1, <= 4.2.12",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-vggp-mrgc-7g8j",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144385",
+  "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+  "severity": "LOW",
+  "score": 3.6,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-vggp-mrgc-7g8j",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-j77v-qg7h-37qr",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144387",
+  "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+  "severity": "LOW",
+  "score": 3.3,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-j77v-qg7h-37qr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-v72p-9mx4-gh3c",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144352",
+  "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+  "severity": "LOW",
+  "score": 3.6,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-v72p-9mx4-gh3c",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-h4mc-mqxc-5vrm",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144384",
+  "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+  "severity": "LOW",
+  "score": 2.5,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-6hxh-7x44-pwfg",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144389",
+  "summary": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+  "severity": "LOW",
+  "score": 2.5,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-6hxh-7x44-pwfg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8f2v-28m2-26xx",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144388",
+  "summary": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+  "severity": "LOW",
+  "score": 2.5,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-8f2v-28m2-26xx",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-f37p-fqrx-f498",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144392",
+  "summary": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+  "severity": "LOW",
+  "score": 3.3,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-f37p-fqrx-f498",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-q5j8-xrw5-8mhf",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144391",
+  "summary": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
+  "severity": "LOW",
+  "score": 3.6,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8gxc-gmm5-cjc4",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144383",
+  "summary": "filelock: Failed async release can unlock under a later holder",
+  "severity": "LOW",
+  "score": 3.6,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-jw9g-h6rh-jp8v",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144393",
+  "summary": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+  "severity": "LOW",
+  "score": 2.5,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-jw9g-h6rh-jp8v",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-6w8w-m5rc-xhvp",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144403",
+  "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+  "severity": "LOW",
+  "score": 2.5,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-6w8w-m5rc-xhvp",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-fff3-xpx8-wvvv",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144394",
+  "summary": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+  "severity": "LOW",
+  "score": 2.2,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-fff3-xpx8-wvvv",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-22wc-j8c9-7gxg",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144395",
+  "summary": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+  "severity": "MEDIUM",
+  "score": 4.4,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:H/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-22wc-j8c9-7gxg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-qhq2-c99f-cqjv",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144404",
+  "summary": "filelock: Read-only handles can strand strict lock claims on Windows",
+  "severity": "LOW",
+  "score": 3.3,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-qhq2-c99f-cqjv",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-386w-3w6q-9c53",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144405",
+  "summary": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
+  "severity": "LOW",
+  "score": 2.5,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-386w-3w6q-9c53",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": ">= 3.13.2, <= 4.2.11",
+    "fixed": "4.2.12"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-q7gf-2v9f-xq2p",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-141548",
+  "summary": "pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
+  "severity": "LOW",
+  "score": 3.3,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-q7gf-2v9f-xq2p",
+  "kev": false,
+  "packages": [
+   {
+    "name": "pymonocypher",
+    "range": ">= 4.0.2.4, < 4.0.3.6",
+    "fixed": "4.0.3.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hh7f-fmp2-c679",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-141557",
+  "summary": "Potato: SSRF protection in /api/web_agent/proxy can be bypassed with a redirect or a backslash in the URL",
+  "severity": "MEDIUM",
+  "score": 4.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-hh7f-fmp2-c679",
+  "kev": false,
+  "packages": [
+   {
+    "name": "potato-annotation",
+    "range": ">= 2.4.0, <= 2.14.0",
+    "fixed": "2.14.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-fv38-chg5-6pg2",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-141547",
+  "summary": "PDM: A project pdm.toml can still set cache_dir, which brings back project-controlled plugin code at pdm startup",
+  "severity": "HIGH",
+  "score": 7.0,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-fv38-chg5-6pg2",
+  "kev": false,
+  "packages": [
+   {
+    "name": "pdm",
+    "range": ">= 2.27.0, < 2.29.8",
+    "fixed": "2.29.8"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-qg3h-xpfc-449f",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144336",
+  "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+  "severity": "LOW",
+  "score": 3.3,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-qg3h-xpfc-449f",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-cx2x-xp53-fq3w",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144335",
+  "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+  "severity": "MEDIUM",
+  "score": 4.7,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-cx2x-xp53-fq3w",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-f65c-c2qh-wf3m",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144333",
+  "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+  "severity": "LOW",
+  "score": 3.3,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-f65c-c2qh-wf3m",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c7vg-7rqj-fjhq",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144340",
+  "summary": "filelock: Untrusted lock waits can stall release of private async locks",
+  "severity": "MEDIUM",
+  "score": 4.7,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-c7vg-7rqj-fjhq",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-57mc-wxv7-332q",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144339",
+  "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
+  "severity": "LOW",
+  "score": 2.5,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-57mc-wxv7-332q",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": "< 4.3.0",
+    "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-jcf5-mpj4-xfg8",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144349",
+  "summary": "filelock: ReadWriteLock can remove unrelated empty directories",
+  "severity": "MEDIUM",
+  "score": 4.4,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-jcf5-mpj4-xfg8",
+  "kev": false,
+  "packages": [
+   {
+    "name": "filelock",
+    "range": ">= 4.2.1, <= 4.2.12",
+    "fixed": "4.3.0"
    }
   ]
  },

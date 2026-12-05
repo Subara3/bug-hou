@@ -52,6 +52,451 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-9239-v992-p74f",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140229",
+   "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+   "severity": "HIGH",
+   "score": 7.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-05",
+   "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "range": "< 8.0.0",
+     "fixed": "8.0.0"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-786j-gfwp-vhm5",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-144406",
+   "summary": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+   "severity": "MEDIUM",
+   "score": 5.4,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vue-i18n",
+     "range": "= 9.14.5",
+     "fixed": null
+    },
+    {
+     "name": "vue-i18n",
+     "range": "= 10.0.8",
+     "fixed": null
+    },
+    {
+     "name": "vue-i18n",
+     "range": ">= 11.1.10, < 11.4.22",
+     "fixed": "11.4.22"
+    },
+    {
+     "name": "vue-i18n",
+     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
+     "fixed": "12.0.0-alpha.13"
+    },
+    {
+     "name": "petite-vue-i18n",
+     "range": "= 9.14.5",
+     "fixed": null
+    },
+    {
+     "name": "petite-vue-i18n",
+     "range": "= 10.0.8",
+     "fixed": null
+    },
+    {
+     "name": "petite-vue-i18n",
+     "range": ">= 11.1.10, < 11.4.22",
+     "fixed": "11.4.22"
+    },
+    {
+     "name": "petite-vue-i18n",
+     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
+     "fixed": "12.0.0-alpha.13"
+    },
+    {
+     "name": "@intlify/core-base",
+     "range": "= 9.14.5",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/core-base",
+     "range": "= 10.0.8",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/core-base",
+     "range": ">= 11.1.10, < 11.4.22",
+     "fixed": "11.4.22"
+    },
+    {
+     "name": "@intlify/core-base",
+     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
+     "fixed": "12.0.0-alpha.13"
+    },
+    {
+     "name": "@intlify/core",
+     "range": "= 9.14.5",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/core",
+     "range": "= 10.0.8",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/core",
+     "range": ">= 11.1.10, < 11.4.22",
+     "fixed": "11.4.22"
+    },
+    {
+     "name": "@intlify/core",
+     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
+     "fixed": "12.0.0-alpha.13"
+    },
+    {
+     "name": "@intlify/vue-i18n-core",
+     "range": "= 9.14.5",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/vue-i18n-core",
+     "range": "= 10.0.8",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/vue-i18n-core",
+     "range": ">= 11.1.10, < 11.4.22",
+     "fixed": "11.4.22"
+    },
+    {
+     "name": "@intlify/vue-i18n-core",
+     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
+     "fixed": "12.0.0-alpha.13"
+    },
+    {
+     "name": "@intlify/shared",
+     "range": "= 9.14.5",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/shared",
+     "range": "= 10.0.8",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/shared",
+     "range": ">= 11.1.10, < 11.4.22",
+     "fixed": "11.4.22"
+    },
+    {
+     "name": "@intlify/shared",
+     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
+     "fixed": "12.0.0-alpha.13"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-9qc3-h48f-7h96",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-144408",
+   "summary": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-9qc3-h48f-7h96",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vue-i18n",
+     "range": "= 9.14.5",
+     "fixed": null
+    },
+    {
+     "name": "vue-i18n",
+     "range": "= 10.0.8",
+     "fixed": null
+    },
+    {
+     "name": "vue-i18n",
+     "range": ">= 11.1.10, < 11.4.19",
+     "fixed": "11.4.19"
+    },
+    {
+     "name": "vue-i18n",
+     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+     "fixed": "12.0.0-alpha.10"
+    },
+    {
+     "name": "petite-vue-i18n",
+     "range": "= 9.14.5",
+     "fixed": null
+    },
+    {
+     "name": "petite-vue-i18n",
+     "range": "= 10.0.8",
+     "fixed": null
+    },
+    {
+     "name": "petite-vue-i18n",
+     "range": ">= 11.1.10, < 11.4.19",
+     "fixed": "11.4.19"
+    },
+    {
+     "name": "petite-vue-i18n",
+     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+     "fixed": "12.0.0-alpha.10"
+    },
+    {
+     "name": "@intlify/core-base",
+     "range": "= 9.14.5",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/core-base",
+     "range": "= 10.0.8",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/core-base",
+     "range": ">= 11.1.10, < 11.4.19",
+     "fixed": "11.4.19"
+    },
+    {
+     "name": "@intlify/core-base",
+     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+     "fixed": "12.0.0-alpha.10"
+    },
+    {
+     "name": "@intlify/core",
+     "range": "= 9.14.5",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/core",
+     "range": "= 10.0.8",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/core",
+     "range": ">= 11.1.10, < 11.4.19",
+     "fixed": "11.4.19"
+    },
+    {
+     "name": "@intlify/core",
+     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+     "fixed": "12.0.0-alpha.10"
+    },
+    {
+     "name": "@intlify/vue-i18n-core",
+     "range": "= 9.14.5",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/vue-i18n-core",
+     "range": "= 10.0.8",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/vue-i18n-core",
+     "range": ">= 11.1.10, < 11.4.19",
+     "fixed": "11.4.19"
+    },
+    {
+     "name": "@intlify/vue-i18n-core",
+     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+     "fixed": "12.0.0-alpha.10"
+    },
+    {
+     "name": "@intlify/shared",
+     "range": "= 9.14.5",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/shared",
+     "range": "= 10.0.8",
+     "fixed": null
+    },
+    {
+     "name": "@intlify/shared",
+     "range": ">= 11.1.10, < 11.4.19",
+     "fixed": "11.4.19"
+    },
+    {
+     "name": "@intlify/shared",
+     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+     "fixed": "12.0.0-alpha.10"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-mxfr-rg9v-vp3c",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-144303",
+   "summary": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-mxfr-rg9v-vp3c",
+   "kev": false,
+   "packages": [
+    {
+     "name": "websocket-driver",
+     "range": "< 0.8.3",
+     "fixed": "0.8.3"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-pgmr-8h6h-x8vv",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-144302",
+   "summary": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-pgmr-8h6h-x8vv",
+   "kev": false,
+   "packages": [
+    {
+     "name": "websocket-driver",
+     "range": "< 0.8.3",
+     "fixed": "0.8.3"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-c8pq-854x-25q2",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-144306",
+   "summary": "Socket.IO: Engine.IO DoS via memory exhaustion",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-c8pq-854x-25q2",
+   "kev": false,
+   "packages": [
+    {
+     "name": "engine.io",
+     "range": "< 6.6.13",
+     "fixed": "6.6.13"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-3924-r96c-gp9w",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-141514",
+   "summary": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+   "severity": "LOW",
+   "score": 3.7,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-3924-r96c-gp9w",
+   "kev": false,
+   "packages": [
+    {
+     "name": "minimatch",
+     "range": ">= 11.0.6, <= 11.0.9",
+     "fixed": "11.0.10"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-c6wh-w8c3-cv3g",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-144291",
+   "summary": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+   "severity": "MEDIUM",
+   "score": 6.3,
+   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+   "kev": false,
+   "packages": [
+    {
+     "name": "glob",
+     "range": "<= 14.0.5",
+     "fixed": "14.0.6"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "GHSA-mp7h-j8pr-w35w",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-144409",
+   "summary": "Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat`",
+   "severity": "HIGH",
+   "score": 7.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-mp7h-j8pr-w35w",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vue-i18n",
+     "range": ">= 7.0.0, < 9.0.0",
+     "fixed": null
+    },
+    {
+     "name": "vue-i18n",
+     "range": ">= 9.0.0, <= 11.4.13",
+     "fixed": "11.4.14"
+    },
+    {
+     "name": "vue-i18n",
+     "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4",
+     "fixed": "12.0.0-alpha.5"
+    },
+    {
+     "name": "petite-vue-i18n",
+     "range": ">= 9.2.0-alpha.7, <= 11.4.13",
+     "fixed": "11.4.14"
+    },
+    {
+     "name": "petite-vue-i18n",
+     "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4",
+     "fixed": "12.0.0-alpha.5"
+    },
+    {
+     "name": "@intlify/vue-i18n-core",
+     "range": ">= 9.2.0-alpha.7, <= 11.4.13",
+     "fixed": "11.4.14"
+    },
+    {
+     "name": "@intlify/vue-i18n-core",
+     "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4",
+     "fixed": "12.0.0-alpha.5"
+    },
+    {
+     "name": "vue-i18n-bridge",
+     "range": "<= 10.0.0-alpha.1",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
    "id": "GHSA-w3gc-668g-rf8f",
    "ecosystem": "npm",
    "cve": "CVE-2026-137197",
@@ -2040,201 +2485,6 @@
     }
    ],
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-f3mh-rxg3-f5g2",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-119346",
-   "summary": "Next.js: HttpOnly cookie exposure through internal response header on Next.js Edge runtime routes",
-   "severity": "MEDIUM",
-   "score": 6.0,
-   "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-f3mh-rxg3-f5g2",
-   "kev": false,
-   "packages": [
-    {
-     "name": "next",
-     "range": ">= 15.0.0, <= 15.5.28",
-     "fixed": "15.5.29"
-    },
-    {
-     "name": "next",
-     "range": ">= 16.0.0, <= 16.4.4",
-     "fixed": "16.4.5"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-7qx7-33qx-rqx2",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-119347",
-   "summary": "Next.js: SVG rejection bypass in the image optimization",
-   "severity": "MEDIUM",
-   "score": 6.9,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-7qx7-33qx-rqx2",
-   "kev": false,
-   "packages": [
-    {
-     "name": "next",
-     "range": ">= 15.0.0, <= 15.5.28",
-     "fixed": "15.5.29"
-    },
-    {
-     "name": "next",
-     "range": ">= 16.0.0, <= 16.4.4",
-     "fixed": "16.4.5"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-pc58-hwjq-p385",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-119348",
-   "summary": "Next.js: Cross-client response injection and disclosure in self-hosted Next.js applications forwarding fetched responses",
-   "severity": "MEDIUM",
-   "score": 6.3,
-   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-pc58-hwjq-p385",
-   "kev": false,
-   "packages": [
-    {
-     "name": "next",
-     "range": ">= 16.0.0, <= 16.4.4",
-     "fixed": "16.4.5"
-    },
-    {
-     "name": "next",
-     "range": "<= 15.5.28",
-     "fixed": "15.5.29"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-rhh4-g77r-r9qj",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-119349",
-   "summary": "Next.js: Cross-user cache disclosure and poisoning in Next.js use cache with binary arguments",
-   "severity": "MEDIUM",
-   "score": 6.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-rhh4-g77r-r9qj",
-   "kev": false,
-   "packages": [
-    {
-     "name": "next",
-     "range": ">= 16.0.0, <= 16.4.4",
-     "fixed": "16.4.5"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-vvgp-ww4w-46vf",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-119350",
-   "summary": "Next.js: Cache poisoning of shared fallback shells in Cache Components via request-supplied placeholder route params",
-   "severity": "MEDIUM",
-   "score": 6.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-vvgp-ww4w-46vf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "next",
-     "range": ">= 16.4.0, <= 16.4.4",
-     "fixed": "16.4.5"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-4rj4-rcrq-gr92",
-   "ecosystem": "npm",
-   "cve": null,
-   "summary": "Safari MCP: JavaScript injection through single-quoted tool arguments (backslash not escaped)",
-   "severity": "MEDIUM",
-   "score": 6.2,
-   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-4rj4-rcrq-gr92",
-   "kev": false,
-   "packages": [
-    {
-     "name": "safari-mcp",
-     "range": "< 2.22.15",
-     "fixed": "2.22.15"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-7589-6fvf-x4pw",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-121707",
-   "summary": "Effect: ReDoS in Schema.TemplateLiteral compiled regex",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-7589-6fvf-x4pw",
-   "kev": false,
-   "packages": [
-    {
-     "name": "effect",
-     "range": "<= 3.22.0",
-     "fixed": "3.22.1"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-mx6p-3fg7-v6pj",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-77283",
-   "summary": "obsidian-sync-mcp: Missing Host/Origin validation lets a public website drive a victim's Obsidian vault via DNS rebinding (no-auth mode)",
-   "severity": "HIGH",
-   "score": 8.8,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-mx6p-3fg7-v6pj",
-   "kev": false,
-   "packages": [
-    {
-     "name": "obsidian-sync-mcp",
-     "range": "<= 0.5.6",
-     "fixed": "0.5.7"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-833v-v58w-294h",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-76807",
-   "summary": "Todoist MCP Server: Browser DNS rebinding lets websites write and delete Todoist data through local MCP server",
-   "severity": "CRITICAL",
-   "score": 9.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-833v-v58w-294h",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@doist/todoist-mcp",
-     "range": "<= 10.3.2",
-     "fixed": "10.3.3"
-    }
-   ],
-   "first_seen": "2026-11-19"
   }
  ],
  "eol": {

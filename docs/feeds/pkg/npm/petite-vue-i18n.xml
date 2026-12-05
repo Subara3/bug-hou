@@ -4,8 +4,29 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/petite-vue-i18n.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/npm/petite-vue-i18n.xml</id>
-<updated>2026-10-28T00:00:00Z</updated>
+<updated>2026-12-05T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>npm: Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat` (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-mp7h-j8pr-w35w"/>
+<id>urn:bug-hou:GHSA-mp7h-j8pr-w35w</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;vue-i18n &amp;gt;= 7.0.0, &amp;lt; 9.0.0, vue-i18n &amp;gt;= 9.0.0, &amp;lt;= 11.4.13 → 11.4.14, vue-i18n &amp;gt;= 12.0.0-alpha.1, &amp;lt;= 12.0.0-alpha.4 → 12.0.0-alpha.5, petite-vue-i18n &amp;gt;= 9.2.0-alpha.7, &amp;lt;= 11.4.13 → 11.4.14, petite-vue-i18n &amp;gt;= 12.0.0-alpha.1, &amp;lt;= 12.0.0-alpha.4 → 12.0.0-alpha.5, @intlify/vue-i18n-core &amp;gt;= 9.2.0-alpha.7, &amp;lt;= 11.4.13 → 11.4.14, @intlify/vue-i18n-core &amp;gt;= 12.0.0-alpha.1, &amp;lt;= 12.0.0-alpha.4 → 12.0.0-alpha.5, vue-i18n-bridge &amp;lt;= 10.0.0-alpha.1&lt;/p&gt;&lt;p&gt;CVE-2026-144409&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-9qc3-h48f-7h96"/>
+<id>urn:bug-hou:GHSA-9qc3-h48f-7h96</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;vue-i18n = 9.14.5, vue-i18n = 10.0.8, vue-i18n &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, vue-i18n &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, petite-vue-i18n = 9.14.5, petite-vue-i18n = 10.0.8, petite-vue-i18n &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, petite-vue-i18n &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, @intlify/core-base = 9.14.5, @intlify/core-base = 10.0.8, @intlify/core-base &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, @intlify/core-base &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, @intlify/core = 9.14.5, @intlify/core = 10.0.8, @intlify/core &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, @intlify/core &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, @intlify/vue-i18n-core = 9.14.5, @intlify/vue-i18n-core = 10.0.8, @intlify/vue-i18n-core &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, @intlify/vue-i18n-core &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, @intlify/shared = 9.14.5, @intlify/shared = 10.0.8, @intlify/shared &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, @intlify/shared &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10&lt;/p&gt;&lt;p&gt;CVE-2026-144408&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-786j-gfwp-vhm5"/>
+<id>urn:bug-hou:GHSA-786j-gfwp-vhm5</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<content type="html">&lt;p&gt;vue-i18n = 9.14.5, vue-i18n = 10.0.8, vue-i18n &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, vue-i18n &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, petite-vue-i18n = 9.14.5, petite-vue-i18n = 10.0.8, petite-vue-i18n &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, petite-vue-i18n &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, @intlify/core-base = 9.14.5, @intlify/core-base = 10.0.8, @intlify/core-base &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, @intlify/core-base &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, @intlify/core = 9.14.5, @intlify/core = 10.0.8, @intlify/core &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, @intlify/core &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, @intlify/vue-i18n-core = 9.14.5, @intlify/vue-i18n-core = 10.0.8, @intlify/vue-i18n-core &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, @intlify/vue-i18n-core &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, @intlify/shared = 9.14.5, @intlify/shared = 10.0.8, @intlify/shared &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, @intlify/shared &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13&lt;/p&gt;&lt;p&gt;CVE-2026-144406&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>npm: Vue I18n: `escapeParameter` does not escape named values when the same call also passes a list (LOW)</title>
 <link href="https://github.com/advisories/GHSA-8rc2-428q-7ww3"/>
