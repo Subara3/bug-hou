@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T12:46:30Z",
+ "updated_at": "2026-12-05T00:45:45Z",
  "items": {
   "CVE-2025-1218": {
    "level": "watch",
@@ -995,13 +995,6 @@
    "todo": "使っていれば1.3.3 / 2.1.2に更新",
    "kev": false,
    "at": "2026-11-25"
-  },
-  "GHSA-4c2f-96cf-f5fc": {
-   "level": "check",
-   "reason": "@openeudi/openid4vpで偽の証明書を受け入れてしまうHIGH",
-   "todo": "使っていれば0.8.1に更新",
-   "kev": false,
-   "at": "2026-11-20"
   },
   "GHSA-4jx9-2fwj-pg4j": {
    "level": "check",
@@ -2546,6 +2539,13 @@
    "todo": "1.4.8 以降に更新",
    "kev": false,
    "at": "2026-12-04"
+  },
+  "GHSA-w3gc-668g-rf8f": {
+   "level": "check",
+   "reason": "cross-spawnのコマンド注入。Windowsでコマンドが単純な名前やパスでないときだけ影響するHIGH",
+   "todo": "cross-spawnを7.1.1以降（6系は6.0.8以降）に更新",
+   "kev": false,
+   "at": "2026-12-05"
   },
   "GHSA-w3pv-xfw4-ghr7": {
    "level": "watch",
