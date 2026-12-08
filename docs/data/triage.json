@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T12:46:24Z",
+ "updated_at": "2026-12-08T06:45:42Z",
  "items": {
   "CVE-2025-1218": {
    "level": "watch",
@@ -769,6 +769,13 @@
    "kev": false,
    "at": "2026-12-04"
   },
+  "GHSA-2756-j7rr-9464": {
+   "level": "check",
+   "reason": "unzipperの展開時にパス検査をすり抜けて任意の場所へ書き込める",
+   "todo": "unzipperを0.12.4に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-298x-3jqf-3wvc": {
    "level": "check",
    "reason": "PyPIのmagique-aiに悪意のあるコードが入っている。HIGH",
@@ -870,6 +877,13 @@
    "kev": false,
    "at": "2026-11-20"
   },
+  "GHSA-343g-5v7x-x325": {
+   "level": "check",
+   "reason": "tarの非同期展開で長いリンク先パスによりメモリを使い切るDoS",
+   "todo": "tarを8.0.0に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-37g9-w4hg-h9qr": {
    "level": "check",
    "reason": "wsで自動のpong応答が際限なくたまりメモリを使い切る。HIGH",
@@ -902,13 +916,6 @@
    "level": "watch",
    "reason": "NLTKのCCG辞書の解析で深い再帰によりサービス停止。MEDIUM",
    "todo": "",
-   "kev": false,
-   "at": "2026-11-20"
-  },
-  "GHSA-3mgh-93r5-r7jf": {
-   "level": "check",
-   "reason": "CodeWhaleでシェル実行が自動承認され、気づかずにRCE",
-   "todo": "codewhaleを0.9.0に更新",
    "kev": false,
    "at": "2026-11-20"
   },
@@ -1073,6 +1080,20 @@
    "kev": false,
    "at": "2026-12-05"
   },
+  "GHSA-5qxq-cgm8-6j7r": {
+   "level": "check",
+   "reason": "tarの非同期展開で深いシンボリックリンクによりメモリを使い切るDoS",
+   "todo": "tarを8.0.0に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
+  "GHSA-5r4m-2pw8-7gvw": {
+   "level": "check",
+   "reason": "express-restify-mongooseでクエリ経由のNoSQLインジェクション",
+   "todo": "express-restify-mongooseを9.0.13に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-5w3m-mfwg-9f8r": {
    "level": "check",
    "reason": "SymfonyのX509認証で証明書のDNを読み違える。X509認証を使う場合のみ。HIGH",
@@ -1101,19 +1122,19 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-63hm-g96r-2m2q": {
-   "level": "watch",
-   "reason": "LaravelのConcurrencyのタスク出力への注入でLOW",
-   "todo": "12.71.0 / 13.40.0 以降に更新",
-   "kev": false,
-   "at": "2026-11-14"
-  },
   "GHSA-63wh-5r5m-wxr7": {
    "level": "watch",
    "reason": "NLTKのTree.fromlistで深い再帰。MEDIUM",
    "todo": "",
    "kev": false,
    "at": "2026-11-20"
+  },
+  "GHSA-647v-fx48-f595": {
+   "level": "check",
+   "reason": "whatsapp-api-jsのWebhookで認証前にメモリを使い切らせるDoS",
+   "todo": "whatsapp-api-jsを6.2.2に更新",
+   "kev": false,
+   "at": "2026-12-08"
   },
   "GHSA-6499-jgj4-2wpf": {
    "level": "watch",
@@ -1374,13 +1395,6 @@
    "kev": false,
    "at": "2026-12-03"
   },
-  "GHSA-8hp3-xxrg-v9c8": {
-   "level": "check",
-   "reason": "CodeWhaleの定期実行で自動承認が初期設定で有効になっている",
-   "todo": "codewhaleを0.9.0に更新",
-   "kev": false,
-   "at": "2026-11-20"
-  },
   "GHSA-8jw7-8qw5-gqr3": {
    "level": "check",
    "reason": "TYPO3のLowlevelでSchedulerを通じて許可のない設定変更ができる。HIGH",
@@ -1457,6 +1471,13 @@
    "todo": "12.73.0 / 13.43.0 以降に更新",
    "kev": false,
    "at": "2026-12-04"
+  },
+  "GHSA-9cxw-hp3c-637x": {
+   "level": "watch",
+   "reason": "Kimaiの検索処理のDQLインジェクションでMEDIUM",
+   "todo": "kimai/kimaiを2.60.0に更新",
+   "kev": false,
+   "at": "2026-12-08"
   },
   "GHSA-9ffx-rrgx-mhgx": {
    "level": "watch",
@@ -1548,6 +1569,13 @@
    "todo": "rufloを使っていれば3.16.3に更新",
    "kev": false,
    "at": "2026-11-25"
+  },
+  "GHSA-c57w-9q2x-54pc": {
+   "level": "check",
+   "reason": "Morganでパッケージ索引のファイル名やURLによるパストラバーサル",
+   "todo": "morganを0.15.0に更新",
+   "kev": false,
+   "at": "2026-12-08"
   },
   "GHSA-c59x-vh6j-3w8v": {
    "level": "watch",
@@ -1773,6 +1801,13 @@
    "kev": false,
    "at": "2026-12-05"
   },
+  "GHSA-fpxw-qr53-pxfp": {
+   "level": "watch",
+   "reason": "LLM Councilのverify()が.envなどの認証情報ファイルを外部LLMに送るMEDIUM",
+   "todo": "llm-council-coreを0.39.0に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-fv38-chg5-6pg2": {
    "level": "check",
    "reason": "プロジェクトのpdm.tomlからpdm起動時にコードを動かせる。HIGH",
@@ -1801,13 +1836,6 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-gm9r-hvc9-96gv": {
-   "level": "watch",
-   "reason": "Guard CoreでX-Forwarded-Forの値がRedisのキーに入る。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-20"
-  },
   "GHSA-gq53-v8w2-gjhj": {
    "level": "check",
    "reason": "SymfonyのScopingHttpClientが既定スコープの認証情報を別の宛先に送る。HIGH",
@@ -1821,6 +1849,13 @@
    "todo": "filelock 4.3.0に更新",
    "kev": false,
    "at": "2026-12-05"
+  },
+  "GHSA-grm3-hcqf-hm28": {
+   "level": "check",
+   "reason": "EverOSの文書アップロードでファイル名によるパストラバーサル",
+   "todo": "everosを1.1.4または1.2.1に更新",
+   "kev": false,
+   "at": "2026-12-08"
   },
   "GHSA-gvhc-qmqx-22pq": {
    "level": "watch",
@@ -1905,13 +1940,6 @@
    "todo": "bootstrapを6.0.0-alpha.2に更新",
    "kev": false,
    "at": "2026-12-02"
-  },
-  "GHSA-hj9c-qx2w-g7mh": {
-   "level": "watch",
-   "reason": "tiny-secp256k1でwasm失敗後に不正な値を受け入れる。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-20"
   },
   "GHSA-hjx8-83j4-9x3q": {
    "level": "watch",
@@ -2060,26 +2088,12 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-jwgx-mp9m-jwcr": {
-   "level": "check",
-   "reason": "@appium/storage-pluginでログインなしに任意のファイルを消せる",
-   "todo": "@appium/storage-pluginを1.1.6に更新",
-   "kev": false,
-   "at": "2026-11-21"
-  },
   "GHSA-jwjq-c2gw-w78m": {
    "level": "check",
    "reason": "PyPIのexecutor-engineに悪意のあるコードが入っている。HIGH",
    "todo": "executor-engine 0.3.4 / 0.3.5が入っていないか確認し、あれば削除",
    "kev": false,
    "at": "2026-12-02"
-  },
-  "GHSA-m4g8-47f9-h588": {
-   "level": "watch",
-   "reason": "eml_parserのReceivedヘッダー解析が重くなる。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-20"
   },
   "GHSA-m5w3-5gq7-2crg": {
    "level": "watch",
@@ -2108,15 +2122,6 @@
    "todo": "mrbios 0.1.1 / 0.1.2が入っていないか確認し、あれば削除",
    "kev": false,
    "at": "2026-12-03"
-  },
-  "GHSA-mc8w-wjhw-45x5": {
-   "level": "action",
-   "reason": "Etherpadでログインなしに任意のファイルを読める。CRITICAL",
-   "todo": "ep_etherpad-liteを3.3.3に更新",
-   "kev": false,
-   "at": "2026-11-20",
-   "urgency": "soon",
-   "comment": "Etherpadを外に公開しているなら今週中に更新を"
   },
   "GHSA-mf4q-589h-8gwx": {
    "level": "check",
@@ -2405,13 +2410,6 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-r7hm-rjvg-xx7j": {
-   "level": "check",
-   "reason": "Guard Coreの検知パターンでReDoS。1回のリクエストで止まる",
-   "todo": "guard-coreを3.13.0に更新",
-   "kev": false,
-   "at": "2026-11-20"
-  },
   "GHSA-r7hw-jx6r-756g": {
    "level": "check",
    "reason": "simplesamlphp/saml2でHTTP-Artifactの署名確認をすり抜けられる。以前の修正が不十分だった",
@@ -2603,13 +2601,6 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-w7wg-6q7v-44f2": {
-   "level": "watch",
-   "reason": "Guard Coreの初期設定で一部の検知が効かない。LOW",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-20"
-  },
   "GHSA-wcqj-wx85-c75p": {
    "level": "check",
    "reason": "aMQTTでQoS 2のやりとりがメモリを食いつぶしサービスが止まる",
@@ -2693,6 +2684,13 @@
    "todo": "typo3/cms-backendを13.4.35 / 14.3.7に更新（10〜12系は修正版の記載なし）",
    "kev": false,
    "at": "2026-12-03"
+  },
+  "GHSA-x88r-fhx7-52h6": {
+   "level": "check",
+   "reason": "Nextcloud MCP Serverでログインなしに他人のスコープを変更・閲覧できる",
+   "todo": "nextcloud-mcp-serverを0.126.4に更新",
+   "kev": false,
+   "at": "2026-12-08"
   },
   "GHSA-x8j4-g9rr-8j87": {
    "level": "check",
