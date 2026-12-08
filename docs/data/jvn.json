@@ -4,7 +4,28 @@
   "title": "会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性",
   "url": "https://jvn.jp/jp/JVN63837644/",
   "desc": "総務省が提供する会計帳簿・収支報告書等作成ソフトには、クロスサイトスクリプティングの脆弱性が存在します。",
-  "date": "2026-12-07"
+  "date": "2026-12-08"
+ },
+ {
+  "id": "JVN#33436631",
+  "title": "複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
+  "url": "https://jvn.jp/jp/JVN33436631/",
+  "desc": "Lenovoが提供する複数のタブレットのAVB（Android Verified Boot）機能では、AOSP（Android Open Source Project）で公開されているテスト用の鍵をそのまま使用しています。",
+  "date": "2026-12-08"
+ },
+ {
+  "id": "JVN#41107759",
+  "title": "日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性",
+  "url": "https://jvn.jp/jp/JVN41107759/",
+  "desc": "日本医師会ORCA管理機構株式会社が提供する日医標準レセプトソフトWebORCAオンプレ版には、複数の脆弱性が存在します。",
+  "date": "2026-12-08"
+ },
+ {
+  "id": "JVN#95360045",
+  "title": "Tera Termにおける複数の脆弱性",
+  "url": "https://jvn.jp/jp/JVN95360045/",
+  "desc": "TeraTerm Projectが提供するTera Termには、複数の脆弱性が存在します。",
+  "date": "2026-12-08"
  },
  {
   "id": "JVNVU#97751833",

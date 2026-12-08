@@ -52,6 +52,326 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-776f-wxg7-434f",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-776f-wxg7-434f",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.6.1",
+     "fixed": "12.7.0"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "< 12.0.22",
+     "fixed": "12.0.22"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-636h-q6wh-5978",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-636h-q6wh-5978",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.6.0",
+     "fixed": "12.6.1"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.20",
+     "fixed": "12.0.21"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-3xcw-6mj4-4c25",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
+   "severity": "HIGH",
+   "score": 8.1,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.6.0",
+     "fixed": "12.6.1"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.20",
+     "fixed": "12.0.21"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-wc4h-jrwv-c2rx",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Directus' conceal fields are searchable if read permissions enabled",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-wc4h-jrwv-c2rx",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.6.0",
+     "fixed": "12.6.1"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.20",
+     "fixed": "12.0.21"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-xvm9-4w4p-2x45",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Directus' exact version number is exposed by the OpenAPI Spec",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-xvm9-4w4p-2x45",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.6.0",
+     "fixed": "12.6.1"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.20",
+     "fixed": "12.0.21"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-8f7q-f7xm-6c38",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Directus Has Improper Permission Handling on Deleted Fields",
+   "severity": "MEDIUM",
+   "score": 4.6,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-8f7q-f7xm-6c38",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.6.0",
+     "fixed": "12.6.1"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.20",
+     "fixed": "12.0.21"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-pmhq-qp9h-4gr9",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Directus incorrectly handles `_in` filter",
+   "severity": "MEDIUM",
+   "score": 6.3,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-pmhq-qp9h-4gr9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/utils",
+     "range": "<= 10.0.3",
+     "fixed": "10.0.4"
+    },
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.5.11",
+     "fixed": "12.6.0"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.19",
+     "fixed": "12.0.20"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-qmqf-6vxq-c7f4",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+   "severity": "MEDIUM",
+   "score": 4.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-qmqf-6vxq-c7f4",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.5.11",
+     "fixed": "12.6.0"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-7fcv-4hr6-54fw",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-108391",
+   "summary": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+   "severity": "HIGH",
+   "score": 8.7,
+   "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@mobilenext/mobile-mcp",
+     "range": "< 0.0.51",
+     "fixed": "0.0.51"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-xhgj-x4mj-6c93",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-xhgj-x4mj-6c93",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.5.11",
+     "fixed": "12.6.0"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-f42p-ffpq-jh5c",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check",
+   "severity": "MEDIUM",
+   "score": 4.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-f42p-ffpq-jh5c",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.5.10",
+     "fixed": "12.5.11"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-qvr7-q37g-v896",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Directus Has a Missing Cross-Origin Opener Policy",
+   "severity": "HIGH",
+   "score": 8.7,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-qvr7-q37g-v896",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.5.10",
+     "fixed": "12.5.11"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-qchf-7rv9-8wmm",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-145478",
+   "summary": "d9: OpenID login's arbitrary query parameters override `redirect_uri`, `state`, `nonce` and `code_challenge`",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-qchf-7rv9-8wmm",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.5.9",
+     "fixed": "12.5.10"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-2mh4-2jfx-3h7r",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Response cache key omits role and share scope; anonymous, share and public-role requests can share cached responses",
+   "severity": "MEDIUM",
+   "score": 5.9,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-2mh4-2jfx-3h7r",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "< 12.5.9",
+     "fixed": "12.5.9"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "GHSA-647v-fx48-f595",
    "ecosystem": "npm",
    "cve": "CVE-2026-84991",
@@ -2185,291 +2505,6 @@
     }
    ],
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-pvh8-4vwp-j58p",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-86017",
-   "summary": "isomorphic-git: Arbitrary File Write via Symlink",
-   "severity": "HIGH",
-   "score": 8.0,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
-   "published": "2026-11-30",
-   "url": "https://github.com/advisories/GHSA-pvh8-4vwp-j58p",
-   "kev": false,
-   "packages": [
-    {
-     "name": "isomorphic-git",
-     "range": "< 1.38.8",
-     "fixed": "1.38.8"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-4jx9-2fwj-pg4j",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-77383",
-   "summary": "mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import)",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-11-30",
-   "url": "https://github.com/advisories/GHSA-4jx9-2fwj-pg4j",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mcp-ssh-manager",
-     "range": "<= 3.6.6",
-     "fixed": "3.6.7"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-6fxm-h49m-4fg3",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-77355",
-   "summary": "isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir",
-   "severity": "HIGH",
-   "score": 8.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-   "published": "2026-11-30",
-   "url": "https://github.com/advisories/GHSA-6fxm-h49m-4fg3",
-   "kev": false,
-   "packages": [
-    {
-     "name": "isomorphic-git",
-     "range": "<= 1.38.6",
-     "fixed": "1.38.7"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-cv5q-7543-48q4",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-69200",
-   "summary": "node-opcua-client is vulnerable to prototype pollution via fieldsToJson()",
-   "severity": "LOW",
-   "score": 3.7,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-30",
-   "url": "https://github.com/advisories/GHSA-cv5q-7543-48q4",
-   "kev": false,
-   "packages": [
-    {
-     "name": "node-opcua-client",
-     "range": ">= 2.137.0, < 2.139.0",
-     "fixed": "2.139.0"
-    },
-    {
-     "name": "node-opcua-client",
-     "range": ">= 2.144.0, < 2.145.0",
-     "fixed": "2.145.0"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-crj3-q72p-ggqm",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-64670",
-   "summary": "@waline/client vulnerable to stored XSS through unsanitized comment edit previews",
-   "severity": "CRITICAL",
-   "score": 9.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
-   "published": "2026-11-25",
-   "url": "https://github.com/advisories/GHSA-crj3-q72p-ggqm",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@waline/client",
-     "range": "<= 3.16.2",
-     "fixed": null
-    }
-   ],
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "GHSA-c4hm-4h84-2cf3",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-59726",
-   "summary": "ruflo MCP bridge allows unauthenticated remote code execution in default Docker Compose deployments",
-   "severity": "CRITICAL",
-   "score": 10.0,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-   "published": "2026-11-24",
-   "url": "https://github.com/advisories/GHSA-c4hm-4h84-2cf3",
-   "kev": false,
-   "packages": [
-    {
-     "name": "ruflo",
-     "range": "< 3.16.3",
-     "fixed": "3.16.3"
-    }
-   ],
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "GHSA-9x82-4j54-863h",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-63476",
-   "summary": "isomorphic-git allows unbounded memory allocation from attacker-controlled delta target size (DoS)",
-   "severity": "MEDIUM",
-   "score": 4.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
-   "published": "2026-11-23",
-   "url": "https://github.com/advisories/GHSA-9x82-4j54-863h",
-   "kev": false,
-   "packages": [
-    {
-     "name": "isomorphic-git",
-     "range": "< 1.38.6",
-     "fixed": "1.38.6"
-    }
-   ],
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "GHSA-6jcc-5g8w-32mx",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-63402",
-   "summary": "i18next deepExtend recurses into inherited built-ins, allowing corruption of shared built-in objects (DoS)",
-   "severity": "MEDIUM",
-   "score": 5.9,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:H",
-   "published": "2026-11-23",
-   "url": "https://github.com/advisories/GHSA-6jcc-5g8w-32mx",
-   "kev": false,
-   "packages": [
-    {
-     "name": "i18next",
-     "range": "< 26.3.4",
-     "fixed": "26.3.4"
-    }
-   ],
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "GHSA-2r3w-c2vx-fv5g",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-133469",
-   "summary": "Xen Orchestra: Empty-object login token",
-   "severity": "CRITICAL",
-   "score": 9.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-11-23",
-   "url": "https://github.com/advisories/GHSA-2r3w-c2vx-fv5g",
-   "kev": true,
-   "packages": [
-    {
-     "name": "xo-server",
-     "range": "<= 5.7.4",
-     "fixed": null
-    }
-   ],
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "GHSA-25qc-m4pw-2w8r",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-122247",
-   "summary": "Budibase: Unauthenticated global-admin & database creation via tenant-confusion bypass of the one-time init guard (`POST /api/global/users/init`)",
-   "severity": "HIGH",
-   "score": 8.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-25qc-m4pw-2w8r",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@budibase/server",
-     "range": "<= 3.38.1",
-     "fixed": null
-    }
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "GHSA-r2q3-7m4h-63qg",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-122244",
-   "summary": "Budibase: Cross-privilege Stored XSS in the Budibase Builder via broken HTML-escaping in `jsonFormatter.format()` rendered through `{@html}` in the CSP-less Builder origin",
-   "severity": "HIGH",
-   "score": 7.7,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:N",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-r2q3-7m4h-63qg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@budibase/server",
-     "range": "<= 3.38.1",
-     "fixed": null
-    }
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "GHSA-xxqp-5qx8-gj5q",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-63341",
-   "summary": "Aedes has Uncaught Exception and Uncontrolled Resource Consumption",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-xxqp-5qx8-gj5q",
-   "kev": false,
-   "packages": [
-    {
-     "name": "aedes",
-     "range": "< 1.1.1",
-     "fixed": "1.1.1"
-    }
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "GHSA-vcx7-pfrh-mcfg",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-115565",
-   "summary": "storyblok-backup: Stored path traversal via unsanitized Storyblok component names in backup output",
-   "severity": "MEDIUM",
-   "score": 5.7,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:H/A:N",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-vcx7-pfrh-mcfg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "storyblok-backup",
-     "range": "<= 0.7.0",
-     "fixed": "0.7.1"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-3g82-77xr-68x5",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-63386",
-   "summary": "js-toml allows uncontrolled recursion in `load()` leading `RangeError` (stack exhaustion) on deeply nested input",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-3g82-77xr-68x5",
-   "kev": false,
-   "packages": [
-    {
-     "name": "js-toml",
-     "range": "< 1.1.3",
-     "fixed": "1.1.3"
-    }
-   ],
-   "first_seen": "2026-11-20"
   }
  ],
  "eol": {
