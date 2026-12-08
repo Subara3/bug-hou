@@ -7,10 +7,10 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass (HIGH)</title>
+<title>[要確認] npm: unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-2756-j7rr-9464"/>
 <id>urn:bug-hou:GHSA-2756-j7rr-9464</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;unzipper &amp;lt;= 0.12.3 → 0.12.4&lt;/p&gt;&lt;p&gt;CVE-2026-59972&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; unzipperの展開時にパス検査をすり抜けて任意の場所へ書き込める&lt;br&gt;→ unzipperを0.12.4に更新&lt;/p&gt;&lt;p&gt;unzipper &amp;lt;= 0.12.3 → 0.12.4&lt;/p&gt;&lt;p&gt;CVE-2026-59972&lt;/p&gt;</content>
 </entry>
 </feed>
