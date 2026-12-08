@@ -298,6 +298,91 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-c57w-9q2x-54pc",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-77284",
+   "summary": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+   "severity": "HIGH",
+   "score": 7.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-07",
+   "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc",
+   "kev": false,
+   "packages": [
+    {
+     "name": "morgan",
+     "range": "<= 0.14.4",
+     "fixed": "0.15.0"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-x88r-fhx7-52h6",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-62970",
+   "summary": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+   "severity": "HIGH",
+   "score": 8.6,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L",
+   "published": "2026-12-07",
+   "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nextcloud-mcp-server",
+     "range": "<= 0.126.3",
+     "fixed": "0.126.4"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-fpxw-qr53-pxfp",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-77304",
+   "summary": "LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LLM providers",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:C/C:H/I:N/A:N",
+   "published": "2026-12-07",
+   "url": "https://github.com/advisories/GHSA-fpxw-qr53-pxfp",
+   "kev": false,
+   "packages": [
+    {
+     "name": "llm-council-core",
+     "range": ">= 0.22.0, < 0.39.0",
+     "fixed": "0.39.0"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-grm3-hcqf-hm28",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-115875",
+   "summary": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+   "severity": "HIGH",
+   "score": 8.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:L",
+   "published": "2026-12-07",
+   "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28",
+   "kev": false,
+   "packages": [
+    {
+     "name": "everos",
+     "range": "< 1.1.4",
+     "fixed": "1.1.4"
+    },
+    {
+     "name": "everos",
+     "range": ">= 1.2.0rc1, < 1.2.1",
+     "fixed": "1.2.1"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "GHSA-jcqr-c9r9-vgjh",
    "ecosystem": "pip",
    "cve": "CVE-2026-144342",
@@ -2278,86 +2363,6 @@
      "name": "nltk",
      "range": "<= 3.10.3",
      "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-gm9r-hvc9-96gv",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129304",
-   "summary": "Guard Core: Unvalidated X-Forwarded-For-derived string used as a Redis key component and interpolated into a KEYS glob pattern",
-   "severity": "MEDIUM",
-   "score": 5.4,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:L",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-gm9r-hvc9-96gv",
-   "kev": false,
-   "packages": [
-    {
-     "name": "guard-core",
-     "range": ">= 1.0.0, < 3.13.0",
-     "fixed": "3.13.0"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-w7wg-6q7v-44f2",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129303",
-   "summary": "Guard Core: Whitespace-collapse preprocessing permanently disables the CRLF-anchored http-splitting and command-injection detectors in the default detection mode",
-   "severity": "LOW",
-   "score": 3.7,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-w7wg-6q7v-44f2",
-   "kev": false,
-   "packages": [
-    {
-     "name": "guard-core",
-     "range": ">= 1.0.0, < 3.13.0",
-     "fixed": "3.13.0"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-r7hm-rjvg-xx7j",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129302",
-   "summary": "Guard Core: Quadratic ReDoS in built-in detection pattern freezes the event loop with a single request",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-r7hm-rjvg-xx7j",
-   "kev": false,
-   "packages": [
-    {
-     "name": "guard-core",
-     "range": ">= 3.5.0, <= 3.12.0",
-     "fixed": "3.13.0"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-m4g8-47f9-h588",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129307",
-   "summary": "eml_parser: Algorithmic-complexity DoS (O(n^4) regex backtracking) in Received-header parsing",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-m4g8-47f9-h588",
-   "kev": false,
-   "packages": [
-    {
-     "name": "eml-parser",
-     "range": "<= 3.0.3",
-     "fixed": "3.0.4"
     }
    ],
    "first_seen": "2026-11-20"

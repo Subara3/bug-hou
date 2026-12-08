@@ -955,6 +955,26 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-9cxw-hp3c-637x",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-63008",
+   "summary": "Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-07",
+   "url": "https://github.com/advisories/GHSA-9cxw-hp3c-637x",
+   "kev": false,
+   "packages": [
+    {
+     "name": "kimai/kimai",
+     "range": "<= 2.59.0",
+     "fixed": "2.60.0"
+    }
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "GHSA-c25c-x5r7-2v5m",
    "ecosystem": "composer",
    "cve": "CVE-2026-142610",
@@ -3618,31 +3638,6 @@
     }
    ],
    "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-63hm-g96r-2m2q",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-128083",
-   "summary": "Laravel: Task Output Injection - Concurrency Process",
-   "severity": "LOW",
-   "score": 2.3,
-   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:L/VA:L/SC:L/SI:L/SA:L",
-   "published": "2026-11-13",
-   "url": "https://github.com/advisories/GHSA-63hm-g96r-2m2q",
-   "kev": false,
-   "packages": [
-    {
-     "name": "laravel/framework",
-     "range": "< 12.71.0",
-     "fixed": "12.71.0"
-    },
-    {
-     "name": "laravel/framework",
-     "range": ">= 13.0.0, < 13.40.0",
-     "fixed": "13.40.0"
-    }
-   ],
-   "first_seen": "2026-11-13"
   }
  ],
  "eol": {
