@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T06:45:42Z",
+ "updated_at": "2026-12-08T18:45:45Z",
  "items": {
   "CVE-2025-1218": {
    "level": "watch",
@@ -755,13 +755,6 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-25qc-m4pw-2w8r": {
-   "level": "check",
-   "reason": "Budibaseでログインなしに管理者を作れるHIGH。修正版はまだない",
-   "todo": "修正版が出たら更新。それまで/api/global/users/initへの外からの接続を確認",
-   "kev": false,
-   "at": "2026-11-21"
-  },
   "GHSA-25v4-hrwm-qj9f": {
    "level": "watch",
    "reason": "MEDIUM。MongooseのsanitizeFilterを内部演算子ですり抜ける",
@@ -818,6 +811,13 @@
    "kev": false,
    "at": "2026-12-03"
   },
+  "GHSA-2mh4-2jfx-3h7r": {
+   "level": "watch",
+   "reason": "MEDIUM。キャッシュが権限を区別せず、別の利用者に応答が渡る",
+   "todo": "@wbce-d9/api 12.5.9に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-2mr3-rxrq-238c": {
    "level": "check",
    "reason": "Flyto2 Coreのページ送りで次のURLを確かめずSSRF",
@@ -831,23 +831,6 @@
    "todo": "baser-coreを5.3.0に更新",
    "kev": false,
    "at": "2026-11-20"
-  },
-  "GHSA-2r3w-c2vx-fv5g": {
-   "level": "action",
-   "reason": "Xen Orchestra（xo-server）のログイン用トークンの問題でKEV掲載",
-   "todo": "修正版の情報はまだない。5.7.4以下を使っていれば外から触れないようにする",
-   "kev": true,
-   "at": "2026-11-26",
-   "urgency": "now",
-   "comment": "Xen Orchestraを外に公開しているなら、今すぐ外から触れないようにしたほうがいい",
-   "hist": [
-    {
-     "at": "2026-11-26",
-     "from": "check",
-     "to": "action",
-     "kev": true
-    }
-   ]
   },
   "GHSA-2rq8-3rm6-2w8f": {
    "level": "check",
@@ -905,13 +888,6 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-3g82-77xr-68x5": {
-   "level": "watch",
-   "reason": "js-tomlで深く入れ子の入力を読むとスタックがあふれる。MEDIUM",
-   "todo": "1.1.3に更新",
-   "kev": false,
-   "at": "2026-11-21"
-  },
   "GHSA-3h95-x772-4765": {
    "level": "watch",
    "reason": "NLTKのCCG辞書の解析で深い再帰によりサービス停止。MEDIUM",
@@ -961,6 +937,13 @@
    "kev": false,
    "at": "2026-12-02"
   },
+  "GHSA-3xcw-6mj4-4c25": {
+   "level": "check",
+   "reason": "HIGH。ログインユーザーが集計クエリで隠し項目を読める",
+   "todo": "@wbce-d9/api 12.6.1、directus9 12.0.21に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-3xjf-9q55-vxw4": {
    "level": "watch",
    "reason": "Boltでリダイレクト先を確かめずSSRF。MEDIUM",
@@ -988,13 +971,6 @@
    "todo": "使っていれば1.3.3 / 2.1.2に更新",
    "kev": false,
    "at": "2026-11-25"
-  },
-  "GHSA-4jx9-2fwj-pg4j": {
-   "level": "check",
-   "reason": "mcp-ssh-managerのデータベース用機能でコマンド注入。HIGH",
-   "todo": "mcp-ssh-managerを3.6.7以降に更新",
-   "kev": false,
-   "at": "2026-12-01"
   },
   "GHSA-4pf9-5fpx-xmr6": {
    "level": "check",
@@ -1122,6 +1098,13 @@
    "kev": false,
    "at": "2026-11-20"
   },
+  "GHSA-636h-q6wh-5978": {
+   "level": "watch",
+   "reason": "MEDIUM。権限チェック不足でログインなしでもFlowを動かせる",
+   "todo": "@wbce-d9/api 12.6.1、directus9 12.0.21に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-63wh-5r5m-wxr7": {
    "level": "watch",
    "reason": "NLTKのTree.fromlistで深い再帰。MEDIUM",
@@ -1164,26 +1147,12 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-6fxm-h49m-4fg3": {
-   "level": "check",
-   "reason": "isomorphic-gitでNTFSの別名を使い.gitの中に書き込めるHIGH",
-   "todo": "isomorphic-gitを1.38.7以降に更新",
-   "kev": false,
-   "at": "2026-12-01"
-  },
   "GHSA-6hxh-7x44-pwfg": {
    "level": "watch",
    "reason": "LOW。filelockのロック処理の問題で、影響は限られる",
    "todo": "filelock 4.3.0に更新",
    "kev": false,
    "at": "2026-12-05"
-  },
-  "GHSA-6jcc-5g8w-32mx": {
-   "level": "watch",
-   "reason": "i18nextのdeepExtendで組み込みオブジェクトが壊されるDoS。MEDIUM",
-   "todo": "i18nextを使っていれば26.3.4に更新",
-   "kev": false,
-   "at": "2026-11-24"
   },
   "GHSA-6jpm-p5cq-9q44": {
    "level": "watch",
@@ -1255,6 +1224,13 @@
    "kev": false,
    "at": "2026-12-02"
   },
+  "GHSA-776f-wxg7-434f": {
+   "level": "watch",
+   "reason": "MEDIUM。パスワード再設定の応答時間からユーザーの有無が分かる",
+   "todo": "@wbce-d9/api 12.7.0、directus9 12.0.22に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-786j-gfwp-vhm5": {
    "level": "watch",
    "reason": "MEDIUM。SSRでescapeParameterを使う場合の表示崩れ",
@@ -1282,6 +1258,13 @@
    "todo": "fast-xml-parserを5.12.1に更新",
    "kev": false,
    "at": "2026-12-02"
+  },
+  "GHSA-7fcv-4hr6-54fw": {
+   "level": "check",
+   "reason": "HIGH。HTTPサーバーモードで使うとネットワークから認証なしで届く",
+   "todo": "@mobilenext/mobile-mcp 0.0.51に更新",
+   "kev": false,
+   "at": "2026-12-08"
   },
   "GHSA-7fgc-3h6c-698r": {
    "level": "check",
@@ -1380,6 +1363,13 @@
    "todo": "symfony/security-http 5.4.56/6.4.50/7.4.23/8.1.11に更新",
    "kev": false,
    "at": "2026-12-02"
+  },
+  "GHSA-8f7q-f7xm-6c38": {
+   "level": "watch",
+   "reason": "MEDIUM。削除した項目の権限の扱いに不備",
+   "todo": "@wbce-d9/api 12.6.1、directus9 12.0.21に更新",
+   "kev": false,
+   "at": "2026-12-08"
   },
   "GHSA-8gxc-gmm5-cjc4": {
    "level": "watch",
@@ -1514,13 +1504,6 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-9x82-4j54-863h": {
-   "level": "watch",
-   "reason": "isomorphic-gitでメモリを使い切らせるDoS。MEDIUM",
-   "todo": "isomorphic-gitを使っていれば1.38.6に更新",
-   "kev": false,
-   "at": "2026-11-24"
-  },
   "GHSA-9x8x-crjq-g64h": {
    "level": "check",
    "reason": "Jupyter MCP ServerがDNSリバインディングで乗っ取られる。CRITICAL",
@@ -1562,13 +1545,6 @@
    "todo": "websocket-driverを0.8.0に更新",
    "kev": false,
    "at": "2026-12-02"
-  },
-  "GHSA-c4hm-4h84-2cf3": {
-   "level": "check",
-   "reason": "利用者の少ないrufloのCRITICAL。標準のDocker Compose構成でログインなしにコード実行される",
-   "todo": "rufloを使っていれば3.16.3に更新",
-   "kev": false,
-   "at": "2026-11-25"
   },
   "GHSA-c57w-9q2x-54pc": {
    "level": "check",
@@ -1710,20 +1686,6 @@
    "kev": false,
    "at": "2026-12-03"
   },
-  "GHSA-crj3-q72p-ggqm": {
-   "level": "check",
-   "reason": "@waline/clientのコメント編集プレビューで保存型XSS。利用者の少ないパッケージのCRITICAL",
-   "todo": "修正版はまだない。3.16.2以下を使っているか確認",
-   "kev": false,
-   "at": "2026-11-26"
-  },
-  "GHSA-cv5q-7543-48q4": {
-   "level": "watch",
-   "reason": "LOW。node-opcua-clientのfieldsToJson()でのプロトタイプ汚染",
-   "todo": "2.139.0 / 2.145.0 に更新",
-   "kev": false,
-   "at": "2026-12-01"
-  },
   "GHSA-cvfq-f547-rv2g": {
    "level": "watch",
    "reason": "MEDIUM。長いUnicodeドメインでメールチェックが重くなる",
@@ -1758,6 +1720,13 @@
    "todo": "12.72.0 / 13.43.0 以降に更新",
    "kev": false,
    "at": "2026-12-04"
+  },
+  "GHSA-f42p-ffpq-jh5c": {
+   "level": "watch",
+   "reason": "MEDIUM。ログイン後のリダイレクト先チェックをすり抜けられる",
+   "todo": "@wbce-d9/api 12.5.11に更新",
+   "kev": false,
+   "at": "2026-12-08"
   },
   "GHSA-f65c-c2qh-wf3m": {
    "level": "watch",
@@ -2249,6 +2218,13 @@
    "kev": false,
    "at": "2026-12-02"
   },
+  "GHSA-pmhq-qp9h-4gr9": {
+   "level": "watch",
+   "reason": "MEDIUM。_inフィルタの扱いに不備",
+   "todo": "@wbce-d9/api 12.6.0、utils 10.0.4、directus9 12.0.20に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-pr4x-6fj4-gm4h": {
    "level": "watch",
    "reason": "EGroupwareのSAML認証で利用者がIdPを選べてしまう。MEDIUM",
@@ -2262,13 +2238,6 @@
    "todo": "Paymenterを1.5.7に更新",
    "kev": false,
    "at": "2026-11-21"
-  },
-  "GHSA-pvh8-4vwp-j58p": {
-   "level": "check",
-   "reason": "isomorphic-gitでシンボリックリンクを使って任意のファイルを書けるHIGH",
-   "todo": "isomorphic-gitを1.38.8に更新",
-   "kev": false,
-   "at": "2026-12-01"
   },
   "GHSA-q4c8-9gwf-255x": {
    "level": "watch",
@@ -2312,6 +2281,13 @@
    "kev": false,
    "at": "2026-11-20"
   },
+  "GHSA-qchf-7rv9-8wmm": {
+   "level": "watch",
+   "reason": "MEDIUM。OpenIDログインでredirect_uriなどを上書きできる",
+   "todo": "@wbce-d9/api 12.5.10に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-qg3h-xpfc-449f": {
    "level": "watch",
    "reason": "LOW。filelockのロック処理の問題で、影響は限られる",
@@ -2347,6 +2323,13 @@
    "kev": false,
    "at": "2026-12-03"
   },
+  "GHSA-qmqf-6vxq-c7f4": {
+   "level": "watch",
+   "reason": "MEDIUM。SAMLのRelayStateを使ったオープンリダイレクト",
+   "todo": "@wbce-d9/api 12.6.0に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-qppr-rxr4-jjq2": {
    "level": "watch",
    "reason": "Vite 8.4.0-beta.1のみ。?workerでserver.fs.allowの外のファイルが読める",
@@ -2368,6 +2351,13 @@
    "kev": false,
    "at": "2026-12-02"
   },
+  "GHSA-qvr7-q37g-v896": {
+   "level": "check",
+   "reason": "HIGH。Cross-Origin Opener Policyが設定されていない",
+   "todo": "@wbce-d9/api 12.5.11に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-qwwm-vrm9-4mw8": {
    "level": "check",
    "reason": "mcp-ssh-managerのバックアップ機能でコマンド注入からコード実行。HIGH",
@@ -2381,13 +2371,6 @@
    "todo": "globを14.0.6に更新",
    "kev": false,
    "at": "2026-12-01"
-  },
-  "GHSA-r2q3-7m4h-63qg": {
-   "level": "check",
-   "reason": "Budibaseのビルダー画面に保存型XSSがあり、権限の違う利用者に影響",
-   "todo": "修正版はまだない。出たら@budibase/serverを更新",
-   "kev": false,
-   "at": "2026-11-21"
   },
   "GHSA-r2qv-x3rg-p49m": {
    "level": "watch",
@@ -2510,13 +2493,6 @@
    "kev": false,
    "at": "2026-12-03"
   },
-  "GHSA-vcx7-pfrh-mcfg": {
-   "level": "watch",
-   "reason": "storyblok-backupのパストラバーサル。MEDIUM",
-   "todo": "0.7.1に更新",
-   "kev": false,
-   "at": "2026-11-21"
-  },
   "GHSA-vfhw-gfwp-vxfj": {
    "level": "watch",
    "reason": "lxml_html_cleanでcomments=False時にnoscriptを閉じるコメントでXSS。MEDIUM",
@@ -2600,6 +2576,13 @@
    "todo": "node-forgeを1.4.4に更新",
    "kev": false,
    "at": "2026-12-02"
+  },
+  "GHSA-wc4h-jrwv-c2rx": {
+   "level": "watch",
+   "reason": "MEDIUM。読み取り権限があると隠し項目を検索できる",
+   "todo": "@wbce-d9/api 12.6.1、directus9 12.0.21に更新",
+   "kev": false,
+   "at": "2026-12-08"
   },
   "GHSA-wcqj-wx85-c75p": {
    "level": "check",
@@ -2741,6 +2724,13 @@
    "kev": false,
    "at": "2026-11-20"
   },
+  "GHSA-xhgj-x4mj-6c93": {
+   "level": "watch",
+   "reason": "MEDIUM。ファイル取り込みでSSRF。内部やIPv6の宛先を防げない",
+   "todo": "@wbce-d9/api 12.6.0に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-xhqj-2fcc-8vf7": {
    "level": "watch",
    "reason": "AG2のSandboxShellToolで隠したファイルがgrepやdiffで読める。LOW",
@@ -2776,6 +2766,13 @@
    "kev": false,
    "at": "2026-11-20"
   },
+  "GHSA-xvm9-4w4p-2x45": {
+   "level": "watch",
+   "reason": "MEDIUM。OpenAPI仕様から正確なバージョンが見える",
+   "todo": "@wbce-d9/api 12.6.1、directus9 12.0.21に更新",
+   "kev": false,
+   "at": "2026-12-08"
+  },
   "GHSA-xwcw-j52r-34x4": {
    "level": "check",
    "reason": "jane-php/open-api-3で引数の説明文からコードを差し込める。利用者の少ないパッケージのCRITICAL",
@@ -2789,13 +2786,6 @@
    "todo": "silverstripe/frameworkを6.2.13に更新",
    "kev": false,
    "at": "2026-11-17"
-  },
-  "GHSA-xxqp-5qx8-gj5q": {
-   "level": "check",
-   "reason": "MQTTブローカーAedesで例外や資源の使いすぎが起きるHIGH",
-   "todo": "aedesを1.1.1に更新",
-   "kev": false,
-   "at": "2026-11-21"
   }
  }
 }
