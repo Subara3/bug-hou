@@ -14,10 +14,10 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mcp-ssh-managerのバックアップ機能でコマンド注入からコード実行。HIGH&lt;br&gt;→ mcp-ssh-managerを3.8.5に更新&lt;/p&gt;&lt;p&gt;mcp-ssh-manager &amp;lt; 3.8.5 → 3.8.5&lt;/p&gt;&lt;p&gt;CVE-2026-129995&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] npm: mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import) (HIGH)</title>
+<title>npm: mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-4jx9-2fwj-pg4j"/>
 <id>urn:bug-hou:GHSA-4jx9-2fwj-pg4j</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mcp-ssh-managerのデータベース用機能でコマンド注入。HIGH&lt;br&gt;→ mcp-ssh-managerを3.6.7以降に更新&lt;/p&gt;&lt;p&gt;mcp-ssh-manager &amp;lt;= 3.6.6 → 3.6.7&lt;/p&gt;&lt;p&gt;CVE-2026-77383&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;mcp-ssh-manager &amp;lt;= 3.6.6 → 3.6.7&lt;/p&gt;&lt;p&gt;CVE-2026-77383&lt;/p&gt;</content>
 </entry>
 </feed>

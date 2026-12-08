@@ -7,10 +7,10 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Mobile Next: HTTP server mode is reachable from the network without authentication (HIGH)</title>
+<title>[要確認] npm: Mobile Next: HTTP server mode is reachable from the network without authentication (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-7fcv-4hr6-54fw"/>
 <id>urn:bug-hou:GHSA-7fcv-4hr6-54fw</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@mobilenext/mobile-mcp &amp;lt; 0.0.51 → 0.0.51&lt;/p&gt;&lt;p&gt;CVE-2026-108391&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。HTTPサーバーモードで使うとネットワークから認証なしで届く&lt;br&gt;→ @mobilenext/mobile-mcp 0.0.51に更新&lt;/p&gt;&lt;p&gt;@mobilenext/mobile-mcp &amp;lt; 0.0.51 → 0.0.51&lt;/p&gt;&lt;p&gt;CVE-2026-108391&lt;/p&gt;</content>
 </entry>
 </feed>

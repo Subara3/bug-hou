@@ -7,25 +7,25 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>[要確認] npm: isomorphic-git: Arbitrary File Write via Symlink (HIGH)</title>
+<title>npm: isomorphic-git: Arbitrary File Write via Symlink (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-pvh8-4vwp-j58p"/>
 <id>urn:bug-hou:GHSA-pvh8-4vwp-j58p</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; isomorphic-gitでシンボリックリンクを使って任意のファイルを書けるHIGH&lt;br&gt;→ isomorphic-gitを1.38.8に更新&lt;/p&gt;&lt;p&gt;isomorphic-git &amp;lt; 1.38.8 → 1.38.8&lt;/p&gt;&lt;p&gt;CVE-2026-86017&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;isomorphic-git &amp;lt; 1.38.8 → 1.38.8&lt;/p&gt;&lt;p&gt;CVE-2026-86017&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] npm: isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir (HIGH)</title>
+<title>npm: isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-6fxm-h49m-4fg3"/>
 <id>urn:bug-hou:GHSA-6fxm-h49m-4fg3</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; isomorphic-gitでNTFSの別名を使い.gitの中に書き込めるHIGH&lt;br&gt;→ isomorphic-gitを1.38.7以降に更新&lt;/p&gt;&lt;p&gt;isomorphic-git &amp;lt;= 1.38.6 → 1.38.7&lt;/p&gt;&lt;p&gt;CVE-2026-77355&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;isomorphic-git &amp;lt;= 1.38.6 → 1.38.7&lt;/p&gt;&lt;p&gt;CVE-2026-77355&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[様子見] npm: isomorphic-git allows unbounded memory allocation from attacker-controlled delta target size (DoS) (MEDIUM)</title>
+<title>npm: isomorphic-git allows unbounded memory allocation from attacker-controlled delta target size (DoS) (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-9x82-4j54-863h"/>
 <id>urn:bug-hou:GHSA-9x82-4j54-863h</id>
 <updated>2026-11-23T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; isomorphic-gitでメモリを使い切らせるDoS。MEDIUM&lt;br&gt;→ isomorphic-gitを使っていれば1.38.6に更新&lt;/p&gt;&lt;p&gt;isomorphic-git &amp;lt; 1.38.6 → 1.38.6&lt;/p&gt;&lt;p&gt;CVE-2026-63476&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;isomorphic-git &amp;lt; 1.38.6 → 1.38.6&lt;/p&gt;&lt;p&gt;CVE-2026-63476&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>npm: isomorphic-git: Path traversal via a ".." tree-entry name writes files outside the working directory on clone/checkout (MEDIUM)</title>

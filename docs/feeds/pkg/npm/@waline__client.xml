@@ -14,10 +14,10 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Walineのユーザー一覧で投稿者の項目からXSS。HIGH&lt;br&gt;→ @waline/client 3.16.3以前が影響。修正版の記載なし&lt;/p&gt;&lt;p&gt;@waline/client &amp;lt;= 3.16.3&lt;/p&gt;&lt;p&gt;CVE-2026-64671&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] npm: @waline/client vulnerable to stored XSS through unsanitized comment edit previews (CRITICAL)</title>
+<title>npm: @waline/client vulnerable to stored XSS through unsanitized comment edit previews (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-crj3-q72p-ggqm"/>
 <id>urn:bug-hou:GHSA-crj3-q72p-ggqm</id>
 <updated>2026-11-25T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @waline/clientのコメント編集プレビューで保存型XSS。利用者の少ないパッケージのCRITICAL&lt;br&gt;→ 修正版はまだない。3.16.2以下を使っているか確認&lt;/p&gt;&lt;p&gt;@waline/client &amp;lt;= 3.16.2&lt;/p&gt;&lt;p&gt;CVE-2026-64670&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;@waline/client &amp;lt;= 3.16.2&lt;/p&gt;&lt;p&gt;CVE-2026-64670&lt;/p&gt;</content>
 </entry>
 </feed>

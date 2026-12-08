@@ -7,81 +7,81 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Node.js: d9: Directus' exact version number is exposed by the OpenAPI Spec (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Directus' exact version number is exposed by the OpenAPI Spec (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-xvm9-4w4p-2x45"/>
 <id>urn:bug-hou:GHSA-xvm9-4w4p-2x45</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.0 → 12.6.1, @wbce-d9/directus9 &amp;lt;= 12.0.20 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-xvm9-4w4p-2x45&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。OpenAPI仕様から正確なバージョンが見える&lt;br&gt;→ @wbce-d9/api 12.6.1、directus9 12.0.21に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.0 → 12.6.1, @wbce-d9/directus9 &amp;lt;= 12.0.20 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-xvm9-4w4p-2x45&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop (MEDIUM)</title>
+<title>[様子見] Node.js: d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-xhgj-x4mj-6c93"/>
 <id>urn:bug-hou:GHSA-xhgj-x4mj-6c93</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.5.11 → 12.6.0&lt;/p&gt;&lt;p&gt;GHSA-xhgj-x4mj-6c93&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。ファイル取り込みでSSRF。内部やIPv6の宛先を防げない&lt;br&gt;→ @wbce-d9/api 12.6.0に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.5.11 → 12.6.0&lt;/p&gt;&lt;p&gt;GHSA-xhgj-x4mj-6c93&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus' conceal fields are searchable if read permissions enabled (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Directus' conceal fields are searchable if read permissions enabled (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-wc4h-jrwv-c2rx"/>
 <id>urn:bug-hou:GHSA-wc4h-jrwv-c2rx</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.0 → 12.6.1, @wbce-d9/directus9 &amp;lt;= 12.0.20 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-wc4h-jrwv-c2rx&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。読み取り権限があると隠し項目を検索できる&lt;br&gt;→ @wbce-d9/api 12.6.1、directus9 12.0.21に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.0 → 12.6.1, @wbce-d9/directus9 &amp;lt;= 12.0.20 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-wc4h-jrwv-c2rx&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus Has a Missing Cross-Origin Opener Policy (HIGH)</title>
+<title>[要確認] Node.js: d9: Directus Has a Missing Cross-Origin Opener Policy (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-qvr7-q37g-v896"/>
 <id>urn:bug-hou:GHSA-qvr7-q37g-v896</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.5.10 → 12.5.11&lt;/p&gt;&lt;p&gt;GHSA-qvr7-q37g-v896&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。Cross-Origin Opener Policyが設定されていない&lt;br&gt;→ @wbce-d9/api 12.5.11に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.5.10 → 12.5.11&lt;/p&gt;&lt;p&gt;GHSA-qvr7-q37g-v896&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-qmqf-6vxq-c7f4"/>
 <id>urn:bug-hou:GHSA-qmqf-6vxq-c7f4</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.5.11 → 12.6.0&lt;/p&gt;&lt;p&gt;GHSA-qmqf-6vxq-c7f4&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。SAMLのRelayStateを使ったオープンリダイレクト&lt;br&gt;→ @wbce-d9/api 12.6.0に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.5.11 → 12.6.0&lt;/p&gt;&lt;p&gt;GHSA-qmqf-6vxq-c7f4&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: OpenID login's arbitrary query parameters override `redirect_uri`, `state`, `nonce` and `code_challenge` (MEDIUM)</title>
+<title>[様子見] Node.js: d9: OpenID login's arbitrary query parameters override `redirect_uri`, `state`, `nonce` and `code_challenge` (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-qchf-7rv9-8wmm"/>
 <id>urn:bug-hou:GHSA-qchf-7rv9-8wmm</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.5.9 → 12.5.10&lt;/p&gt;&lt;p&gt;CVE-2026-145478&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。OpenIDログインでredirect_uriなどを上書きできる&lt;br&gt;→ @wbce-d9/api 12.5.10に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.5.9 → 12.5.10&lt;/p&gt;&lt;p&gt;CVE-2026-145478&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus incorrectly handles `_in` filter (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Directus incorrectly handles `_in` filter (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-pmhq-qp9h-4gr9"/>
 <id>urn:bug-hou:GHSA-pmhq-qp9h-4gr9</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/utils &amp;lt;= 10.0.3 → 10.0.4, @wbce-d9/api &amp;lt;= 12.5.11 → 12.6.0, @wbce-d9/directus9 &amp;lt;= 12.0.19 → 12.0.20&lt;/p&gt;&lt;p&gt;GHSA-pmhq-qp9h-4gr9&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。_inフィルタの扱いに不備&lt;br&gt;→ @wbce-d9/api 12.6.0、utils 10.0.4、directus9 12.0.20に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/utils &amp;lt;= 10.0.3 → 10.0.4, @wbce-d9/api &amp;lt;= 12.5.11 → 12.6.0, @wbce-d9/directus9 &amp;lt;= 12.0.19 → 12.0.20&lt;/p&gt;&lt;p&gt;GHSA-pmhq-qp9h-4gr9&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check (MEDIUM)</title>
+<title>[様子見] Node.js: d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-f42p-ffpq-jh5c"/>
 <id>urn:bug-hou:GHSA-f42p-ffpq-jh5c</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.5.10 → 12.5.11&lt;/p&gt;&lt;p&gt;GHSA-f42p-ffpq-jh5c&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。ログイン後のリダイレクト先チェックをすり抜けられる&lt;br&gt;→ @wbce-d9/api 12.5.11に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.5.10 → 12.5.11&lt;/p&gt;&lt;p&gt;GHSA-f42p-ffpq-jh5c&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus Has Improper Permission Handling on Deleted Fields (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Directus Has Improper Permission Handling on Deleted Fields (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-8f7q-f7xm-6c38"/>
 <id>urn:bug-hou:GHSA-8f7q-f7xm-6c38</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.0 → 12.6.1, @wbce-d9/directus9 &amp;lt;= 12.0.20 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-8f7q-f7xm-6c38&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。削除した項目の権限の扱いに不備&lt;br&gt;→ @wbce-d9/api 12.6.1、directus9 12.0.21に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.0 → 12.6.1, @wbce-d9/directus9 &amp;lt;= 12.0.20 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-8f7q-f7xm-6c38&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Mobile Next: HTTP server mode is reachable from the network without authentication (HIGH)</title>
+<title>[要確認] Node.js: Mobile Next: HTTP server mode is reachable from the network without authentication (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-7fcv-4hr6-54fw"/>
 <id>urn:bug-hou:GHSA-7fcv-4hr6-54fw</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@mobilenext/mobile-mcp &amp;lt; 0.0.51 → 0.0.51&lt;/p&gt;&lt;p&gt;CVE-2026-108391&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。HTTPサーバーモードで使うとネットワークから認証なしで届く&lt;br&gt;→ @mobilenext/mobile-mcp 0.0.51に更新&lt;/p&gt;&lt;p&gt;@mobilenext/mobile-mcp &amp;lt; 0.0.51 → 0.0.51&lt;/p&gt;&lt;p&gt;CVE-2026-108391&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-776f-wxg7-434f"/>
 <id>urn:bug-hou:GHSA-776f-wxg7-434f</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.1 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;GHSA-776f-wxg7-434f&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。パスワード再設定の応答時間からユーザーの有無が分かる&lt;br&gt;→ @wbce-d9/api 12.7.0、directus9 12.0.22に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.1 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;GHSA-776f-wxg7-434f&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS (HIGH)</title>
@@ -91,11 +91,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; whatsapp-api-jsのWebhookで認証前にメモリを使い切らせるDoS&lt;br&gt;→ whatsapp-api-jsを6.2.2に更新&lt;/p&gt;&lt;p&gt;whatsapp-api-js &amp;lt;= 6.2.1 → 6.2.2&lt;/p&gt;&lt;p&gt;CVE-2026-84991&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-636h-q6wh-5978"/>
 <id>urn:bug-hou:GHSA-636h-q6wh-5978</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.0 → 12.6.1, @wbce-d9/directus9 &amp;lt;= 12.0.20 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-636h-q6wh-5978&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。権限チェック不足でログインなしでもFlowを動かせる&lt;br&gt;→ @wbce-d9/api 12.6.1、directus9 12.0.21に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.0 → 12.6.1, @wbce-d9/directus9 &amp;lt;= 12.0.20 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-636h-q6wh-5978&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter (HIGH)</title>
@@ -112,11 +112,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; tarの非同期展開で深いシンボリックリンクによりメモリを使い切るDoS&lt;br&gt;→ tarを8.0.0に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140119&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries (HIGH)</title>
+<title>[要確認] Node.js: d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-3xcw-6mj4-4c25"/>
 <id>urn:bug-hou:GHSA-3xcw-6mj4-4c25</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.0 → 12.6.1, @wbce-d9/directus9 &amp;lt;= 12.0.20 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-3xcw-6mj4-4c25&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。ログインユーザーが集計クエリで隠し項目を読める&lt;br&gt;→ @wbce-d9/api 12.6.1、directus9 12.0.21に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.0 → 12.6.1, @wbce-d9/directus9 &amp;lt;= 12.0.20 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-3xcw-6mj4-4c25&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS (HIGH)</title>
@@ -126,11 +126,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; tarの非同期展開で長いリンク先パスによりメモリを使い切るDoS&lt;br&gt;→ tarを8.0.0に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140118&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Response cache key omits role and share scope; anonymous, share and public-role requests can share cached responses (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Response cache key omits role and share scope; anonymous, share and public-role requests can share cached responses (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-2mh4-2jfx-3h7r"/>
 <id>urn:bug-hou:GHSA-2mh4-2jfx-3h7r</id>
 <updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt; 12.5.9 → 12.5.9&lt;/p&gt;&lt;p&gt;GHSA-2mh4-2jfx-3h7r&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。キャッシュが権限を区別せず、別の利用者に応答が渡る&lt;br&gt;→ @wbce-d9/api 12.5.9に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt; 12.5.9 → 12.5.9&lt;/p&gt;&lt;p&gt;GHSA-2mh4-2jfx-3h7r&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass (HIGH)</title>
