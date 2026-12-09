@@ -52,6 +52,206 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-qmhq-mh7j-xr7c",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-126837",
+   "summary": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+   "severity": "CRITICAL",
+   "score": 9.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mongodb",
+     "range": ">= 3.3.3, < 7.8.0",
+     "fixed": "7.8.0"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-77w5-j825-v4qm",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-119179",
+   "summary": "MongoDB Node.js driver timeout can expose other users’ database replies",
+   "severity": "HIGH",
+   "score": 8.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-77w5-j825-v4qm",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mongodb",
+     "range": ">= 6.11.0, < 6.22.0",
+     "fixed": "6.22.0"
+    },
+    {
+     "name": "mongodb",
+     "range": ">= 7.0.0, < 7.8.0",
+     "fixed": "7.8.0"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-783c-g97w-mq7q",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9 webhook flow error responses can expose sensitive data",
+   "severity": "HIGH",
+   "score": 8.6,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-783c-g97w-mq7q",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "< 12.5.11",
+     "fixed": "12.5.11"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-f35j-rhxv-rf2j",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9 exposes query-string access tokens in raw logs",
+   "severity": "MEDIUM",
+   "score": 5.8,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-f35j-rhxv-rf2j",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "< 12.7.0",
+     "fixed": "12.7.0"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "< 12.0.22",
+     "fixed": "12.0.22"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-qgpj-xrc4-vf62",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9 exposes GraphQL schema metadata when introspection is disabled",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-qgpj-xrc4-vf62",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "< 12.7.0",
+     "fixed": "12.7.0"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "< 12.0.22",
+     "fixed": "12.0.22"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-3j9g-mpfq-47pc",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9 exposes sensitive hash fields in item revision history",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-3j9g-mpfq-47pc",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "< 12.6.1",
+     "fixed": "12.6.1"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "< 12.0.21",
+     "fixed": "12.0.21"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-2cjj-h43h-m6xj",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-102355",
+   "summary": "dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
+   "severity": "HIGH",
+   "score": 8.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-2cjj-h43h-m6xj",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@phala/dcap-qvl",
+     "range": "<= 0.5.2",
+     "fixed": "0.5.3"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-h8wf-g76c-wjwg",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-67534",
+   "summary": "frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
+   "severity": "HIGH",
+   "score": 8.4,
+   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-h8wf-g76c-wjwg",
+   "kev": false,
+   "packages": [
+    {
+     "name": "frontmcp",
+     "range": "<= 1.5.6",
+     "fixed": "1.5.7"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-34rq-ghfm-r98r",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-104205",
+   "summary": "HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
+   "severity": "MEDIUM",
+   "score": 6.1,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-34rq-ghfm-r98r",
+   "kev": false,
+   "packages": [
+    {
+     "name": "html-minifier-next",
+     "range": ">= 4.6.0, < 7.5.2",
+     "fixed": "7.5.2"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "GHSA-776f-wxg7-434f",
    "ecosystem": "npm",
    "cve": null,
@@ -2292,216 +2492,6 @@
      "name": "vite-plus",
      "range": "<= 1.5.0",
      "fixed": "1.5.1"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-r32g-3hfv-h4jj",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-137188",
-   "summary": "PinePaper MCP: Server-side request forgery in URL fetching",
-   "severity": "MEDIUM",
-   "score": 6.1,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:N/A:N",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@pinepaper.studio/mcp-server",
-     "range": ">= 1.6.13, <= 1.6.21",
-     "fixed": "1.6.22"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-5xhm-p3jx-2fmc",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-137187",
-   "summary": "@zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
-   "severity": "MEDIUM",
-   "score": 5.4,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-5xhm-p3jx-2fmc",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@zereight/mcp-gitlab",
-     "range": ">= 2.2.5, <= 2.3.6",
-     "fixed": "2.3.7"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-cjhf-76h2-4hwg",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-114499",
-   "summary": "codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
-   "severity": "MEDIUM",
-   "score": 5.5,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.10.0",
-     "fixed": "0.10.0"
-    },
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.10.0",
-     "fixed": "0.10.0"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-r2qv-x3rg-p49m",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-114497",
-   "summary": "codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
-   "severity": "MEDIUM",
-   "score": 5.5,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m",
-   "kev": false,
-   "packages": [
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.1-rc.1",
-     "fixed": "0.9.1-rc.1"
-    },
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.10.0",
-     "fixed": "0.10.0"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-2vj2-hwgx-6f23",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-114496",
-   "summary": "codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
-   "severity": "MEDIUM",
-   "score": 5.5,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-2vj2-hwgx-6f23",
-   "kev": false,
-   "packages": [
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.0",
-     "fixed": "0.9.0"
-    },
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.0",
-     "fixed": "0.9.0"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-8xwq-xv2x-853r",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-114495",
-   "summary": "codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
-   "severity": "HIGH",
-   "score": 7.8,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-8xwq-xv2x-853r",
-   "kev": false,
-   "packages": [
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.0",
-     "fixed": "0.9.0"
-    },
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.0",
-     "fixed": "0.9.0"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-vpgh-g3jg-ggx9",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-114494",
-   "summary": "codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items",
-   "severity": "HIGH",
-   "score": 7.8,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-vpgh-g3jg-ggx9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.0",
-     "fixed": "0.9.0"
-    },
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.0",
-     "fixed": "0.9.0"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-mf4q-589h-8gwx",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-137184",
-   "summary": "PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
-   "severity": "HIGH",
-   "score": 7.8,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-11-30",
-   "url": "https://github.com/advisories/GHSA-mf4q-589h-8gwx",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@imrrd/powershell-mcp",
-     "range": "<= 0.5.2",
-     "fixed": "0.5.3"
-    },
-    {
-     "name": "powershell-mcp",
-     "range": "<= 0.3.2",
-     "fixed": null
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-qwwm-vrm9-4mw8",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-129995",
-   "summary": "mcp-ssh-manager: Remote code execution (RCE) via command injection in the backup subsystem",
-   "severity": "HIGH",
-   "score": 8.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-11-30",
-   "url": "https://github.com/advisories/GHSA-qwwm-vrm9-4mw8",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mcp-ssh-manager",
-     "range": "< 3.8.5",
-     "fixed": "3.8.5"
     }
    ],
    "first_seen": "2026-12-01"

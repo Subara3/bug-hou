@@ -1,5 +1,45 @@
 [
  {
+  "id": "https://www.jpcert.or.jp/at/2026/at260038.html",
+  "org": "JPCERT/CC",
+  "title": "Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起",
+  "url": "https://www.jpcert.or.jp/at/2026/at260038.html",
+  "date": "2026-12-09",
+  "updated": false,
+  "cves": [],
+  "first": "2026-12-09"
+ },
+ {
+  "id": "https://www.jpcert.or.jp/at/2026/at260037.html",
+  "org": "JPCERT/CC",
+  "title": "2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起",
+  "url": "https://www.jpcert.or.jp/at/2026/at260037.html",
+  "date": "2026-12-09",
+  "updated": false,
+  "cves": [],
+  "first": "2026-12-09"
+ },
+ {
+  "id": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
+  "org": "IPA",
+  "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
+  "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
+  "date": "2026-12-09",
+  "updated": false,
+  "cves": [],
+  "first": "2026-12-09"
+ },
+ {
+  "id": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+  "org": "IPA",
+  "title": "Microsoft 製品の脆弱性対策について(2026年12月)",
+  "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+  "date": "2026-12-09",
+  "updated": false,
+  "cves": [],
+  "first": "2026-12-09"
+ },
+ {
   "id": "https://www.jpcert.or.jp/at/2026/at260036.html",
   "org": "JPCERT/CC",
   "title": "Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起",
@@ -241,25 +281,5 @@
    "CVE-2026-88772"
   ],
   "first": "2026-09-28"
- },
- {
-  "id": "https://www.ipa.go.jp/security/security-alert/2026/0909-ms.html",
-  "org": "IPA",
-  "title": "Microsoft 製品の脆弱性対策について(2026年9月)",
-  "url": "https://www.ipa.go.jp/security/security-alert/2026/0909-ms.html",
-  "date": "2026-09-09",
-  "updated": false,
-  "cves": [],
-  "first": "2026-09-09"
- },
- {
-  "id": "https://www.ipa.go.jp/security/security-alert/2026/0909-adobereader.html",
-  "org": "IPA",
-  "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年9月)",
-  "url": "https://www.ipa.go.jp/security/security-alert/2026/0909-adobereader.html",
-  "date": "2026-09-09",
-  "updated": false,
-  "cves": [],
-  "first": "2026-09-09"
  }
 ]

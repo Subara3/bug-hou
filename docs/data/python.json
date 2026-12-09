@@ -298,6 +298,291 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-vwcw-r26r-22cc",
+   "ecosystem": "pip",
+   "cve": null,
+   "summary": "Delegated django CMS administrators can take over superuser accounts",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-12-09",
+   "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
+   "kev": false,
+   "packages": [
+    {
+     "name": "django-cms",
+     "range": ">= 3.0, < 5.0.10",
+     "fixed": "5.0.10"
+    },
+    {
+     "name": "django-cms",
+     "range": ">= 5.1.0, < 5.1.1",
+     "fixed": "5.1.1"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-8rrx-5c4m-whxc",
+   "ecosystem": "pip",
+   "cve": null,
+   "summary": "django-cms missing authorization exposes non-PageContent plugin content",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "published": "2026-12-09",
+   "url": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc",
+   "kev": false,
+   "packages": [
+    {
+     "name": "django-cms",
+     "range": ">= 4.0.0, < 5.0.11",
+     "fixed": "5.0.11"
+    },
+    {
+     "name": "django-cms",
+     "range": ">= 5.1.0, < 5.1.2",
+     "fixed": "5.1.2"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-cx9c-3cc5-gg94",
+   "ecosystem": "pip",
+   "cve": null,
+   "summary": "django-cms privilege escalation via global page permissions",
+   "severity": "MEDIUM",
+   "score": 6.0,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:H/A:L",
+   "published": "2026-12-09",
+   "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
+   "kev": false,
+   "packages": [
+    {
+     "name": "django-cms",
+     "range": "< 5.0.12",
+     "fixed": "5.0.12"
+    },
+    {
+     "name": "django-cms",
+     "range": ">= 5.1.0, < 5.1.3",
+     "fixed": "5.1.3"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-g52p-phr3-hvx9",
+   "ecosystem": "pip",
+   "cve": null,
+   "summary": "Django-cms page-add authorization bypass",
+   "severity": "MEDIUM",
+   "score": 4.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-09",
+   "url": "https://github.com/advisories/GHSA-g52p-phr3-hvx9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "django-cms",
+     "range": ">= 5.1.0, < 5.1.3",
+     "fixed": "5.1.3"
+    },
+    {
+     "name": "django-cms",
+     "range": ">= 5.0.0, < 5.0.12",
+     "fixed": "5.0.12"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-79vf-xh44-8cpm",
+   "ecosystem": "pip",
+   "cve": null,
+   "summary": "django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+   "severity": "HIGH",
+   "score": 7.1,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+   "published": "2026-12-09",
+   "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
+   "kev": false,
+   "packages": [
+    {
+     "name": "django-cms",
+     "range": ">= 5.0.0a1, < 5.0.12",
+     "fixed": "5.0.12"
+    },
+    {
+     "name": "django-cms",
+     "range": ">= 5.1.0.dev1, < 5.1.3",
+     "fixed": "5.1.3"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-ppqv-h89f-6q9p",
+   "ecosystem": "pip",
+   "cve": null,
+   "summary": "Django CMS wizard permits cross-site page creation through an unvalidated parent",
+   "severity": "MEDIUM",
+   "score": 4.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p",
+   "kev": false,
+   "packages": [
+    {
+     "name": "django-cms",
+     "range": ">= 5.1.0a1, < 5.1.3",
+     "fixed": "5.1.3"
+    },
+    {
+     "name": "django-cms",
+     "range": "< 5.0.12",
+     "fixed": "5.0.12"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-976q-w6ch-6w82",
+   "ecosystem": "pip",
+   "cve": null,
+   "summary": "Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-976q-w6ch-6w82",
+   "kev": false,
+   "packages": [
+    {
+     "name": "django-cms",
+     "range": ">= 5.1.0a1, < 5.1.3",
+     "fixed": "5.1.3"
+    },
+    {
+     "name": "django-cms",
+     "range": "< 5.0.12",
+     "fixed": "5.0.12"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-7fqg-chmv-c89g",
+   "ecosystem": "pip",
+   "cve": null,
+   "summary": "django CMS page creation can disclose cross-site or restricted page-type content",
+   "severity": "LOW",
+   "score": 3.1,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-7fqg-chmv-c89g",
+   "kev": false,
+   "packages": [
+    {
+     "name": "django-cms",
+     "range": ">= 5.1.0a1, < 5.1.3",
+     "fixed": "5.1.3"
+    },
+    {
+     "name": "django-cms",
+     "range": ">= 5.0.0, < 5.0.12",
+     "fixed": "5.0.12"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-m7hp-ffpv-6jhv",
+   "ecosystem": "pip",
+   "cve": null,
+   "summary": "django-cms permission cache exposes other sites' page-tree metadata",
+   "severity": "MEDIUM",
+   "score": 4.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-m7hp-ffpv-6jhv",
+   "kev": false,
+   "packages": [
+    {
+     "name": "django-cms",
+     "range": ">= 4.0.0, <= 5.1.3",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-f5mx-f697-fcp9",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-110781",
+   "summary": "ESPHome: XSS via malformed SSID in the captive portal",
+   "severity": "HIGH",
+   "score": 8.8,
+   "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-f5mx-f697-fcp9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "esphome",
+     "range": "< 2026.7.3",
+     "fixed": "2026.7.3"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-x6qc-fv74-f8r2",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-137007",
+   "summary": "django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-x6qc-fv74-f8r2",
+   "kev": false,
+   "packages": [
+    {
+     "name": "django-cms",
+     "range": "< 5.0.10",
+     "fixed": "5.0.10"
+    },
+    {
+     "name": "django-cms",
+     "range": ">= 5.1.0, < 5.1.1",
+     "fixed": "5.1.1"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GHSA-6x95-wq6m-qwpf",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-77576",
+   "summary": "pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
+   "severity": "HIGH",
+   "score": 8.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-6x95-wq6m-qwpf",
+   "kev": false,
+   "packages": [
+    {
+     "name": "pygeoapi",
+     "range": ">= 0.23.0, < 0.23.5",
+     "fixed": "0.23.5"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "GHSA-c57w-9q2x-54pc",
    "ecosystem": "pip",
    "cve": "CVE-2026-77284",
@@ -2126,246 +2411,6 @@
     }
    ],
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-8846-p9w9-5frf",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129223",
-   "summary": "Natural Language Toolkit (NLTK): Uncontrolled recursion (crash DoS) in Synset.tree()/acyclic_tree() via WordNet relation traversal",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-8846-p9w9-5frf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-3h95-x772-4765",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129224",
-   "summary": "NLTK: Uncontrolled recursion in CCG lexicon parser causes denial of service via deeply nested category input",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-3h95-x772-4765",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-xfcv-m889-fmqg",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129225",
-   "summary": "NLTK: Uncontrolled recursion in DependencyGraph traversal causes denial of service via deep dependency chains",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-xfcv-m889-fmqg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-w3pv-xfw4-ghr7",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129226",
-   "summary": "NLTK: Uncontrolled recursion in semantic-logic type parser causes denial of service via nested type strings",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-w3pv-xfw4-ghr7",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-63wh-5r5m-wxr7",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129227",
-   "summary": "NLTK: Uncontrolled recursion in Tree.fromlist causes denial of service via deeply nested list input",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-63wh-5r5m-wxr7",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-f2h2-f4fc-p978",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129228",
-   "summary": "NLTK: Uncontrolled recursion in Toolbox settings helpers causes denial of service via deeply nested input",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-f2h2-f4fc-p978",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-32p6-cwhc-8r78",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129229",
-   "summary": "NLTK: Compile-time regex DoS in NLTK search/tokenizer sinks: quadratic regex-engine compile bypasses the match-only timeout",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-32p6-cwhc-8r78",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": ">= 3.10.0, <= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-53pg-5qp8-mhvr",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129230",
-   "summary": "NLTK: Uncontrolled recursion in WordNet Synset hypernym walkers (max_depth/min_depth/hypernym_paths/hypernym_distances) causes DoS",
-   "severity": "MEDIUM",
-   "score": 5.5,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-53pg-5qp8-mhvr",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-q4c8-9gwf-255x",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129231",
-   "summary": "NLTK: Quadratic-time DoS in SeekableUnicodeStreamReader.readline on an unterminated corpus line via per-iteration full-buffer rescan",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-q4c8-9gwf-255x",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-cj8f-5fp3-6m88",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129232",
-   "summary": "NLTK: Quadratic CPU exhaustion in NLTK XMLCorpusView.read_block via deeply nested XML corpus tags",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-cj8f-5fp3-6m88",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-w674-vqhw-g3pg",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129233",
-   "summary": "NLTK: StreamBackedCorpusView constructor os.stat leaks out-of-root file existence, size, and mtime bypassing pathsec ENFORCE",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-w674-vqhw-g3pg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": ">= 3.10.0, <= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-cc5r-64rf-75hg",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129234",
-   "summary": "NLTK: Untrusted search path in prover9/mace4 config allows local code execution via relative binary_location",
-   "severity": "HIGH",
-   "score": 7.3,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-cc5r-64rf-75hg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
   }
  ],
  "eol": {
@@ -2375,8 +2420,8 @@
     "releaseDate": "2026-10-09",
     "support": "2028-10-09",
     "eol": "2031-10-31",
-    "latest": "3.15.2",
-    "latestReleaseDate": "2026-10-25",
+    "latest": "3.15.3",
+    "latestReleaseDate": "2026-12-08",
     "lts": false
    },
    {
@@ -2384,8 +2429,8 @@
     "releaseDate": "2025-10-07",
     "support": "2027-10-01",
     "eol": "2030-10-31",
-    "latest": "3.14.10",
-    "latestReleaseDate": "2026-10-25",
+    "latest": "3.14.11",
+    "latestReleaseDate": "2026-12-08",
     "lts": false
    },
    {

@@ -955,6 +955,31 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-68x5-h4fj-7x4j",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-97388",
+   "summary": "Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
+   "severity": "HIGH",
+   "score": 8.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-68x5-h4fj-7x4j",
+   "kev": false,
+   "packages": [
+    {
+     "name": "sylius/paypal-plugin",
+     "range": "< 1.7.9",
+     "fixed": "1.7.9"
+    },
+    {
+     "name": "sylius/paypal-plugin",
+     "range": ">= 2.0.0, < 2.0.11",
+     "fixed": "2.0.11"
+    }
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "GHSA-9cxw-hp3c-637x",
    "ecosystem": "composer",
    "cve": "CVE-2026-63008",
@@ -3610,31 +3635,6 @@
      "name": "silverstripe/framework",
      "range": "< 6.2.13",
      "fixed": "6.2.13"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-w553-pwx6-3mg9",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-63182",
-   "summary": "lightsaml allows Signature wrapping bypass",
-   "severity": "HIGH",
-   "score": 8.1,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-w553-pwx6-3mg9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "litesaml/lightsaml",
-     "range": ">= 5.0.0, < 5.0.1",
-     "fixed": "5.0.1"
-    },
-    {
-     "name": "litesaml/lightsaml",
-     "range": ">= 4.0.0, < 4.7.1",
-     "fixed": "4.7.1"
     }
    ],
    "first_seen": "2026-11-17"

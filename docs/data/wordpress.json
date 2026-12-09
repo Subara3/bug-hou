@@ -383,9 +383,18 @@
  "eol": {
   "wordpress": [
    {
+    "cycle": "7.2",
+    "releaseDate": "2026-12-08",
+    "support": true,
+    "eol": false,
+    "latest": "7.2",
+    "latestReleaseDate": "2026-12-08",
+    "lts": false
+   },
+   {
     "cycle": "7.1",
     "releaseDate": "2026-08-19",
-    "support": true,
+    "support": "2026-12-08",
     "eol": false,
     "latest": "7.1.5",
     "latestReleaseDate": "2026-11-18",
@@ -442,15 +451,6 @@
     "support": "2024-07-16",
     "eol": false,
     "latest": "6.5.15",
-    "latestReleaseDate": "2026-11-18",
-    "lts": false
-   },
-   {
-    "cycle": "6.4",
-    "releaseDate": "2023-11-07",
-    "support": "2024-04-02",
-    "eol": false,
-    "latest": "6.4.15",
     "latestReleaseDate": "2026-11-18",
     "lts": false
    }
