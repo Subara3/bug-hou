@@ -7,67 +7,67 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Node.js: MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain (CRITICAL)</title>
+<title>[要対応] Node.js: MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-qmhq-mh7j-xr7c"/>
 <id>urn:bug-hou:GHSA-qmhq-mh7j-xr7c</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mongodb &amp;gt;= 3.3.3, &amp;lt; 7.8.0 → 7.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-126837&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; 広く使われるMongoDBドライバのCRITICAL。SRVの確認不足で通信先がずれる&lt;br&gt;→ mongodb 7.8.0 以降に更新&lt;/p&gt;&lt;p&gt;mongodb &amp;gt;= 3.3.3, &amp;lt; 7.8.0 → 7.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-126837&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9 exposes GraphQL schema metadata when introspection is disabled (MEDIUM)</title>
+<title>[様子見] Node.js: d9 exposes GraphQL schema metadata when introspection is disabled (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-qgpj-xrc4-vf62"/>
 <id>urn:bug-hou:GHSA-qgpj-xrc4-vf62</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt; 12.7.0 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;GHSA-qgpj-xrc4-vf62&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。introspectionを切ってもGraphQLの構造情報が見える&lt;br&gt;→ @wbce-d9/api 12.7.0 / directus9 12.0.22 以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt; 12.7.0 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;GHSA-qgpj-xrc4-vf62&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: frontmcp install writes outside ~/.frontmcp via manifest name path traversal (HIGH)</title>
+<title>[要確認] Node.js: frontmcp install writes outside ~/.frontmcp via manifest name path traversal (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-h8wf-g76c-wjwg"/>
 <id>urn:bug-hou:GHSA-h8wf-g76c-wjwg</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;frontmcp &amp;lt;= 1.5.6 → 1.5.7&lt;/p&gt;&lt;p&gt;CVE-2026-67534&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; frontmcpのinstallでパストラバーサル。~/.frontmcpの外に書き込まれる&lt;br&gt;→ 1.5.7 以降に更新&lt;/p&gt;&lt;p&gt;frontmcp &amp;lt;= 1.5.6 → 1.5.7&lt;/p&gt;&lt;p&gt;CVE-2026-67534&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9 exposes query-string access tokens in raw logs (MEDIUM)</title>
+<title>[様子見] Node.js: d9 exposes query-string access tokens in raw logs (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-f35j-rhxv-rf2j"/>
 <id>urn:bug-hou:GHSA-f35j-rhxv-rf2j</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt; 12.7.0 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;GHSA-f35j-rhxv-rf2j&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。クエリ文字列のアクセストークンがログに残る&lt;br&gt;→ @wbce-d9/api 12.7.0 / directus9 12.0.22 以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt; 12.7.0 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;GHSA-f35j-rhxv-rf2j&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9 webhook flow error responses can expose sensitive data (HIGH)</title>
+<title>[要確認] Node.js: d9 webhook flow error responses can expose sensitive data (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-783c-g97w-mq7q"/>
 <id>urn:bug-hou:GHSA-783c-g97w-mq7q</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt; 12.5.11 → 12.5.11&lt;/p&gt;&lt;p&gt;GHSA-783c-g97w-mq7q&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; d9のWebhookフローのエラー応答で機密データが見える&lt;br&gt;→ @wbce-d9/api 12.5.11 以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt; 12.5.11 → 12.5.11&lt;/p&gt;&lt;p&gt;GHSA-783c-g97w-mq7q&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: MongoDB Node.js driver timeout can expose other users’ database replies (HIGH)</title>
+<title>[要確認] Node.js: MongoDB Node.js driver timeout can expose other users’ database replies (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-77w5-j825-v4qm"/>
 <id>urn:bug-hou:GHSA-77w5-j825-v4qm</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mongodb &amp;gt;= 6.11.0, &amp;lt; 6.22.0 → 6.22.0, mongodb &amp;gt;= 7.0.0, &amp;lt; 7.8.0 → 7.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-119179&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; MongoDBドライバのタイムアウトで他の利用者の応答が見える恐れ&lt;br&gt;→ 6.22.0 / 7.8.0 以降に更新&lt;/p&gt;&lt;p&gt;mongodb &amp;gt;= 6.11.0, &amp;lt; 6.22.0 → 6.22.0, mongodb &amp;gt;= 7.0.0, &amp;lt; 7.8.0 → 7.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-119179&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9 exposes sensitive hash fields in item revision history (MEDIUM)</title>
+<title>[様子見] Node.js: d9 exposes sensitive hash fields in item revision history (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-3j9g-mpfq-47pc"/>
 <id>urn:bug-hou:GHSA-3j9g-mpfq-47pc</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt; 12.6.1 → 12.6.1, @wbce-d9/directus9 &amp;lt; 12.0.21 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-3j9g-mpfq-47pc&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。更新履歴にハッシュ値の項目が見える&lt;br&gt;→ @wbce-d9/api 12.6.1 / directus9 12.0.21 以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt; 12.6.1 → 12.6.1, @wbce-d9/directus9 &amp;lt; 12.0.21 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-3j9g-mpfq-47pc&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: HTML Minifier Next: JSON script minification decodes `\u003C` escapes, allowing payload breakout from `&lt;script&gt;` (MEDIUM)</title>
+<title>[様子見] Node.js: HTML Minifier Next: JSON script minification decodes `\u003C` escapes, allowing payload breakout from `&lt;script&gt;` (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-34rq-ghfm-r98r"/>
 <id>urn:bug-hou:GHSA-34rq-ghfm-r98r</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;html-minifier-next &amp;gt;= 4.6.0, &amp;lt; 7.5.2 → 7.5.2&lt;/p&gt;&lt;p&gt;CVE-2026-104205&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。JSONスクリプトの圧縮で&amp;lt;script&amp;gt;の外に出られる&lt;br&gt;→ html-minifier-next 7.5.2 以降に更新&lt;/p&gt;&lt;p&gt;html-minifier-next &amp;gt;= 4.6.0, &amp;lt; 7.5.2 → 7.5.2&lt;/p&gt;&lt;p&gt;CVE-2026-104205&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass (HIGH)</title>
+<title>[要確認] Node.js: dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-2cjj-h43h-m6xj"/>
 <id>urn:bug-hou:GHSA-2cjj-h43h-m6xj</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@phala/dcap-qvl &amp;lt;= 0.5.2 → 0.5.3&lt;/p&gt;&lt;p&gt;CVE-2026-102355&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; dcap-qvlのJS版で証明書の失効チェックをすり抜けられる&lt;br&gt;→ 0.5.3 以降に更新&lt;/p&gt;&lt;p&gt;@phala/dcap-qvl &amp;lt;= 0.5.2 → 0.5.3&lt;/p&gt;&lt;p&gt;CVE-2026-102355&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Node.js: d9: Directus' exact version number is exposed by the OpenAPI Spec (MEDIUM)</title>

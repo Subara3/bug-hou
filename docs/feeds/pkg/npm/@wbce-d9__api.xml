@@ -7,32 +7,32 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: d9 exposes GraphQL schema metadata when introspection is disabled (MEDIUM)</title>
+<title>[様子見] npm: d9 exposes GraphQL schema metadata when introspection is disabled (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-qgpj-xrc4-vf62"/>
 <id>urn:bug-hou:GHSA-qgpj-xrc4-vf62</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt; 12.7.0 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;GHSA-qgpj-xrc4-vf62&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。introspectionを切ってもGraphQLの構造情報が見える&lt;br&gt;→ @wbce-d9/api 12.7.0 / directus9 12.0.22 以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt; 12.7.0 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;GHSA-qgpj-xrc4-vf62&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: d9 exposes query-string access tokens in raw logs (MEDIUM)</title>
+<title>[様子見] npm: d9 exposes query-string access tokens in raw logs (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-f35j-rhxv-rf2j"/>
 <id>urn:bug-hou:GHSA-f35j-rhxv-rf2j</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt; 12.7.0 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;GHSA-f35j-rhxv-rf2j&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。クエリ文字列のアクセストークンがログに残る&lt;br&gt;→ @wbce-d9/api 12.7.0 / directus9 12.0.22 以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt; 12.7.0 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;GHSA-f35j-rhxv-rf2j&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: d9 webhook flow error responses can expose sensitive data (HIGH)</title>
+<title>[要確認] npm: d9 webhook flow error responses can expose sensitive data (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-783c-g97w-mq7q"/>
 <id>urn:bug-hou:GHSA-783c-g97w-mq7q</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt; 12.5.11 → 12.5.11&lt;/p&gt;&lt;p&gt;GHSA-783c-g97w-mq7q&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; d9のWebhookフローのエラー応答で機密データが見える&lt;br&gt;→ @wbce-d9/api 12.5.11 以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt; 12.5.11 → 12.5.11&lt;/p&gt;&lt;p&gt;GHSA-783c-g97w-mq7q&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: d9 exposes sensitive hash fields in item revision history (MEDIUM)</title>
+<title>[様子見] npm: d9 exposes sensitive hash fields in item revision history (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-3j9g-mpfq-47pc"/>
 <id>urn:bug-hou:GHSA-3j9g-mpfq-47pc</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt; 12.6.1 → 12.6.1, @wbce-d9/directus9 &amp;lt; 12.0.21 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-3j9g-mpfq-47pc&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。更新履歴にハッシュ値の項目が見える&lt;br&gt;→ @wbce-d9/api 12.6.1 / directus9 12.0.21 以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt; 12.6.1 → 12.6.1, @wbce-d9/directus9 &amp;lt; 12.0.21 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-3j9g-mpfq-47pc&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] npm: d9: Directus' exact version number is exposed by the OpenAPI Spec (MEDIUM)</title>

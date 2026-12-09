@@ -7,11 +7,11 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: HTML Minifier Next: JSON script minification decodes `\u003C` escapes, allowing payload breakout from `&lt;script&gt;` (MEDIUM)</title>
+<title>[様子見] npm: HTML Minifier Next: JSON script minification decodes `\u003C` escapes, allowing payload breakout from `&lt;script&gt;` (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-34rq-ghfm-r98r"/>
 <id>urn:bug-hou:GHSA-34rq-ghfm-r98r</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;html-minifier-next &amp;gt;= 4.6.0, &amp;lt; 7.5.2 → 7.5.2&lt;/p&gt;&lt;p&gt;CVE-2026-104205&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。JSONスクリプトの圧縮で&amp;lt;script&amp;gt;の外に出られる&lt;br&gt;→ html-minifier-next 7.5.2 以降に更新&lt;/p&gt;&lt;p&gt;html-minifier-next &amp;gt;= 4.6.0, &amp;lt; 7.5.2 → 7.5.2&lt;/p&gt;&lt;p&gt;CVE-2026-104205&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] npm: HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content (HIGH)</title>

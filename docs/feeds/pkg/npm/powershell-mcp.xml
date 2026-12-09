@@ -7,10 +7,10 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>[要確認] npm: PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line (HIGH)</title>
+<title>npm: PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-mf4q-589h-8gwx"/>
 <id>urn:bug-hou:GHSA-mf4q-589h-8gwx</id>
 <updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; PowerShell MCPでWinRMの認証情報がコマンドラインに見えてしまうHIGH&lt;br&gt;→ @imrrd/powershell-mcpを0.5.3に更新。powershell-mcpは修正版の記載なし&lt;/p&gt;&lt;p&gt;@imrrd/powershell-mcp &amp;lt;= 0.5.2 → 0.5.3, powershell-mcp &amp;lt;= 0.3.2&lt;/p&gt;&lt;p&gt;CVE-2026-137184&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;@imrrd/powershell-mcp &amp;lt;= 0.5.2 → 0.5.3, powershell-mcp &amp;lt;= 0.3.2&lt;/p&gt;&lt;p&gt;CVE-2026-137184&lt;/p&gt;</content>
 </entry>
 </feed>

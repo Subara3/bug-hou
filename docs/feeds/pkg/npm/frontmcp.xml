@@ -7,10 +7,10 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: frontmcp install writes outside ~/.frontmcp via manifest name path traversal (HIGH)</title>
+<title>[要確認] npm: frontmcp install writes outside ~/.frontmcp via manifest name path traversal (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-h8wf-g76c-wjwg"/>
 <id>urn:bug-hou:GHSA-h8wf-g76c-wjwg</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;frontmcp &amp;lt;= 1.5.6 → 1.5.7&lt;/p&gt;&lt;p&gt;CVE-2026-67534&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; frontmcpのinstallでパストラバーサル。~/.frontmcpの外に書き込まれる&lt;br&gt;→ 1.5.7 以降に更新&lt;/p&gt;&lt;p&gt;frontmcp &amp;lt;= 1.5.6 → 1.5.7&lt;/p&gt;&lt;p&gt;CVE-2026-67534&lt;/p&gt;</content>
 </entry>
 </feed>

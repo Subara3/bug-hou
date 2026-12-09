@@ -7,10 +7,10 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass (HIGH)</title>
+<title>[要確認] npm: dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-2cjj-h43h-m6xj"/>
 <id>urn:bug-hou:GHSA-2cjj-h43h-m6xj</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@phala/dcap-qvl &amp;lt;= 0.5.2 → 0.5.3&lt;/p&gt;&lt;p&gt;CVE-2026-102355&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; dcap-qvlのJS版で証明書の失効チェックをすり抜けられる&lt;br&gt;→ 0.5.3 以降に更新&lt;/p&gt;&lt;p&gt;@phala/dcap-qvl &amp;lt;= 0.5.2 → 0.5.3&lt;/p&gt;&lt;p&gt;CVE-2026-102355&lt;/p&gt;</content>
 </entry>
 </feed>
