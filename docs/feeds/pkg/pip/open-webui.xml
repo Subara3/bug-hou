@@ -7,10 +7,10 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link (MEDIUM)</title>
+<title>[様子見] pip: Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-vmv4-587g-282m"/>
 <id>urn:bug-hou:GHSA-vmv4-587g-282m</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;open-webui &amp;gt;= 0.1.124, &amp;lt; 0.12.0 → 0.12.0&lt;/p&gt;&lt;p&gt;CVE-2026-140117&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Open WebUIで細工したリンクからノートやプロンプトを作らせられるMEDIUM&lt;br&gt;→ open-webui 0.12.0に更新&lt;/p&gt;&lt;p&gt;open-webui &amp;gt;= 0.1.124, &amp;lt; 0.12.0 → 0.12.0&lt;/p&gt;&lt;p&gt;CVE-2026-140117&lt;/p&gt;</content>
 </entry>
 </feed>

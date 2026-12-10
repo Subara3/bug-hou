@@ -7,179 +7,179 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Node.js: d9: Directus tokens are not redacted in Flow logs, exposing session credentials to all admin (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Directus tokens are not redacted in Flow logs, exposing session credentials to all admin (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-xmvp-c3mm-c5m6"/>
 <id>urn:bug-hou:GHSA-xmvp-c3mm-c5m6</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-xmvp-c3mm-c5m6&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)のFlowログにトークンが残り管理者に見えるMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / directus9 12.0.25に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-xmvp-c3mm-c5m6&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: protobufjs: Unbounded recursion in Any.fromObject conversion (MEDIUM)</title>
+<title>[様子見] Node.js: protobufjs: Unbounded recursion in Any.fromObject conversion (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-vr58-973w-rrxh"/>
 <id>urn:bug-hou:GHSA-vr58-973w-rrxh</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;protobufjs &amp;gt;= 8.0.0, &amp;lt;= 8.7.2 → 8.8.0, protobufjs &amp;lt;= 7.6.5 → 7.6.6&lt;/p&gt;&lt;p&gt;CVE-2026-137194&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; protobufjsのAny.fromObjectで再帰が止まらないMEDIUM&lt;br&gt;→ protobufjs 8.8.0 / 7.6.6に更新&lt;/p&gt;&lt;p&gt;protobufjs &amp;gt;= 8.0.0, &amp;lt;= 8.7.2 → 8.8.0, protobufjs &amp;lt;= 7.6.5 → 7.6.6&lt;/p&gt;&lt;p&gt;CVE-2026-137194&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format (MEDIUM)</title>
+<title>[様子見] Node.js: protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-v773-3wx6-qc35"/>
 <id>urn:bug-hou:GHSA-v773-3wx6-qc35</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;protobufjs &amp;gt;= 8.2.0, &amp;lt;= 8.7.2 → 8.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-137192&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; protobufjsで大きすぎる整数の入力によりサービス停止になるMEDIUM&lt;br&gt;→ protobufjs 8.8.0に更新&lt;/p&gt;&lt;p&gt;protobufjs &amp;gt;= 8.2.0, &amp;lt;= 8.7.2 → 8.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-137192&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus is vulnerable to sensitive data exposure as user data is not being redacted when logged (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Directus is vulnerable to sensitive data exposure as user data is not being redacted when logged (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-r4h7-v3cc-86rw"/>
 <id>urn:bug-hou:GHSA-r4h7-v3cc-86rw</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.1 → 12.7.0&lt;/p&gt;&lt;p&gt;GHSA-r4h7-v3cc-86rw&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)でユーザー情報が伏せられずにログに残るMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.0以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.1 → 12.7.0&lt;/p&gt;&lt;p&gt;GHSA-r4h7-v3cc-86rw&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Enclave: Protection Mechanism Failure in @enclave-vm/core (CRITICAL)</title>
+<title>[要確認] Node.js: Enclave: Protection Mechanism Failure in @enclave-vm/core (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-r2vf-x7cg-3g52"/>
 <id>urn:bug-hou:GHSA-r2vf-x7cg-3g52</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.15.0 → 2.15.1&lt;/p&gt;&lt;p&gt;CVE-2026-103934&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ない@enclave-vm/coreの保護機能が働かないCRITICAL&lt;br&gt;→ @enclave-vm/core 2.15.1以降に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.15.0 → 2.15.1&lt;/p&gt;&lt;p&gt;CVE-2026-103934&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import() (HIGH)</title>
+<title>[要確認] Node.js: ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import() (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-q786-2x7v-hqmc"/>
 <id>urn:bug-hou:GHSA-q786-2x7v-hqmc</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@contract-case/case-connector &amp;gt;= 0.16.0, &amp;lt; 0.30.0 → 0.30.0, io.contract-testing.contractcase:contract-case &amp;gt;= 0.19.0, &amp;lt; 0.30.0 → 0.30.0&lt;/p&gt;&lt;p&gt;CVE-2026-71484&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; ContractCaseのローカルgRPC経由でプラグインを読み込ませてコード実行できるHIGH&lt;br&gt;→ @contract-case/case-connector 0.30.0に更新&lt;/p&gt;&lt;p&gt;@contract-case/case-connector &amp;gt;= 0.16.0, &amp;lt; 0.30.0 → 0.30.0, io.contract-testing.contractcase:contract-case &amp;gt;= 0.19.0, &amp;lt; 0.30.0 → 0.30.0&lt;/p&gt;&lt;p&gt;CVE-2026-71484&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus's S3 assets become unavailable after a burst of malformed transformations (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Directus's S3 assets become unavailable after a burst of malformed transformations (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-q27g-6v5j-m8v3"/>
 <id>urn:bug-hou:GHSA-q27g-6v5j-m8v3</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-q27g-6v5j-m8v3&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)で不正な変換要求が続くとS3の画像が使えなくなるMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-q27g-6v5j-m8v3&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus allows privilege escalation using Share feature (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Directus allows privilege escalation using Share feature (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-mpqv-hhgh-5rvm"/>
 <id>urn:bug-hou:GHSA-mpqv-hhgh-5rvm</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/app &amp;lt;= 11.2.0 → 11.3.0&lt;/p&gt;&lt;p&gt;GHSA-mpqv-hhgh-5rvm&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)の共有機能で権限を上げられるMEDIUM&lt;br&gt;→ @wbce-d9/app 11.3.0に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/app &amp;lt;= 11.2.0 → 11.3.0&lt;/p&gt;&lt;p&gt;GHSA-mpqv-hhgh-5rvm&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner (CRITICAL)</title>
+<title>[要確認] Node.js: CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-m9x7-h9px-p447"/>
 <id>urn:bug-hou:GHSA-m9x7-h9px-p447</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.16.1 → 0.16.1&lt;/p&gt;&lt;p&gt;CVE-2026-95856&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないCircleCI MCPサーバーのコマンド注入CRITICAL&lt;br&gt;→ @circleci/mcp-server-circleci 0.16.1以降に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.16.1 → 0.16.1&lt;/p&gt;&lt;p&gt;CVE-2026-95856&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT (CRITICAL)</title>
+<title>[要確認] Node.js: CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-jwj7-74jh-p5c4"/>
 <id>urn:bug-hou:GHSA-jwj7-74jh-p5c4</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.17.0 → 0.17.0&lt;/p&gt;&lt;p&gt;CVE-2026-95855&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないCircleCI MCPサーバーでDNSリバインディングによりツールを呼べるCRITICAL&lt;br&gt;→ @circleci/mcp-server-circleci 0.17.0以降に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.17.0 → 0.17.0&lt;/p&gt;&lt;p&gt;CVE-2026-95855&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core (HIGH)</title>
+<title>[要確認] Node.js: Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-j3v4-xfqw-7r96"/>
 <id>urn:bug-hou:GHSA-j3v4-xfqw-7r96</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129310&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @enclave-vm/coreでNode.js 24上で繰り返し実行するとホストが落ちるHIGH&lt;br&gt;→ @enclave-vm/core 2.19.0に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129310&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus's S3 assets become unavailable after a burst of HEAD requests (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Directus's S3 assets become unavailable after a burst of HEAD requests (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-hf4r-j8mx-g7pj"/>
 <id>urn:bug-hou:GHSA-hf4r-j8mx-g7pj</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-hf4r-j8mx-g7pj&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)でHEADリクエストが続くとS3の画像が使えなくなるMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-hf4r-j8mx-g7pj&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Saulx Utils: Prototype pollution possible in deepMerge and deepMergeArrays (HIGH)</title>
+<title>[要確認] Node.js: Saulx Utils: Prototype pollution possible in deepMerge and deepMergeArrays (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-h939-v5pf-p5xq"/>
 <id>urn:bug-hou:GHSA-h939-v5pf-p5xq</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@saulx/utils &amp;lt;= 6.7.2 → 6.7.3&lt;/p&gt;&lt;p&gt;CVE-2026-113777&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @saulx/utilsのdeepMergeでプロトタイプ汚染が起きるHIGH&lt;br&gt;→ @saulx/utils 6.7.3に更新&lt;/p&gt;&lt;p&gt;@saulx/utils &amp;lt;= 6.7.2 → 6.7.3&lt;/p&gt;&lt;p&gt;CVE-2026-113777&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Enclave: Sandbox Escape - callTool().then() leaks unwrapped host Promise (CRITICAL)</title>
+<title>[要確認] Node.js: Enclave: Sandbox Escape - callTool().then() leaks unwrapped host Promise (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-grmc-r8vw-226r"/>
 <id>urn:bug-hou:GHSA-grmc-r8vw-226r</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;enclave-vm &amp;lt; 2.15.0 → 2.15.0&lt;/p&gt;&lt;p&gt;CVE-2026-85282&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないenclave-vmのサンドボックス脱出CRITICAL&lt;br&gt;→ enclave-vm 2.15.0に更新&lt;/p&gt;&lt;p&gt;enclave-vm &amp;lt; 2.15.0 → 2.15.0&lt;/p&gt;&lt;p&gt;CVE-2026-85282&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Client-controlled `id` on file create becomes the storage-key prefix; prefix-based delete/replace can affect other objects (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Client-controlled `id` on file create becomes the storage-key prefix; prefix-based delete/replace can affect other objects (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-9v9p-pxh4-qxj9"/>
 <id>urn:bug-hou:GHSA-9v9p-pxh4-qxj9</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.1 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;CVE-2026-145479&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)でファイル作成時のidにより他のファイルを消せるMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.0 / directus9 12.0.22以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.1 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;CVE-2026-145479&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: css-what: Serializing deeply nested selector ASTs exhausts the call stack (MEDIUM)</title>
+<title>[様子見] Node.js: css-what: Serializing deeply nested selector ASTs exhausts the call stack (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-9j36-46c5-8qff"/>
 <id>urn:bug-hou:GHSA-9j36-46c5-8qff</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;css-what &amp;gt;= 3.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141399&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; css-whatで深い入れ子のセレクタを文字列化するとスタックが溢れるMEDIUM&lt;br&gt;→ css-what 8.1.0に更新&lt;/p&gt;&lt;p&gt;css-what &amp;gt;= 3.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141399&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools (MEDIUM)</title>
+<title>[様子見] Node.js: CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-8xjg-jpfh-5257"/>
 <id>urn:bug-hou:GHSA-8xjg-jpfh-5257</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.18.0 → 0.18.0&lt;/p&gt;&lt;p&gt;CVE-2026-95854&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; CircleCI MCPサーバーの破壊的なツールに注記がないMEDIUM&lt;br&gt;→ @circleci/mcp-server-circleci 0.18.0に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.18.0 → 0.18.0&lt;/p&gt;&lt;p&gt;CVE-2026-95854&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: protobufjs: Malformed protobuf input can be decoded across field and message boundaries (LOW)</title>
+<title>[様子見] Node.js: protobufjs: Malformed protobuf input can be decoded across field and message boundaries (LOW)</title>
 <link href="https://github.com/advisories/GHSA-85hq-9rm8-3w8q"/>
 <id>urn:bug-hou:GHSA-85hq-9rm8-3w8q</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;protobufjs &amp;gt;= 8.0.0, &amp;lt;= 8.7.2 → 8.8.0, protobufjs &amp;lt;= 7.6.5 → 7.6.6&lt;/p&gt;&lt;p&gt;CVE-2026-137193&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; protobufjsで壊れた入力が境界を越えて読まれるLOW&lt;br&gt;→ protobufjs 8.8.0 / 7.6.6に更新&lt;/p&gt;&lt;p&gt;protobufjs &amp;gt;= 8.0.0, &amp;lt;= 8.7.2 → 8.8.0, protobufjs &amp;lt;= 7.6.5 → 7.6.6&lt;/p&gt;&lt;p&gt;CVE-2026-137193&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits (MEDIUM)</title>
+<title>[様子見] Node.js: d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-7w35-v7pm-5hfg"/>
 <id>urn:bug-hou:GHSA-7w35-v7pm-5hfg</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-7w35-v7pm-5hfg&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)のGraphQLに問い合わせの重さの制限がないMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / directus9 12.0.25に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-7w35-v7pm-5hfg&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core (CRITICAL)</title>
+<title>[要確認] Node.js: Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-7h2h-f5h3-mjg5"/>
 <id>urn:bug-hou:GHSA-7h2h-f5h3-mjg5</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129311&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ない@enclave-vm/coreのサンドボックス脱出CRITICAL&lt;br&gt;→ @enclave-vm/core 2.19.0に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129311&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map() (CRITICAL)</title>
+<title>[要確認] Node.js: Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map() (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-6mpw-63xj-mghh"/>
 <id>urn:bug-hou:GHSA-6mpw-63xj-mghh</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;enclave-vm &amp;lt; 2.15.0 → 2.15.0&lt;/p&gt;&lt;p&gt;CVE-2026-85283&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないenclave-vmのサンドボックス脱出CRITICAL&lt;br&gt;→ enclave-vm 2.15.0に更新&lt;/p&gt;&lt;p&gt;enclave-vm &amp;lt; 2.15.0 → 2.15.0&lt;/p&gt;&lt;p&gt;CVE-2026-85283&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys (MEDIUM)</title>
+<title>[様子見] Node.js: Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5554-xpxf-j3jr"/>
 <id>urn:bug-hou:GHSA-5554-xpxf-j3jr</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mongoose &amp;lt;= 6.13.13, mongoose &amp;gt;= 7.0.0-rc0, &amp;lt; 7.8.14 → 7.8.14, mongoose &amp;gt;= 8.0.0-rc0, &amp;lt; 8.24.10 → 8.24.10, mongoose &amp;gt;= 9.0.0-rc0, &amp;lt; 9.12.2 → 9.12.2&lt;/p&gt;&lt;p&gt;CVE-2026-142597&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MongooseのsanitizeProjectionが式を消さず別キーで値を読めるMEDIUM&lt;br&gt;→ mongoose 9.12.2 / 8.24.10 / 7.8.14に更新。6系は修正版なし&lt;/p&gt;&lt;p&gt;mongoose &amp;lt;= 6.13.13, mongoose &amp;gt;= 7.0.0-rc0, &amp;lt; 7.8.14 → 7.8.14, mongoose &amp;gt;= 8.0.0-rc0, &amp;lt; 8.24.10 → 8.24.10, mongoose &amp;gt;= 9.0.0-rc0, &amp;lt; 9.12.2 → 9.12.2&lt;/p&gt;&lt;p&gt;CVE-2026-142597&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) (MEDIUM)</title>
+<title>[様子見] Node.js: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-4x64-245j-54h4"/>
 <id>urn:bug-hou:GHSA-4x64-245j-54h4</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;css-what &amp;gt;= 3.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141401&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; css-whatがセレクタ内の区切り文字をそのまま通すMEDIUM&lt;br&gt;→ css-what 8.1.0に更新&lt;/p&gt;&lt;p&gt;css-what &amp;gt;= 3.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141401&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver (HIGH)</title>
+<title>[要確認] Node.js: d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-3hmc-phch-vq53"/>
 <id>urn:bug-hou:GHSA-3hmc-phch-vq53</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-3hmc-phch-vq53&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; d9(Directus)でログインなしにGraphQLの別名でサービス停止にできるHIGH&lt;br&gt;→ @wbce-d9/api 12.7.3 / directus9 12.0.25に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-3hmc-phch-vq53&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: css-what: Deeply nested selectors overflow the parser call stack (MEDIUM)</title>
+<title>[様子見] Node.js: css-what: Deeply nested selectors overflow the parser call stack (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-2xp8-p559-r942"/>
 <id>urn:bug-hou:GHSA-2xp8-p559-r942</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;css-what &amp;gt;= 2.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141400&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; css-whatで深い入れ子のセレクタが解析時にスタックを溢れさせるMEDIUM&lt;br&gt;→ css-what 8.1.0に更新&lt;/p&gt;&lt;p&gt;css-what &amp;gt;= 2.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141400&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要対応] Node.js: MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain (CRITICAL)</title>

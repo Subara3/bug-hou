@@ -7,24 +7,24 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: css-what: Serializing deeply nested selector ASTs exhausts the call stack (MEDIUM)</title>
+<title>[様子見] npm: css-what: Serializing deeply nested selector ASTs exhausts the call stack (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-9j36-46c5-8qff"/>
 <id>urn:bug-hou:GHSA-9j36-46c5-8qff</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;css-what &amp;gt;= 3.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141399&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; css-whatで深い入れ子のセレクタを文字列化するとスタックが溢れるMEDIUM&lt;br&gt;→ css-what 8.1.0に更新&lt;/p&gt;&lt;p&gt;css-what &amp;gt;= 3.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141399&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) (MEDIUM)</title>
+<title>[様子見] npm: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-4x64-245j-54h4"/>
 <id>urn:bug-hou:GHSA-4x64-245j-54h4</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;css-what &amp;gt;= 3.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141401&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; css-whatがセレクタ内の区切り文字をそのまま通すMEDIUM&lt;br&gt;→ css-what 8.1.0に更新&lt;/p&gt;&lt;p&gt;css-what &amp;gt;= 3.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141401&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: css-what: Deeply nested selectors overflow the parser call stack (MEDIUM)</title>
+<title>[様子見] npm: css-what: Deeply nested selectors overflow the parser call stack (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-2xp8-p559-r942"/>
 <id>urn:bug-hou:GHSA-2xp8-p559-r942</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;css-what &amp;gt;= 2.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141400&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; css-whatで深い入れ子のセレクタが解析時にスタックを溢れさせるMEDIUM&lt;br&gt;→ css-what 8.1.0に更新&lt;/p&gt;&lt;p&gt;css-what &amp;gt;= 2.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141400&lt;/p&gt;</content>
 </entry>
 </feed>

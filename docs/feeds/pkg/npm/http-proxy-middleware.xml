@@ -7,17 +7,17 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>[様子見] npm: http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival (MEDIUM)</title>
+<title>npm: http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-vp89-2qrg-8fwc"/>
 <id>urn:bug-hou:GHSA-vp89-2qrg-8fwc</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; http-proxy-middlewareでfixRequestBodyが本文の前に動くと別のリクエストが紛れ込む&lt;br&gt;→ http-proxy-middlewareを2.0.11 / 3.0.10 / 4.2.1に更新&lt;/p&gt;&lt;p&gt;http-proxy-middleware &amp;gt;= 4.0.0-beta.0, &amp;lt;= 4.2.0 → 4.2.1, http-proxy-middleware &amp;gt;= 3.0.5, &amp;lt;= 3.0.7 → 3.0.10, http-proxy-middleware &amp;gt;= 2.0.9, &amp;lt;= 2.0.10 → 2.0.11&lt;/p&gt;&lt;p&gt;CVE-2026-140103&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;http-proxy-middleware &amp;gt;= 4.0.0-beta.0, &amp;lt;= 4.2.0 → 4.2.1, http-proxy-middleware &amp;gt;= 3.0.5, &amp;lt;= 3.0.7 → 3.0.10, http-proxy-middleware &amp;gt;= 2.0.9, &amp;lt;= 2.0.10 → 2.0.11&lt;/p&gt;&lt;p&gt;CVE-2026-140103&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] npm: http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true) (HIGH)</title>
+<title>npm: http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-hvp5-3mrg-q5hg"/>
 <id>urn:bug-hou:GHSA-hvp5-3mrg-q5hg</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; http-proxy-middlewareでws: trueのとき、ログインなしで外からプロセスを落とせる。HIGH&lt;br&gt;→ http-proxy-middlewareを2.0.12 / 3.0.11 / 4.2.2に更新&lt;/p&gt;&lt;p&gt;http-proxy-middleware &amp;gt;= 0.8.0, &amp;lt; 2.0.12 → 2.0.12, http-proxy-middleware &amp;gt;= 3.0.0-beta.0, &amp;lt; 3.0.11 → 3.0.11, http-proxy-middleware &amp;gt;= 4.0.0-beta.0, &amp;lt; 4.2.2 → 4.2.2&lt;/p&gt;&lt;p&gt;CVE-2026-140102&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;http-proxy-middleware &amp;gt;= 0.8.0, &amp;lt; 2.0.12 → 2.0.12, http-proxy-middleware &amp;gt;= 3.0.0-beta.0, &amp;lt; 3.0.11 → 3.0.11, http-proxy-middleware &amp;gt;= 4.0.0-beta.0, &amp;lt; 4.2.2 → 4.2.2&lt;/p&gt;&lt;p&gt;CVE-2026-140102&lt;/p&gt;</content>
 </entry>
 </feed>

@@ -14,11 +14,11 @@
 <content type="html">&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129225&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] pip: NLTK incomplete fix: additional JVM/JAR sandbox bypass through unvalidated launcher tokens in java() command arguments (CRITICAL)</title>
+<title>pip: NLTK incomplete fix: additional JVM/JAR sandbox bypass through unvalidated launcher tokens in java() command arguments (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-x8q7-6c7m-52gw"/>
 <id>urn:bug-hou:GHSA-x8q7-6c7m-52gw</id>
 <updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NLTKのjava()呼び出しでサンドボックス回避。Java連携を使う場合&lt;br&gt;→ nltkを3.10.4に更新&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.10.3, &amp;lt; 3.10.4 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128138&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;gt;= 3.10.3, &amp;lt; 3.10.4 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128138&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] pip: NLTK: ZIP package extraction follows in-root hardlinks and overwrites files outside the NLTK data root (HIGH)</title>
@@ -42,11 +42,11 @@
 <content type="html">&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129226&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] pip: Natural Language Toolkit (NLTK): Uncontrolled recursion (crash DoS) in DependencyGraph.tree()/triples() (HIGH)</title>
+<title>pip: Natural Language Toolkit (NLTK): Uncontrolled recursion (crash DoS) in DependencyGraph.tree()/triples() (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-rh8m-wqhc-qmrf"/>
 <id>urn:bug-hou:GHSA-rh8m-wqhc-qmrf</id>
 <updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NLTKのDependencyGraphで深い再帰によりクラッシュ&lt;br&gt;→ nltkを3.10.4に更新&lt;/p&gt;&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129222&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129222&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>pip: NLTK: Quadratic-time DoS in SeekableUnicodeStreamReader.readline on an unterminated corpus line via per-iteration full-buffer rescan (MEDIUM)</title>
@@ -56,25 +56,25 @@
 <content type="html">&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129231&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[様子見] pip: NLTK: Downloader cyclic collection indices cause an infinite closure walk (MEDIUM)</title>
+<title>pip: NLTK: Downloader cyclic collection indices cause an infinite closure walk (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-pcm8-fqjx-rvx8"/>
 <id>urn:bug-hou:GHSA-pcm8-fqjx-rvx8</id>
 <updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKのダウンローダーが循環した索引で止まらなくなる。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.6.7, &amp;lt; 3.10.4 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128140&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;gt;= 3.6.7, &amp;lt; 3.10.4 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128140&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] pip: NLTK: XMLCorpusView comment and CDATA parsing permits quadratic CPU denial of service (HIGH)</title>
+<title>pip: NLTK: XMLCorpusView comment and CDATA parsing permits quadratic CPU denial of service (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-j8g8-j4j7-8j54"/>
 <id>urn:bug-hou:GHSA-j8g8-j4j7-8j54</id>
 <updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NLTKのXMLCorpusViewで処理が重くなりサービス停止&lt;br&gt;→ nltkを3.10.4に更新&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.6, &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128139&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;gt;= 3.6, &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128139&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[様子見] pip: NLTK corpus-reader view methods bypass the scoped root sandbox via intermediate-directory symlinks (MEDIUM)</title>
+<title>pip: NLTK corpus-reader view methods bypass the scoped root sandbox via intermediate-directory symlinks (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-g58v-j9g9-5gfg"/>
 <id>urn:bug-hou:GHSA-g58v-j9g9-5gfg</id>
 <updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKのコーパス読み込みでシンボリックリンク経由の回避。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.9.4, &amp;lt; 3.10.4 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128137&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;gt;= 3.9.4, &amp;lt; 3.10.4 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128137&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>pip: NLTK: Uncontrolled recursion in Toolbox settings helpers causes denial of service via deeply nested input (MEDIUM)</title>
@@ -105,11 +105,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKの安全なunpickleでnumpyのファイル操作を防げない。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.10.0, &amp;lt; 3.10.4 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128136&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[様子見] pip: NLTK: ARFF_Formatter Injects Weka ARFF Schema Directives via Attacker-Controlled Class Labels (MEDIUM)</title>
+<title>pip: NLTK: ARFF_Formatter Injects Weka ARFF Schema Directives via Attacker-Controlled Class Labels (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-9ffx-rrgx-mhgx"/>
 <id>urn:bug-hou:GHSA-9ffx-rrgx-mhgx</id>
 <updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKのARFF出力にクラス名から指示を差し込める。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129221&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129221&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>pip: Natural Language Toolkit (NLTK): Uncontrolled recursion (crash DoS) in Synset.tree()/acyclic_tree() via WordNet relation traversal (HIGH)</title>

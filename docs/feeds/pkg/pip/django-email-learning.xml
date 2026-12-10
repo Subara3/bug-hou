@@ -7,10 +7,10 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: django-email-learning: IDOR in CourseView allows any authenticated org member to view another organization's course (MEDIUM)</title>
+<title>[様子見] pip: django-email-learning: IDOR in CourseView allows any authenticated org member to view another organization's course (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-6w35-hmhh-pv63"/>
 <id>urn:bug-hou:GHSA-6w35-hmhh-pv63</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;django-email-learning &amp;lt; 1.17.0 → 1.17.0&lt;/p&gt;&lt;p&gt;CVE-2026-77419&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; django-email-learningでログインした人が他組織のコースを見られるMEDIUM&lt;br&gt;→ django-email-learning 1.17.0に更新&lt;/p&gt;&lt;p&gt;django-email-learning &amp;lt; 1.17.0 → 1.17.0&lt;/p&gt;&lt;p&gt;CVE-2026-77419&lt;/p&gt;</content>
 </entry>
 </feed>

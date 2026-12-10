@@ -7,24 +7,24 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Enclave: Protection Mechanism Failure in @enclave-vm/core (CRITICAL)</title>
+<title>[要確認] npm: Enclave: Protection Mechanism Failure in @enclave-vm/core (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-r2vf-x7cg-3g52"/>
 <id>urn:bug-hou:GHSA-r2vf-x7cg-3g52</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.15.0 → 2.15.1&lt;/p&gt;&lt;p&gt;CVE-2026-103934&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ない@enclave-vm/coreの保護機能が働かないCRITICAL&lt;br&gt;→ @enclave-vm/core 2.15.1以降に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.15.0 → 2.15.1&lt;/p&gt;&lt;p&gt;CVE-2026-103934&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core (HIGH)</title>
+<title>[要確認] npm: Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-j3v4-xfqw-7r96"/>
 <id>urn:bug-hou:GHSA-j3v4-xfqw-7r96</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129310&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @enclave-vm/coreでNode.js 24上で繰り返し実行するとホストが落ちるHIGH&lt;br&gt;→ @enclave-vm/core 2.19.0に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129310&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core (CRITICAL)</title>
+<title>[要確認] npm: Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-7h2h-f5h3-mjg5"/>
 <id>urn:bug-hou:GHSA-7h2h-f5h3-mjg5</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129311&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ない@enclave-vm/coreのサンドボックス脱出CRITICAL&lt;br&gt;→ @enclave-vm/core 2.19.0に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129311&lt;/p&gt;</content>
 </entry>
 </feed>

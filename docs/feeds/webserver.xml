@@ -7,11 +7,11 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Apache / nginx: CVE-2026-144316 8.7 HIGH</title>
+<title>[要確認] Apache / nginx: CVE-2026-144316 8.7 HIGH</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-144316"/>
 <id>urn:bug-hou:CVE-2026-144316</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Description
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NGINX Gateway Fabricで自分の名前空間の権限から他の名前空間に処理を作れるHIGH&lt;br&gt;→ NGINX Gateway Fabricの修正版を確認して更新&lt;/p&gt;&lt;p&gt;Description
 NGINX Gateway Fabric applies tenant-supplied deployment patches using the control plane's permissions without enforcing the Gateway namespace boundary. This vulnerability allows an authenticated attacker with permission to create Gateway and NginxProxy resources in their own namespace to create or modify workloads in arbitrary namespaces.
 
 Impact:
@@ -22,11 +22,11 @@ An authenticated attacker may run a workload under the control plane’s Service
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-141138 4.8 MEDIUM</title>
+<title>[様子見] Apache / nginx: CVE-2026-141138 4.8 MEDIUM</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-141138"/>
 <id>urn:bug-hou:CVE-2026-141138</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;When NGINX Plus or NGINX Open Source is configured to serve files with the ngx_http_mp4_module module using the mp4 directive, a specially crafted MP4 file requested with a start or end argument can cause a worker process to write up to 8 bytes past the end of a heap-allocated buffer. The crafted file makes NGINX reload the buffer while it is still in use, after which a length field is misread, and an 8-byte value is written where only 4 bytes fit. Four of the overflowing bytes are always zero, and the remaining bytes are partially controlled by the request.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; nginxのmp4モジュールでログインできる人がワーカーを落とせるMEDIUM&lt;br&gt;→ nginxの修正版を確認して更新&lt;/p&gt;&lt;p&gt;When NGINX Plus or NGINX Open Source is configured to serve files with the ngx_http_mp4_module module using the mp4 directive, a specially crafted MP4 file requested with a start or end argument can cause a worker process to write up to 8 bytes past the end of a heap-allocated buffer. The crafted file makes NGINX reload the buffer while it is still in use, after which a length field is misread, and an 8-byte value is written where only 4 bytes fit. Four of the overflowing bytes are always zero, and the remaining bytes are partially controlled by the request.
 
 Impact:
 Traffic is disrupted while the NGINX worker process restarts. This vulnerability allows a local, authenticated attacker to cause a denial-of-service (DoS) or perform up to a 4-byte limited memory overwrite on the NGINX system. There is no control plane exposure; this is a data plane issue only.
@@ -39,11 +39,11 @@ Note: The ngx_http_mp4_module module is not included by default and must be expl
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-141135 6.9 MEDIUM</title>
+<title>[様子見] Apache / nginx: CVE-2026-141135 6.9 MEDIUM</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-141135"/>
 <id>urn:bug-hou:CVE-2026-141135</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;This issue affects NGINX Plus and NGINX Open Source configurations that serve HTTP/3 over QUIC and enable Online Certificate Status Protocol (OCSP) stapling (ssl_stapling) or client-certificate OCSP validation (ssl_ocsp). When the Transport Layer Security (TLS) handshake requires an OCSP lookup, NGINX allocates an additional connection to contact the OCSP responder. However, the main QUIC connection is marked as eligible for reclamation immediately after it is created. If the worker is running low on available connection slots, allocating the OCSP connection may cause the ngx_drain_connections() function to free the main QUIC connection while the handshake is still in progress. The handshake code then accesses the freed connection, resulting in a use-after-free condition in the worker process.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; nginxでHTTP/3とOCSPを使う設定のときワーカーが落ちるMEDIUM&lt;br&gt;→ nginxの修正版を確認して更新&lt;/p&gt;&lt;p&gt;This issue affects NGINX Plus and NGINX Open Source configurations that serve HTTP/3 over QUIC and enable Online Certificate Status Protocol (OCSP) stapling (ssl_stapling) or client-certificate OCSP validation (ssl_ocsp). When the Transport Layer Security (TLS) handshake requires an OCSP lookup, NGINX allocates an additional connection to contact the OCSP responder. However, the main QUIC connection is marked as eligible for reclamation immediately after it is created. If the worker is running low on available connection slots, allocating the OCSP connection may cause the ngx_drain_connections() function to free the main QUIC connection while the handshake is still in progress. The handshake code then accesses the freed connection, resulting in a use-after-free condition in the worker process.
 
 Impact:
 A remote, unauthenticated attacker could leverage this vulnerability to restart the NGINX worker process. There is no control plane exposure; this is a data plane issue only.
@@ -53,11 +53,11 @@ A remote, unauthenticated attacker could leverage this vulnerability to restart 
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-141133 6.9 MEDIUM</title>
+<title>[様子見] Apache / nginx: CVE-2026-141133 6.9 MEDIUM</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-141133"/>
 <id>urn:bug-hou:CVE-2026-141133</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;When NGINX Plus or NGINX Open Source has the root or alias directives built from a variable that contains a null character, NGINX copies the resulting path with a routine that stops at the null while preserving the original length, leaving the remainder of the path buffer uninitialized but counted as part of the path. If $document_root is then exposed to the client, uninitialized worker process memory is disclosed.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; nginxでroot・aliasに変数を使い$document_rootを返す設定のときメモリが漏れるMEDIUM&lt;br&gt;→ nginxの修正版を確認して更新&lt;/p&gt;&lt;p&gt;When NGINX Plus or NGINX Open Source has the root or alias directives built from a variable that contains a null character, NGINX copies the resulting path with a routine that stops at the null while preserving the original length, leaving the remainder of the path buffer uninitialized but counted as part of the path. If $document_root is then exposed to the client, uninitialized worker process memory is disclosed.
 
 Impact:
 A remote unauthenticated attacker could leverage this vulnerability to disclose uninitialized worker process memory. There is no control plane exposure; this is a data plane issue only.
@@ -65,11 +65,11 @@ A remote unauthenticated attacker could leverage this vulnerability to disclose 
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-141132 6.9 MEDIUM</title>
+<title>[様子見] Apache / nginx: CVE-2026-141132 6.9 MEDIUM</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-141132"/>
 <id>urn:bug-hou:CVE-2026-141132</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;This issue affects NGINX Plus or NGINX Open Source configurations that use the underscores_in_headers directive with proxying to FastCGI, uWsgi, or SCGI backends. With this configuration, a specially crafted request can result in memory buffer overflow. This vulnerability may allow a remote, unauthenticated attacker to cause the NGINX worker process to restart.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; nginxでunderscores_in_headersとFastCGI等を使う設定のときワーカーが落ちるMEDIUM&lt;br&gt;→ nginxの修正版を確認して更新&lt;/p&gt;&lt;p&gt;This issue affects NGINX Plus or NGINX Open Source configurations that use the underscores_in_headers directive with proxying to FastCGI, uWsgi, or SCGI backends. With this configuration, a specially crafted request can result in memory buffer overflow. This vulnerability may allow a remote, unauthenticated attacker to cause the NGINX worker process to restart.
 
 Impact:
 This vulnerability may allow a remote, unauthenticated attacker to cause the NGINX worker process to restart. There is no control plane exposure; this is a data plane issue only.
@@ -80,11 +80,11 @@ This vulnerability may allow a remote, unauthenticated attacker to cause the NGI
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-141128 6.9 MEDIUM</title>
+<title>[様子見] Apache / nginx: CVE-2026-141128 6.9 MEDIUM</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-141128"/>
 <id>urn:bug-hou:CVE-2026-141128</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Description
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; nginxのTLS使用時に特定の条件でワーカーが不正な処理をするMEDIUM&lt;br&gt;→ nginxの修正版を確認して更新&lt;/p&gt;&lt;p&gt;Description
 
 
 NGINX Plus and NGINX Open Source have a vulnerability when configured with Transport Layer Security (TLS). During a TLS session, SSL_read() may need to write data, notably when processing TLS 1.3 post-handshake messages such as a client-initiated KeyUpdate that requires a server response. If the socket send buffer is full, SSL_read() returns SSL_ERROR_WANT_WRITE. NGINX then saves and substitutes the connection write handler. If the deferred write remains pending while the request finishes and the connection transitions to HTTP keepalive, NGINX may replace the handler and repurpose the connection data pointer for keepalive processing. When NGINX later restores and invokes the previously saved stale write handler, it may be called with a connection data pointer of an unexpected type. This vulnerability may allow a remote unauthenticated attacker to cause the NGINX worker process to restart.
@@ -106,11 +106,11 @@ unauthenticated attacker to restart the NGINX worker process. There is no contro
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-137663 6.9 MEDIUM</title>
+<title>[様子見] Apache / nginx: CVE-2026-137663 6.9 MEDIUM</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-137663"/>
 <id>urn:bug-hou:CVE-2026-137663</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Description
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; nginxでSSIやmirrorなどサブリクエストを使う設定のときワーカーが落ちるMEDIUM&lt;br&gt;→ nginxの修正版を確認して更新&lt;/p&gt;&lt;p&gt;Description
 
 NGINX Plus or NGINX Open Source has a vulnerability when it is configured with a feature that issues subrequests (such as SSI, mirror, auth_request, or addition). A subrequest created while the request body is being discarded inherits the body-discard state. When that subrequest is finalized, it discards the body a second time and decrements the request reference count twice freeing the request while it is still in use. This vulnerability may allow a remote, unauthenticated attacker to cause a use-after-free condition and restart the NGINX worker process.
 
@@ -125,11 +125,11 @@ This vulnerability may allow an unauthenticated attacker to restart the NGINX wo
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-137447 7.1 HIGH</title>
+<title>[要確認] Apache / nginx: CVE-2026-137447 7.1 HIGH</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-137447"/>
 <id>urn:bug-hou:CVE-2026-137447</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Description
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NGINX Gateway Fabricで他の利用者の認証情報が全Gatewayのポッドに複製されるHIGH&lt;br&gt;→ NGINX Gateway Fabricの修正版を確認して更新&lt;/p&gt;&lt;p&gt;Description
 A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with permission to create AuthenticationFilter resources and Kubernetes Secrets in a namespace to cause credentials from those Secrets to be copied into every Gateway’s data-plane pod in the cluster, including Gateways that do not use the filter. This can occur even if the filter is invalid or no route references it.
 
 Impact
@@ -141,11 +141,11 @@ An attacker who can execute code in an affected Gateway’s data-plane pod and r
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-136269 7.2 HIGH</title>
+<title>[要確認] Apache / nginx: CVE-2026-136269 7.2 HIGH</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-136269"/>
 <id>urn:bug-hou:CVE-2026-136269</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Description
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NGINX Gateway FabricでHTTPRoute作成権限があれば他の利用者の通信を妨げられるHIGH&lt;br&gt;→ NGINX Gateway Fabricの修正版を確認して更新&lt;/p&gt;&lt;p&gt;Description
 
 A vulnerability in NGINX Gateway Fabric (NGF) may allow an authenticated attacker with permission to create HTTPRoute resources in a namespace from which a shared Gateway accepts routes to disrupt the Gateway’s data-plane configuration and interfere with other tenants’ traffic. NGF validates the syntax of regular-expression paths (RegularExpression) but does not prevent a route from defining NGINX variables that are shared across routes on the same Gateway.
 
@@ -159,11 +159,11 @@ An authenticated attacker may prevent NGF from applying configuration updates to
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-133570 8.7 HIGH</title>
+<title>[要確認] Apache / nginx: CVE-2026-133570 8.7 HIGH</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133570"/>
 <id>urn:bug-hou:CVE-2026-133570</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Description
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NGINX Gateway FabricでHTTPRoute作成権限があれば設定を注入しコード実行できるHIGH&lt;br&gt;→ NGINX Gateway Fabricの修正版を確認して更新&lt;/p&gt;&lt;p&gt;Description
 A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with permission to create HTTPRoute resources in a namespace from which a shared Gateway accepts routes to inject arbitrary NGINX directives into that Gateway's data-plane configuration. NGINX Gateway Fabric does not apply path validation to an internal route name derived from the request-mirror backend reference. NGINX Gateway Fabric may generate the injected configuration even if the HTTPRoute is rejected or the mirror backend cannot be resolved.
 
 Impact
@@ -175,11 +175,11 @@ An authenticated attacker may execute code with the privileges of the NGINX prox
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-129557 8.7 HIGH</title>
+<title>[要確認] Apache / nginx: CVE-2026-129557 8.7 HIGH</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-129557"/>
 <id>urn:bug-hou:CVE-2026-129557</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Description
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NGINX Gateway Fabricで名前空間の管理者が他のGatewayの秘密鍵を取れるHIGH&lt;br&gt;→ NGINX Gateway Fabricの修正版を確認して更新&lt;/p&gt;&lt;p&gt;Description
 A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with administrative permissions in their own namespace and permission to create a Gateway there to impersonate the NGINX Agent for a Gateway in another namespace. The attacker may retrieve the affected Gateway’s complete generated NGINX configuration, including listener TLS private keys, from the control plane’s gRPC API. The attacker may also modify or clear the affected Gateway’s NGINX configuration and disrupt traffic through that Gateway.
 
 

@@ -7,46 +7,46 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: d9: Directus tokens are not redacted in Flow logs, exposing session credentials to all admin (MEDIUM)</title>
+<title>[様子見] npm: d9: Directus tokens are not redacted in Flow logs, exposing session credentials to all admin (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-xmvp-c3mm-c5m6"/>
 <id>urn:bug-hou:GHSA-xmvp-c3mm-c5m6</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-xmvp-c3mm-c5m6&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)のFlowログにトークンが残り管理者に見えるMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / directus9 12.0.25に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-xmvp-c3mm-c5m6&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: d9: Directus's S3 assets become unavailable after a burst of malformed transformations (MEDIUM)</title>
+<title>[様子見] npm: d9: Directus's S3 assets become unavailable after a burst of malformed transformations (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-q27g-6v5j-m8v3"/>
 <id>urn:bug-hou:GHSA-q27g-6v5j-m8v3</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-q27g-6v5j-m8v3&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)で不正な変換要求が続くとS3の画像が使えなくなるMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-q27g-6v5j-m8v3&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: d9: Directus's S3 assets become unavailable after a burst of HEAD requests (MEDIUM)</title>
+<title>[様子見] npm: d9: Directus's S3 assets become unavailable after a burst of HEAD requests (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-hf4r-j8mx-g7pj"/>
 <id>urn:bug-hou:GHSA-hf4r-j8mx-g7pj</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-hf4r-j8mx-g7pj&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)でHEADリクエストが続くとS3の画像が使えなくなるMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-hf4r-j8mx-g7pj&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: d9: Client-controlled `id` on file create becomes the storage-key prefix; prefix-based delete/replace can affect other objects (MEDIUM)</title>
+<title>[様子見] npm: d9: Client-controlled `id` on file create becomes the storage-key prefix; prefix-based delete/replace can affect other objects (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-9v9p-pxh4-qxj9"/>
 <id>urn:bug-hou:GHSA-9v9p-pxh4-qxj9</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.1 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;CVE-2026-145479&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)でファイル作成時のidにより他のファイルを消せるMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.0 / directus9 12.0.22以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.1 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;CVE-2026-145479&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits (MEDIUM)</title>
+<title>[様子見] npm: d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-7w35-v7pm-5hfg"/>
 <id>urn:bug-hou:GHSA-7w35-v7pm-5hfg</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-7w35-v7pm-5hfg&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)のGraphQLに問い合わせの重さの制限がないMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / directus9 12.0.25に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-7w35-v7pm-5hfg&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver (HIGH)</title>
+<title>[要確認] npm: d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-3hmc-phch-vq53"/>
 <id>urn:bug-hou:GHSA-3hmc-phch-vq53</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-3hmc-phch-vq53&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; d9(Directus)でログインなしにGraphQLの別名でサービス停止にできるHIGH&lt;br&gt;→ @wbce-d9/api 12.7.3 / directus9 12.0.25に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-3hmc-phch-vq53&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] npm: d9 exposes GraphQL schema metadata when introspection is disabled (MEDIUM)</title>

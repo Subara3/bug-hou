@@ -7,11 +7,11 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys (MEDIUM)</title>
+<title>[様子見] npm: Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5554-xpxf-j3jr"/>
 <id>urn:bug-hou:GHSA-5554-xpxf-j3jr</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mongoose &amp;lt;= 6.13.13, mongoose &amp;gt;= 7.0.0-rc0, &amp;lt; 7.8.14 → 7.8.14, mongoose &amp;gt;= 8.0.0-rc0, &amp;lt; 8.24.10 → 8.24.10, mongoose &amp;gt;= 9.0.0-rc0, &amp;lt; 9.12.2 → 9.12.2&lt;/p&gt;&lt;p&gt;CVE-2026-142597&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MongooseのsanitizeProjectionが式を消さず別キーで値を読めるMEDIUM&lt;br&gt;→ mongoose 9.12.2 / 8.24.10 / 7.8.14に更新。6系は修正版なし&lt;/p&gt;&lt;p&gt;mongoose &amp;lt;= 6.13.13, mongoose &amp;gt;= 7.0.0-rc0, &amp;lt; 7.8.14 → 7.8.14, mongoose &amp;gt;= 8.0.0-rc0, &amp;lt; 8.24.10 → 8.24.10, mongoose &amp;gt;= 9.0.0-rc0, &amp;lt; 9.12.2 → 9.12.2&lt;/p&gt;&lt;p&gt;CVE-2026-142597&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] npm: Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false` (HIGH)</title>

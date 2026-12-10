@@ -7,10 +7,10 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: d9: Directus allows privilege escalation using Share feature (MEDIUM)</title>
+<title>[様子見] npm: d9: Directus allows privilege escalation using Share feature (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-mpqv-hhgh-5rvm"/>
 <id>urn:bug-hou:GHSA-mpqv-hhgh-5rvm</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/app &amp;lt;= 11.2.0 → 11.3.0&lt;/p&gt;&lt;p&gt;GHSA-mpqv-hhgh-5rvm&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)の共有機能で権限を上げられるMEDIUM&lt;br&gt;→ @wbce-d9/app 11.3.0に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/app &amp;lt;= 11.2.0 → 11.3.0&lt;/p&gt;&lt;p&gt;GHSA-mpqv-hhgh-5rvm&lt;/p&gt;</content>
 </entry>
 </feed>

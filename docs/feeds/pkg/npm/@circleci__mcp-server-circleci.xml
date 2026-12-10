@@ -7,24 +7,24 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner (CRITICAL)</title>
+<title>[要確認] npm: CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-m9x7-h9px-p447"/>
 <id>urn:bug-hou:GHSA-m9x7-h9px-p447</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.16.1 → 0.16.1&lt;/p&gt;&lt;p&gt;CVE-2026-95856&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないCircleCI MCPサーバーのコマンド注入CRITICAL&lt;br&gt;→ @circleci/mcp-server-circleci 0.16.1以降に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.16.1 → 0.16.1&lt;/p&gt;&lt;p&gt;CVE-2026-95856&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT (CRITICAL)</title>
+<title>[要確認] npm: CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-jwj7-74jh-p5c4"/>
 <id>urn:bug-hou:GHSA-jwj7-74jh-p5c4</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.17.0 → 0.17.0&lt;/p&gt;&lt;p&gt;CVE-2026-95855&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないCircleCI MCPサーバーでDNSリバインディングによりツールを呼べるCRITICAL&lt;br&gt;→ @circleci/mcp-server-circleci 0.17.0以降に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.17.0 → 0.17.0&lt;/p&gt;&lt;p&gt;CVE-2026-95855&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools (MEDIUM)</title>
+<title>[様子見] npm: CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-8xjg-jpfh-5257"/>
 <id>urn:bug-hou:GHSA-8xjg-jpfh-5257</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.18.0 → 0.18.0&lt;/p&gt;&lt;p&gt;CVE-2026-95854&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; CircleCI MCPサーバーの破壊的なツールに注記がないMEDIUM&lt;br&gt;→ @circleci/mcp-server-circleci 0.18.0に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.18.0 → 0.18.0&lt;/p&gt;&lt;p&gt;CVE-2026-95854&lt;/p&gt;</content>
 </entry>
 </feed>

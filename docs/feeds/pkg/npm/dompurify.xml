@@ -21,10 +21,10 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; DOMPurifyのSAFE_FOR_TEMPLATESを使う場合のみ影響するHIGH&lt;br&gt;→ 3.5.0 以降に更新&lt;/p&gt;&lt;p&gt;dompurify &amp;lt; 3.5.0 → 3.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-144292&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[様子見] npm: Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested &lt;form&gt; and orphaned end tags) (MEDIUM)</title>
+<title>npm: Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested &lt;form&gt; and orphaned end tags) (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-94h2-9755-qfgp"/>
 <id>urn:bug-hou:GHSA-94h2-9755-qfgp</id>
 <updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。重複した登録で、内容はDOMPurifyのSAFE_FOR_TEMPLATESの件&lt;br&gt;→ 3.4.18 以降に更新&lt;/p&gt;&lt;p&gt;dompurify &amp;lt; 3.4.18&lt;/p&gt;&lt;p&gt;GHSA-94h2-9755-qfgp&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;dompurify &amp;lt; 3.4.18&lt;/p&gt;&lt;p&gt;GHSA-94h2-9755-qfgp&lt;/p&gt;</content>
 </entry>
 </feed>

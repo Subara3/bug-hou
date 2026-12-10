@@ -7,17 +7,17 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: d9: Directus's S3 assets become unavailable after a burst of malformed transformations (MEDIUM)</title>
+<title>[様子見] npm: d9: Directus's S3 assets become unavailable after a burst of malformed transformations (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-q27g-6v5j-m8v3"/>
 <id>urn:bug-hou:GHSA-q27g-6v5j-m8v3</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-q27g-6v5j-m8v3&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)で不正な変換要求が続くとS3の画像が使えなくなるMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-q27g-6v5j-m8v3&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: d9: Directus's S3 assets become unavailable after a burst of HEAD requests (MEDIUM)</title>
+<title>[様子見] npm: d9: Directus's S3 assets become unavailable after a burst of HEAD requests (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-hf4r-j8mx-g7pj"/>
 <id>urn:bug-hou:GHSA-hf4r-j8mx-g7pj</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-hf4r-j8mx-g7pj&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)でHEADリクエストが続くとS3の画像が使えなくなるMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-hf4r-j8mx-g7pj&lt;/p&gt;</content>
 </entry>
 </feed>

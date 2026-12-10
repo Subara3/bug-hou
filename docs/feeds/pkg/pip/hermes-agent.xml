@@ -7,10 +7,10 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add (HIGH)</title>
+<title>[要確認] pip: Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-8hwc-9vw4-p6q9"/>
 <id>urn:bug-hou:GHSA-8hwc-9vw4-p6q9</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;hermes-agent &amp;gt;= 0.20.1, &amp;lt; 0.21.1 → 0.21.1&lt;/p&gt;&lt;p&gt;CVE-2026-144411&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Hermes Agentで許可されたチャット利用者がホストでコマンドを実行できるHIGH&lt;br&gt;→ hermes-agent 0.21.1に更新&lt;/p&gt;&lt;p&gt;hermes-agent &amp;gt;= 0.20.1, &amp;lt; 0.21.1 → 0.21.1&lt;/p&gt;&lt;p&gt;CVE-2026-144411&lt;/p&gt;</content>
 </entry>
 </feed>

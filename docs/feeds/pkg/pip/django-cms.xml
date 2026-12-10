@@ -7,11 +7,11 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation (MEDIUM)</title>
+<title>[様子見] pip: django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-mgv8-5r6j-2gjq"/>
 <id>urn:bug-hou:GHSA-mgv8-5r6j-2gjq</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;django-cms &amp;gt;= 5.0.0, &amp;lt; 5.0.13 → 5.0.13, django-cms &amp;gt;= 5.1.0a1, &amp;lt; 5.1.3 → 5.1.3&lt;/p&gt;&lt;p&gt;GHSA-mgv8-5r6j-2gjq&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; django CMSで編集者がXSSを使い管理者権限を得られるMEDIUM&lt;br&gt;→ django-cms 5.0.13 / 5.1.3に更新&lt;/p&gt;&lt;p&gt;django-cms &amp;gt;= 5.0.0, &amp;lt; 5.0.13 → 5.0.13, django-cms &amp;gt;= 5.1.0a1, &amp;lt; 5.1.3 → 5.1.3&lt;/p&gt;&lt;p&gt;GHSA-mgv8-5r6j-2gjq&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] pip: django CMS: Paste-a-copy IDOR discloses unauthorized plugin content (MEDIUM)</title>

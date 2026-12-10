@@ -7,10 +7,10 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: FitTrackee: Map/route privacy bypass: precise GPS coordinates of a private route exposed via the chart_data API (HIGH)</title>
+<title>[要確認] pip: FitTrackee: Map/route privacy bypass: precise GPS coordinates of a private route exposed via the chart_data API (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-ccv3-xq4j-5gw7"/>
 <id>urn:bug-hou:GHSA-ccv3-xq4j-5gw7</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;fittrackee &amp;lt;= 1.3.2 → 1.3.3&lt;/p&gt;&lt;p&gt;CVE-2026-77479&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; FitTrackeeで非公開ルートの正確な位置がAPIから見えるHIGH&lt;br&gt;→ fittrackee 1.3.3に更新&lt;/p&gt;&lt;p&gt;fittrackee &amp;lt;= 1.3.2 → 1.3.3&lt;/p&gt;&lt;p&gt;CVE-2026-77479&lt;/p&gt;</content>
 </entry>
 </feed>
