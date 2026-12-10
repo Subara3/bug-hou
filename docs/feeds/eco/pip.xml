@@ -4,8 +4,50 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/pip.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/pip.xml</id>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Python: Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-vmv4-587g-282m"/>
+<id>urn:bug-hou:GHSA-vmv4-587g-282m</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;open-webui &amp;gt;= 0.1.124, &amp;lt; 0.12.0 → 0.12.0&lt;/p&gt;&lt;p&gt;CVE-2026-140117&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-mgv8-5r6j-2gjq"/>
+<id>urn:bug-hou:GHSA-mgv8-5r6j-2gjq</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;django-cms &amp;gt;= 5.0.0, &amp;lt; 5.0.13 → 5.0.13, django-cms &amp;gt;= 5.1.0a1, &amp;lt; 5.1.3 → 5.1.3&lt;/p&gt;&lt;p&gt;GHSA-mgv8-5r6j-2gjq&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: FitTrackee: Map/route privacy bypass: precise GPS coordinates of a private route exposed via the chart_data API (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-ccv3-xq4j-5gw7"/>
+<id>urn:bug-hou:GHSA-ccv3-xq4j-5gw7</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;fittrackee &amp;lt;= 1.3.2 → 1.3.3&lt;/p&gt;&lt;p&gt;CVE-2026-77479&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-8hwc-9vw4-p6q9"/>
+<id>urn:bug-hou:GHSA-8hwc-9vw4-p6q9</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;hermes-agent &amp;gt;= 0.20.1, &amp;lt; 0.21.1 → 0.21.1&lt;/p&gt;&lt;p&gt;CVE-2026-144411&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: django-email-learning: IDOR in CourseView allows any authenticated org member to view another organization's course (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-6w35-hmhh-pv63"/>
+<id>urn:bug-hou:GHSA-6w35-hmhh-pv63</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;django-email-learning &amp;lt; 1.17.0 → 1.17.0&lt;/p&gt;&lt;p&gt;CVE-2026-77419&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-3pfc-79r8-p8r7"/>
+<id>urn:bug-hou:GHSA-3pfc-79r8-p8r7</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;ray &amp;lt; 2.57.0 → 2.57.0&lt;/p&gt;&lt;p&gt;CVE-2026-126195&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] Python: django CMS: Paste-a-copy IDOR discloses unauthorized plugin content (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-x6qc-fv74-f8r2"/>
@@ -313,47 +355,5 @@
 <id>urn:bug-hou:GHSA-6w8w-m5rc-xhvp</id>
 <updated>2026-12-05T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144403&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout (LOW)</title>
-<link href="https://github.com/advisories/GHSA-6hxh-7x44-pwfg"/>
-<id>urn:bug-hou:GHSA-6hxh-7x44-pwfg</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144389&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: SoftFileLock recovery can admit two holders through a foreign-owned record (LOW)</title>
-<link href="https://github.com/advisories/GHSA-69rv-9gxw-r2jh"/>
-<id>urn:bug-hou:GHSA-69rv-9gxw-r2jh</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;gt;= 4.2.1, &amp;lt;= 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144351&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Shared-directory entries delay read-write locks beyond timeout (LOW)</title>
-<link href="https://github.com/advisories/GHSA-5qxg-3g64-7g62"/>
-<id>urn:bug-hou:GHSA-5qxg-3g64-7g62</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144338&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Read-handle oplock stalls unrelated async tasks on Windows (LOW)</title>
-<link href="https://github.com/advisories/GHSA-57mc-wxv7-332q"/>
-<id>urn:bug-hou:GHSA-57mc-wxv7-332q</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144339&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: FileLock on Unix lets two processes hold one lock after another user removes the lock file (LOW)</title>
-<link href="https://github.com/advisories/GHSA-386w-3w6q-9c53"/>
-<id>urn:bug-hou:GHSA-386w-3w6q-9c53</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。ほかのユーザーがロックファイルを消せる環境だけ&lt;br&gt;→ filelock 4.2.12に更新&lt;/p&gt;&lt;p&gt;filelock &amp;gt;= 3.13.2, &amp;lt;= 4.2.11 → 4.2.12&lt;/p&gt;&lt;p&gt;CVE-2026-144405&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: ReadWriteLock can overwrite victim-owned files through a directory swap (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-22wc-j8c9-7gxg"/>
-<id>urn:bug-hou:GHSA-22wc-j8c9-7gxg</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144395&lt;/p&gt;</content>
 </entry>
 </feed>

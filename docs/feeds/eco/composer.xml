@@ -4,8 +4,22 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/composer.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/composer.xml</id>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>PHP: Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-5m4p-gmwq-gpww"/>
+<id>urn:bug-hou:GHSA-5m4p-gmwq-gpww</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nesbot/carbon &amp;gt;= 1.25.0, &amp;lt;= 3.15.1 → 3.15.2&lt;/p&gt;&lt;p&gt;CVE-2026-140253&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-2v85-79j8-g549"/>
+<id>urn:bug-hou:GHSA-2v85-79j8-g549</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nesbot/carbon &amp;gt;= 2.0.0, &amp;lt;= 3.15.1 → 3.15.2&lt;/p&gt;&lt;p&gt;CVE-2026-141398&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] PHP: Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-68x5-h4fj-7x4j"/>
@@ -341,19 +355,5 @@
 <id>urn:bug-hou:GHSA-rfq9-vxwf-vmg8</id>
 <updated>2026-12-01T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。TastyIgniterの外部URL取得でSSRFにつながるおそれ&lt;br&gt;→ tastyigniter/coreを4.4.4に更新&lt;/p&gt;&lt;p&gt;tastyigniter/core &amp;lt; 4.4.4 → 4.4.4&lt;/p&gt;&lt;p&gt;CVE-2026-134024&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-p7cw-whjw-crcm"/>
-<id>urn:bug-hou:GHSA-p7cw-whjw-crcm</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NukeVietのiframe srcdocの無害化をすり抜ける保存型XSS。HIGH&lt;br&gt;→ 4.5.12に更新。4.6系は修正版の記載なし&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.08, &amp;lt; 4.5.12 → 4.5.12, nukeviet/nukeviet &amp;gt;= 4.6.00&lt;/p&gt;&lt;p&gt;CVE-2026-94598&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: NukeViet CMS: Authenticated path traversal to arbitrary file write via S/MIME certificate CN in SMTP settings (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-j79f-jrwm-2f2h"/>
-<id>urn:bug-hou:GHSA-j79f-jrwm-2f2h</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。ログインが必要なSMTP設定から任意の場所にファイルを書ける&lt;br&gt;→ 4.6.01に更新&lt;/p&gt;&lt;p&gt;nukeviet/nukeviet &amp;gt;= 4.5.00, &amp;lt;= 4.6.00 → 4.6.01&lt;/p&gt;&lt;p&gt;CVE-2026-94563&lt;/p&gt;</content>
 </entry>
 </feed>

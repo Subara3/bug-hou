@@ -4,8 +4,200 @@
 <link href="https://subara3.github.io/bug-hou/#webserver"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/webserver.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/webserver.xml</id>
-<updated>2026-11-23T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Apache / nginx: CVE-2026-144316 8.7 HIGH</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-144316"/>
+<id>urn:bug-hou:CVE-2026-144316</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Description
+NGINX Gateway Fabric applies tenant-supplied deployment patches using the control plane's permissions without enforcing the Gateway namespace boundary. This vulnerability allows an authenticated attacker with permission to create Gateway and NginxProxy resources in their own namespace to create or modify workloads in arbitrary namespaces.
+
+Impact:
+An authenticated attacker may run a workload under the control plane’s ServiceAccount. On a default installation, this may allow the attacker to read Secrets across the cluster and modify workloads, potentially disrupting services. The deployment workload created by the attacker may remain after the Gateway and NginxProxy configuration are deleted. This is a control plane issue.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Apache / nginx: CVE-2026-141138 4.8 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-141138"/>
+<id>urn:bug-hou:CVE-2026-141138</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;When NGINX Plus or NGINX Open Source is configured to serve files with the ngx_http_mp4_module module using the mp4 directive, a specially crafted MP4 file requested with a start or end argument can cause a worker process to write up to 8 bytes past the end of a heap-allocated buffer. The crafted file makes NGINX reload the buffer while it is still in use, after which a length field is misread, and an 8-byte value is written where only 4 bytes fit. Four of the overflowing bytes are always zero, and the remaining bytes are partially controlled by the request.
+
+Impact:
+Traffic is disrupted while the NGINX worker process restarts. This vulnerability allows a local, authenticated attacker to cause a denial-of-service (DoS) or perform up to a 4-byte limited memory overwrite on the NGINX system. There is no control plane exposure; this is a data plane issue only.
+
+Note: The ngx_http_mp4_module module is not included by default and must be explicitly enabled for NGINX Open Source edition. The ngx_http_mp4_module module is included in NGINX Plus.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Apache / nginx: CVE-2026-141135 6.9 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-141135"/>
+<id>urn:bug-hou:CVE-2026-141135</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;This issue affects NGINX Plus and NGINX Open Source configurations that serve HTTP/3 over QUIC and enable Online Certificate Status Protocol (OCSP) stapling (ssl_stapling) or client-certificate OCSP validation (ssl_ocsp). When the Transport Layer Security (TLS) handshake requires an OCSP lookup, NGINX allocates an additional connection to contact the OCSP responder. However, the main QUIC connection is marked as eligible for reclamation immediately after it is created. If the worker is running low on available connection slots, allocating the OCSP connection may cause the ngx_drain_connections() function to free the main QUIC connection while the handshake is still in progress. The handshake code then accesses the freed connection, resulting in a use-after-free condition in the worker process.
+
+Impact:
+A remote, unauthenticated attacker could leverage this vulnerability to restart the NGINX worker process. There is no control plane exposure; this is a data plane issue only.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Apache / nginx: CVE-2026-141133 6.9 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-141133"/>
+<id>urn:bug-hou:CVE-2026-141133</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;When NGINX Plus or NGINX Open Source has the root or alias directives built from a variable that contains a null character, NGINX copies the resulting path with a routine that stops at the null while preserving the original length, leaving the remainder of the path buffer uninitialized but counted as part of the path. If $document_root is then exposed to the client, uninitialized worker process memory is disclosed.
+
+Impact:
+A remote unauthenticated attacker could leverage this vulnerability to disclose uninitialized worker process memory. There is no control plane exposure; this is a data plane issue only.
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Apache / nginx: CVE-2026-141132 6.9 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-141132"/>
+<id>urn:bug-hou:CVE-2026-141132</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;This issue affects NGINX Plus or NGINX Open Source configurations that use the underscores_in_headers directive with proxying to FastCGI, uWsgi, or SCGI backends. With this configuration, a specially crafted request can result in memory buffer overflow. This vulnerability may allow a remote, unauthenticated attacker to cause the NGINX worker process to restart.
+
+Impact:
+This vulnerability may allow a remote, unauthenticated attacker to cause the NGINX worker process to restart. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Apache / nginx: CVE-2026-141128 6.9 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-141128"/>
+<id>urn:bug-hou:CVE-2026-141128</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Description
+
+
+NGINX Plus and NGINX Open Source have a vulnerability when configured with Transport Layer Security (TLS). During a TLS session, SSL_read() may need to write data, notably when processing TLS 1.3 post-handshake messages such as a client-initiated KeyUpdate that requires a server response. If the socket send buffer is full, SSL_read() returns SSL_ERROR_WANT_WRITE. NGINX then saves and substitutes the connection write handler. If the deferred write remains pending while the request finishes and the connection transitions to HTTP keepalive, NGINX may replace the handler and repurpose the connection data pointer for keepalive processing. When NGINX later restores and invokes the previously saved stale write handler, it may be called with a connection data pointer of an unexpected type. This vulnerability may allow a remote unauthenticated attacker to cause the NGINX worker process to restart.
+
+
+
+Impact
+
+
+This vulnerability may allow an 
+
+unauthenticated attacker to restart the NGINX worker process. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Apache / nginx: CVE-2026-137663 6.9 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-137663"/>
+<id>urn:bug-hou:CVE-2026-137663</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Description
+
+NGINX Plus or NGINX Open Source has a vulnerability when it is configured with a feature that issues subrequests (such as SSI, mirror, auth_request, or addition). A subrequest created while the request body is being discarded inherits the body-discard state. When that subrequest is finalized, it discards the body a second time and decrements the request reference count twice freeing the request while it is still in use. This vulnerability may allow a remote, unauthenticated attacker to cause a use-after-free condition and restart the NGINX worker process.
+
+Impact
+This vulnerability may allow an unauthenticated attacker to restart the NGINX worker process. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Apache / nginx: CVE-2026-137447 7.1 HIGH</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-137447"/>
+<id>urn:bug-hou:CVE-2026-137447</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Description
+A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with permission to create AuthenticationFilter resources and Kubernetes Secrets in a namespace to cause credentials from those Secrets to be copied into every Gateway’s data-plane pod in the cluster, including Gateways that do not use the filter. This can occur even if the filter is invalid or no route references it.
+
+Impact
+An attacker who can execute code in an affected Gateway’s data-plane pod and read the credential files may obtain other tenants’ authentication credentials, including credentials from Kubernetes Secrets the attacker cannot read through the Kubernetes API. Depending on the credential, this may allow unauthorized access or token forgery. On NGINX Plus, plaintext OIDC client secrets may also appear in configuration dumps. Updating an affected Secret can trigger reloads across all managed Gateways. This is a control plane issue.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Apache / nginx: CVE-2026-136269 7.2 HIGH</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-136269"/>
+<id>urn:bug-hou:CVE-2026-136269</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Description
+
+A vulnerability in NGINX Gateway Fabric (NGF) may allow an authenticated attacker with permission to create HTTPRoute resources in a namespace from which a shared Gateway accepts routes to disrupt the Gateway’s data-plane configuration and interfere with other tenants’ traffic. NGF validates the syntax of regular-expression paths (RegularExpression) but does not prevent a route from defining NGINX variables that are shared across routes on the same Gateway.
+
+Impact
+
+An authenticated attacker may prevent NGF from applying configuration updates to the NGINX instances serving the shared Gateway. If those instances restart, the affected Gateway may stop serving traffic. The attacker may also cause requests on other tenants’ routes to use incorrect Host headers, cause WebSocket upgrades to fail, or disable JWT authorization on affected NGINX Plus routes (in NGF 2.7.0 and later). The outage affects the managed NGINX data plane, not the NGF controller itself. No data disclosure was demonstrated. This is a control plane issue only.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Apache / nginx: CVE-2026-133570 8.7 HIGH</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133570"/>
+<id>urn:bug-hou:CVE-2026-133570</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Description
+A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with permission to create HTTPRoute resources in a namespace from which a shared Gateway accepts routes to inject arbitrary NGINX directives into that Gateway's data-plane configuration. NGINX Gateway Fabric does not apply path validation to an internal route name derived from the request-mirror backend reference. NGINX Gateway Fabric may generate the injected configuration even if the HTTPRoute is rejected or the mirror backend cannot be resolved.
+
+Impact
+An authenticated attacker may execute code with the privileges of the NGINX proxy process on the shared Gateway's data plane. This may allow the attacker to modify the proxy's configuration and read other tenants' TLS private keys available to the proxy, including keys from Kubernetes Secrets the attacker cannot read through the Kubernetes API. The attacker may also be able to disrupt traffic.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Apache / nginx: CVE-2026-129557 8.7 HIGH</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-129557"/>
+<id>urn:bug-hou:CVE-2026-129557</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Description
+A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with administrative permissions in their own namespace and permission to create a Gateway there to impersonate the NGINX Agent for a Gateway in another namespace. The attacker may retrieve the affected Gateway’s complete generated NGINX configuration, including listener TLS private keys, from the control plane’s gRPC API. The attacker may also modify or clear the affected Gateway’s NGINX configuration and disrupt traffic through that Gateway.
+
+
+
+
+
+Impact:
+An authenticated attacker may retrieve another Gateway’s NGINX configuration, including its listener TLS private keys, and modify or clear its active configuration, disrupting traffic through that Gateway. 
+
+The outage affects the managed NGINX data plane, not the NGF controller itself. 
+
+This is a control plane issue.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] Apache / nginx: CVE-2026-132779 6.9 MEDIUM</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-132779"/>
@@ -549,129 +741,5 @@ This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</con
 
 
 This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要対応] Apache / nginx: CVE-2026-57941 9.8 CRITICAL</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-57941"/>
-<id>urn:bug-hou:CVE-2026-57941</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; httpdのmod_http2で解放後のメモリ使用。CRITICAL&lt;br&gt;→ mod_http2を使っているなら2.4.68より新しい版に更新&lt;/p&gt;&lt;p&gt;Use After Free vulnerability in Apache HTTP Server's mod_http2 via shared session-&amp;gt;bbtmp re-entrancy
-
-
-
-This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Apache / nginx: CVE-2026-56449 7.5 HIGH</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-56449"/>
-<id>urn:bug-hou:CVE-2026-56449</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mod_proxy_htmlで細工レスポンスにより境界外書込み&lt;br&gt;→ mod_proxy_htmlの利用有無を確認&lt;/p&gt;&lt;p&gt;Out-of-bounds Write vulnerability in Apache HTTP Server's mod_proxy_html with crafted HTTP response bodies.
-
-
-
-This issue affects Apache HTTP Server version 2.4.68.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Apache / nginx: CVE-2026-56154 9.8 CRITICAL</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-56154"/>
-<id>urn:bug-hou:CVE-2026-56154</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mod_rewriteのLA-U先読み使用時にUAF。CRITICAL&lt;br&gt;→ %{LA-U:...}の使用有無を確認&lt;/p&gt;&lt;p&gt;Use After Free vulnerability in Apache HTTP Server's mod_rewrite when using lookahead (%{LA-U:HTTP:...})
-
-
-
-This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Apache / nginx: CVE-2026-56153 7.5 HIGH</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-56153"/>
-<id>urn:bug-hou:CVE-2026-56153</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mod_charset_liteの境界外書込み。モジュール使用時のみ&lt;br&gt;→ mod_charset_liteの利用有無を確認&lt;/p&gt;&lt;p&gt;Out-of-bounds Write vulnerability in Apache HTTP Server's mod_charset_lite.
-
-
-
-This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Apache / nginx: CVE-2026-48005 7.5 HIGH</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-48005"/>
-<id>urn:bug-hou:CVE-2026-48005</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mod_auth_digestでAuthDigestNcCheck有効時に認証なしDoS&lt;br&gt;→ httpd 2.4.69に更新&lt;/p&gt;&lt;p&gt;Missing authentication checks in mod_auth_digest in Apache Software Foundation Apache HTTP Server before 2.4.69 on all platforms allows an unauthenticated remote client to cause a denial of service (forced re-authentication) via forged Authorization headers when Digest authentication is enabled with AuthDigestNcCheck .
-
-Users are recommended to upgrade to version 2.4.69, which fixes this issue.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Apache / nginx: CVE-2026-47360 7.5 HIGH</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-47360"/>
-<id>urn:bug-hou:CVE-2026-47360</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mod_session_cookieでセッションCookieがバックエンドに渡る&lt;br&gt;→ mod_session_cookieの利用有無を確認&lt;/p&gt;&lt;p&gt;Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache HTTP Server's mod_session_cookie module.
-
-
-
-   
-When SessionCookieRemove changes across internal redirects, the session cookie may still be passed to a backend server.
-
-
-
-
-
-This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Apache / nginx: CVE-2026-46729 7.5 HIGH</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-46729"/>
-<id>urn:bug-hou:CVE-2026-46729</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mod_heartmonitorのNULL参照。モジュール使用時のみ&lt;br&gt;→ mod_heartmonitorの利用有無を確認&lt;/p&gt;&lt;p&gt;NULL Pointer Dereference vulnerability in Apache HTTP Servers mod_heartmonitor over unicast listener.
-
-
-
-This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Apache / nginx: CVE-2026-42528 4.3 MEDIUM</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-42528"/>
-<id>urn:bug-hou:CVE-2026-42528</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; mod_davでロック作成権限者がプロセスを落とす。MEDIUM&lt;br&gt;→ httpd 2.4.69に更新&lt;/p&gt;&lt;p&gt;A memory calculation bug in mod_dav in Apache httpd 2.4.67 and earlier allows an attacker with permission to create WebDAV locks to crash server child processes.
-
-Users are recommended to upgrade to version 2.4.69, which fixes this issue&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Apache / nginx: CVE-2026-42356 3.7 LOW</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-42356"/>
-<id>urn:bug-hou:CVE-2026-42356</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; httpdのCGI内部リダイレクト先がCGIとして実行。LOW&lt;/p&gt;&lt;p&gt;Deployment of wrong handler vulnerability in Apache HTTP Server allows the target of some internal redirects from CGI programs to also be treated as CGI and executed. The target must already be in a directory enabled for CGI and have no other extension understood by mod_mime.
-
-
-
-This issue affects Apache HTTP Server: from 2.4.60 through 2.4.68.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Apache / nginx: CVE-2026-90439 6.9 MEDIUM</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-90439"/>
-<id>urn:bug-hou:CVE-2026-90439</id>
-<updated>2026-09-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; HTTP/3と古いOpenSSLの組合せでヒープ溢れ。MEDIUM&lt;/p&gt;&lt;p&gt;NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_v3_module module. When using HTTP/3 with OpenSSL versions &amp;lt;= OpenSSL 3.5.0 under certain configurations, a limited heap buffer overflow could happen while processing a TLS handshake. This can happen in a non-deterministic manner that is beyond the attacker's control. This may cause a heap buffer overflow in the NGINX worker process leading to a restart and/or limited data corruption.
-
-Impact:
-This vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or limited data corruption. There is no control plane exposure; this is a data plane issue only.
-
-
-
-
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[悪用確認] Apache / nginx: CVE-2024-38475 Apache HTTP Server</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2024-38475"/>
-<id>urn:bug-hou:kev:CVE-2024-38475</id>
-<updated>2025-05-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Apache HTTP Server Improper Escaping of Output Vulnerability&lt;/p&gt;&lt;p&gt;Apache HTTP Server contains an improper escaping of output vulnerability in mod_rewrite that allows an attacker to map URLs to filesystem locations that are permitted to be served by the server but are not intentionally/directly reachable by any URL, resulting in code execution or source code disclosure.&lt;/p&gt;&lt;p&gt;対応期限 2025-05-22&lt;/p&gt;</content>
 </entry>
 </feed>

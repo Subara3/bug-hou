@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T11:26:36Z",
+ "fetched_at": "2026-12-10T03:04:25Z",
  "days": 90,
  "targets": [
   {
@@ -49,13 +49,13 @@
   {
    "id": "webserver",
    "label": "Apache / nginx",
-   "cves": 49,
+   "cves": 60,
    "critical": 11,
-   "high": 24,
+   "high": 29,
    "kev_recent": 0,
    "kev_total": 4,
    "ghsa": 0,
-   "jvn": 1
+   "jvn": 2
   }
  ],
  "status": {

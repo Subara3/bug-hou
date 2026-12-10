@@ -93,7 +93,7 @@
   {
    "id": "CVE-2026-124249",
    "published": "2026-11-09",
-   "modified": "2026-11-12",
+   "modified": "2026-12-10",
    "status": "Awaiting Analysis",
    "score": 6.3,
    "severity": "MEDIUM",
@@ -246,7 +246,7 @@
   {
    "id": "CVE-2026-12345",
    "published": "2026-09-29",
-   "modified": "2026-12-01",
+   "modified": "2026-12-10",
    "status": "Awaiting Analysis",
    "score": 5.9,
    "severity": "MEDIUM",
@@ -297,6 +297,131 @@
   }
  ],
  "ghsa": [
+  {
+   "id": "GHSA-8hwc-9vw4-p6q9",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144411",
+   "summary": "Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add",
+   "severity": "HIGH",
+   "score": 7.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-12-10",
+   "url": "https://github.com/advisories/GHSA-8hwc-9vw4-p6q9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "hermes-agent",
+     "range": ">= 0.20.1, < 0.21.1",
+     "fixed": "0.21.1"
+    }
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "GHSA-vmv4-587g-282m",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-140117",
+   "summary": "Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
+   "severity": "MEDIUM",
+   "score": 4.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+   "published": "2026-12-10",
+   "url": "https://github.com/advisories/GHSA-vmv4-587g-282m",
+   "kev": false,
+   "packages": [
+    {
+     "name": "open-webui",
+     "range": ">= 0.1.124, < 0.12.0",
+     "fixed": "0.12.0"
+    }
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "GHSA-3pfc-79r8-p8r7",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-126195",
+   "summary": "Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
+   "severity": "HIGH",
+   "score": 8.0,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+   "published": "2026-12-09",
+   "url": "https://github.com/advisories/GHSA-3pfc-79r8-p8r7",
+   "kev": false,
+   "packages": [
+    {
+     "name": "ray",
+     "range": "< 2.57.0",
+     "fixed": "2.57.0"
+    }
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "GHSA-mgv8-5r6j-2gjq",
+   "ecosystem": "pip",
+   "cve": null,
+   "summary": "django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation",
+   "severity": "MEDIUM",
+   "score": 5.4,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+   "published": "2026-12-09",
+   "url": "https://github.com/advisories/GHSA-mgv8-5r6j-2gjq",
+   "kev": false,
+   "packages": [
+    {
+     "name": "django-cms",
+     "range": ">= 5.0.0, < 5.0.13",
+     "fixed": "5.0.13"
+    },
+    {
+     "name": "django-cms",
+     "range": ">= 5.1.0a1, < 5.1.3",
+     "fixed": "5.1.3"
+    }
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "GHSA-ccv3-xq4j-5gw7",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-77479",
+   "summary": "FitTrackee: Map/route privacy bypass: precise GPS coordinates of a private route exposed via the chart_data API",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "published": "2026-12-09",
+   "url": "https://github.com/advisories/GHSA-ccv3-xq4j-5gw7",
+   "kev": false,
+   "packages": [
+    {
+     "name": "fittrackee",
+     "range": "<= 1.3.2",
+     "fixed": "1.3.3"
+    }
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "GHSA-6w35-hmhh-pv63",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-77419",
+   "summary": "django-email-learning: IDOR in CourseView allows any authenticated org member to view another organization's course",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-09",
+   "url": "https://github.com/advisories/GHSA-6w35-hmhh-pv63",
+   "kev": false,
+   "packages": [
+    {
+     "name": "django-email-learning",
+     "range": "< 1.17.0",
+     "fixed": "1.17.0"
+    }
+   ],
+   "first_seen": "2026-12-10"
+  },
   {
    "id": "GHSA-vwcw-r26r-22cc",
    "ecosystem": "pip",
@@ -2287,126 +2412,6 @@
     {
      "name": "nltk",
      "range": ">= 3.10.0, < 3.10.4",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-g58v-j9g9-5gfg",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128137",
-   "summary": "NLTK corpus-reader view methods bypass the scoped root sandbox via intermediate-directory symlinks",
-   "severity": "MEDIUM",
-   "score": 5.5,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-g58v-j9g9-5gfg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": ">= 3.9.4, < 3.10.4",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-x8q7-6c7m-52gw",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128138",
-   "summary": "NLTK incomplete fix: additional JVM/JAR sandbox bypass through unvalidated launcher tokens in java() command arguments",
-   "severity": "CRITICAL",
-   "score": 9.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-x8q7-6c7m-52gw",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": ">= 3.10.3, < 3.10.4",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-j8g8-j4j7-8j54",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128139",
-   "summary": "NLTK: XMLCorpusView comment and CDATA parsing permits quadratic CPU denial of service",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-j8g8-j4j7-8j54",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": ">= 3.6, <= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-pcm8-fqjx-rvx8",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-128140",
-   "summary": "NLTK: Downloader cyclic collection indices cause an infinite closure walk",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-pcm8-fqjx-rvx8",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": ">= 3.6.7, < 3.10.4",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-9ffx-rrgx-mhgx",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129221",
-   "summary": "NLTK: ARFF_Formatter Injects Weka ARFF Schema Directives via Attacker-Controlled Class Labels",
-   "severity": "MEDIUM",
-   "score": 5.4,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-9ffx-rrgx-mhgx",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
-     "fixed": "3.10.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-rh8m-wqhc-qmrf",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-129222",
-   "summary": "Natural Language Toolkit (NLTK): Uncontrolled recursion (crash DoS) in DependencyGraph.tree()/triples()",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-rh8m-wqhc-qmrf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "nltk",
-     "range": "<= 3.10.3",
      "fixed": "3.10.4"
     }
    ],

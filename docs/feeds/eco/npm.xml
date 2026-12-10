@@ -4,8 +4,183 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/npm.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/npm.xml</id>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Node.js: d9: Directus tokens are not redacted in Flow logs, exposing session credentials to all admin (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-xmvp-c3mm-c5m6"/>
+<id>urn:bug-hou:GHSA-xmvp-c3mm-c5m6</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-xmvp-c3mm-c5m6&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: protobufjs: Unbounded recursion in Any.fromObject conversion (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-vr58-973w-rrxh"/>
+<id>urn:bug-hou:GHSA-vr58-973w-rrxh</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;protobufjs &amp;gt;= 8.0.0, &amp;lt;= 8.7.2 → 8.8.0, protobufjs &amp;lt;= 7.6.5 → 7.6.6&lt;/p&gt;&lt;p&gt;CVE-2026-137194&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-v773-3wx6-qc35"/>
+<id>urn:bug-hou:GHSA-v773-3wx6-qc35</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;protobufjs &amp;gt;= 8.2.0, &amp;lt;= 8.7.2 → 8.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-137192&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: d9: Directus is vulnerable to sensitive data exposure as user data is not being redacted when logged (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-r4h7-v3cc-86rw"/>
+<id>urn:bug-hou:GHSA-r4h7-v3cc-86rw</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.1 → 12.7.0&lt;/p&gt;&lt;p&gt;GHSA-r4h7-v3cc-86rw&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Enclave: Protection Mechanism Failure in @enclave-vm/core (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-r2vf-x7cg-3g52"/>
+<id>urn:bug-hou:GHSA-r2vf-x7cg-3g52</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.15.0 → 2.15.1&lt;/p&gt;&lt;p&gt;CVE-2026-103934&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import() (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-q786-2x7v-hqmc"/>
+<id>urn:bug-hou:GHSA-q786-2x7v-hqmc</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@contract-case/case-connector &amp;gt;= 0.16.0, &amp;lt; 0.30.0 → 0.30.0, io.contract-testing.contractcase:contract-case &amp;gt;= 0.19.0, &amp;lt; 0.30.0 → 0.30.0&lt;/p&gt;&lt;p&gt;CVE-2026-71484&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: d9: Directus's S3 assets become unavailable after a burst of malformed transformations (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-q27g-6v5j-m8v3"/>
+<id>urn:bug-hou:GHSA-q27g-6v5j-m8v3</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-q27g-6v5j-m8v3&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: d9: Directus allows privilege escalation using Share feature (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-mpqv-hhgh-5rvm"/>
+<id>urn:bug-hou:GHSA-mpqv-hhgh-5rvm</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/app &amp;lt;= 11.2.0 → 11.3.0&lt;/p&gt;&lt;p&gt;GHSA-mpqv-hhgh-5rvm&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-m9x7-h9px-p447"/>
+<id>urn:bug-hou:GHSA-m9x7-h9px-p447</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.16.1 → 0.16.1&lt;/p&gt;&lt;p&gt;CVE-2026-95856&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-jwj7-74jh-p5c4"/>
+<id>urn:bug-hou:GHSA-jwj7-74jh-p5c4</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.17.0 → 0.17.0&lt;/p&gt;&lt;p&gt;CVE-2026-95855&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-j3v4-xfqw-7r96"/>
+<id>urn:bug-hou:GHSA-j3v4-xfqw-7r96</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129310&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: d9: Directus's S3 assets become unavailable after a burst of HEAD requests (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-hf4r-j8mx-g7pj"/>
+<id>urn:bug-hou:GHSA-hf4r-j8mx-g7pj</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-hf4r-j8mx-g7pj&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Saulx Utils: Prototype pollution possible in deepMerge and deepMergeArrays (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-h939-v5pf-p5xq"/>
+<id>urn:bug-hou:GHSA-h939-v5pf-p5xq</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@saulx/utils &amp;lt;= 6.7.2 → 6.7.3&lt;/p&gt;&lt;p&gt;CVE-2026-113777&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Enclave: Sandbox Escape - callTool().then() leaks unwrapped host Promise (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-grmc-r8vw-226r"/>
+<id>urn:bug-hou:GHSA-grmc-r8vw-226r</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;enclave-vm &amp;lt; 2.15.0 → 2.15.0&lt;/p&gt;&lt;p&gt;CVE-2026-85282&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: d9: Client-controlled `id` on file create becomes the storage-key prefix; prefix-based delete/replace can affect other objects (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-9v9p-pxh4-qxj9"/>
+<id>urn:bug-hou:GHSA-9v9p-pxh4-qxj9</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.1 → 12.7.0, @wbce-d9/directus9 &amp;lt; 12.0.22 → 12.0.22&lt;/p&gt;&lt;p&gt;CVE-2026-145479&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: css-what: Serializing deeply nested selector ASTs exhausts the call stack (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-9j36-46c5-8qff"/>
+<id>urn:bug-hou:GHSA-9j36-46c5-8qff</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;css-what &amp;gt;= 3.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141399&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-8xjg-jpfh-5257"/>
+<id>urn:bug-hou:GHSA-8xjg-jpfh-5257</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.18.0 → 0.18.0&lt;/p&gt;&lt;p&gt;CVE-2026-95854&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: protobufjs: Malformed protobuf input can be decoded across field and message boundaries (LOW)</title>
+<link href="https://github.com/advisories/GHSA-85hq-9rm8-3w8q"/>
+<id>urn:bug-hou:GHSA-85hq-9rm8-3w8q</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;protobufjs &amp;gt;= 8.0.0, &amp;lt;= 8.7.2 → 8.8.0, protobufjs &amp;lt;= 7.6.5 → 7.6.6&lt;/p&gt;&lt;p&gt;CVE-2026-137193&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-7w35-v7pm-5hfg"/>
+<id>urn:bug-hou:GHSA-7w35-v7pm-5hfg</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-7w35-v7pm-5hfg&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-7h2h-f5h3-mjg5"/>
+<id>urn:bug-hou:GHSA-7h2h-f5h3-mjg5</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129311&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map() (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-6mpw-63xj-mghh"/>
+<id>urn:bug-hou:GHSA-6mpw-63xj-mghh</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;enclave-vm &amp;lt; 2.15.0 → 2.15.0&lt;/p&gt;&lt;p&gt;CVE-2026-85283&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-5554-xpxf-j3jr"/>
+<id>urn:bug-hou:GHSA-5554-xpxf-j3jr</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mongoose &amp;lt;= 6.13.13, mongoose &amp;gt;= 7.0.0-rc0, &amp;lt; 7.8.14 → 7.8.14, mongoose &amp;gt;= 8.0.0-rc0, &amp;lt; 8.24.10 → 8.24.10, mongoose &amp;gt;= 9.0.0-rc0, &amp;lt; 9.12.2 → 9.12.2&lt;/p&gt;&lt;p&gt;CVE-2026-142597&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-4x64-245j-54h4"/>
+<id>urn:bug-hou:GHSA-4x64-245j-54h4</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;css-what &amp;gt;= 3.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141401&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-3hmc-phch-vq53"/>
+<id>urn:bug-hou:GHSA-3hmc-phch-vq53</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-3hmc-phch-vq53&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: css-what: Deeply nested selectors overflow the parser call stack (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-2xp8-p559-r942"/>
+<id>urn:bug-hou:GHSA-2xp8-p559-r942</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;css-what &amp;gt;= 2.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141400&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要対応] Node.js: MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-qmhq-mh7j-xr7c"/>
@@ -180,180 +355,5 @@
 <id>urn:bug-hou:GHSA-3xcw-6mj4-4c25</id>
 <updated>2026-12-08T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。ログインユーザーが集計クエリで隠し項目を読める&lt;br&gt;→ @wbce-d9/api 12.6.1、directus9 12.0.21に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.6.0 → 12.6.1, @wbce-d9/directus9 &amp;lt;= 12.0.20 → 12.0.21&lt;/p&gt;&lt;p&gt;GHSA-3xcw-6mj4-4c25&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-343g-5v7x-x325"/>
-<id>urn:bug-hou:GHSA-343g-5v7x-x325</id>
-<updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; tarの非同期展開で長いリンク先パスによりメモリを使い切るDoS&lt;br&gt;→ tarを8.0.0に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140118&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: d9: Response cache key omits role and share scope; anonymous, share and public-role requests can share cached responses (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-2mh4-2jfx-3h7r"/>
-<id>urn:bug-hou:GHSA-2mh4-2jfx-3h7r</id>
-<updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。キャッシュが権限を区別せず、別の利用者に応答が渡る&lt;br&gt;→ @wbce-d9/api 12.5.9に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt; 12.5.9 → 12.5.9&lt;/p&gt;&lt;p&gt;GHSA-2mh4-2jfx-3h7r&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-2756-j7rr-9464"/>
-<id>urn:bug-hou:GHSA-2756-j7rr-9464</id>
-<updated>2026-12-08T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; unzipperの展開時にパス検査をすり抜けて任意の場所へ書き込める&lt;br&gt;→ unzipperを0.12.4に更新&lt;/p&gt;&lt;p&gt;unzipper &amp;lt;= 0.12.3 → 0.12.4&lt;/p&gt;&lt;p&gt;CVE-2026-59972&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-pgmr-8h6h-x8vv"/>
-<id>urn:bug-hou:GHSA-pgmr-8h6h-x8vv</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Close後もデータを送り続けられメモリを使い切る。HIGH&lt;br&gt;→ websocket-driver 0.8.3に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.3 → 0.8.3&lt;/p&gt;&lt;p&gt;CVE-2026-144302&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-mxfr-rg9v-vp3c"/>
-<id>urn:bug-hou:GHSA-mxfr-rg9v-vp3c</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; WebSocketサーバーを外から落とせる。HIGH&lt;br&gt;→ websocket-driver 0.8.3に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.3 → 0.8.3&lt;/p&gt;&lt;p&gt;CVE-2026-144303&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat` (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-mp7h-j8pr-w35w"/>
-<id>urn:bug-hou:GHSA-mp7h-j8pr-w35w</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mergeLocaleMessageなどのlocale引数でプロトタイプ汚染。HIGH&lt;br&gt;→ vue-i18n・petite-vue-i18n 11.4.14に更新。8系以前は修正版なし&lt;/p&gt;&lt;p&gt;vue-i18n &amp;gt;= 7.0.0, &amp;lt; 9.0.0, vue-i18n &amp;gt;= 9.0.0, &amp;lt;= 11.4.13 → 11.4.14, vue-i18n &amp;gt;= 12.0.0-alpha.1, &amp;lt;= 12.0.0-alpha.4 → 12.0.0-alpha.5, petite-vue-i18n &amp;gt;= 9.2.0-alpha.7, &amp;lt;= 11.4.13 → 11.4.14, petite-vue-i18n &amp;gt;= 12.0.0-alpha.1, &amp;lt;= 12.0.0-alpha.4 → 12.0.0-alpha.5, @intlify/vue-i18n-core &amp;gt;= 9.2.0-alpha.7, &amp;lt;= 11.4.13 → 11.4.14, @intlify/vue-i18n-core &amp;gt;= 12.0.0-alpha.1, &amp;lt;= 12.0.0-alpha.4 → 12.0.0-alpha.5, vue-i18n-bridge &amp;lt;= 10.0.0-alpha.1&lt;/p&gt;&lt;p&gt;CVE-2026-144409&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Socket.IO: Engine.IO DoS via memory exhaustion (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-c8pq-854x-25q2"/>
-<id>urn:bug-hou:GHSA-c8pq-854x-25q2</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Socket.IOのサーバーでメモリを使い切らせるDoS。HIGH&lt;br&gt;→ engine.io 6.6.13に更新&lt;/p&gt;&lt;p&gt;engine.io &amp;lt; 6.6.13 → 6.6.13&lt;/p&gt;&lt;p&gt;CVE-2026-144306&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-c6wh-w8c3-cv3g"/>
-<id>urn:bug-hou:GHSA-c6wh-w8c3-cv3g</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。パスに波かっこがあるとignore指定が効かない&lt;br&gt;→ glob 14.0.6に更新&lt;/p&gt;&lt;p&gt;glob &amp;lt;= 14.0.5 → 14.0.6&lt;/p&gt;&lt;p&gt;CVE-2026-144291&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-9qc3-h48f-7h96"/>
-<id>urn:bug-hou:GHSA-9qc3-h48f-7h96</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; sanitizeTranslatedHtmlを使う場合にHTML除去をすり抜けられる。HIGH&lt;br&gt;→ vue-i18n 11.4.19に更新。9.14.5と10.0.8は修正版なし&lt;/p&gt;&lt;p&gt;vue-i18n = 9.14.5, vue-i18n = 10.0.8, vue-i18n &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, vue-i18n &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, petite-vue-i18n = 9.14.5, petite-vue-i18n = 10.0.8, petite-vue-i18n &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, petite-vue-i18n &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, @intlify/core-base = 9.14.5, @intlify/core-base = 10.0.8, @intlify/core-base &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, @intlify/core-base &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, @intlify/core = 9.14.5, @intlify/core = 10.0.8, @intlify/core &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, @intlify/core &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, @intlify/vue-i18n-core = 9.14.5, @intlify/vue-i18n-core = 10.0.8, @intlify/vue-i18n-core &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, @intlify/vue-i18n-core &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10, @intlify/shared = 9.14.5, @intlify/shared = 10.0.8, @intlify/shared &amp;gt;= 11.1.10, &amp;lt; 11.4.19 → 11.4.19, @intlify/shared &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.10 → 12.0.0-alpha.10&lt;/p&gt;&lt;p&gt;CVE-2026-144408&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-9239-v992-p74f"/>
-<id>urn:bug-hou:GHSA-9239-v992-p74f</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; tarの展開でメモリを使い切らせるDoS。HIGH&lt;br&gt;→ tar 8.0.0に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140229&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-786j-gfwp-vhm5"/>
-<id>urn:bug-hou:GHSA-786j-gfwp-vhm5</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。SSRでescapeParameterを使う場合の表示崩れ&lt;br&gt;→ vue-i18n 11.4.22に更新&lt;/p&gt;&lt;p&gt;vue-i18n = 9.14.5, vue-i18n = 10.0.8, vue-i18n &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, vue-i18n &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, petite-vue-i18n = 9.14.5, petite-vue-i18n = 10.0.8, petite-vue-i18n &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, petite-vue-i18n &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, @intlify/core-base = 9.14.5, @intlify/core-base = 10.0.8, @intlify/core-base &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, @intlify/core-base &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, @intlify/core = 9.14.5, @intlify/core = 10.0.8, @intlify/core &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, @intlify/core &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, @intlify/vue-i18n-core = 9.14.5, @intlify/vue-i18n-core = 10.0.8, @intlify/vue-i18n-core &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, @intlify/vue-i18n-core &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13, @intlify/shared = 9.14.5, @intlify/shared = 10.0.8, @intlify/shared &amp;gt;= 11.1.10, &amp;lt; 11.4.22 → 11.4.22, @intlify/shared &amp;gt;= 12.0.0-alpha.4, &amp;lt; 12.0.0-alpha.13 → 12.0.0-alpha.13&lt;/p&gt;&lt;p&gt;CVE-2026-144406&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache (LOW)</title>
-<link href="https://github.com/advisories/GHSA-3924-r96c-gp9w"/>
-<id>urn:bug-hou:GHSA-3924-r96c-gp9w</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。minimatchのキャッシュの重み付けをずらせる&lt;br&gt;→ minimatch 11.0.10に更新&lt;/p&gt;&lt;p&gt;minimatch &amp;gt;= 11.0.6, &amp;lt;= 11.0.9 → 11.0.10&lt;/p&gt;&lt;p&gt;CVE-2026-141514&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false` (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-xfcm-rmv3-crmq"/>
-<id>urn:bug-hou:GHSA-xfcm-rmv3-crmq</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; MongooseのsanitizeProjectionで隠した項目が見えるHIGH&lt;br&gt;→ 8.24.10 / 9.12.2 以降に更新&lt;/p&gt;&lt;p&gt;mongoose &amp;gt;= 8.5.0, &amp;lt; 8.24.10 → 8.24.10, mongoose &amp;gt;= 9.0.0, &amp;lt; 9.12.2 → 9.12.2&lt;/p&gt;&lt;p&gt;CVE-2026-142596&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: cross-spawn: Command injection on Windows when the command is not a plain program name or path (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-w3gc-668g-rf8f"/>
-<id>urn:bug-hou:GHSA-w3gc-668g-rf8f</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; cross-spawnのコマンド注入。Windowsでコマンドが単純な名前やパスでないときだけ影響するHIGH&lt;br&gt;→ cross-spawnを7.1.1以降（6系は6.0.8以降）に更新&lt;/p&gt;&lt;p&gt;cross-spawn &amp;gt;= 7.0.0, &amp;lt; 7.1.1 → 7.1.1, cross-spawn &amp;lt; 6.0.8 → 6.0.8&lt;/p&gt;&lt;p&gt;CVE-2026-137197&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested &lt;form&gt; and orphaned end tags) (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-qm7q-q8h9-jg8q"/>
-<id>urn:bug-hou:GHSA-qm7q-q8h9-jg8q</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。DOMPurifyのSAFE_FOR_TEMPLATESのすり抜け&lt;br&gt;→ 3.4.18 以降に更新&lt;/p&gt;&lt;p&gt;dompurify &amp;lt; 3.4.18 → 3.4.18&lt;/p&gt;&lt;p&gt;CVE-2026-140391&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: cross-spawn: Argument injection on Windows via backslashes before a double quote (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-m6qr-m48x-3xhh"/>
-<id>urn:bug-hou:GHSA-m6qr-m48x-3xhh</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; cross-spawnのWindowsでの引数注入。Windowsで動かす場合のみ&lt;br&gt;→ 7.1.0（6系は6.0.7）以降に更新&lt;/p&gt;&lt;p&gt;cross-spawn &amp;gt;= 7.0.4, &amp;lt; 7.1.0 → 7.1.0, cross-spawn = 6.0.6 → 6.0.7&lt;/p&gt;&lt;p&gt;CVE-2026-137198&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: DOMPurify SAFE_FOR_TEMPLATES bypass: nested &lt;form&gt; makes a template expression reassemble when sanitized output is reparsed (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-hrxw-jjj6-2g2j"/>
-<id>urn:bug-hou:GHSA-hrxw-jjj6-2g2j</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; DOMPurifyのSAFE_FOR_TEMPLATESを使う場合のみ影響するHIGH&lt;br&gt;→ 3.5.0 以降に更新&lt;/p&gt;&lt;p&gt;dompurify &amp;lt; 3.5.0 → 3.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-144292&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested &lt;form&gt; and orphaned end tags) (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-94h2-9755-qfgp"/>
-<id>urn:bug-hou:GHSA-94h2-9755-qfgp</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。重複した登録で、内容はDOMPurifyのSAFE_FOR_TEMPLATESの件&lt;br&gt;→ 3.4.18 以降に更新&lt;/p&gt;&lt;p&gt;dompurify &amp;lt; 3.4.18&lt;/p&gt;&lt;p&gt;GHSA-94h2-9755-qfgp&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor` (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-25v4-hrwm-qj9f"/>
-<id>urn:bug-hou:GHSA-25v4-hrwm-qj9f</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。MongooseのsanitizeFilterを内部演算子ですり抜ける&lt;br&gt;→ 6.13.13 / 7.8.14 / 8.24.10 / 9.12.2 以降に更新&lt;/p&gt;&lt;p&gt;mongoose &amp;lt; 6.13.13 → 6.13.13, mongoose &amp;gt;= 7.0.0, &amp;lt; 7.8.14 → 7.8.14, mongoose &amp;gt;= 8.0.0, &amp;lt; 8.24.10 → 8.24.10, mongoose &amp;gt;= 9.0.0, &amp;lt; 9.12.2 → 9.12.2&lt;/p&gt;&lt;p&gt;CVE-2026-142595&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-xm6h-2993-3ch9"/>
-<id>urn:bug-hou:GHSA-xm6h-2993-3ch9</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで深いシンボリックリンクによりメモリを使い切りプロセスが落ちる。HIGH&lt;br&gt;→ tarを8.0.0に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140230&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command (LOW)</title>
-<link href="https://github.com/advisories/GHSA-rxm2-55pg-68q6"/>
-<id>urn:bug-hou:GHSA-rxm2-55pg-68q6</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Mongooseで偽の_bsontypeにより型変換をすり抜け、他の命令のデータが漏れる。LOW&lt;br&gt;→ mongooseを6.13.13に更新&lt;/p&gt;&lt;p&gt;mongoose &amp;gt;= 6.3.5, &amp;lt; 6.13.13 → 6.13.13&lt;/p&gt;&lt;p&gt;CVE-2026-142608&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-j7r2-xppq-m353"/>
-<id>urn:bug-hou:GHSA-j7r2-xppq-m353</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; websocket-driverで小さな断片フレームによりメモリを使い切る。HIGH&lt;br&gt;→ websocket-driverを0.8.2に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-140000&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Convex Auth: Sign-in rate limiting bypass allows verification code brute force (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-c3rg-jwq9-3233"/>
-<id>urn:bug-hou:GHSA-c3rg-jwq9-3233</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex Authでログインの回数制限をすり抜け、確認コードを総当たりできる。HIGH&lt;br&gt;→ @convex-dev/authを0.0.95に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.95 → 0.0.95&lt;/p&gt;&lt;p&gt;CVE-2026-141544&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-9hmx-4f52-v64x"/>
-<id>urn:bug-hou:GHSA-9hmx-4f52-v64x</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarで展開中のデータや空の項目が溜まり続けメモリを使い切る。HIGH&lt;br&gt;→ tarを8.0.0に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140231&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Waline: UserList stored XSS via unescaped commenter fields (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-7w94-hxwm-gg99"/>
-<id>urn:bug-hou:GHSA-7w94-hxwm-gg99</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Walineのユーザー一覧で投稿者の項目からXSS。HIGH&lt;br&gt;→ @waline/client 3.16.3以前が影響。修正版の記載なし&lt;/p&gt;&lt;p&gt;@waline/client &amp;lt;= 3.16.3&lt;/p&gt;&lt;p&gt;CVE-2026-64671&lt;/p&gt;</content>
 </entry>
 </feed>

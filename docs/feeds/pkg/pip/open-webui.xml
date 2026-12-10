@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜open-webui（pip）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/open-webui.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/pip/open-webui.xml</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>pip: Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-vmv4-587g-282m"/>
+<id>urn:bug-hou:GHSA-vmv4-587g-282m</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;open-webui &amp;gt;= 0.1.124, &amp;lt; 0.12.0 → 0.12.0&lt;/p&gt;&lt;p&gt;CVE-2026-140117&lt;/p&gt;</content>
+</entry>
+</feed>

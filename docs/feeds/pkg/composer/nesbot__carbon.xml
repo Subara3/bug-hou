@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜nesbot/carbon（composer）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/composer/nesbot__carbon.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/composer/nesbot__carbon.xml</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>composer: Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-5m4p-gmwq-gpww"/>
+<id>urn:bug-hou:GHSA-5m4p-gmwq-gpww</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nesbot/carbon &amp;gt;= 1.25.0, &amp;lt;= 3.15.1 → 3.15.2&lt;/p&gt;&lt;p&gt;CVE-2026-140253&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>composer: Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-2v85-79j8-g549"/>
+<id>urn:bug-hou:GHSA-2v85-79j8-g549</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nesbot/carbon &amp;gt;= 2.0.0, &amp;lt;= 3.15.1 → 3.15.2&lt;/p&gt;&lt;p&gt;CVE-2026-141398&lt;/p&gt;</content>
+</entry>
+</feed>
