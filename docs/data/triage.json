@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T12:46:17Z",
+ "updated_at": "2026-12-10T06:46:40Z",
  "items": {
   "CVE-2025-1218": {
    "level": "watch",
@@ -357,12 +357,26 @@
    "kev": false,
    "at": "2026-11-20"
   },
+  "CVE-2026-129557": {
+   "level": "check",
+   "reason": "NGINX Gateway Fabricで名前空間の管理者が他のGatewayの秘密鍵を取れるHIGH",
+   "todo": "NGINX Gateway Fabricの修正版を確認して更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
   "CVE-2026-132779": {
    "level": "watch",
    "reason": "nginxでssl_early_data onのときだけCPUを使い切らせるDoS。MEDIUM",
    "todo": "ssl_early_data onを使っているか確認",
    "kev": false,
    "at": "2026-11-24"
+  },
+  "CVE-2026-133570": {
+   "level": "check",
+   "reason": "NGINX Gateway FabricでHTTPRoute作成権限があれば設定を注入しコード実行できるHIGH",
+   "todo": "NGINX Gateway Fabricの修正版を確認して更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "CVE-2026-133949": {
    "level": "action",
@@ -372,6 +386,69 @@
    "at": "2026-11-21",
    "urgency": "soon",
    "comment": "今週中に更新を。問題の証明書をはじく版のPythonなら影響なし"
+  },
+  "CVE-2026-136269": {
+   "level": "check",
+   "reason": "NGINX Gateway FabricでHTTPRoute作成権限があれば他の利用者の通信を妨げられるHIGH",
+   "todo": "NGINX Gateway Fabricの修正版を確認して更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
+  "CVE-2026-137447": {
+   "level": "check",
+   "reason": "NGINX Gateway Fabricで他の利用者の認証情報が全Gatewayのポッドに複製されるHIGH",
+   "todo": "NGINX Gateway Fabricの修正版を確認して更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
+  "CVE-2026-137663": {
+   "level": "watch",
+   "reason": "nginxでSSIやmirrorなどサブリクエストを使う設定のときワーカーが落ちるMEDIUM",
+   "todo": "nginxの修正版を確認して更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
+  "CVE-2026-141128": {
+   "level": "watch",
+   "reason": "nginxのTLS使用時に特定の条件でワーカーが不正な処理をするMEDIUM",
+   "todo": "nginxの修正版を確認して更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
+  "CVE-2026-141132": {
+   "level": "watch",
+   "reason": "nginxでunderscores_in_headersとFastCGI等を使う設定のときワーカーが落ちるMEDIUM",
+   "todo": "nginxの修正版を確認して更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
+  "CVE-2026-141133": {
+   "level": "watch",
+   "reason": "nginxでroot・aliasに変数を使い$document_rootを返す設定のときメモリが漏れるMEDIUM",
+   "todo": "nginxの修正版を確認して更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
+  "CVE-2026-141135": {
+   "level": "watch",
+   "reason": "nginxでHTTP/3とOCSPを使う設定のときワーカーが落ちるMEDIUM",
+   "todo": "nginxの修正版を確認して更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
+  "CVE-2026-141138": {
+   "level": "watch",
+   "reason": "nginxのmp4モジュールでログインできる人がワーカーを落とせるMEDIUM",
+   "todo": "nginxの修正版を確認して更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
+  "CVE-2026-144316": {
+   "level": "check",
+   "reason": "NGINX Gateway Fabricで自分の名前空間の権限から他の名前空間に処理を作れるHIGH",
+   "todo": "NGINX Gateway Fabricの修正版を確認して更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "CVE-2026-15176": {
    "level": "check",
@@ -797,13 +874,6 @@
    "kev": false,
    "at": "2026-12-01"
   },
-  "GHSA-2g46-22mc-6gwp": {
-   "level": "check",
-   "reason": "node-forgeでRSA PKCS#1 v1.5の署名を偽造できる。HIGH",
-   "todo": "node-forgeを1.4.1以降に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
   "GHSA-2hjf-7455-w946": {
    "level": "check",
    "reason": "aMQTTで正規表現の処理が重くなるなどしてサービスが止まる",
@@ -839,12 +909,12 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-2rq8-3rm6-2w8f": {
-   "level": "check",
-   "reason": "React RouterのSSRでルートの展開に上限がなく、ログインなしでDoS。HIGH",
-   "todo": "react-routerを7.18.5 / 8.5.1に更新",
+  "GHSA-2v85-79j8-g549": {
+   "level": "watch",
+   "reason": "Carbonの書式文字列が長いと処理が遅くなるMEDIUM",
+   "todo": "nesbot/carbon 3.15.2に更新",
    "kev": false,
-   "at": "2026-12-02"
+   "at": "2026-12-10"
   },
   "GHSA-2vj2-hwgx-6f23": {
    "level": "watch",
@@ -852,6 +922,13 @@
    "todo": "codebase-memory-mcpを0.9.0に更新",
    "kev": false,
    "at": "2026-12-01"
+  },
+  "GHSA-2xp8-p559-r942": {
+   "level": "watch",
+   "reason": "css-whatで深い入れ子のセレクタが解析時にスタックを溢れさせるMEDIUM",
+   "todo": "css-what 8.1.0に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-32cf-mp5x-gv7j": {
    "level": "check",
@@ -874,13 +951,6 @@
    "kev": false,
    "at": "2026-12-09"
   },
-  "GHSA-37g9-w4hg-h9qr": {
-   "level": "check",
-   "reason": "wsで自動のpong応答が際限なくたまりメモリを使い切る。HIGH",
-   "todo": "wsを5.2.8 / 6.2.7 / 7.5.14 / 8.23.0に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
   "GHSA-386w-3w6q-9c53": {
    "level": "watch",
    "reason": "LOW。ほかのユーザーがロックファイルを消せる環境だけ",
@@ -895,12 +965,26 @@
    "kev": false,
    "at": "2026-12-05"
   },
+  "GHSA-3hmc-phch-vq53": {
+   "level": "check",
+   "reason": "d9(Directus)でログインなしにGraphQLの別名でサービス停止にできるHIGH",
+   "todo": "@wbce-d9/api 12.7.3 / directus9 12.0.25に更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
   "GHSA-3j9g-mpfq-47pc": {
    "level": "watch",
    "reason": "MEDIUM。更新履歴にハッシュ値の項目が見える",
    "todo": "@wbce-d9/api 12.6.1 / directus9 12.0.21 以降に更新",
    "kev": false,
    "at": "2026-12-09"
+  },
+  "GHSA-3pfc-79r8-p8r7": {
+   "level": "check",
+   "reason": "Rayのread_numpyが信頼できないデータをpickleで読み込むHIGH",
+   "todo": "ray 2.57.0に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-3q6c-wfxw-7hj6": {
    "level": "watch",
@@ -1000,12 +1084,26 @@
    "kev": false,
    "at": "2026-11-17"
   },
+  "GHSA-4x64-245j-54h4": {
+   "level": "watch",
+   "reason": "css-whatがセレクタ内の区切り文字をそのまま通すMEDIUM",
+   "todo": "css-what 8.1.0に更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
   "GHSA-53pm-wgxf-c6qf": {
    "level": "watch",
    "reason": "wcmatchで外から来た名前を照合すると処理が重くなる。深刻度は中",
    "todo": "wcmatchを11.2に更新",
    "kev": false,
    "at": "2026-11-21"
+  },
+  "GHSA-5554-xpxf-j3jr": {
+   "level": "watch",
+   "reason": "MongooseのsanitizeProjectionが式を消さず別キーで値を読めるMEDIUM",
+   "todo": "mongoose 9.12.2 / 8.24.10 / 7.8.14に更新。6系は修正版なし",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-555j-qj3j-c8jv": {
    "level": "check",
@@ -1042,12 +1140,12 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-5qr3-w62x-jmwx": {
-   "level": "check",
-   "reason": "Vite+でパッケージマネージャーを確かめずにダウンロードし、コードを実行するHIGH",
-   "todo": "vite-plusを1.5.1に更新",
+  "GHSA-5m4p-gmwq-gpww": {
+   "level": "watch",
+   "reason": "Carbonで長い期間文字列を渡すとCPUを使い切るMEDIUM",
+   "todo": "nesbot/carbon 3.15.2に更新",
    "kev": false,
-   "at": "2026-12-01"
+   "at": "2026-12-10"
   },
   "GHSA-5qxg-3g64-7g62": {
    "level": "watch",
@@ -1147,12 +1245,12 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-6jpm-p5cq-9q44": {
-   "level": "watch",
-   "reason": "Terserで入力のソースマップのsourcesContentが残り、元のコードが漏れる。MEDIUM",
-   "todo": "terserを4.8.2 / 5.51.3に更新",
+  "GHSA-6mpw-63xj-mghh": {
+   "level": "check",
+   "reason": "利用者の少ないenclave-vmのサンドボックス脱出CRITICAL",
+   "todo": "enclave-vm 2.15.0に更新",
    "kev": false,
-   "at": "2026-12-02"
+   "at": "2026-12-10"
   },
   "GHSA-6pm8-6f34-9v3g": {
    "level": "check",
@@ -1174,6 +1272,13 @@
    "todo": "12.72.0 / 13.41.0 以降に更新",
    "kev": false,
    "at": "2026-12-04"
+  },
+  "GHSA-6w35-hmhh-pv63": {
+   "level": "watch",
+   "reason": "django-email-learningでログインした人が他組織のコースを見られるMEDIUM",
+   "todo": "django-email-learning 1.17.0に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-6w8w-m5rc-xhvp": {
    "level": "watch",
@@ -1301,12 +1406,12 @@
    "kev": false,
    "at": "2026-12-09"
   },
-  "GHSA-7m2v-44vx-v55w": {
-   "level": "watch",
-   "reason": "React Routerのredirect()でタブ文字によるオープンリダイレクト。以前の修正のすり抜け。MEDIUM",
-   "todo": "react-routerを7.18.3 / 8.3.1に更新",
+  "GHSA-7h2h-f5h3-mjg5": {
+   "level": "check",
+   "reason": "利用者の少ない@enclave-vm/coreのサンドボックス脱出CRITICAL",
+   "todo": "@enclave-vm/core 2.19.0に更新",
    "kev": false,
-   "at": "2026-12-02"
+   "at": "2026-12-10"
   },
   "GHSA-7mx6-8qvh-pvc4": {
    "level": "watch",
@@ -1321,6 +1426,13 @@
    "todo": "4.6.01に更新",
    "kev": false,
    "at": "2026-12-01"
+  },
+  "GHSA-7w35-v7pm-5hfg": {
+   "level": "watch",
+   "reason": "d9(Directus)のGraphQLに問い合わせの重さの制限がないMEDIUM",
+   "todo": "@wbce-d9/api 12.7.3 / directus9 12.0.25に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-7w94-hxwm-gg99": {
    "level": "check",
@@ -1356,6 +1468,13 @@
    "todo": "soapbar を 0.13.0 以降に更新",
    "kev": false,
    "at": "2026-11-25"
+  },
+  "GHSA-85hq-9rm8-3w8q": {
+   "level": "watch",
+   "reason": "protobufjsで壊れた入力が境界を越えて読まれるLOW",
+   "todo": "protobufjs 8.8.0 / 7.6.6に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-86mf-q4h5-69gp": {
    "level": "check",
@@ -1406,6 +1525,13 @@
    "kev": false,
    "at": "2026-12-03"
   },
+  "GHSA-8hwc-9vw4-p6q9": {
+   "level": "check",
+   "reason": "Hermes Agentで許可されたチャット利用者がホストでコマンドを実行できるHIGH",
+   "todo": "hermes-agent 0.21.1に更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
   "GHSA-8jw7-8qw5-gqr3": {
    "level": "check",
    "reason": "TYPO3のLowlevelでSchedulerを通じて許可のない設定変更ができる。HIGH",
@@ -1427,19 +1553,19 @@
    "kev": false,
    "at": "2026-11-18"
   },
-  "GHSA-8wpx-2pj4-ggvx": {
-   "level": "watch",
-   "reason": "React RouterのOrigin確認でスキームの違いを見落としCSRF対策をすり抜け。MEDIUM",
-   "todo": "react-routerを7.18.3 / 8.3.1に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
   "GHSA-8xch-674f-grqr": {
    "level": "check",
    "reason": "NukeVietでログインなしのSSRF。X-Forwarded-Hostの修正が不完全。HIGH",
    "todo": "4.6.01に更新",
    "kev": false,
    "at": "2026-12-01"
+  },
+  "GHSA-8xjg-jpfh-5257": {
+   "level": "watch",
+   "reason": "CircleCI MCPサーバーの破壊的なツールに注記がないMEDIUM",
+   "todo": "@circleci/mcp-server-circleci 0.18.0に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-8xwq-xv2x-853r": {
    "level": "check",
@@ -1454,13 +1580,6 @@
    "todo": "tar 8.0.0に更新",
    "kev": false,
    "at": "2026-12-05"
-  },
-  "GHSA-94h2-9755-qfgp": {
-   "level": "watch",
-   "reason": "MEDIUM。重複した登録で、内容はDOMPurifyのSAFE_FOR_TEMPLATESの件",
-   "todo": "3.4.18 以降に更新",
-   "kev": false,
-   "at": "2026-12-04"
   },
   "GHSA-9657-8vc2-7g2p": {
    "level": "check",
@@ -1504,26 +1623,19 @@
    "kev": false,
    "at": "2026-12-08"
   },
-  "GHSA-9ffx-rrgx-mhgx": {
-   "level": "watch",
-   "reason": "NLTKのARFF出力にクラス名から指示を差し込める。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-20"
-  },
-  "GHSA-9g4r-f5gq-qjrr": {
-   "level": "check",
-   "reason": "websocket-driverでpongフレーム1つでDoS。HIGH",
-   "todo": "websocket-driverを0.8.0に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
   "GHSA-9hmx-4f52-v64x": {
    "level": "check",
    "reason": "node-tarで展開中のデータや空の項目が溜まり続けメモリを使い切る。HIGH",
    "todo": "tarを8.0.0に更新",
    "kev": false,
    "at": "2026-12-03"
+  },
+  "GHSA-9j36-46c5-8qff": {
+   "level": "watch",
+   "reason": "css-whatで深い入れ子のセレクタを文字列化するとスタックが溢れるMEDIUM",
+   "todo": "css-what 8.1.0に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-9qc3-h48f-7h96": {
    "level": "check",
@@ -1532,12 +1644,12 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-9wmg-23wv-h297": {
-   "level": "check",
-   "reason": "html-minifier(-next)のminify()で正規表現の処理が極端に遅くなる。HIGH",
-   "todo": "html-minifier-nextを9.1.2、html-minifierを5.0.1に更新",
+  "GHSA-9v9p-pxh4-qxj9": {
+   "level": "watch",
+   "reason": "d9(Directus)でファイル作成時のidにより他のファイルを消せるMEDIUM",
+   "todo": "@wbce-d9/api 12.7.0 / directus9 12.0.22以降に更新",
    "kev": false,
-   "at": "2026-12-02"
+   "at": "2026-12-10"
   },
   "GHSA-9x8x-crjq-g64h": {
    "level": "check",
@@ -1573,13 +1685,6 @@
    "todo": "@convex-dev/authを0.0.95に更新",
    "kev": false,
    "at": "2026-12-03"
-  },
-  "GHSA-c4gv-fww2-jp3r": {
-   "level": "check",
-   "reason": "websocket-driverで細工したSec-WebSocket-Key1ヘッダーによるDoS。HIGH",
-   "todo": "websocket-driverを0.8.0に更新",
-   "kev": false,
-   "at": "2026-12-02"
   },
   "GHSA-c57w-9q2x-54pc": {
    "level": "check",
@@ -1630,13 +1735,6 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-c859-jr93-m5j4": {
-   "level": "watch",
-   "reason": "minimatch.escape()の結果が元の文字列と違うものに一致する。MEDIUM",
-   "todo": "minimatchを11.0.8に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
   "GHSA-c8pq-854x-25q2": {
    "level": "check",
    "reason": "Socket.IOのサーバーでメモリを使い切らせるDoS。HIGH",
@@ -1658,12 +1756,12 @@
    "kev": false,
    "at": "2026-12-01"
   },
-  "GHSA-cf2h-pxjq-68xw": {
+  "GHSA-ccv3-xq4j-5gw7": {
    "level": "check",
-   "reason": "minimatchで長いワイルドカードのパターンの処理が極端に遅くなる。11.0.0からの退行。HIGH",
-   "todo": "minimatchを11.0.7以降に更新",
+   "reason": "FitTrackeeで非公開ルートの正確な位置がAPIから見えるHIGH",
+   "todo": "fittrackee 1.3.3に更新",
    "kev": false,
-   "at": "2026-12-02"
+   "at": "2026-12-10"
   },
   "GHSA-cffv-grgg-g429": {
    "level": "check",
@@ -1826,26 +1924,12 @@
    "kev": false,
    "at": "2026-12-09"
   },
-  "GHSA-g58v-j9g9-5gfg": {
-   "level": "watch",
-   "reason": "NLTKのコーパス読み込みでシンボリックリンク経由の回避。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-20"
-  },
   "GHSA-g9x9-q7qj-6mv5": {
    "level": "check",
    "reason": "AVideoのHIGH。API経由でOSコマンドを実行される",
    "todo": "AVideoを使っていれば29.1.0に更新",
    "kev": false,
    "at": "2026-11-25"
-  },
-  "GHSA-ghv9-86vm-4v8m": {
-   "level": "check",
-   "reason": "cross-spawnでWindowsのバッチファイルを起動するときコマンドを差し込める。CRITICAL",
-   "todo": "cross-spawnを6.0.7 / 7.1.0に更新",
-   "kev": false,
-   "at": "2026-12-02"
   },
   "GHSA-gq53-v8w2-gjhj": {
    "level": "check",
@@ -1867,6 +1951,13 @@
    "todo": "everosを1.1.4または1.2.1に更新",
    "kev": false,
    "at": "2026-12-08"
+  },
+  "GHSA-grmc-r8vw-226r": {
+   "level": "check",
+   "reason": "利用者の少ないenclave-vmのサンドボックス脱出CRITICAL",
+   "todo": "enclave-vm 2.15.0に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-gvhc-qmqx-22pq": {
    "level": "watch",
@@ -1945,6 +2036,20 @@
    "kev": false,
    "at": "2026-12-09"
   },
+  "GHSA-h939-v5pf-p5xq": {
+   "level": "check",
+   "reason": "@saulx/utilsのdeepMergeでプロトタイプ汚染が起きるHIGH",
+   "todo": "@saulx/utils 6.7.3に更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
+  "GHSA-hf4r-j8mx-g7pj": {
+   "level": "watch",
+   "reason": "d9(Directus)でHEADリクエストが続くとS3の画像が使えなくなるMEDIUM",
+   "todo": "@wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
   "GHSA-hh7f-fmp2-c679": {
    "level": "watch",
    "reason": "MEDIUM。Potatoのプロキシ機能のSSRF対策をすり抜けられる",
@@ -1994,13 +2099,6 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-hqmv-qgp3-jx75": {
-   "level": "watch",
-   "reason": "minimatchのパターンのキャッシュが大きな展開を抱え続けメモリを使い切る。MEDIUM",
-   "todo": "minimatchを11.0.8に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
   "GHSA-hqp2-7rr8-hf26": {
    "level": "watch",
    "reason": "SymfonyのObjectNormalizerでドット区切りのキーから#[Ignore]をすり抜け。MEDIUM",
@@ -2022,19 +2120,19 @@
    "kev": false,
    "at": "2026-12-04"
   },
-  "GHSA-hvp5-3mrg-q5hg": {
-   "level": "check",
-   "reason": "http-proxy-middlewareでws: trueのとき、ログインなしで外からプロセスを落とせる。HIGH",
-   "todo": "http-proxy-middlewareを2.0.12 / 3.0.11 / 4.2.2に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
   "GHSA-hxc4-wvjf-r59p": {
    "level": "watch",
    "reason": "MEDIUM。空の入力欄とアップロードが重なるとファイルチェックをすり抜ける",
    "todo": "12.73.0 / 13.43.0 以降に更新",
    "kev": false,
    "at": "2026-12-04"
+  },
+  "GHSA-j3v4-xfqw-7r96": {
+   "level": "check",
+   "reason": "@enclave-vm/coreでNode.js 24上で繰り返し実行するとホストが落ちるHIGH",
+   "todo": "@enclave-vm/core 2.19.0に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-j44m-77cc-p3cc": {
    "level": "check",
@@ -2063,13 +2161,6 @@
    "todo": "websocket-driverを0.8.2に更新",
    "kev": false,
    "at": "2026-12-03"
-  },
-  "GHSA-j8g8-j4j7-8j54": {
-   "level": "check",
-   "reason": "NLTKのXMLCorpusViewで処理が重くなりサービス停止",
-   "todo": "nltkを3.10.4に更新",
-   "kev": false,
-   "at": "2026-11-20"
   },
   "GHSA-jcf5-mpj4-xfg8": {
    "level": "watch",
@@ -2105,6 +2196,13 @@
    "todo": "filelock 4.3.0に更新",
    "kev": false,
    "at": "2026-12-05"
+  },
+  "GHSA-jwj7-74jh-p5c4": {
+   "level": "check",
+   "reason": "利用者の少ないCircleCI MCPサーバーでDNSリバインディングによりツールを呼べるCRITICAL",
+   "todo": "@circleci/mcp-server-circleci 0.17.0以降に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-jwjq-c2gw-w78m": {
    "level": "check",
@@ -2148,17 +2246,24 @@
    "kev": false,
    "at": "2026-12-09"
   },
+  "GHSA-m9x7-h9px-p447": {
+   "level": "check",
+   "reason": "利用者の少ないCircleCI MCPサーバーのコマンド注入CRITICAL",
+   "todo": "@circleci/mcp-server-circleci 0.16.1以降に更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
+  "GHSA-mgv8-5r6j-2gjq": {
+   "level": "watch",
+   "reason": "django CMSで編集者がXSSを使い管理者権限を得られるMEDIUM",
+   "todo": "django-cms 5.0.13 / 5.1.3に更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
   "GHSA-mhqm-9wj8-w7r4": {
    "level": "check",
    "reason": "node-tarで入れ子のシンボリックリンクと..で展開先の外を指せる。HIGH",
    "todo": "tarを8.0.0以降に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
-  "GHSA-mjj8-rxh9-q8f5": {
-   "level": "watch",
-   "reason": "React Routerのmeta refreshの属性でエスケープが足りずXSS。MEDIUM",
-   "todo": "react-routerを7.18.4 / 8.4.0に更新",
    "kev": false,
    "at": "2026-12-02"
   },
@@ -2175,6 +2280,13 @@
    "todo": "tarを8.0.0以降に更新",
    "kev": false,
    "at": "2026-12-02"
+  },
+  "GHSA-mpqv-hhgh-5rvm": {
+   "level": "watch",
+   "reason": "d9(Directus)の共有機能で権限を上げられるMEDIUM",
+   "todo": "@wbce-d9/app 11.3.0に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-mqg7-fw3f-mhp7": {
    "level": "watch",
@@ -2204,13 +2316,6 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-p79r-mf8q-r78h": {
-   "level": "check",
-   "reason": "Vite+でレジストリのバージョン文字列からシェルコマンドを注入できるHIGH",
-   "todo": "vite-plusを1.5.1に更新",
-   "kev": false,
-   "at": "2026-12-01"
-  },
   "GHSA-p7cw-whjw-crcm": {
    "level": "check",
    "reason": "NukeVietのiframe srcdocの無害化をすり抜ける保存型XSS。HIGH",
@@ -2231,13 +2336,6 @@
    "todo": "1.4.8 以降に更新",
    "kev": false,
    "at": "2026-12-04"
-  },
-  "GHSA-pcm8-fqjx-rvx8": {
-   "level": "watch",
-   "reason": "NLTKのダウンローダーが循環した索引で止まらなくなる。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-20"
   },
   "GHSA-pfg2-w999-497v": {
    "level": "check",
@@ -2295,12 +2393,26 @@
    "kev": false,
    "at": "2026-11-21"
   },
+  "GHSA-q27g-6v5j-m8v3": {
+   "level": "watch",
+   "reason": "d9(Directus)で不正な変換要求が続くとS3の画像が使えなくなるMEDIUM",
+   "todo": "@wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
   "GHSA-q5j8-xrw5-8mhf": {
    "level": "watch",
    "reason": "LOW。filelockのロック処理の問題で、影響は限られる",
    "todo": "filelock 4.3.0に更新",
    "kev": false,
    "at": "2026-12-05"
+  },
+  "GHSA-q786-2x7v-hqmc": {
+   "level": "check",
+   "reason": "ContractCaseのローカルgRPC経由でプラグインを読み込ませてコード実行できるHIGH",
+   "todo": "@contract-case/case-connector 0.30.0に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-q7gf-2v9f-xq2p": {
    "level": "watch",
@@ -2351,13 +2463,6 @@
    "kev": false,
    "at": "2026-12-09"
   },
-  "GHSA-qhgm-jj2j-75wj": {
-   "level": "check",
-   "reason": "React Routerに同梱のturbo-streamの復元処理でプロトタイプ汚染。HIGH",
-   "todo": "react-routerを7.18.5 / 8.5.1に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
   "GHSA-qhq2-c99f-cqjv": {
    "level": "watch",
    "reason": "LOW。filelockのロック処理の問題で、影響は限られる",
@@ -2402,13 +2507,6 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-qqrg-8jpm-8mph": {
-   "level": "watch",
-   "reason": "MEDIUM。XHTMLのdata URIを使ったXSS",
-   "todo": "silverstripe/frameworkを6.2.13に更新",
-   "kev": false,
-   "at": "2026-11-17"
-  },
   "GHSA-qv2w-fc3h-pm27": {
    "level": "check",
    "reason": "node-tarでPAXのサイズの扱いが食い違い、アーカイブの区切りがずれる。HIGH",
@@ -2423,19 +2521,26 @@
    "kev": false,
    "at": "2026-12-08"
   },
-  "GHSA-qxr8-q827-836c": {
-   "level": "watch",
-   "reason": "MEDIUM。globのignoreパターンに波かっこ展開の上限がかからない",
-   "todo": "globを14.0.6に更新",
-   "kev": false,
-   "at": "2026-12-01"
-  },
   "GHSA-r2qv-x3rg-p49m": {
    "level": "watch",
    "reason": "MEDIUM。Windowsで画面のプロセス終了機能が所有者を確かめない",
    "todo": "codebase-memory-mcpを0.10.0に更新",
    "kev": false,
    "at": "2026-12-01"
+  },
+  "GHSA-r2vf-x7cg-3g52": {
+   "level": "check",
+   "reason": "利用者の少ない@enclave-vm/coreの保護機能が働かないCRITICAL",
+   "todo": "@enclave-vm/core 2.15.1以降に更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
+  "GHSA-r4h7-v3cc-86rw": {
+   "level": "watch",
+   "reason": "d9(Directus)でユーザー情報が伏せられずにログに残るMEDIUM",
+   "todo": "@wbce-d9/api 12.7.0以降に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-r7h9-qx4h-77j5": {
    "level": "watch",
@@ -2479,13 +2584,6 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-rh8m-wqhc-qmrf": {
-   "level": "check",
-   "reason": "NLTKのDependencyGraphで深い再帰によりクラッシュ",
-   "todo": "nltkを3.10.4に更新",
-   "kev": false,
-   "at": "2026-11-20"
-  },
   "GHSA-rj59-9f77-mvg5": {
    "level": "check",
    "reason": "TastyIgniterのメディアアップロードでパストラバーサル。HIGH",
@@ -2499,15 +2597,6 @@
    "todo": "mongooseを6.13.13に更新",
    "kev": false,
    "at": "2026-12-03"
-  },
-  "GHSA-v36f-rjg3-3v46": {
-   "level": "action",
-   "reason": "websocket-driverで細工したメッセージによりデータが壊れ、DoSになる。CRITICAL",
-   "todo": "websocket-driverを0.8.0以降に更新",
-   "kev": false,
-   "at": "2026-12-02",
-   "urgency": "later",
-   "comment": "データ上は手が空いたらでいい。WebSocketを外に出しているなら次の更新で上げて"
   },
   "GHSA-v5ch-g375-82r6": {
    "level": "watch",
@@ -2530,12 +2619,12 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-v775-f652-7rv6": {
-   "level": "check",
-   "reason": "Socket.IOのengine.ioでアップグレード時のエラーが処理されずDoS。HIGH",
-   "todo": "engine.ioを6.6.12に更新",
+  "GHSA-v773-3wx6-qc35": {
+   "level": "watch",
+   "reason": "protobufjsで大きすぎる整数の入力によりサービス停止になるMEDIUM",
+   "todo": "protobufjs 8.8.0に更新",
    "kev": false,
-   "at": "2026-12-02"
+   "at": "2026-12-10"
   },
   "GHSA-v7c9-gjc9-fv7g": {
    "level": "check",
@@ -2565,12 +2654,12 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-vp89-2qrg-8fwc": {
+  "GHSA-vmv4-587g-282m": {
    "level": "watch",
-   "reason": "http-proxy-middlewareでfixRequestBodyが本文の前に動くと別のリクエストが紛れ込む",
-   "todo": "http-proxy-middlewareを2.0.11 / 3.0.10 / 4.2.1に更新",
+   "reason": "Open WebUIで細工したリンクからノートやプロンプトを作らせられるMEDIUM",
+   "todo": "open-webui 0.12.0に更新",
    "kev": false,
-   "at": "2026-12-02"
+   "at": "2026-12-10"
   },
   "GHSA-vpgh-g3jg-ggx9": {
    "level": "check",
@@ -2578,6 +2667,13 @@
    "todo": "codebase-memory-mcpを0.9.0に更新",
    "kev": false,
    "at": "2026-12-01"
+  },
+  "GHSA-vr58-973w-rrxh": {
+   "level": "watch",
+   "reason": "protobufjsのAny.fromObjectで再帰が止まらないMEDIUM",
+   "todo": "protobufjs 8.8.0 / 7.6.6に更新",
+   "kev": false,
+   "at": "2026-12-10"
   },
   "GHSA-vwcw-r26r-22cc": {
    "level": "check",
@@ -2606,13 +2702,6 @@
    "todo": "ti-ext-userを4.2.0、ti-theme-orangeを4.3.0に更新",
    "kev": false,
    "at": "2026-12-01"
-  },
-  "GHSA-w73w-hhm4-q25p": {
-   "level": "watch",
-   "reason": "node-forgeでマルチプライムのRSA鍵を誤って読み、署名から因数が漏れる。LOW",
-   "todo": "node-forgeを1.4.4に更新",
-   "kev": false,
-   "at": "2026-12-02"
   },
   "GHSA-wc4h-jrwv-c2rx": {
    "level": "watch",
@@ -2719,20 +2808,6 @@
    "kev": false,
    "at": "2026-12-08"
   },
-  "GHSA-x8j4-g9rr-8j87": {
-   "level": "check",
-   "reason": "React RouterのmatchPathとmatchRoutesで末尾スラッシュの処理がReDoS。HIGH",
-   "todo": "react-routerを7.18.3 / 8.3.1に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
-  "GHSA-x8q7-6c7m-52gw": {
-   "level": "check",
-   "reason": "NLTKのjava()呼び出しでサンドボックス回避。Java連携を使う場合",
-   "todo": "nltkを3.10.4に更新",
-   "kev": false,
-   "at": "2026-11-20"
-  },
   "GHSA-x9cq-qqfm-8972": {
    "level": "watch",
    "reason": "LOW。filelockのロック処理の問題で、影響は限られる",
@@ -2782,6 +2857,13 @@
    "kev": false,
    "at": "2026-12-03"
   },
+  "GHSA-xmvp-c3mm-c5m6": {
+   "level": "watch",
+   "reason": "d9(Directus)のFlowログにトークンが残り管理者に見えるMEDIUM",
+   "todo": "@wbce-d9/api 12.7.3 / directus9 12.0.25に更新",
+   "kev": false,
+   "at": "2026-12-10"
+  },
   "GHSA-xp2r-69xx-wgx3": {
    "level": "watch",
    "reason": "MEDIUM。アップロードしたXML系ファイルでXSS",
@@ -2816,13 +2898,6 @@
    "todo": "使っていれば7.12.0に更新",
    "kev": false,
    "at": "2026-11-20"
-  },
-  "GHSA-xwg4-8hqh-79jq": {
-   "level": "watch",
-   "reason": "MEDIUM。SVGのdata URIを使ったXSS",
-   "todo": "silverstripe/frameworkを6.2.13に更新",
-   "kev": false,
-   "at": "2026-11-17"
   }
  }
 }
