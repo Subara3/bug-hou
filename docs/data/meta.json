@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T03:04:25Z",
+ "fetched_at": "2026-12-10T22:48:05Z",
  "days": 90,
  "targets": [
   {
@@ -38,7 +38,7 @@
   {
    "id": "python",
    "label": "Python",
-   "cves": 17,
+   "cves": 16,
    "critical": 3,
    "high": 3,
    "kev_recent": 0,
@@ -49,9 +49,9 @@
   {
    "id": "webserver",
    "label": "Apache / nginx",
-   "cves": 60,
-   "critical": 11,
-   "high": 29,
+   "cves": 74,
+   "critical": 13,
+   "high": 31,
    "kev_recent": 0,
    "kev_total": 4,
    "ghsa": 0,
