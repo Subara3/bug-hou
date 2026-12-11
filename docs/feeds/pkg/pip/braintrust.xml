@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜braintrust（pip）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/braintrust.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/pip/braintrust.xml</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>pip: Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-xwg7-7579-vg67"/>
+<id>urn:bug-hou:GHSA-xwg7-7579-vg67</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;braintrust &amp;gt;= 0.2.0, &amp;lt; 0.28.0 → 0.28.0&lt;/p&gt;&lt;p&gt;CVE-2026-85276&lt;/p&gt;</content>
+</entry>
+</feed>

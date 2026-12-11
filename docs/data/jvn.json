@@ -1,5 +1,33 @@
 [
  {
+  "id": "JVNVU#94213869",
+  "title": "Siemens製品に対するアップデート（2026年12月）",
+  "url": "https://jvn.jp/vu/JVNVU94213869/",
+  "desc": "Siemensから各製品向けのアドバイザリが公表されました。",
+  "date": "2026-12-11"
+ },
+ {
+  "id": "JVNVU#95465400",
+  "title": "東芝テック製複合機における安全ではない初期設定の問題",
+  "url": "https://jvn.jp/vu/JVNVU95465400/",
+  "desc": "東芝テック株式会社が提供する複数の複合機には、安全ではない初期設定の問題が存在します。",
+  "date": "2026-12-11"
+ },
+ {
+  "id": "JVN#08613919",
+  "title": "GROWIにおける権限チェックの欠如の脆弱性",
+  "url": "https://jvn.jp/jp/JVN08613919/",
+  "desc": "株式会社GROWIが提供するGROWIには、権限チェックの欠如の脆弱性が存在します。",
+  "date": "2026-12-11"
+ },
+ {
+  "id": "JVNVU#95366678",
+  "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）",
+  "url": "https://jvn.jp/vu/JVNVU95366678/",
+  "desc": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
+  "date": "2026-12-11"
+ },
+ {
   "id": "JVN#33436631",
   "title": "複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
   "url": "https://jvn.jp/jp/JVN33436631/",
@@ -40,13 +68,6 @@
   "url": "https://jvn.jp/vu/JVNVU98062224/",
   "desc": "株式会社キーエンスが提供する複数の製品には、XML外部エンティティ参照（XXE）の不適切な制限の脆弱性が存在します。",
   "date": "2026-12-10"
- },
- {
-  "id": "JVNVU#94213869",
-  "title": "Siemens製品に対するアップデート（2026年12月）",
-  "url": "https://jvn.jp/vu/JVNVU94213869/",
-  "desc": "Siemensから各製品向けのアドバイザリが公表されました。",
-  "date": "2026-12-09"
  },
  {
   "id": "JVN#47533099",

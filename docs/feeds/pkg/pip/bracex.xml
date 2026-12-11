@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜bracex（pip）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/bracex.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/pip/bracex.xml</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>pip: Bracex: Denial of Service via Omission of Empty Comma-Slot Counting (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-q3p5-v4g2-85hm"/>
+<id>urn:bug-hou:GHSA-q3p5-v4g2-85hm</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;bracex &amp;lt;= 2.6 → 2.7&lt;/p&gt;&lt;p&gt;CVE-2026-62981&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-f5rx-pv38-28f9"/>
+<id>urn:bug-hou:GHSA-f5rx-pv38-28f9</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;bracex &amp;lt; 3.0 → 3.0&lt;/p&gt;&lt;p&gt;CVE-2026-63185&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-88pj-cgpg-492r"/>
+<id>urn:bug-hou:GHSA-88pj-cgpg-492r</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;bracex &amp;lt;= 2.6 → 2.7&lt;/p&gt;&lt;p&gt;CVE-2026-62980&lt;/p&gt;</content>
+</entry>
+</feed>

@@ -4,8 +4,57 @@
 <link href="https://subara3.github.io/bug-hou/#python"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/python.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/python.xml</id>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-11T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Python: Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-xwg7-7579-vg67"/>
+<id>urn:bug-hou:GHSA-xwg7-7579-vg67</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;braintrust &amp;gt;= 0.2.0, &amp;lt; 0.28.0 → 0.28.0&lt;/p&gt;&lt;p&gt;CVE-2026-85276&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-wwxm-35r5-c6vw"/>
+<id>urn:bug-hou:GHSA-wwxm-35r5-c6vw</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;holocron-sync &amp;lt; 1.4.1 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-81513&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Bracex: Denial of Service via Omission of Empty Comma-Slot Counting (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-q3p5-v4g2-85hm"/>
+<id>urn:bug-hou:GHSA-q3p5-v4g2-85hm</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;bracex &amp;lt;= 2.6 → 2.7&lt;/p&gt;&lt;p&gt;CVE-2026-62981&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-fcw5-h6vw-hqqh"/>
+<id>urn:bug-hou:GHSA-fcw5-h6vw-hqqh</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;holocron-sync &amp;lt; 1.4.1 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-81514&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-f5rx-pv38-28f9"/>
+<id>urn:bug-hou:GHSA-f5rx-pv38-28f9</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;bracex &amp;lt; 3.0 → 3.0&lt;/p&gt;&lt;p&gt;CVE-2026-63185&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-88pj-cgpg-492r"/>
+<id>urn:bug-hou:GHSA-88pj-cgpg-492r</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;bracex &amp;lt;= 2.6 → 2.7&lt;/p&gt;&lt;p&gt;CVE-2026-62980&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-82ww-mx23-fmq6"/>
+<id>urn:bug-hou:GHSA-82ww-mx23-fmq6</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;holocron-sync &amp;lt; 1.4.1 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-81512&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] Python: Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-vmv4-587g-282m"/>
@@ -306,54 +355,5 @@
 <id>urn:bug-hou:GHSA-f65c-c2qh-wf3m</id>
 <updated>2026-12-05T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144333&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Read-only oplock can hold strict lock acquisition past its timeout (LOW)</title>
-<link href="https://github.com/advisories/GHSA-f37p-fqrx-f498"/>
-<id>urn:bug-hou:GHSA-f37p-fqrx-f498</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144392&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Failed async lock construction disables fork resets for other locks (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-cx2x-xp53-fq3w"/>
-<id>urn:bug-hou:GHSA-cx2x-xp53-fq3w</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144335&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Untrusted lock waits can stall release of private async locks (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-c7vg-7rqj-fjhq"/>
-<id>urn:bug-hou:GHSA-c7vg-7rqj-fjhq</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144340&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Failed async release can unlock under a later holder (LOW)</title>
-<link href="https://github.com/advisories/GHSA-8gxc-gmm5-cjc4"/>
-<id>urn:bug-hou:GHSA-8gxc-gmm5-cjc4</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144383&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Temporary-directory exhaustion can expose files through strict lock publication (LOW)</title>
-<link href="https://github.com/advisories/GHSA-8f2v-28m2-26xx"/>
-<id>urn:bug-hou:GHSA-8f2v-28m2-26xx</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144388&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Linux overflow UID can admit attacker-owned lock trees (LOW)</title>
-<link href="https://github.com/advisories/GHSA-7mx6-8qvh-pvc4"/>
-<id>urn:bug-hou:GHSA-7mx6-8qvh-pvc4</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144382&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal (LOW)</title>
-<link href="https://github.com/advisories/GHSA-6w8w-m5rc-xhvp"/>
-<id>urn:bug-hou:GHSA-6w8w-m5rc-xhvp</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144403&lt;/p&gt;</content>
 </entry>
 </feed>

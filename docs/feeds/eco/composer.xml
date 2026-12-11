@@ -4,8 +4,22 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/composer.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/composer.xml</id>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-11T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>PHP: Laravel Forum: Stored XSS in Pending Approval queue (blade-tailwind preset) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-xwh8-95w6-jjqc"/>
+<id>urn:bug-hou:GHSA-xwh8-95w6-jjqc</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;riari/laravel-forum &amp;gt;= 7.0.3, &amp;lt; 7.0.4 → 7.0.4, riari/laravel-forum &amp;gt;= 8.0.0, &amp;lt; 8.0.2 → 8.0.2&lt;/p&gt;&lt;p&gt;CVE-2026-77515&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-c84m-p8px-4wpx"/>
+<id>urn:bug-hou:GHSA-c84m-p8px-4wpx</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<content type="html">&lt;p&gt;spiral/framework &amp;lt; 3.13.1 → 3.13.1, spiral/framework &amp;gt;= 3.14.0, &amp;lt; 3.17.1 → 3.17.1, spiral/session &amp;lt; 3.13.1 → 3.13.1, spiral/session &amp;gt;= 3.14.0, &amp;lt; 3.17.1 → 3.17.1&lt;/p&gt;&lt;p&gt;CVE-2026-77402&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] PHP: Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string) (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5m4p-gmwq-gpww"/>
@@ -341,19 +355,5 @@
 <id>urn:bug-hou:GHSA-whc7-2g23-hfwj</id>
 <updated>2026-12-01T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; TastyIgniterのMollie決済で注文と金額を確かめず、注文状態を偽れるHIGH&lt;br&gt;→ ti-ext-payregisterを4.3.1に更新&lt;/p&gt;&lt;p&gt;tastyigniter/ti-ext-payregister &amp;lt; 4.3.1 → 4.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-134021&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel (LOW)</title>
-<link href="https://github.com/advisories/GHSA-w5x6-r6v9-m8mg"/>
-<id>urn:bug-hou:GHSA-w5x6-r6v9-m8mg</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。パスワード再設定の応答時間でアカウントの有無が分かる&lt;br&gt;→ ti-ext-userを4.2.0、ti-theme-orangeを4.3.0に更新&lt;/p&gt;&lt;p&gt;tastyigniter/ti-ext-user &amp;lt; 4.2.0 → 4.2.0, tastyigniter/ti-theme-orange &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-134022&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: TastyIgniter: Unrestricted outbound URL fetch in Media::addFromUrl() is a latent SSRF gadget (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-rfq9-vxwf-vmg8"/>
-<id>urn:bug-hou:GHSA-rfq9-vxwf-vmg8</id>
-<updated>2026-12-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。TastyIgniterの外部URL取得でSSRFにつながるおそれ&lt;br&gt;→ tastyigniter/coreを4.4.4に更新&lt;/p&gt;&lt;p&gt;tastyigniter/core &amp;lt; 4.4.4 → 4.4.4&lt;/p&gt;&lt;p&gt;CVE-2026-134024&lt;/p&gt;</content>
 </entry>
 </feed>
