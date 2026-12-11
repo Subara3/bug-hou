@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T06:46:40Z",
+ "updated_at": "2026-12-11T00:47:04Z",
  "items": {
   "CVE-2025-1218": {
    "level": "watch",
@@ -49,6 +49,13 @@
    "todo": "mod_mdを使っているか確認し、2.4.69より後の版に更新",
    "kev": false,
    "at": "2026-11-12"
+  },
+  "CVE-2026-106165": {
+   "level": "watch",
+   "reason": "mod_sslの競合状態。HTTP/2とTLS1.2でクライアント証明書の要求をすり抜けやDoS。MEDIUM",
+   "todo": "2.4.72に更新",
+   "kev": false,
+   "at": "2026-12-11"
   },
   "CVE-2026-107784": {
    "level": "watch",
@@ -197,6 +204,13 @@
    "kev": false,
    "at": "2026-11-19"
   },
+  "CVE-2026-121991": {
+   "level": "watch",
+   "reason": "mod_sslの解放後メモリ使用。再ネゴシエーション時に証明書の確認をすり抜けやDoS。MEDIUM",
+   "todo": "",
+   "kev": false,
+   "at": "2026-12-11"
+  },
   "CVE-2026-123007": {
    "level": "action",
    "reason": "nginx本体。HTTP/2使用時に認証なしでヒープ溢れ、RCEの恐れ。CRITICAL",
@@ -279,6 +293,13 @@
    "todo": "8.2系は8.2.36以降に更新（ほかの系列の版は説明文が途中で切れていて不明）",
    "kev": false,
    "at": "2026-11-20"
+  },
+  "CVE-2026-128881": {
+   "level": "watch",
+   "reason": "mod_authn_socacheの競合状態。DoSや確率的な認証すり抜け。LOW",
+   "todo": "2.4.72に更新",
+   "kev": false,
+   "at": "2026-12-11"
   },
   "CVE-2026-129182": {
    "level": "check",
@@ -364,6 +385,22 @@
    "kev": false,
    "at": "2026-12-10"
   },
+  "CVE-2026-130807": {
+   "level": "action",
+   "reason": "Apache本体のmod_sslで解放後メモリ使用。HTTP/2上で認証なしにRCEの恐れ。CRITICAL",
+   "todo": "2.4.71以前が対象。修正版が出ていれば更新",
+   "kev": false,
+   "at": "2026-12-11",
+   "urgency": "soon",
+   "comment": "HTTPSとHTTP/2を有効にして外に公開しているなら今週中に更新したい"
+  },
+  "CVE-2026-130902": {
+   "level": "watch",
+   "reason": "htcacheclean。キャッシュ置き場に書けるローカル利用者がroot実行時にファイル削除",
+   "todo": "2.4.72に更新",
+   "kev": false,
+   "at": "2026-12-11"
+  },
   "CVE-2026-132779": {
    "level": "watch",
    "reason": "nginxでssl_early_data onのときだけCPUを使い切らせるDoS。MEDIUM",
@@ -387,12 +424,26 @@
    "urgency": "soon",
    "comment": "今週中に更新を。問題の証明書をはじく版のPythonなら影響なし"
   },
+  "CVE-2026-135118": {
+   "level": "check",
+   "reason": "mod_authnz_ldapで特定の2設定を併用したときのみ権限確認が不正確。未採点",
+   "todo": "AuthLDAPCompareDNOnServer ONとRequire ldap-dnの併用を確認",
+   "kev": false,
+   "at": "2026-12-11"
+  },
   "CVE-2026-136269": {
    "level": "check",
    "reason": "NGINX Gateway FabricでHTTPRoute作成権限があれば他の利用者の通信を妨げられるHIGH",
    "todo": "NGINX Gateway Fabricの修正版を確認して更新",
    "kev": false,
    "at": "2026-12-10"
+  },
+  "CVE-2026-136280": {
+   "level": "watch",
+   "reason": "event MPMの競合状態で子プロセスが落ちる。LOW",
+   "todo": "2.4.72に更新",
+   "kev": false,
+   "at": "2026-12-11"
   },
   "CVE-2026-137447": {
    "level": "check",
@@ -407,6 +458,43 @@
    "todo": "nginxの修正版を確認して更新",
    "kev": false,
    "at": "2026-12-10"
+  },
+  "CVE-2026-137827": {
+   "level": "check",
+   "reason": "mod_http2でRCEの恐れ。HTTP/2と逆引きDNSの設定を両方使う場合のみ。CRITICAL",
+   "todo": "Require hostやHostnameLookups Onの有無を確認し2.4.72に更新",
+   "kev": false,
+   "at": "2026-12-11"
+  },
+  "CVE-2026-137884": {
+   "level": "watch",
+   "reason": "mod_http2で子プロセスが落ちる。EnableMMAP onなど特定の設定のみ。MEDIUM",
+   "todo": "2.4.72に更新",
+   "kev": false,
+   "at": "2026-12-11"
+  },
+  "CVE-2026-138782": {
+   "level": "action",
+   "reason": "Apache本体のmod_http2で認証なしに子プロセスを落とせる。HIGH",
+   "todo": "2.4.72に更新",
+   "kev": false,
+   "at": "2026-12-11",
+   "urgency": "later",
+   "comment": "データ上は手が空いたらで、被害はサービス停止だけなので次の更新で大丈夫"
+  },
+  "CVE-2026-138785": {
+   "level": "watch",
+   "reason": "mod_http2の競合状態で子プロセスが落ちる。MEDIUM",
+   "todo": "2.4.72に更新",
+   "kev": false,
+   "at": "2026-12-11"
+  },
+  "CVE-2026-140065": {
+   "level": "check",
+   "reason": "mod_sslの証明書確認不備。ディレクトリごとのSSLVerifyDepth設定を使う場合のみ。未採点",
+   "todo": "SSLVerifyDepthの使い方を確認し2.4.72に更新",
+   "kev": false,
+   "at": "2026-12-11"
   },
   "CVE-2026-141128": {
    "level": "watch",
@@ -442,6 +530,15 @@
    "todo": "nginxの修正版を確認して更新",
    "kev": false,
    "at": "2026-12-10"
+  },
+  "CVE-2026-141404": {
+   "level": "action",
+   "reason": "Apache本体のmod_http2で認証なしに子プロセスを落とせる。HIGH",
+   "todo": "2.4.72に更新",
+   "kev": false,
+   "at": "2026-12-11",
+   "urgency": "later",
+   "comment": "データ上は手が空いたらで、被害はサービス停止だけなので次の更新で大丈夫"
   },
   "CVE-2026-144316": {
    "level": "check",
@@ -571,6 +668,13 @@
    "kev": false,
    "at": "2026-11-02"
   },
+  "CVE-2026-58577": {
+   "level": "watch",
+   "reason": "mod_http2の後始末漏れ。未採点で説明から深刻さが読み取れない",
+   "todo": "",
+   "kev": false,
+   "at": "2026-12-11"
+  },
   "CVE-2026-59685": {
    "level": "check",
    "reason": "Windows上のhttpdで8.3形式パスの境界外書込み",
@@ -656,13 +760,6 @@
    "at": "2026-11-02",
    "urgency": "now",
    "comment": "悪用されているので、外に公開しているサイトはすぐ更新して"
-  },
-  "CVE-2026-87910": {
-   "level": "watch",
-   "reason": "リンク非対応環境でtarfileのフィルター戻り値が無視。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "CVE-2026-90439": {
    "level": "watch",
