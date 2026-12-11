@@ -7,46 +7,46 @@
 <updated>2026-12-11T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Node.js: OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid) (HIGH)</title>
+<title>[要確認] Node.js: OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-m735-6r63-9h7q"/>
 <id>urn:bug-hou:GHSA-m735-6r63-9h7q</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@opena2a/aim-sdk &amp;gt;= 1.0.0, &amp;lt; 1.0.3 → 1.0.3&lt;/p&gt;&lt;p&gt;CVE-2026-82400&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 期限切れの委任が有効と判定されるHIGH。利用者の少ないパッケージ&lt;br&gt;→ @opena2a/aim-sdk を 1.0.3 以降に更新&lt;/p&gt;&lt;p&gt;@opena2a/aim-sdk &amp;gt;= 1.0.0, &amp;lt; 1.0.3 → 1.0.3&lt;/p&gt;&lt;p&gt;CVE-2026-82400&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata (HIGH)</title>
+<title>[要確認] Node.js: Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-h8xp-g5cq-35xw"/>
 <id>urn:bug-hou:GHSA-h8xp-g5cq-35xw</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;braintrust &amp;gt;= 0.4.0, &amp;lt; 3.23.1 → 3.23.1&lt;/p&gt;&lt;p&gt;CVE-2026-85273&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Claude Agent SDKの計測でAPIキーがトレースに記録される場合がある&lt;br&gt;→ braintrust(npm) を 3.23.1 以降に更新&lt;/p&gt;&lt;p&gt;braintrust &amp;gt;= 0.4.0, &amp;lt; 3.23.1 → 3.23.1&lt;/p&gt;&lt;p&gt;CVE-2026-85273&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens (MEDIUM)</title>
+<title>[様子見] Node.js: MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-c5cf-gf4q-92vj"/>
 <id>urn:bug-hou:GHSA-c5cf-gf4q-92vj</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mongodb &amp;gt;= 6.7.0, &amp;lt; 7.9.0 → 7.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-126835&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。OIDC利用時にALLOWED_HOSTSを回避されトークンが漏れる&lt;br&gt;→ mongodb(npm) を 7.9.0 以降に更新&lt;/p&gt;&lt;p&gt;mongodb &amp;gt;= 6.7.0, &amp;lt; 7.9.0 → 7.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-126835&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res (MEDIUM)</title>
+<title>[様子見] Node.js: tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-8q4p-mhxr-fq83"/>
 <id>urn:bug-hou:GHSA-8q4p-mhxr-fq83</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@tinyhttp/res &amp;gt;= 2.2.11, &amp;lt; 2.2.13 → 2.2.13&lt;/p&gt;&lt;p&gt;CVE-2026-85989&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。バックスラッシュを使ったオープンリダイレクト&lt;br&gt;→ @tinyhttp/res を 2.2.13 以降に更新&lt;/p&gt;&lt;p&gt;@tinyhttp/res &amp;gt;= 2.2.11, &amp;lt; 2.2.13 → 2.2.13&lt;/p&gt;&lt;p&gt;CVE-2026-85989&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified. (MEDIUM)</title>
+<title>[様子見] Node.js: tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified. (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-6j45-w2wp-gg6g"/>
 <id>urn:bug-hou:GHSA-6j45-w2wp-gg6g</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@tinyhttp/send &amp;lt; 2.2.6 → 2.2.6&lt;/p&gt;&lt;p&gt;CVE-2026-85722&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。root指定なしのsendFile・downloadでパストラバーサル&lt;br&gt;→ @tinyhttp/send を 2.2.6 以降に更新&lt;/p&gt;&lt;p&gt;@tinyhttp/send &amp;lt; 2.2.6 → 2.2.6&lt;/p&gt;&lt;p&gt;CVE-2026-85722&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding (HIGH)</title>
+<title>[要確認] Node.js: Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-33x2-jv8j-4cxv"/>
 <id>urn:bug-hou:GHSA-33x2-jv8j-4cxv</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;kanban &amp;lt;= 0.1.65 → 0.1.66&lt;/p&gt;&lt;p&gt;CVE-2026-62678&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; DNSリバインディングでrunCommand APIからコマンド実行できるHIGH&lt;br&gt;→ kanban を 0.1.66 以降に更新&lt;/p&gt;&lt;p&gt;kanban &amp;lt;= 0.1.65 → 0.1.66&lt;/p&gt;&lt;p&gt;CVE-2026-62678&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Node.js: d9: Directus tokens are not redacted in Flow logs, exposing session credentials to all admin (MEDIUM)</title>

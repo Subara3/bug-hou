@@ -28,11 +28,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; websocket-driverで小さな断片フレームによりメモリを使い切る。HIGH&lt;br&gt;→ websocket-driverを0.8.2に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-140000&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] npm: websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed (HIGH)</title>
+<title>npm: websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-v674-7268-hvqh"/>
 <id>urn:bug-hou:GHSA-v674-7268-hvqh</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; websocket-driverで切断後に届いたデータをため込みメモリを使い切る。HIGH&lt;br&gt;→ websocket-driverを0.8.1に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.1 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-140002&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.1 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-140002&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>npm: websocket-driver: Message corruption and denial of service triggered by crafted client message (CRITICAL)</title>
@@ -56,10 +56,10 @@
 <content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.0 → 0.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-140005&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] npm: websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames (HIGH)</title>
+<title>npm: websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-7487-9gcw-9w8w"/>
 <id>urn:bug-hou:GHSA-7487-9gcw-9w8w</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; websocket-driverで長さ0の分割フレームをため込みメモリを使い切る。HIGH&lt;br&gt;→ websocket-driverを0.8.1に更新&lt;/p&gt;&lt;p&gt;websocket-driver &amp;lt; 0.8.1 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-140001&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;websocket-driver &amp;lt; 0.8.1 → 0.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-140001&lt;/p&gt;</content>
 </entry>
 </feed>

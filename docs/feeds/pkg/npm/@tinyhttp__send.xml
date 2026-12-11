@@ -7,10 +7,10 @@
 <updated>2026-12-11T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified. (MEDIUM)</title>
+<title>[様子見] npm: tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified. (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-6j45-w2wp-gg6g"/>
 <id>urn:bug-hou:GHSA-6j45-w2wp-gg6g</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@tinyhttp/send &amp;lt; 2.2.6 → 2.2.6&lt;/p&gt;&lt;p&gt;CVE-2026-85722&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。root指定なしのsendFile・downloadでパストラバーサル&lt;br&gt;→ @tinyhttp/send を 2.2.6 以降に更新&lt;/p&gt;&lt;p&gt;@tinyhttp/send &amp;lt; 2.2.6 → 2.2.6&lt;/p&gt;&lt;p&gt;CVE-2026-85722&lt;/p&gt;</content>
 </entry>
 </feed>

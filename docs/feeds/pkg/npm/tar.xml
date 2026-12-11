@@ -161,10 +161,10 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarのtar.x()で連鎖したリンクが展開先の外を指す。7.5.5からの退行。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.5, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140250&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] npm: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (HIGH)</title>
+<title>npm: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-25mm-r35j-6hgm"/>
 <id>urn:bug-hou:GHSA-25mm-r35j-6hgm</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; node-tarのUnpackSyncが失敗した項目のあと展開を終えなくなる。HIGH&lt;br&gt;→ tarを8.0.0以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140252&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;tar &amp;gt;= 7.5.22, &amp;lt; 8.0.0 → 8.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-140252&lt;/p&gt;</content>
 </entry>
 </feed>

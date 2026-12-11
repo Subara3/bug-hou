@@ -21,11 +21,11 @@
 <content type="html">&lt;p&gt;nltk &amp;gt;= 3.10.3, &amp;lt; 3.10.4 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128138&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] pip: NLTK: ZIP package extraction follows in-root hardlinks and overwrites files outside the NLTK data root (HIGH)</title>
+<title>pip: NLTK: ZIP package extraction follows in-root hardlinks and overwrites files outside the NLTK data root (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-wr3g-j6qj-xpgh"/>
 <id>urn:bug-hou:GHSA-wr3g-j6qj-xpgh</id>
 <updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; NLTKのZIP展開でデータ置き場の外のファイルを上書き&lt;br&gt;→ nltkを3.10.4に更新&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.9.4, &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128135&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;gt;= 3.9.4, &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128135&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>pip: NLTK: StreamBackedCorpusView constructor os.stat leaks out-of-root file existence, size, and mtime bypassing pathsec ENFORCE (MEDIUM)</title>
@@ -98,11 +98,11 @@
 <content type="html">&lt;p&gt;nltk &amp;lt;= 3.10.3 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-129234&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[様子見] pip: NLTK: AllowlistUnpickler does not deny numpy submodule-local file-I/O sinks (MEDIUM)</title>
+<title>pip: NLTK: AllowlistUnpickler does not deny numpy submodule-local file-I/O sinks (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-c59x-vh6j-3w8v"/>
 <id>urn:bug-hou:GHSA-c59x-vh6j-3w8v</id>
 <updated>2026-11-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; NLTKの安全なunpickleでnumpyのファイル操作を防げない。MEDIUM&lt;/p&gt;&lt;p&gt;nltk &amp;gt;= 3.10.0, &amp;lt; 3.10.4 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128136&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;nltk &amp;gt;= 3.10.0, &amp;lt; 3.10.4 → 3.10.4&lt;/p&gt;&lt;p&gt;CVE-2026-128136&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>pip: NLTK: ARFF_Formatter Injects Weka ARFF Schema Directives via Attacker-Controlled Class Labels (MEDIUM)</title>

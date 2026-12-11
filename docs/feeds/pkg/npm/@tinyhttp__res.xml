@@ -7,10 +7,10 @@
 <updated>2026-12-11T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res (MEDIUM)</title>
+<title>[様子見] npm: tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-8q4p-mhxr-fq83"/>
 <id>urn:bug-hou:GHSA-8q4p-mhxr-fq83</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@tinyhttp/res &amp;gt;= 2.2.11, &amp;lt; 2.2.13 → 2.2.13&lt;/p&gt;&lt;p&gt;CVE-2026-85989&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。バックスラッシュを使ったオープンリダイレクト&lt;br&gt;→ @tinyhttp/res を 2.2.13 以降に更新&lt;/p&gt;&lt;p&gt;@tinyhttp/res &amp;gt;= 2.2.11, &amp;lt; 2.2.13 → 2.2.13&lt;/p&gt;&lt;p&gt;CVE-2026-85989&lt;/p&gt;</content>
 </entry>
 </feed>

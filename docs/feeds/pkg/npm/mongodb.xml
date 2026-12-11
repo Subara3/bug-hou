@@ -7,11 +7,11 @@
 <updated>2026-12-11T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens (MEDIUM)</title>
+<title>[様子見] npm: MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-c5cf-gf4q-92vj"/>
 <id>urn:bug-hou:GHSA-c5cf-gf4q-92vj</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mongodb &amp;gt;= 6.7.0, &amp;lt; 7.9.0 → 7.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-126835&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。OIDC利用時にALLOWED_HOSTSを回避されトークンが漏れる&lt;br&gt;→ mongodb(npm) を 7.9.0 以降に更新&lt;/p&gt;&lt;p&gt;mongodb &amp;gt;= 6.7.0, &amp;lt; 7.9.0 → 7.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-126835&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要対応] npm: MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain (CRITICAL)</title>

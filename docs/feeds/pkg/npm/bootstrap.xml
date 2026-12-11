@@ -14,10 +14,10 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Bootstrap 6.0.0-alpha.1のTogglerでdata-*属性からXSS。MEDIUM&lt;br&gt;→ bootstrapを6.0.0-alpha.2に更新&lt;/p&gt;&lt;p&gt;bootstrap &amp;gt;= 6.0.0-alpha.1, &amp;lt; 6.0.0-alpha.2 → 6.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-141468&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[様子見] npm: Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML (MEDIUM)</title>
+<title>npm: Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-hhp5-vh47-5858"/>
 <id>urn:bug-hou:GHSA-hhp5-vh47-5858</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Bootstrap 6.0.0-alpha.1のDatepickerでdata属性からXSS。MEDIUM&lt;br&gt;→ bootstrapを6.0.0-alpha.2に更新&lt;/p&gt;&lt;p&gt;bootstrap &amp;gt;= 6.0.0-alpha.1, &amp;lt; 6.0.0-alpha.2 → 6.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-141416&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;bootstrap &amp;gt;= 6.0.0-alpha.1, &amp;lt; 6.0.0-alpha.2 → 6.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-141416&lt;/p&gt;</content>
 </entry>
 </feed>

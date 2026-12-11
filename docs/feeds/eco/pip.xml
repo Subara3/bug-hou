@@ -7,53 +7,53 @@
 <updated>2026-12-11T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Python: Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata (HIGH)</title>
+<title>[要確認] Python: Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-xwg7-7579-vg67"/>
 <id>urn:bug-hou:GHSA-xwg7-7579-vg67</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;braintrust &amp;gt;= 0.2.0, &amp;lt; 0.28.0 → 0.28.0&lt;/p&gt;&lt;p&gt;CVE-2026-85276&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; LiteLLMの計測でプロバイダの認証情報がトレースに記録される場合がある&lt;br&gt;→ braintrust(pip) を 0.28.0 以降に更新&lt;/p&gt;&lt;p&gt;braintrust &amp;gt;= 0.2.0, &amp;lt; 0.28.0 → 0.28.0&lt;/p&gt;&lt;p&gt;CVE-2026-85276&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook) (MEDIUM)</title>
+<title>[様子見] Python: Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook) (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-wwxm-35r5-c6vw"/>
 <id>urn:bug-hou:GHSA-wwxm-35r5-c6vw</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;holocron-sync &amp;lt; 1.4.1 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-81513&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。--webhook利用時、細工したリポジトリ名で任意ファイル書き込み&lt;br&gt;→ holocron-sync を 1.4.1 以降に更新&lt;/p&gt;&lt;p&gt;holocron-sync &amp;lt; 1.4.1 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-81513&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Bracex: Denial of Service via Omission of Empty Comma-Slot Counting (HIGH)</title>
+<title>[要確認] Python: Bracex: Denial of Service via Omission of Empty Comma-Slot Counting (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-q3p5-v4g2-85hm"/>
 <id>urn:bug-hou:GHSA-q3p5-v4g2-85hm</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;bracex &amp;lt;= 2.6 → 2.7&lt;/p&gt;&lt;p&gt;CVE-2026-62981&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 空のカンマ区切りを数えないことによるDoSのHIGH&lt;br&gt;→ bracex を 2.7 以降に更新&lt;/p&gt;&lt;p&gt;bracex &amp;lt;= 2.6 → 2.7&lt;/p&gt;&lt;p&gt;CVE-2026-62981&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook) (MEDIUM)</title>
+<title>[様子見] Python: Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook) (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-fcw5-h6vw-hqqh"/>
 <id>urn:bug-hou:GHSA-fcw5-h6vw-hqqh</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;holocron-sync &amp;lt; 1.4.1 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-81514&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。--webhook利用時、細工したURLでGitHubトークンが漏れる&lt;br&gt;→ holocron-sync を 1.4.1 以降に更新&lt;/p&gt;&lt;p&gt;holocron-sync &amp;lt; 1.4.1 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-81514&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces (HIGH)</title>
+<title>[要確認] Python: Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-f5rx-pv38-28f9"/>
 <id>urn:bug-hou:GHSA-f5rx-pv38-28f9</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;bracex &amp;lt; 3.0 → 3.0&lt;/p&gt;&lt;p&gt;CVE-2026-63185&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 閉じていない波かっこで処理が極端に遅くなるDoSのHIGH&lt;br&gt;→ bracex を 3.0 以降に更新&lt;/p&gt;&lt;p&gt;bracex &amp;lt; 3.0 → 3.0&lt;/p&gt;&lt;p&gt;CVE-2026-63185&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals (HIGH)</title>
+<title>[要確認] Python: Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-88pj-cgpg-492r"/>
 <id>urn:bug-hou:GHSA-88pj-cgpg-492r</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;bracex &amp;lt;= 2.6 → 2.7&lt;/p&gt;&lt;p&gt;CVE-2026-62980&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; リテラル収集時の再帰が止まらないことによるDoSのHIGH&lt;br&gt;→ bracex を 2.7 以降に更新&lt;/p&gt;&lt;p&gt;bracex &amp;lt;= 2.6 → 2.7&lt;/p&gt;&lt;p&gt;CVE-2026-62980&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook) (MEDIUM)</title>
+<title>[様子見] Python: Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook) (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-82ww-mx23-fmq6"/>
 <id>urn:bug-hou:GHSA-82ww-mx23-fmq6</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;holocron-sync &amp;lt; 1.4.1 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-81512&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。--webhook利用時、細工したクローンURLでコード実行&lt;br&gt;→ holocron-sync を 1.4.1 以降に更新&lt;/p&gt;&lt;p&gt;holocron-sync &amp;lt; 1.4.1 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-81512&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Python: Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link (MEDIUM)</title>

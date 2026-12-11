@@ -7,10 +7,10 @@
 <updated>2026-12-11T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding (HIGH)</title>
+<title>[要確認] npm: Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-33x2-jv8j-4cxv"/>
 <id>urn:bug-hou:GHSA-33x2-jv8j-4cxv</id>
 <updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;kanban &amp;lt;= 0.1.65 → 0.1.66&lt;/p&gt;&lt;p&gt;CVE-2026-62678&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; DNSリバインディングでrunCommand APIからコマンド実行できるHIGH&lt;br&gt;→ kanban を 0.1.66 以降に更新&lt;/p&gt;&lt;p&gt;kanban &amp;lt;= 0.1.65 → 0.1.66&lt;/p&gt;&lt;p&gt;CVE-2026-62678&lt;/p&gt;</content>
 </entry>
 </feed>

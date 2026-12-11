@@ -7,11 +7,11 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>[様子見] npm: Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker` (MEDIUM)</title>
+<title>npm: Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker` (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-qppr-rxr4-jjq2"/>
 <id>urn:bug-hou:GHSA-qppr-rxr4-jjq2</id>
 <updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Vite 8.4.0-beta.1のみ。?workerでserver.fs.allowの外のファイルが読める&lt;br&gt;→ viteを8.4.0-beta.2に更新&lt;/p&gt;&lt;p&gt;vite = 8.4.0-beta.1 → 8.4.0-beta.2&lt;/p&gt;&lt;p&gt;CVE-2026-140098&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;vite = 8.4.0-beta.1 → 8.4.0-beta.2&lt;/p&gt;&lt;p&gt;CVE-2026-140098&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>npm: Vite: `server.fs.deny` bypassed with queries (MEDIUM)</title>
