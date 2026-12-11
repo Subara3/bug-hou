@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T00:47:04Z",
+ "updated_at": "2026-12-11T18:46:50Z",
  "items": {
   "CVE-2025-1218": {
    "level": "watch",
@@ -922,13 +922,6 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-25mm-r35j-6hgm": {
-   "level": "check",
-   "reason": "node-tarのUnpackSyncが失敗した項目のあと展開を終えなくなる。HIGH",
-   "todo": "tarを8.0.0以降に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
   "GHSA-25v4-hrwm-qj9f": {
    "level": "watch",
    "reason": "MEDIUM。MongooseのsanitizeFilterを内部演算子ですり抜ける",
@@ -992,13 +985,6 @@
    "kev": false,
    "at": "2026-12-08"
   },
-  "GHSA-2mr3-rxrq-238c": {
-   "level": "check",
-   "reason": "Flyto2 Coreのページ送りで次のURLを確かめずSSRF",
-   "todo": "flyto-coreを2.26.8に更新",
-   "kev": false,
-   "at": "2026-11-20"
-  },
   "GHSA-2pj4-v76f-wjvx": {
    "level": "check",
    "reason": "baserCMSのテーマファイル処理でパストラバーサル。過去の修正の回避",
@@ -1033,6 +1019,13 @@
    "todo": "6.4.6 / 7.2.4 以降に更新",
    "kev": false,
    "at": "2026-12-04"
+  },
+  "GHSA-33x2-jv8j-4cxv": {
+   "level": "check",
+   "reason": "DNSリバインディングでrunCommand APIからコマンド実行できるHIGH",
+   "todo": "kanban を 0.1.66 以降に更新",
+   "kev": false,
+   "at": "2026-12-11"
   },
   "GHSA-343g-5v7x-x325": {
    "level": "check",
@@ -1096,13 +1089,6 @@
    "todo": "semverを3.1.3に更新",
    "kev": false,
    "at": "2026-12-02"
-  },
-  "GHSA-3qh3-54qg-gpq3": {
-   "level": "watch",
-   "reason": "MEDIUM。GridFieldDetailFormでの認可の回避",
-   "todo": "silverstripe/frameworkを6.2.13に更新",
-   "kev": false,
-   "at": "2026-11-17"
   },
   "GHSA-3r7g-mq96-7hhc": {
    "level": "check",
@@ -1342,19 +1328,19 @@
    "kev": false,
    "at": "2026-12-05"
   },
+  "GHSA-6j45-w2wp-gg6g": {
+   "level": "watch",
+   "reason": "MEDIUM。root指定なしのsendFile・downloadでパストラバーサル",
+   "todo": "@tinyhttp/send を 2.2.6 以降に更新",
+   "kev": false,
+   "at": "2026-12-11"
+  },
   "GHSA-6mpw-63xj-mghh": {
    "level": "check",
    "reason": "利用者の少ないenclave-vmのサンドボックス脱出CRITICAL",
    "todo": "enclave-vm 2.15.0に更新",
    "kev": false,
    "at": "2026-12-10"
-  },
-  "GHSA-6pm8-6f34-9v3g": {
-   "level": "check",
-   "reason": "Flyto2 CoreのSSRF対策をDNSリバインディングで回避",
-   "todo": "flyto-coreを2.26.8に更新",
-   "kev": false,
-   "at": "2026-11-20"
   },
   "GHSA-6pxv-c29g-cc5h": {
    "level": "watch",
@@ -1419,13 +1405,6 @@
    "kev": false,
    "at": "2026-11-26"
   },
-  "GHSA-7487-9gcw-9w8w": {
-   "level": "check",
-   "reason": "websocket-driverで長さ0の分割フレームをため込みメモリを使い切る。HIGH",
-   "todo": "websocket-driverを0.8.1に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
   "GHSA-776f-wxg7-434f": {
    "level": "watch",
    "reason": "MEDIUM。パスワード再設定の応答時間からユーザーの有無が分かる",
@@ -1472,13 +1451,6 @@
    "level": "check",
    "reason": "node-tarで小さなアーカイブからメモリやCPUを使い切らされる。HIGH",
    "todo": "tarを8.0.2以降に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
-  "GHSA-7cfw-w2rf-f3jc": {
-   "level": "watch",
-   "reason": "fast-xml-parserのXMLValidatorが既定の設定で極端に遅くなるDoS。MEDIUM",
-   "todo": "fast-xml-parserを5.12.1に更新",
    "kev": false,
    "at": "2026-12-02"
   },
@@ -1559,6 +1531,13 @@
    "kev": false,
    "at": "2026-11-19"
   },
+  "GHSA-82ww-mx23-fmq6": {
+   "level": "watch",
+   "reason": "MEDIUM。--webhook利用時、細工したクローンURLでコード実行",
+   "todo": "holocron-sync を 1.4.1 以降に更新",
+   "kev": false,
+   "at": "2026-12-11"
+  },
   "GHSA-859w-52fx-hcm6": {
    "level": "check",
    "reason": "HIGH。soapbarの署名検証で埋め込み証明書を信じてしまい、署名の偽造や認証のすり抜けが起きる",
@@ -1573,12 +1552,12 @@
    "kev": false,
    "at": "2026-12-10"
   },
-  "GHSA-86mf-q4h5-69gp": {
+  "GHSA-88pj-cgpg-492r": {
    "level": "check",
-   "reason": "django-docutilsの初期設定でファイル読み出し、SSRF、XSS",
-   "todo": "django-docutilsを0.30.0に更新",
+   "reason": "リテラル収集時の再帰が止まらないことによるDoSのHIGH",
+   "todo": "bracex を 2.7 以降に更新",
    "kev": false,
-   "at": "2026-11-20"
+   "at": "2026-12-11"
   },
   "GHSA-8f2v-28m2-26xx": {
    "level": "watch",
@@ -1635,6 +1614,13 @@
    "todo": "typo3/cms-lowlevelを14.3.7に更新",
    "kev": false,
    "at": "2026-12-03"
+  },
+  "GHSA-8q4p-mhxr-fq83": {
+   "level": "watch",
+   "reason": "MEDIUM。バックスラッシュを使ったオープンリダイレクト",
+   "todo": "@tinyhttp/res を 2.2.13 以降に更新",
+   "kev": false,
+   "at": "2026-12-11"
   },
   "GHSA-8rrx-5c4m-whxc": {
    "level": "watch",
@@ -1790,12 +1776,12 @@
    "kev": false,
    "at": "2026-12-08"
   },
-  "GHSA-c59x-vh6j-3w8v": {
+  "GHSA-c5cf-gf4q-92vj": {
    "level": "watch",
-   "reason": "NLTKの安全なunpickleでnumpyのファイル操作を防げない。MEDIUM",
-   "todo": "",
+   "reason": "MEDIUM。OIDC利用時にALLOWED_HOSTSを回避されトークンが漏れる",
+   "todo": "mongodb(npm) を 7.9.0 以降に更新",
    "kev": false,
-   "at": "2026-11-20"
+   "at": "2026-12-11"
   },
   "GHSA-c6wh-w8c3-cv3g": {
    "level": "watch",
@@ -1831,6 +1817,15 @@
    "todo": "filelock 4.3.0に更新",
    "kev": false,
    "at": "2026-12-05"
+  },
+  "GHSA-c84m-p8px-4wpx": {
+   "level": "action",
+   "reason": "セッションIDのパストラバーサルで任意のファイルを書き込めるCRITICAL",
+   "todo": "spiral/framework・spiral/session を 3.13.1 / 3.17.1 以降に更新",
+   "kev": false,
+   "at": "2026-12-11",
+   "urgency": "soon",
+   "comment": "Spiralで公開サイトを動かしているなら今週中に上げておきたい"
   },
   "GHSA-c8pq-854x-25q2": {
    "level": "check",
@@ -1958,6 +1953,13 @@
    "kev": false,
    "at": "2026-12-09"
   },
+  "GHSA-f5rx-pv38-28f9": {
+   "level": "check",
+   "reason": "閉じていない波かっこで処理が極端に遅くなるDoSのHIGH",
+   "todo": "bracex を 3.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-11"
+  },
   "GHSA-f65c-c2qh-wf3m": {
    "level": "watch",
    "reason": "LOW。filelockのロック処理の問題で、影響は限られる",
@@ -1978,6 +1980,13 @@
    "todo": "jupyter-mcp-serverを2.1.3に更新",
    "kev": false,
    "at": "2026-12-01"
+  },
+  "GHSA-fcw5-h6vw-hqqh": {
+   "level": "watch",
+   "reason": "MEDIUM。--webhook利用時、細工したURLでGitHubトークンが漏れる",
+   "todo": "holocron-sync を 1.4.1 以降に更新",
+   "kev": false,
+   "at": "2026-12-11"
   },
   "GHSA-fff3-xpx8-wvvv": {
    "level": "watch",
@@ -2133,6 +2142,13 @@
    "kev": false,
    "at": "2026-12-09"
   },
+  "GHSA-h8xp-g5cq-35xw": {
+   "level": "check",
+   "reason": "Claude Agent SDKの計測でAPIキーがトレースに記録される場合がある",
+   "todo": "braintrust(npm) を 3.23.1 以降に更新",
+   "kev": false,
+   "at": "2026-12-11"
+  },
   "GHSA-h939-v5pf-p5xq": {
    "level": "check",
    "reason": "@saulx/utilsのdeepMergeでプロトタイプ汚染が起きるHIGH",
@@ -2153,13 +2169,6 @@
    "todo": "potato-annotation 2.14.1に更新",
    "kev": false,
    "at": "2026-12-05"
-  },
-  "GHSA-hhp5-vh47-5858": {
-   "level": "watch",
-   "reason": "Bootstrap 6.0.0-alpha.1のDatepickerでdata属性からXSS。MEDIUM",
-   "todo": "bootstrapを6.0.0-alpha.2に更新",
-   "kev": false,
-   "at": "2026-12-02"
   },
   "GHSA-hjx8-83j4-9x3q": {
    "level": "watch",
@@ -2336,6 +2345,13 @@
    "kev": false,
    "at": "2026-12-03"
   },
+  "GHSA-m735-6r63-9h7q": {
+   "level": "check",
+   "reason": "期限切れの委任が有効と判定されるHIGH。利用者の少ないパッケージ",
+   "todo": "@opena2a/aim-sdk を 1.0.3 以降に更新",
+   "kev": false,
+   "at": "2026-12-11"
+  },
   "GHSA-m7hp-ffpv-6jhv": {
    "level": "watch",
    "reason": "MEDIUM。権限キャッシュで別サイトのページ構成が見える",
@@ -2406,13 +2422,6 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-p34x-fmph-9fjx": {
-   "level": "check",
-   "reason": "Flyto2 Coreで任意のファイルを書き込める。過去の修正が不完全。CRITICAL",
-   "todo": "flyto-coreを2.26.8に更新",
-   "kev": false,
-   "at": "2026-11-20"
-  },
   "GHSA-p7cw-whjw-crcm": {
    "level": "check",
    "reason": "NukeVietのiframe srcdocの無害化をすり抜ける保存型XSS。HIGH",
@@ -2433,13 +2442,6 @@
    "todo": "1.4.8 以降に更新",
    "kev": false,
    "at": "2026-12-04"
-  },
-  "GHSA-pfg2-w999-497v": {
-   "level": "check",
-   "reason": "Flyto2 CoreのSSRF対策で確認と接続の間にすり替えできる",
-   "todo": "flyto-coreを2.26.8に更新",
-   "kev": false,
-   "at": "2026-11-20"
   },
   "GHSA-pgmr-8h6h-x8vv": {
    "level": "check",
@@ -2496,6 +2498,13 @@
    "todo": "@wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新",
    "kev": false,
    "at": "2026-12-10"
+  },
+  "GHSA-q3p5-v4g2-85hm": {
+   "level": "check",
+   "reason": "空のカンマ区切りを数えないことによるDoSのHIGH",
+   "todo": "bracex を 2.7 以降に更新",
+   "kev": false,
+   "at": "2026-12-11"
   },
   "GHSA-q5j8-xrw5-8mhf": {
    "level": "watch",
@@ -2597,13 +2606,6 @@
    "kev": false,
    "at": "2026-12-08"
   },
-  "GHSA-qppr-rxr4-jjq2": {
-   "level": "watch",
-   "reason": "Vite 8.4.0-beta.1のみ。?workerでserver.fs.allowの外のファイルが読める",
-   "todo": "viteを8.4.0-beta.2に更新",
-   "kev": false,
-   "at": "2026-12-02"
-  },
   "GHSA-qv2w-fc3h-pm27": {
    "level": "check",
    "reason": "node-tarでPAXのサイズの扱いが食い違い、アーカイブの区切りがずれる。HIGH",
@@ -2667,13 +2669,6 @@
    "kev": false,
    "at": "2026-12-01"
   },
-  "GHSA-rg72-5958-c65m": {
-   "level": "watch",
-   "reason": "MEDIUM。CMS_ACCESS_SecurityAdmin権限を持つ人による権限昇格",
-   "todo": "silverstripe/frameworkを6.2.13に更新",
-   "kev": false,
-   "at": "2026-11-17"
-  },
   "GHSA-rgjp-p5j7-w36x": {
    "level": "check",
    "reason": "node-tarがPAXヘッダーを改行で区切り、項目を偽装される。HIGH",
@@ -2701,13 +2696,6 @@
    "todo": "12.72.0 / 13.41.0 以降に更新",
    "kev": false,
    "at": "2026-12-04"
-  },
-  "GHSA-v674-7268-hvqh": {
-   "level": "check",
-   "reason": "websocket-driverで切断後に届いたデータをため込みメモリを使い切る。HIGH",
-   "todo": "websocket-driverを0.8.1に更新",
-   "kev": false,
-   "at": "2026-12-02"
   },
   "GHSA-v72p-9mx4-gh3c": {
    "level": "watch",
@@ -2856,13 +2844,6 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-wr3g-j6qj-xpgh": {
-   "level": "check",
-   "reason": "NLTKのZIP展開でデータ置き場の外のファイルを上書き",
-   "todo": "nltkを3.10.4に更新",
-   "kev": false,
-   "at": "2026-11-20"
-  },
   "GHSA-ww2c-pqp9-rvrq": {
    "level": "watch",
    "reason": "LOW。BroadcastingのJSONPで認証トークンが漏れるおそれ",
@@ -2876,6 +2857,13 @@
    "todo": "12.73.0 / 13.43.0 以降に更新",
    "kev": false,
    "at": "2026-12-04"
+  },
+  "GHSA-wwxm-35r5-c6vw": {
+   "level": "watch",
+   "reason": "MEDIUM。--webhook利用時、細工したリポジトリ名で任意ファイル書き込み",
+   "todo": "holocron-sync を 1.4.1 以降に更新",
+   "kev": false,
+   "at": "2026-12-11"
   },
   "GHSA-x3f4-g3q6-f985": {
    "level": "watch",
@@ -2995,6 +2983,20 @@
    "todo": "使っていれば7.12.0に更新",
    "kev": false,
    "at": "2026-11-20"
+  },
+  "GHSA-xwg7-7579-vg67": {
+   "level": "check",
+   "reason": "LiteLLMの計測でプロバイダの認証情報がトレースに記録される場合がある",
+   "todo": "braintrust(pip) を 0.28.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-11"
+  },
+  "GHSA-xwh8-95w6-jjqc": {
+   "level": "watch",
+   "reason": "MEDIUM。承認待ちキューでの保存型XSS（blade-tailwindプリセット）",
+   "todo": "riari/laravel-forum を 7.0.4 / 8.0.2 以降に更新",
+   "kev": false,
+   "at": "2026-12-11"
   }
  }
 }
