@@ -7,11 +7,11 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Apache / nginx: CVE-2026-58577</title>
+<title>[様子見] Apache / nginx: CVE-2026-58577</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58577"/>
 <id>urn:bug-hou:CVE-2026-58577</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Incomplete cleanup in mod_http2 in Apache HTTP Server 2.4.58 through 2.4.71 leaves a stale reference to an HTTP/2 stream reset by the client before request processing starts.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; mod_http2の後始末漏れ。未採点で説明から深刻さが読み取れない&lt;/p&gt;&lt;p&gt;Incomplete cleanup in mod_http2 in Apache HTTP Server 2.4.58 through 2.4.71 leaves a stale reference to an HTTP/2 stream reset by the client before request processing starts.
 
 
 
@@ -33,11 +33,11 @@ An authenticated attacker may run a workload under the control plane’s Service
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-141404 7.5 HIGH</title>
+<title>[要対応] Apache / nginx: CVE-2026-141404 7.5 HIGH</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-141404"/>
 <id>urn:bug-hou:CVE-2026-141404</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Reachable assertion in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process abort, dropping concurrent connections) via a crafted HTTP/2 connection that sends DATA for a stream reset after the client's own GOAWAY. GitHub releases of mod_http2 from v2.0.8 through v2.0.42 are vulnerable to this issue.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; Apache本体のmod_http2で認証なしに子プロセスを落とせる。HIGH&lt;br&gt;→ 2.4.72に更新&lt;/p&gt;&lt;p&gt;Reachable assertion in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process abort, dropping concurrent connections) via a crafted HTTP/2 connection that sends DATA for a stream reset after the client's own GOAWAY. GitHub releases of mod_http2 from v2.0.8 through v2.0.42 are vulnerable to this issue.
 
 
 Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</content>
@@ -127,31 +127,31 @@ unauthenticated attacker to restart the NGINX worker process. There is no contro
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-140065</title>
+<title>[要確認] Apache / nginx: CVE-2026-140065</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-140065"/>
 <id>urn:bug-hou:CVE-2026-140065</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Improper certificate validation in mod_ssl in Apache HTTP Server 2.4.20 through 2.4.71 allows a client holding a certificate issued by a trusted CA to access a location restricted by a lower per-directory SSLVerifyDepth via a certificate chain longer than that depth allows.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mod_sslの証明書確認不備。ディレクトリごとのSSLVerifyDepth設定を使う場合のみ。未採点&lt;br&gt;→ SSLVerifyDepthの使い方を確認し2.4.72に更新&lt;/p&gt;&lt;p&gt;Improper certificate validation in mod_ssl in Apache HTTP Server 2.4.20 through 2.4.71 allows a client holding a certificate issued by a trusted CA to access a location restricted by a lower per-directory SSLVerifyDepth via a certificate chain longer than that depth allows.
 
 
 Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-138785 5.9 MEDIUM</title>
+<title>[様子見] Apache / nginx: CVE-2026-138785 5.9 MEDIUM</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-138785"/>
 <id>urn:bug-hou:CVE-2026-138785</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Race condition in the mod_http2 worker pool in Apache HTTP Server 2.4.55 through 2.4.71 allows a remote client to cause a denial of service (memory corruption and child process crash) via HTTP/2 request bursts timed to coincide with idle worker thread exit. GitHub releases of mod_http2 from v2.0.5 through v2.0.42 are affected.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; mod_http2の競合状態で子プロセスが落ちる。MEDIUM&lt;br&gt;→ 2.4.72に更新&lt;/p&gt;&lt;p&gt;Race condition in the mod_http2 worker pool in Apache HTTP Server 2.4.55 through 2.4.71 allows a remote client to cause a denial of service (memory corruption and child process crash) via HTTP/2 request bursts timed to coincide with idle worker thread exit. GitHub releases of mod_http2 from v2.0.5 through v2.0.42 are affected.
 
 
 Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-138782 7.5 HIGH</title>
+<title>[要対応] Apache / nginx: CVE-2026-138782 7.5 HIGH</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-138782"/>
 <id>urn:bug-hou:CVE-2026-138782</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;NULL pointer dereference in mod_http2 in Apache HTTP Server 2.4.47 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process crash) via an HTTP/2 request whose :method pseudo-header field exceeds LimitRequestLine and is not the first field of the header block. GitHub releases of mod_http2 from v1.15.17 through v2.0.42 are vulnerable to this issue.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; Apache本体のmod_http2で認証なしに子プロセスを落とせる。HIGH&lt;br&gt;→ 2.4.72に更新&lt;/p&gt;&lt;p&gt;NULL pointer dereference in mod_http2 in Apache HTTP Server 2.4.47 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process crash) via an HTTP/2 request whose :method pseudo-header field exceeds LimitRequestLine and is not the first field of the header block. GitHub releases of mod_http2 from v1.15.17 through v2.0.42 are vulnerable to this issue.
 
 
 
@@ -159,21 +159,21 @@ Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/
 Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-137884 5.9 MEDIUM</title>
+<title>[様子見] Apache / nginx: CVE-2026-137884 5.9 MEDIUM</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-137884"/>
 <id>urn:bug-hou:CVE-2026-137884</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Use after free (race condition on shared apr_mmap_t state) in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 on all platforms allows an unauthenticated client to cause a denial of service (child process crash) via crafted HTTP/2 requests for content produced by an output filter such as mod_include, when EnableMMAP is on and H2CopyFiles is off.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; mod_http2で子プロセスが落ちる。EnableMMAP onなど特定の設定のみ。MEDIUM&lt;br&gt;→ 2.4.72に更新&lt;/p&gt;&lt;p&gt;Use after free (race condition on shared apr_mmap_t state) in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 on all platforms allows an unauthenticated client to cause a denial of service (child process crash) via crafted HTTP/2 requests for content produced by an output filter such as mod_include, when EnableMMAP is on and H2CopyFiles is off.
 
 
 Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-137827 9.8 CRITICAL</title>
+<title>[要確認] Apache / nginx: CVE-2026-137827 9.8 CRITICAL</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-137827"/>
 <id>urn:bug-hou:CVE-2026-137827</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as "Require host" or "HostnameLookups On") are affected. All releases of mod_http2 from GitHub are affected by this issue.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mod_http2でRCEの恐れ。HTTP/2と逆引きDNSの設定を両方使う場合のみ。CRITICAL&lt;br&gt;→ Require hostやHostnameLookups Onの有無を確認し2.4.72に更新&lt;/p&gt;&lt;p&gt;Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as "Require host" or "HostnameLookups On") are affected. All releases of mod_http2 from GitHub are affected by this issue.
 Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</content>
 </entry>
 <entry>
@@ -212,11 +212,11 @@ An attacker who can execute code in an affected Gateway’s data-plane pod and r
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-136280 3.7 LOW</title>
+<title>[様子見] Apache / nginx: CVE-2026-136280 3.7 LOW</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-136280"/>
 <id>urn:bug-hou:CVE-2026-136280</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Race condition in the event MPM of Apache Software Foundation Apache HTTP Server 2.4.28 through 2.4.71 allows an unauthenticated remote client to trigger a use after free and crash a child process via sustained keep-alive connections that are closed while all worker threads are busy.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; event MPMの競合状態で子プロセスが落ちる。LOW&lt;br&gt;→ 2.4.72に更新&lt;/p&gt;&lt;p&gt;Race condition in the event MPM of Apache Software Foundation Apache HTTP Server 2.4.28 through 2.4.71 allows an unauthenticated remote client to trigger a use after free and crash a child process via sustained keep-alive connections that are closed while all worker threads are busy.
 
 
 Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</content>
@@ -240,11 +240,11 @@ An authenticated attacker may prevent NGF from applying configuration updates to
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-135118</title>
+<title>[要確認] Apache / nginx: CVE-2026-135118</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-135118"/>
 <id>urn:bug-hou:CVE-2026-135118</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Incorrect authorization vulnerability in Apache HTTP Server's mod_authnz_ldap with both of "AuthLDAPCompareDNOnServer  ON" and "Require ldap-dn" configured.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mod_authnz_ldapで特定の2設定を併用したときのみ権限確認が不正確。未採点&lt;br&gt;→ AuthLDAPCompareDNOnServer ONとRequire ldap-dnの併用を確認&lt;/p&gt;&lt;p&gt;Incorrect authorization vulnerability in Apache HTTP Server's mod_authnz_ldap with both of "AuthLDAPCompareDNOnServer  ON" and "Require ldap-dn" configured.
 
 
 
@@ -267,21 +267,21 @@ An authenticated attacker may execute code with the privileges of the NGINX prox
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-130902</title>
+<title>[様子見] Apache / nginx: CVE-2026-130902</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-130902"/>
 <id>urn:bug-hou:CVE-2026-130902</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Race condition enabling link following in htcacheclean in Apache HTTP Server 2.4.71 and earlier on Unix platforms allows a local user with write access to the cache directory to delete files outside the cache directory if the htcacheclean process is run as root.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; htcacheclean。キャッシュ置き場に書けるローカル利用者がroot実行時にファイル削除&lt;br&gt;→ 2.4.72に更新&lt;/p&gt;&lt;p&gt;Race condition enabling link following in htcacheclean in Apache HTTP Server 2.4.71 and earlier on Unix platforms allows a local user with write access to the cache directory to delete files outside the cache directory if the htcacheclean process is run as root.
 
 
 Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-130807 9.8 CRITICAL</title>
+<title>[要対応] Apache / nginx: CVE-2026-130807 9.8 CRITICAL</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-130807"/>
 <id>urn:bug-hou:CVE-2026-130807</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; Apache本体のmod_sslで解放後メモリ使用。HTTP/2上で認証なしにRCEの恐れ。CRITICAL&lt;br&gt;→ 2.4.71以前が対象。修正版が出ていれば更新&lt;/p&gt;&lt;p&gt;Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Apache / nginx: CVE-2026-129557 8.7 HIGH</title>
@@ -308,28 +308,28 @@ This is a control plane issue.
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-128881 3.7 LOW</title>
+<title>[様子見] Apache / nginx: CVE-2026-128881 3.7 LOW</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-128881"/>
 <id>urn:bug-hou:CVE-2026-128881</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;A race condition in the socache retrieval path of mod_authn_socache in Apache HTTP Server 2.4.x through 2.4.71 on all platforms allows an unauthenticated client to crash worker processes, and probabilistically bypass Basic/Digest authentication to protected resources, via concurrent requests that are not serialised against cache stores to the non-thread-safe shmcb or dbm socache providers.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; mod_authn_socacheの競合状態。DoSや確率的な認証すり抜け。LOW&lt;br&gt;→ 2.4.72に更新&lt;/p&gt;&lt;p&gt;A race condition in the socache retrieval path of mod_authn_socache in Apache HTTP Server 2.4.x through 2.4.71 on all platforms allows an unauthenticated client to crash worker processes, and probabilistically bypass Basic/Digest authentication to protected resources, via concurrent requests that are not serialised against cache stores to the non-thread-safe shmcb or dbm socache providers.
 
 
 Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-121991 5.3 MEDIUM</title>
+<title>[様子見] Apache / nginx: CVE-2026-121991 5.3 MEDIUM</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-121991"/>
 <id>urn:bug-hou:CVE-2026-121991</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Use after free in mod_ssl in Apache HTTP Server 2.4.26 through 2.4.71 allows a remote unauthenticated attacker to crash a child process, or to have an unverified client certificate accepted for the connection and so bypass access control based on the certificate's identity, via a client certificate sent after the HTTP/1.1 request that triggered a TLS 1.2 renegotiation or TLS 1.3 post-handshake authentication for a per-directory SSLVerifyClient has completed.&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; mod_sslの解放後メモリ使用。再ネゴシエーション時に証明書の確認をすり抜けやDoS。MEDIUM&lt;/p&gt;&lt;p&gt;Use after free in mod_ssl in Apache HTTP Server 2.4.26 through 2.4.71 allows a remote unauthenticated attacker to crash a child process, or to have an unverified client certificate accepted for the connection and so bypass access control based on the certificate's identity, via a client certificate sent after the HTTP/1.1 request that triggered a TLS 1.2 renegotiation or TLS 1.3 post-handshake authentication for a per-directory SSLVerifyClient has completed.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Apache / nginx: CVE-2026-106165 5.9 MEDIUM</title>
+<title>[様子見] Apache / nginx: CVE-2026-106165 5.9 MEDIUM</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-106165"/>
 <id>urn:bug-hou:CVE-2026-106165</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Race condition in mod_ssl in Apache HTTP Server 2.4.23 through 2.4.71 allows an unauthenticated client to bypass a per-directory or per-location SSLVerifyClient require setting, or cause a denial of service, via concurrent HTTP/2 requests on a single TLS 1.2 connection.
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; mod_sslの競合状態。HTTP/2とTLS1.2でクライアント証明書の要求をすり抜けやDoS。MEDIUM&lt;br&gt;→ 2.4.72に更新&lt;/p&gt;&lt;p&gt;Race condition in mod_ssl in Apache HTTP Server 2.4.23 through 2.4.71 allows an unauthenticated client to bypass a per-directory or per-location SSLVerifyClient require setting, or cause a denial of service, via concurrent HTTP/2 requests on a single TLS 1.2 connection.
 
 
 
