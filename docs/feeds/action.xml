@@ -4,8 +4,22 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/action.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/action.xml</id>
-<updated>2026-12-11T00:00:00Z</updated>
+<updated>2026-12-12T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>[要対応] Node.js: Convex-dev/auth: Account takeover via verification-code brute force (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-hmvv-g278-4x95"/>
+<id>urn:bug-hou:GHSA-hmvv-g278-4x95</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; @convex-dev/authで確認コードの総当たりによりアカウントを乗っ取れるCRITICAL&lt;br&gt;→ @convex-dev/authを0.0.98に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;gt;= 0.0.25, &amp;lt; 0.0.98 → 0.0.98&lt;/p&gt;&lt;p&gt;GHSA-hmvv-g278-4x95&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>[要対応] Python: Django vulnerable to SQL injection in range and in lookups involving percent signs (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-c7wh-8726-4mmj"/>
+<id>urn:bug-hou:GHSA-c7wh-8726-4mmj</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; Djangoのrange・in検索で%を含むとSQLインジェクション。CRITICAL&lt;br&gt;→ 5.2.20 / 6.0.11 / 6.1.4に更新&lt;/p&gt;&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-132092&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要対応] PHP: Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-c84m-p8px-4wpx"/>

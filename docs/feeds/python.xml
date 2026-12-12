@@ -7,81 +7,81 @@
 <updated>2026-12-12T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Python: btrfs-backup-ng: Raw-target encryption silently ignored — backups written in plaintext (MEDIUM)</title>
+<title>[様子見] Python: btrfs-backup-ng: Raw-target encryption silently ignored — backups written in plaintext (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-vr25-6vrh-869j"/>
 <id>urn:bug-hou:GHSA-vr25-6vrh-869j</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;btrfs-backup-ng &amp;lt; 0.8.4 → 0.8.4&lt;/p&gt;&lt;p&gt;CVE-2026-86057&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; btrfs-backup-ngで暗号化の指定が無視され平文で保存される。MEDIUM&lt;br&gt;→ 使っていれば0.8.4に更新&lt;/p&gt;&lt;p&gt;btrfs-backup-ng &amp;lt; 0.8.4 → 0.8.4&lt;/p&gt;&lt;p&gt;CVE-2026-86057&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Django admin changelist allows related model data enumeration through pk alias lookups (MEDIUM)</title>
+<title>[様子見] Python: Django admin changelist allows related model data enumeration through pk alias lookups (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-q4vj-h54x-h77f"/>
 <id>urn:bug-hou:GHSA-q4vj-h54x-h77f</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-119642&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Django管理画面でスタッフがpkの別名検索から関連データを探れる。MEDIUM&lt;/p&gt;&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-119642&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB (MEDIUM)</title>
+<title>[様子見] Python: Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-hp5x-9rj6-742r"/>
 <id>urn:bug-hou:GHSA-hp5x-9rj6-742r</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-132809&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; DjangoのOGRGeometry.wkbで4GBを超える図形のバッファが小さすぎる。MEDIUM&lt;/p&gt;&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-132809&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: AbstractIntegratedModule: Exposed authentication Security Vulnerability in the P2P Layer (MEDIUM)</title>
+<title>[様子見] Python: AbstractIntegratedModule: Exposed authentication Security Vulnerability in the P2P Layer (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-fph3-ppxq-vg3g"/>
 <id>urn:bug-hou:GHSA-fph3-ppxq-vg3g</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;AbstractIntegratedModule &amp;gt;= 0.1.0, &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97383&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; AbstractIntegratedModuleのP2P層で認証が漏れている。MEDIUM&lt;/p&gt;&lt;p&gt;AbstractIntegratedModule &amp;gt;= 0.1.0, &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97383&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Django GIS RasterField allows arbitrary file creation at attacker-controlled locations (HIGH)</title>
+<title>[要確認] Python: Django GIS RasterField allows arbitrary file creation at attacker-controlled locations (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-fh3p-824r-m74q"/>
 <id>urn:bug-hou:GHSA-fh3p-824r-m74q</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-124827&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Django GISのRasterFieldを使う場合のみ、任意の場所にファイルを作られる。HIGH&lt;br&gt;→ GISの利用を確認し、5.2.20 / 6.0.11 / 6.1.4に更新&lt;/p&gt;&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-124827&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Django vulnerable to SQL injection in range and in lookups involving percent signs (CRITICAL)</title>
+<title>[要対応] Python: Django vulnerable to SQL injection in range and in lookups involving percent signs (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-c7wh-8726-4mmj"/>
 <id>urn:bug-hou:GHSA-c7wh-8726-4mmj</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-132092&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; Djangoのrange・in検索で%を含むとSQLインジェクション。CRITICAL&lt;br&gt;→ 5.2.20 / 6.0.11 / 6.1.4に更新&lt;/p&gt;&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-132092&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: async-upnp-client: SSRF via unvalidated service URLs and weak discovery-location validation (LOW)</title>
+<title>[様子見] Python: async-upnp-client: SSRF via unvalidated service URLs and weak discovery-location validation (LOW)</title>
 <link href="https://github.com/advisories/GHSA-94v4-2fvf-ff8p"/>
 <id>urn:bug-hou:GHSA-94v4-2fvf-ff8p</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;async-upnp-client &amp;lt;= 0.47.0 → 0.47.1&lt;/p&gt;&lt;p&gt;CVE-2026-75515&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; async-upnp-clientでサービスURLを確認せずSSRF。LOW&lt;/p&gt;&lt;p&gt;async-upnp-client &amp;lt;= 0.47.0 → 0.47.1&lt;/p&gt;&lt;p&gt;CVE-2026-75515&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Django admin changelist allows staff users to enumerate model values via reverse-relation lookups (MEDIUM)</title>
+<title>[様子見] Python: Django admin changelist allows staff users to enumerate model values via reverse-relation lookups (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-863v-qwvv-xg3r"/>
 <id>urn:bug-hou:GHSA-863v-qwvv-xg3r</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-127929&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Django管理画面でスタッフが逆参照の検索から値を探れる。MEDIUM&lt;/p&gt;&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-127929&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Django cache poisoning via incorrect normalization of dot-segment request paths (MEDIUM)</title>
+<title>[様子見] Python: Django cache poisoning via incorrect normalization of dot-segment request paths (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-6v66-qxmf-99r3"/>
 <id>urn:bug-hou:GHSA-6v66-qxmf-99r3</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-125673&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Djangoでドットを含むパスの正規化の誤りからキャッシュが汚される。MEDIUM&lt;br&gt;→ 5.2.20 / 6.0.11 / 6.1.4に更新&lt;/p&gt;&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-125673&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes (MEDIUM)</title>
+<title>[様子見] Python: Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-2q44-jvmf-fqjp"/>
 <id>urn:bug-hou:GHSA-2q44-jvmf-fqjp</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-115868&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Djangoのtruncatechars_htmlなどでHTML属性にXSS。MEDIUM&lt;/p&gt;&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-115868&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: CVE-2026-147483 6.9 MEDIUM</title>
+<title>[様子見] Python: CVE-2026-147483 6.9 MEDIUM</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-147483"/>
 <id>urn:bug-hou:CVE-2026-147483</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;When http.client parsed a server response with multiple Content-Length headers, it arbitrarily chose one to accept. This could enable response splitting attacks if the client is behind a proxy or similarly deployed.&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; http.clientがContent-Lengthが複数ある応答を受け入れる。プロキシの後ろでのみ。MEDIUM&lt;/p&gt;&lt;p&gt;When http.client parsed a server response with multiple Content-Length headers, it arbitrarily chose one to accept. This could enable response splitting attacks if the client is behind a proxy or similarly deployed.&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Python: Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata (HIGH)</title>

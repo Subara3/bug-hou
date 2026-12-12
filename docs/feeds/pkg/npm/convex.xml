@@ -7,17 +7,17 @@
 <updated>2026-12-12T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: convex: DNS rebinding can execute code on a developer’s computer in anonymous mode (HIGH)</title>
+<title>[要確認] npm: convex: DNS rebinding can execute code on a developer’s computer in anonymous mode (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-qw8j-4xj7-6f28"/>
 <id>urn:bug-hou:GHSA-qw8j-4xj7-6f28</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;convex &amp;gt;= 1.41.0, &amp;lt; 1.48.0 → 1.48.0&lt;/p&gt;&lt;p&gt;GHSA-qw8j-4xj7-6f28&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; convexの匿名モードでDNSリバインディングにより開発者のPCでコードが動く。HIGH&lt;br&gt;→ convexを使っていれば1.48.0に更新&lt;/p&gt;&lt;p&gt;convex &amp;gt;= 1.41.0, &amp;lt; 1.48.0 → 1.48.0&lt;/p&gt;&lt;p&gt;GHSA-qw8j-4xj7-6f28&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: convex: Cross-origin exposure of anonymous deployment keys enables local code execution (HIGH)</title>
+<title>[要確認] npm: convex: Cross-origin exposure of anonymous deployment keys enables local code execution (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-p8mc-r577-q897"/>
 <id>urn:bug-hou:GHSA-p8mc-r577-q897</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;convex &amp;gt;= 1.22.0, &amp;lt; 1.41.0 → 1.41.0&lt;/p&gt;&lt;p&gt;GHSA-p8mc-r577-q897&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; convexの匿名デプロイキーが別オリジンから読まれ、PCでコードが動く。HIGH&lt;br&gt;→ convexを使っていれば1.41.0以降に更新&lt;/p&gt;&lt;p&gt;convex &amp;gt;= 1.22.0, &amp;lt; 1.41.0 → 1.41.0&lt;/p&gt;&lt;p&gt;GHSA-p8mc-r577-q897&lt;/p&gt;</content>
 </entry>
 </feed>

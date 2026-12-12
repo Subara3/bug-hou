@@ -7,10 +7,10 @@
 <updated>2026-12-12T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field (MEDIUM)</title>
+<title>[様子見] npm: OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5j8x-q7q6-58j5"/>
 <id>urn:bug-hou:GHSA-5j8x-q7q6-58j5</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;openlore &amp;lt;= 2.1.7 → 2.1.8&lt;/p&gt;&lt;p&gt;CVE-2026-87001&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; OpenLoreでLLMが出した値からパストラバーサル。MEDIUM&lt;/p&gt;&lt;p&gt;openlore &amp;lt;= 2.1.7 → 2.1.8&lt;/p&gt;&lt;p&gt;CVE-2026-87001&lt;/p&gt;</content>
 </entry>
 </feed>

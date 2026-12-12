@@ -7,17 +7,17 @@
 <updated>2026-12-12T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: convex-helpers: Default-deny RLS bypass via ID-only database calls (MEDIUM)</title>
+<title>[様子見] npm: convex-helpers: Default-deny RLS bypass via ID-only database calls (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-wpxp-gqx6-4p5w"/>
 <id>urn:bug-hou:GHSA-wpxp-gqx6-4p5w</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;convex-helpers &amp;gt;= 0.1.104, &amp;lt; 0.1.132 → 0.1.132&lt;/p&gt;&lt;p&gt;GHSA-wpxp-gqx6-4p5w&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; convex-helpersでIDだけの呼び出しが行レベルの制限をすり抜ける。MEDIUM&lt;/p&gt;&lt;p&gt;convex-helpers &amp;gt;= 0.1.104, &amp;lt; 0.1.132 → 0.1.132&lt;/p&gt;&lt;p&gt;GHSA-wpxp-gqx6-4p5w&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: convex-helpers stream and paginator cursors can bypass index range constraints (HIGH)</title>
+<title>[要確認] npm: convex-helpers stream and paginator cursors can bypass index range constraints (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-g5c8-w9fp-h5vm"/>
 <id>urn:bug-hou:GHSA-g5c8-w9fp-h5vm</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;convex-helpers &amp;gt;= 0.1.64, &amp;lt; 0.1.127 → 0.1.127&lt;/p&gt;&lt;p&gt;GHSA-g5c8-w9fp-h5vm&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; convex-helpersのstreamやページ送りのカーソルでインデックスの範囲を外せる。HIGH&lt;br&gt;→ convex-helpersを使っていれば0.1.127以降に更新&lt;/p&gt;&lt;p&gt;convex-helpers &amp;gt;= 0.1.64, &amp;lt; 0.1.127 → 0.1.127&lt;/p&gt;&lt;p&gt;GHSA-g5c8-w9fp-h5vm&lt;/p&gt;</content>
 </entry>
 </feed>

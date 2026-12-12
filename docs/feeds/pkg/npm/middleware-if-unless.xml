@@ -7,10 +7,10 @@
 <updated>2026-12-12T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass (HIGH)</title>
+<title>[要確認] npm: middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-qh3v-q696-68m4"/>
 <id>urn:bug-hou:GHSA-qh3v-q696-68m4</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;middleware-if-unless = 1.6.0 → 1.6.1&lt;/p&gt;&lt;p&gt;CVE-2026-85710&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; middleware-if-unless 1.6.0でルートのキャッシュが混ざり認証をすり抜ける。HIGH&lt;br&gt;→ 1.6.0を使っていれば1.6.1に更新&lt;/p&gt;&lt;p&gt;middleware-if-unless = 1.6.0 → 1.6.1&lt;/p&gt;&lt;p&gt;CVE-2026-85710&lt;/p&gt;</content>
 </entry>
 </feed>

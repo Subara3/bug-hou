@@ -7,18 +7,18 @@
 <updated>2026-12-12T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass) (CRITICAL)</title>
+<title>[要確認] npm: CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass) (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-xv5j-cwgj-22r4"/>
 <id>urn:bug-hou:GHSA-xv5j-cwgj-22r4</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;gt;= 0.16.1, &amp;lt;= 0.19.1 → 0.19.2&lt;/p&gt;&lt;p&gt;CVE-2026-95858&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; CircleCI MCP Serverでリクエスト認証を切っている場合のみ、外から使える&lt;br&gt;→ 認証の設定を確認し、0.19.2に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;gt;= 0.16.1, &amp;lt;= 0.19.1 → 0.19.2&lt;/p&gt;&lt;p&gt;CVE-2026-95858&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: CircleCI MCP Server: Path Traversal / Arbitrary File Write (HIGH)</title>
+<title>[要確認] npm: CircleCI MCP Server: Path Traversal / Arbitrary File Write (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-4pxc-9x5p-39fc"/>
 <id>urn:bug-hou:GHSA-4pxc-9x5p-39fc</id>
 <updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.19.1 → 0.19.1&lt;/p&gt;&lt;p&gt;CVE-2026-95857&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; CircleCI MCP Serverのパストラバーサルで任意のファイルを書き込める。HIGH&lt;br&gt;→ CircleCI MCP Serverを使っていれば0.19.1以降に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.19.1 → 0.19.1&lt;/p&gt;&lt;p&gt;CVE-2026-95857&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] npm: CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner (CRITICAL)</title>
