@@ -955,6 +955,46 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-8hq6-r8cw-gqwh",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-130175",
+   "summary": "Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
+   "severity": "HIGH",
+   "score": 8.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:L",
+   "published": "2026-12-12",
+   "url": "https://github.com/advisories/GHSA-8hq6-r8cw-gqwh",
+   "kev": false,
+   "packages": [
+    {
+     "name": "snipe/snipe-it",
+     "range": ">= 8.7.0, < 8.8.0",
+     "fixed": "8.8.0"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-r2r4-v3vq-qv2g",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-96635",
+   "summary": "AdminNeo: X-Forwarded-Prefix open redirect",
+   "severity": "MEDIUM",
+   "score": 4.7,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-r2r4-v3vq-qv2g",
+   "kev": false,
+   "packages": [
+    {
+     "name": "adminneo-org/adminneo",
+     "range": ">= 4.6.0, < 5.5.1",
+     "fixed": "5.5.1"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "GHSA-c84m-p8px-4wpx",
    "ecosystem": "composer",
    "cve": "CVE-2026-77402",
@@ -1768,8 +1808,8 @@
    "packages": [
     {
      "name": "tastyigniter/ti-ext-payregister",
-     "range": ">= 4.0.0, < 4.3.1",
-     "fixed": null
+     "range": ">= 4.0.0, < 4.1.2",
+     "fixed": "4.1.2"
     }
    ],
    "first_seen": "2026-12-03"
@@ -3615,46 +3655,6 @@
      "name": "egroupware/egroupware",
      "range": ">= 26.0.20251208, < 26.6.20260616",
      "fixed": "26.6.20260616"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-c94f-87xg-65wf",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-91115",
-   "summary": "Silverstripe Framework: RCE via i18nTextCollectorTask writer parameter",
-   "severity": "HIGH",
-   "score": 8.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-c94f-87xg-65wf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "silverstripe/framework",
-     "range": ">= 6.0.0, < 6.2.13",
-     "fixed": "6.2.13"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-4qv2-g5vp-wjjw",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-91113",
-   "summary": "Silverstripe Framework: User-controlled ClassName allows unauthorized record type change",
-   "severity": "MEDIUM",
-   "score": 4.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
-   "published": "2026-11-16",
-   "url": "https://github.com/advisories/GHSA-4qv2-g5vp-wjjw",
-   "kev": false,
-   "packages": [
-    {
-     "name": "silverstripe/framework",
-     "range": "< 6.2.13",
-     "fixed": "6.2.13"
     }
    ],
    "first_seen": "2026-11-17"

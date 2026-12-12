@@ -4,8 +4,71 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/@wbce-d9__api.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/npm/@wbce-d9__api.xml</id>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-12T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>npm: d9: Directus GraphQL Field Duplication Denial of Service (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-xgcf-vwwf-555c"/>
+<id>urn:bug-hou:GHSA-xgcf-vwwf-555c</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.0 → 12.9.1, @wbce-d9/directus9 &amp;lt;= 12.0.28 → 12.0.29&lt;/p&gt;&lt;p&gt;GHSA-xgcf-vwwf-555c&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-x9gr-mm2r-m58r"/>
+<id>urn:bug-hou:GHSA-x9gr-mm2r-m58r</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.1 → 12.9.2, @wbce-d9/directus9 &amp;lt;= 12.0.29 → 12.0.30&lt;/p&gt;&lt;p&gt;GHSA-x9gr-mm2r-m58r&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-x6rf-prwv-q8pp"/>
+<id>urn:bug-hou:GHSA-x6rf-prwv-q8pp</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.0 → 12.9.1, @wbce-d9/directus9 &amp;lt;= 12.0.28 → 12.0.29&lt;/p&gt;&lt;p&gt;GHSA-x6rf-prwv-q8pp&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-vj8w-6ggc-jp53"/>
+<id>urn:bug-hou:GHSA-vj8w-6ggc-jp53</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.0 → 12.9.1, @wbce-d9/directus9 &amp;lt;= 12.0.28 → 12.0.29&lt;/p&gt;&lt;p&gt;GHSA-vj8w-6ggc-jp53&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-mf59-3w52-vvfv"/>
+<id>urn:bug-hou:GHSA-mf59-3w52-vvfv</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.1 → 12.9.2, @wbce-d9/directus9 &amp;lt;= 12.0.29 → 12.0.30&lt;/p&gt;&lt;p&gt;GHSA-mf59-3w52-vvfv&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-j4r8-p2w5-vqg7"/>
+<id>urn:bug-hou:GHSA-j4r8-p2w5-vqg7</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.1 → 12.9.2, @wbce-d9/directus9 &amp;lt;= 12.0.29 → 12.0.30&lt;/p&gt;&lt;p&gt;GHSA-j4r8-p2w5-vqg7&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service) (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-8fq9-3c25-x53p"/>
+<id>urn:bug-hou:GHSA-8fq9-3c25-x53p</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.1 → 12.9.2, @wbce-d9/directus9 &amp;lt;= 12.0.29 → 12.0.30&lt;/p&gt;&lt;p&gt;GHSA-8fq9-3c25-x53p&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: d9: Public registration sends the verification email to the submitted address instead of the matched account (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-8882-8vh7-g5jc"/>
+<id>urn:bug-hou:GHSA-8882-8vh7-g5jc</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.1 → 12.9.2, @wbce-d9/directus9 &amp;lt;= 12.0.29 → 12.0.30&lt;/p&gt;&lt;p&gt;GHSA-8882-8vh7-g5jc&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-3422-566c-6jgv"/>
+<id>urn:bug-hou:GHSA-3422-566c-6jgv</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.0 → 12.9.1, @wbce-d9/directus9 &amp;lt;= 12.0.28 → 12.0.29&lt;/p&gt;&lt;p&gt;GHSA-3422-566c-6jgv&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] npm: d9: Directus tokens are not redacted in Flow logs, exposing session credentials to all admin (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-xmvp-c3mm-c5m6"/>

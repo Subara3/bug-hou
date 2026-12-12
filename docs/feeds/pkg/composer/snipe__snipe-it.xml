@@ -4,8 +4,15 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/composer/snipe__snipe-it.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/composer/snipe__snipe-it.xml</id>
-<updated>2026-09-24T00:00:00Z</updated>
+<updated>2026-12-12T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>composer: Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess() (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-8hq6-r8cw-gqwh"/>
+<id>urn:bug-hou:GHSA-8hq6-r8cw-gqwh</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;snipe/snipe-it &amp;gt;= 8.7.0, &amp;lt; 8.8.0 → 8.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-130175&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>composer: Snipe-IT: Stored XSS via Custom Field name in asset-list column headers (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-p9h3-gvpq-5539"/>

@@ -4,8 +4,78 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/pip.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/pip.xml</id>
-<updated>2026-12-11T00:00:00Z</updated>
+<updated>2026-12-12T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Python: btrfs-backup-ng: Raw-target encryption silently ignored — backups written in plaintext (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-vr25-6vrh-869j"/>
+<id>urn:bug-hou:GHSA-vr25-6vrh-869j</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;btrfs-backup-ng &amp;lt; 0.8.4 → 0.8.4&lt;/p&gt;&lt;p&gt;CVE-2026-86057&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Django admin changelist allows related model data enumeration through pk alias lookups (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-q4vj-h54x-h77f"/>
+<id>urn:bug-hou:GHSA-q4vj-h54x-h77f</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-119642&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-hp5x-9rj6-742r"/>
+<id>urn:bug-hou:GHSA-hp5x-9rj6-742r</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-132809&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: AbstractIntegratedModule: Exposed authentication Security Vulnerability in the P2P Layer (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-fph3-ppxq-vg3g"/>
+<id>urn:bug-hou:GHSA-fph3-ppxq-vg3g</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;AbstractIntegratedModule &amp;gt;= 0.1.0, &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97383&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Django GIS RasterField allows arbitrary file creation at attacker-controlled locations (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-fh3p-824r-m74q"/>
+<id>urn:bug-hou:GHSA-fh3p-824r-m74q</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-124827&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Django vulnerable to SQL injection in range and in lookups involving percent signs (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-c7wh-8726-4mmj"/>
+<id>urn:bug-hou:GHSA-c7wh-8726-4mmj</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-132092&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: async-upnp-client: SSRF via unvalidated service URLs and weak discovery-location validation (LOW)</title>
+<link href="https://github.com/advisories/GHSA-94v4-2fvf-ff8p"/>
+<id>urn:bug-hou:GHSA-94v4-2fvf-ff8p</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;async-upnp-client &amp;lt;= 0.47.0 → 0.47.1&lt;/p&gt;&lt;p&gt;CVE-2026-75515&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Django admin changelist allows staff users to enumerate model values via reverse-relation lookups (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-863v-qwvv-xg3r"/>
+<id>urn:bug-hou:GHSA-863v-qwvv-xg3r</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-127929&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Django cache poisoning via incorrect normalization of dot-segment request paths (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-6v66-qxmf-99r3"/>
+<id>urn:bug-hou:GHSA-6v66-qxmf-99r3</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-125673&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-2q44-jvmf-fqjp"/>
+<id>urn:bug-hou:GHSA-2q44-jvmf-fqjp</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-115868&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] Python: Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-xwg7-7579-vg67"/>
@@ -109,7 +179,7 @@
 <link href="https://github.com/advisories/GHSA-vwcw-r26r-22cc"/>
 <id>urn:bug-hou:GHSA-vwcw-r26r-22cc</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; django CMSで権限を任された管理者がスーパーユーザーを乗っ取れる&lt;br&gt;→ 5.0.10 / 5.1.1 以降に更新&lt;/p&gt;&lt;p&gt;django-cms &amp;gt;= 3.0, &amp;lt; 5.0.10 → 5.0.10, django-cms &amp;gt;= 5.1.0, &amp;lt; 5.1.1 → 5.1.1&lt;/p&gt;&lt;p&gt;GHSA-vwcw-r26r-22cc&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; django CMSで権限を任された管理者がスーパーユーザーを乗っ取れる&lt;br&gt;→ 5.0.10 / 5.1.1 以降に更新&lt;/p&gt;&lt;p&gt;django-cms &amp;gt;= 3.0, &amp;lt; 5.0.10 → 5.0.10, django-cms &amp;gt;= 5.1.0, &amp;lt; 5.1.1 → 5.1.1&lt;/p&gt;&lt;p&gt;CVE-2026-149038&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Python: Django CMS wizard permits cross-site page creation through an unvalidated parent (MEDIUM)</title>
@@ -285,75 +355,5 @@
 <id>urn:bug-hou:GHSA-jcf5-mpj4-xfg8</id>
 <updated>2026-12-05T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;gt;= 4.2.1, &amp;lt;= 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144349&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: SoftReadWriteLock timeout overrun on growing generation log (LOW)</title>
-<link href="https://github.com/advisories/GHSA-j77v-qg7h-37qr"/>
-<id>urn:bug-hou:GHSA-j77v-qg7h-37qr</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144387&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal (LOW)</title>
-<link href="https://github.com/advisories/GHSA-hjx8-83j4-9x3q"/>
-<id>urn:bug-hou:GHSA-hjx8-83j4-9x3q</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144353&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: Potato: SSRF protection in /api/web_agent/proxy can be bypassed with a redirect or a backslash in the URL (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-hh7f-fmp2-c679"/>
-<id>urn:bug-hou:GHSA-hh7f-fmp2-c679</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。Potatoのプロキシ機能のSSRF対策をすり抜けられる&lt;br&gt;→ potato-annotation 2.14.1に更新&lt;/p&gt;&lt;p&gt;potato-annotation &amp;gt;= 2.4.0, &amp;lt;= 2.14.0 → 2.14.1&lt;/p&gt;&lt;p&gt;CVE-2026-141557&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Soft locks admit overlapping holders with a foreign procfs mount (LOW)</title>
-<link href="https://github.com/advisories/GHSA-h4mc-mqxc-5vrm"/>
-<id>urn:bug-hou:GHSA-h4mc-mqxc-5vrm</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144384&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: SoftFileLock recovery can admit two holders through a live break name (LOW)</title>
-<link href="https://github.com/advisories/GHSA-gvhc-qmqx-22pq"/>
-<id>urn:bug-hou:GHSA-gvhc-qmqx-22pq</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;gt;= 4.2.1, &amp;lt;= 4.2.12 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144350&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Strict soft lock can chmod unrelated directory (LOW)</title>
-<link href="https://github.com/advisories/GHSA-gqj6-5294-r46r"/>
-<id>urn:bug-hou:GHSA-gqj6-5294-r46r</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144381&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: PDM: A project pdm.toml can still set cache_dir, which brings back project-controlled plugin code at pdm startup (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-fv38-chg5-6pg2"/>
-<id>urn:bug-hou:GHSA-fv38-chg5-6pg2</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; プロジェクトのpdm.tomlからpdm起動時にコードを動かせる。HIGH&lt;br&gt;→ pdm 2.29.8に更新&lt;/p&gt;&lt;p&gt;pdm &amp;gt;= 2.27.0, &amp;lt; 2.29.8 → 2.29.8&lt;/p&gt;&lt;p&gt;CVE-2026-141547&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Planted Windows path prevents private soft-lock recovery (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-fmp2-7mgr-gp5h"/>
-<id>urn:bug-hou:GHSA-fmp2-7mgr-gp5h</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144334&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse (LOW)</title>
-<link href="https://github.com/advisories/GHSA-fff3-xpx8-wvvv"/>
-<id>urn:bug-hou:GHSA-fff3-xpx8-wvvv</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144394&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: filelock: Planted claims delay bounded StrictSoftFileLock acquires (LOW)</title>
-<link href="https://github.com/advisories/GHSA-f65c-c2qh-wf3m"/>
-<id>urn:bug-hou:GHSA-f65c-c2qh-wf3m</id>
-<updated>2026-12-05T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。filelockのロック処理の問題で、影響は限られる&lt;br&gt;→ filelock 4.3.0に更新&lt;/p&gt;&lt;p&gt;filelock &amp;lt; 4.3.0 → 4.3.0&lt;/p&gt;&lt;p&gt;CVE-2026-144333&lt;/p&gt;</content>
 </entry>
 </feed>

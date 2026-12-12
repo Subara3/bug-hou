@@ -4,8 +4,22 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/@circleci__mcp-server-circleci.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/npm/@circleci__mcp-server-circleci.xml</id>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-12T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>npm: CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass) (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-xv5j-cwgj-22r4"/>
+<id>urn:bug-hou:GHSA-xv5j-cwgj-22r4</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;gt;= 0.16.1, &amp;lt;= 0.19.1 → 0.19.2&lt;/p&gt;&lt;p&gt;CVE-2026-95858&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: CircleCI MCP Server: Path Traversal / Arbitrary File Write (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-4pxc-9x5p-39fc"/>
+<id>urn:bug-hou:GHSA-4pxc-9x5p-39fc</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.19.1 → 0.19.1&lt;/p&gt;&lt;p&gt;CVE-2026-95857&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] npm: CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-m9x7-h9px-p447"/>

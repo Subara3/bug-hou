@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜AbstractIntegratedModule（pip）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/abstractintegratedmodule.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/pip/abstractintegratedmodule.xml</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>pip: AbstractIntegratedModule: Exposed authentication Security Vulnerability in the P2P Layer (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-fph3-ppxq-vg3g"/>
+<id>urn:bug-hou:GHSA-fph3-ppxq-vg3g</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;AbstractIntegratedModule &amp;gt;= 0.1.0, &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97383&lt;/p&gt;</content>
+</entry>
+</feed>

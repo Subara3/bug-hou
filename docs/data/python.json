@@ -5,6 +5,23 @@
  "kev": [],
  "cves": [
   {
+   "id": "CVE-2026-147483",
+   "published": "2026-12-11",
+   "modified": "2026-12-12",
+   "status": "Awaiting Analysis",
+   "score": 6.9,
+   "severity": "MEDIUM",
+   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:N/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "cvss": "4.0",
+   "desc": "When http.client parsed a server response with multiple Content-Length headers, it arbitrarily chose one to accept. This could enable response splitting attacks if the client is behind a proxy or similarly deployed.",
+   "kev": false,
+   "affects": [],
+   "cwe": [
+    "CWE-444"
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "CVE-2026-107784",
    "published": "2026-11-23",
    "modified": "2026-11-24",
@@ -280,6 +297,66 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-fph3-ppxq-vg3g",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-97383",
+   "summary": "AbstractIntegratedModule: Exposed authentication Security Vulnerability in the P2P Layer",
+   "severity": "MEDIUM",
+   "score": 5.7,
+   "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-fph3-ppxq-vg3g",
+   "kev": false,
+   "packages": [
+    {
+     "name": "AbstractIntegratedModule",
+     "range": ">= 0.1.0, < 0.8.2",
+     "fixed": "0.8.2"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-94v4-2fvf-ff8p",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-75515",
+   "summary": "async-upnp-client: SSRF via unvalidated service URLs and weak discovery-location validation",
+   "severity": "LOW",
+   "score": 3.1,
+   "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-94v4-2fvf-ff8p",
+   "kev": false,
+   "packages": [
+    {
+     "name": "async-upnp-client",
+     "range": "<= 0.47.0",
+     "fixed": "0.47.1"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-vr25-6vrh-869j",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-86057",
+   "summary": "btrfs-backup-ng: Raw-target encryption silently ignored — backups written in plaintext",
+   "severity": "MEDIUM",
+   "score": 6.7,
+   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-vr25-6vrh-869j",
+   "kev": false,
+   "packages": [
+    {
+     "name": "btrfs-backup-ng",
+     "range": "< 0.8.4",
+     "fixed": "0.8.4"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "GHSA-xwg7-7579-vg67",
    "ecosystem": "pip",
    "cve": "CVE-2026-85276",
@@ -547,7 +624,7 @@
   {
    "id": "GHSA-vwcw-r26r-22cc",
    "ecosystem": "pip",
-   "cve": null,
+   "cve": "CVE-2026-149038",
    "summary": "Delegated django CMS administrators can take over superuser accounts",
    "severity": "HIGH",
    "score": 7.2,
@@ -1900,6 +1977,216 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "GHSA-hp5x-9rj6-742r",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-132809",
+   "summary": "Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB",
+   "severity": "MEDIUM",
+   "score": 6.9,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-hp5x-9rj6-742r",
+   "kev": false,
+   "packages": [
+    {
+     "name": "Django",
+     "range": ">= 5.2, < 5.2.20",
+     "fixed": "5.2.20"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.0, < 6.0.11",
+     "fixed": "6.0.11"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.1, < 6.1.4",
+     "fixed": "6.1.4"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-6v66-qxmf-99r3",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-125673",
+   "summary": "Django cache poisoning via incorrect normalization of dot-segment request paths",
+   "severity": "MEDIUM",
+   "score": 6.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-6v66-qxmf-99r3",
+   "kev": false,
+   "packages": [
+    {
+     "name": "Django",
+     "range": ">= 5.2, < 5.2.20",
+     "fixed": "5.2.20"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.0, < 6.0.11",
+     "fixed": "6.0.11"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.1, < 6.1.4",
+     "fixed": "6.1.4"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-863v-qwvv-xg3r",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-127929",
+   "summary": "Django admin changelist allows staff users to enumerate model values via reverse-relation lookups",
+   "severity": "MEDIUM",
+   "score": 5.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-863v-qwvv-xg3r",
+   "kev": false,
+   "packages": [
+    {
+     "name": "Django",
+     "range": ">= 5.2, < 5.2.20",
+     "fixed": "5.2.20"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.0, < 6.0.11",
+     "fixed": "6.0.11"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.1, < 6.1.4",
+     "fixed": "6.1.4"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-fh3p-824r-m74q",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-124827",
+   "summary": "Django GIS RasterField allows arbitrary file creation at attacker-controlled locations",
+   "severity": "HIGH",
+   "score": 8.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-fh3p-824r-m74q",
+   "kev": false,
+   "packages": [
+    {
+     "name": "Django",
+     "range": ">= 5.2, < 5.2.20",
+     "fixed": "5.2.20"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.0, < 6.0.11",
+     "fixed": "6.0.11"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.1, < 6.1.4",
+     "fixed": "6.1.4"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-q4vj-h54x-h77f",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-119642",
+   "summary": "Django admin changelist allows related model data enumeration through pk alias lookups",
+   "severity": "MEDIUM",
+   "score": 5.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-q4vj-h54x-h77f",
+   "kev": false,
+   "packages": [
+    {
+     "name": "Django",
+     "range": ">= 5.2, < 5.2.20",
+     "fixed": "5.2.20"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.0, < 6.0.11",
+     "fixed": "6.0.11"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.1, < 6.1.4",
+     "fixed": "6.1.4"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-c7wh-8726-4mmj",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-132092",
+   "summary": "Django vulnerable to SQL injection in range and in lookups involving percent signs",
+   "severity": "CRITICAL",
+   "score": 9.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
+   "kev": false,
+   "packages": [
+    {
+     "name": "Django",
+     "range": ">= 5.2, < 5.2.20",
+     "fixed": "5.2.20"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.0, < 6.0.11",
+     "fixed": "6.0.11"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.1, < 6.1.4",
+     "fixed": "6.1.4"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-2q44-jvmf-fqjp",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-115868",
+   "summary": "Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes",
+   "severity": "MEDIUM",
+   "score": 5.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+   "published": "2026-12-02",
+   "url": "https://github.com/advisories/GHSA-2q44-jvmf-fqjp",
+   "kev": false,
+   "packages": [
+    {
+     "name": "Django",
+     "range": ">= 5.2, < 5.2.20",
+     "fixed": "5.2.20"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.0, < 6.0.11",
+     "fixed": "6.0.11"
+    },
+    {
+     "name": "Django",
+     "range": ">= 6.1, < 6.1.4",
+     "fixed": "6.1.4"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "GHSA-jwjq-c2gw-w78m",
    "ecosystem": "pip",
    "cve": null,
@@ -2193,211 +2480,6 @@
     }
    ],
    "first_seen": "2026-11-21"
-  },
-  {
-   "id": "GHSA-q87h-c5m7-659j",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-132277",
-   "summary": "Inscriptis: Quadratic memory growth from sibling <table> elements in get_text()",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-q87h-c5m7-659j",
-   "kev": false,
-   "packages": [
-    {
-     "name": "inscriptis",
-     "range": ">= 2.0.0, <= 2.7.5",
-     "fixed": "2.7.6"
-    }
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "GHSA-555j-qj3j-c8jv",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-132275",
-   "summary": "svglib: Exponential resource consumption via nested <use> references in svg2rlg",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-555j-qj3j-c8jv",
-   "kev": false,
-   "packages": [
-    {
-     "name": "svglib",
-     "range": "<= 2.3.0",
-     "fixed": "2.3.1"
-    }
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "GHSA-72jh-722p-rqr3",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-77331",
-   "summary": "memtomem-stm: Concurrent LTM recovery can duplicate reconnects or reuse a cancelled transport session",
-   "severity": "LOW",
-   "score": 2.0,
-   "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:L",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-72jh-722p-rqr3",
-   "kev": false,
-   "packages": [
-    {
-     "name": "memtomem-stm",
-     "range": ">= 0.1.2, <= 0.1.33",
-     "fixed": "0.1.34"
-    }
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "GHSA-43hx-xm7w-3mhj",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-77332",
-   "summary": "memtomem-stm: Surfaced memory data can escape the Markdown compatibility boundary",
-   "severity": "LOW",
-   "score": 2.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:L/SA:N",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-43hx-xm7w-3mhj",
-   "kev": false,
-   "packages": [
-    {
-     "name": "memtomem-stm",
-     "range": ">= 0.1.0, <= 0.1.33",
-     "fixed": "0.1.34"
-    }
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "GHSA-jrjx-9jjw-747m",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-77309",
-   "summary": "AIT-GUI route chain allows unauthenticated Python execution in server process",
-   "severity": "HIGH",
-   "score": 8.8,
-   "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-jrjx-9jjw-747m",
-   "kev": false,
-   "packages": [
-    {
-     "name": "ait-gui",
-     "range": ">= 1.0.0, <= 2.5.0",
-     "fixed": "2.5.1"
-    }
-   ],
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "GHSA-6499-jgj4-2wpf",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-104773",
-   "summary": "CKAN: Session Fixation in Registration View",
-   "severity": "MEDIUM",
-   "score": 6.8,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-6499-jgj4-2wpf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "ckan",
-     "range": "< 2.10.11",
-     "fixed": "2.10.11"
-    },
-    {
-     "name": "ckan",
-     "range": ">= 2.11.0, < 2.11.6",
-     "fixed": "2.11.6"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-wcqj-wx85-c75p",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-130176",
-   "summary": "aMQTT: Denial of Service (DoS) via Memory Leak in Unmanaged QoS 2 Session Handshakes",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-wcqj-wx85-c75p",
-   "kev": false,
-   "packages": [
-    {
-     "name": "amqtt",
-     "range": ">= 0.11.0, <= 0.12.0",
-     "fixed": "0.12.1"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-2hjf-7455-w946",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-104199",
-   "summary": "aMQTT: Inefficient Regular Expression Complexity and Uncontrolled Resource Consumption and Improper Input Validation",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-2hjf-7455-w946",
-   "kev": false,
-   "packages": [
-    {
-     "name": "amqtt",
-     "range": ">= 0.11.0, <= 0.11.3",
-     "fixed": "0.11.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-9x8x-crjq-g64h",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-77359",
-   "summary": "Jupyter MCP Server: Browser DNS rebinding can hijack the Jupyter backend through management routes",
-   "severity": "CRITICAL",
-   "score": 9.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-9x8x-crjq-g64h",
-   "kev": false,
-   "packages": [
-    {
-     "name": "jupyter-mcp-server",
-     "range": "<= 1.0.2",
-     "fixed": "1.0.3"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-24pw-rf5p-mgp7",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-77318",
-   "summary": "Jupyter MCP Server: Unauthenticated management routes can hijack the Jupyter backend in standalone HTTP mode",
-   "severity": "HIGH",
-   "score": 7.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:H/VA:L/SC:H/SI:H/SA:L",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-24pw-rf5p-mgp7",
-   "kev": false,
-   "packages": [
-    {
-     "name": "jupyter-mcp-server",
-     "range": "<= 1.0.2",
-     "fixed": "1.0.3"
-    }
-   ],
-   "first_seen": "2026-11-20"
   }
  ],
  "eol": {

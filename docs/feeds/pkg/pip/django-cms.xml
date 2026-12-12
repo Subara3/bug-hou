@@ -25,7 +25,7 @@
 <link href="https://github.com/advisories/GHSA-vwcw-r26r-22cc"/>
 <id>urn:bug-hou:GHSA-vwcw-r26r-22cc</id>
 <updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; django CMSで権限を任された管理者がスーパーユーザーを乗っ取れる&lt;br&gt;→ 5.0.10 / 5.1.1 以降に更新&lt;/p&gt;&lt;p&gt;django-cms &amp;gt;= 3.0, &amp;lt; 5.0.10 → 5.0.10, django-cms &amp;gt;= 5.1.0, &amp;lt; 5.1.1 → 5.1.1&lt;/p&gt;&lt;p&gt;GHSA-vwcw-r26r-22cc&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; django CMSで権限を任された管理者がスーパーユーザーを乗っ取れる&lt;br&gt;→ 5.0.10 / 5.1.1 以降に更新&lt;/p&gt;&lt;p&gt;django-cms &amp;gt;= 3.0, &amp;lt; 5.0.10 → 5.0.10, django-cms &amp;gt;= 5.1.0, &amp;lt; 5.1.1 → 5.1.1&lt;/p&gt;&lt;p&gt;CVE-2026-149038&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] pip: Django CMS wizard permits cross-site page creation through an unvalidated parent (MEDIUM)</title>

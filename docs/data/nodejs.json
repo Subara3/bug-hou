@@ -52,6 +52,436 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-qw8j-4xj7-6f28",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
+   "severity": "HIGH",
+   "score": 7.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-12",
+   "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
+   "kev": false,
+   "packages": [
+    {
+     "name": "convex",
+     "range": ">= 1.41.0, < 1.48.0",
+     "fixed": "1.48.0"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-p8mc-r577-q897",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+   "severity": "HIGH",
+   "score": 8.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-12",
+   "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
+   "kev": false,
+   "packages": [
+    {
+     "name": "convex",
+     "range": ">= 1.22.0, < 1.41.0",
+     "fixed": "1.41.0"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-wpxp-gqx6-4p5w",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "convex-helpers: Default-deny RLS bypass via ID-only database calls",
+   "severity": "MEDIUM",
+   "score": 5.9,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:L/A:N",
+   "published": "2026-12-12",
+   "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w",
+   "kev": false,
+   "packages": [
+    {
+     "name": "convex-helpers",
+     "range": ">= 0.1.104, < 0.1.132",
+     "fixed": "0.1.132"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-hmvv-g278-4x95",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
+   "severity": "CRITICAL",
+   "score": 9.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-12",
+   "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@convex-dev/auth",
+     "range": ">= 0.0.25, < 0.0.98",
+     "fixed": "0.0.98"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-mf59-3w52-vvfv",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
+   "severity": "MEDIUM",
+   "score": 4.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-12",
+   "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.9.1",
+     "fixed": "12.9.2"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.29",
+     "fixed": "12.0.30"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-j4r8-p2w5-vqg7",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.9.1",
+     "fixed": "12.9.2"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.29",
+     "fixed": "12.0.30"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-xgcf-vwwf-555c",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Directus GraphQL Field Duplication Denial of Service",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.9.0",
+     "fixed": "12.9.1"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.28",
+     "fixed": "12.0.29"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-3422-566c-6jgv",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.9.0",
+     "fixed": "12.9.1"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.28",
+     "fixed": "12.0.29"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-vj8w-6ggc-jp53",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.9.0",
+     "fixed": "12.9.1"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.28",
+     "fixed": "12.0.29"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-x6rf-prwv-q8pp",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.9.0",
+     "fixed": "12.9.1"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.28",
+     "fixed": "12.0.29"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-8fq9-3c25-x53p",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.9.1",
+     "fixed": "12.9.2"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.29",
+     "fixed": "12.0.30"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-8882-8vh7-g5jc",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Public registration sends the verification email to the submitted address instead of the matched account",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-8882-8vh7-g5jc",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.9.1",
+     "fixed": "12.9.2"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.29",
+     "fixed": "12.0.30"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-x9gr-mm2r-m58r",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
+   "severity": "MEDIUM",
+   "score": 6.8,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-x9gr-mm2r-m58r",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@wbce-d9/api",
+     "range": "<= 12.9.1",
+     "fixed": "12.9.2"
+    },
+    {
+     "name": "@wbce-d9/directus9",
+     "range": "<= 12.0.29",
+     "fixed": "12.0.30"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-g5c8-w9fp-h5vm",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "convex-helpers stream and paginator cursors can bypass index range constraints",
+   "severity": "HIGH",
+   "score": 8.8,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-g5c8-w9fp-h5vm",
+   "kev": false,
+   "packages": [
+    {
+     "name": "convex-helpers",
+     "range": ">= 0.1.64, < 0.1.127",
+     "fixed": "0.1.127"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-xv5j-cwgj-22r4",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-95858",
+   "summary": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+   "severity": "CRITICAL",
+   "score": 9.0,
+   "vector": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@circleci/mcp-server-circleci",
+     "range": ">= 0.16.1, <= 0.19.1",
+     "fixed": "0.19.2"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-4pxc-9x5p-39fc",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-95857",
+   "summary": "CircleCI MCP Server: Path Traversal / Arbitrary File Write",
+   "severity": "HIGH",
+   "score": 8.8,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-4pxc-9x5p-39fc",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@circleci/mcp-server-circleci",
+     "range": "< 0.19.1",
+     "fixed": "0.19.1"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-5j8x-q7q6-58j5",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-87001",
+   "summary": "OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field",
+   "severity": "MEDIUM",
+   "score": 4.7,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-5j8x-q7q6-58j5",
+   "kev": false,
+   "packages": [
+    {
+     "name": "openlore",
+     "range": "<= 2.1.7",
+     "fixed": "2.1.8"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-qh3v-q696-68m4",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-85710",
+   "summary": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
+   "severity": "HIGH",
+   "score": 7.4,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qh3v-q696-68m4",
+   "kev": false,
+   "packages": [
+    {
+     "name": "middleware-if-unless",
+     "range": "= 1.6.0",
+     "fixed": "1.6.1"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-hvvp-67p3-j379",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-67532",
+   "summary": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+   "severity": "HIGH",
+   "score": 8.1,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@frontmcp/auth",
+     "range": "< 1.5.4",
+     "fixed": "1.5.4"
+    },
+    {
+     "name": "@frontmcp/sdk",
+     "range": "< 1.5.4",
+     "fixed": "1.5.4"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "GHSA-8q4p-mhxr-fq83",
    "ecosystem": "npm",
    "cve": "CVE-2026-85989",
@@ -1315,8 +1745,8 @@
    "packages": [
     {
      "name": "unzipper",
-     "range": "<= 0.12.3",
-     "fixed": "0.12.4"
+     "range": "<= 0.12.4",
+     "fixed": "0.12.5"
     }
    ],
    "first_seen": "2026-12-08"
@@ -2105,386 +2535,6 @@
     }
    ],
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "GHSA-9hmx-4f52-v64x",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140231",
-   "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
-   "severity": "HIGH",
-   "score": 7.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-9hmx-4f52-v64x",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "GHSA-wpwg-r92p-fjjh",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140234",
-   "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
-   "severity": "HIGH",
-   "score": 7.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-rgjp-p5j7-w36x",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140235",
-   "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": ">= 7.5.0, < 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-qv2w-fc3h-pm27",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140236",
-   "summary": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-p96f-8xj2-g85p",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140237",
-   "summary": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
-   "severity": "MEDIUM",
-   "score": 6.9,
-   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-p96f-8xj2-g85p",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": ">= 7.0.0, < 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-mpg7-vg3p-wc3m",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140238",
-   "summary": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-ffhw-4r4q-5cwv",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140239",
-   "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-7c32-79xj-j3jp",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140240",
-   "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
-   "severity": "HIGH",
-   "score": 7.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.2",
-     "fixed": "8.0.2"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-72fp-85cc-g945",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140241",
-   "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
-   "severity": "HIGH",
-   "score": 7.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-72fp-85cc-g945",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": ">= 7.5.22, < 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-ph3c-p786-j4rp",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140242",
-   "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
-   "severity": "HIGH",
-   "score": 7.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": ">= 7.0.0, < 7.5.24",
-     "fixed": "7.5.24"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-mhqm-9wj8-w7r4",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140244",
-   "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-jmj2-9c5q-vw73",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140245",
-   "summary": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": ">= 7.5.5, < 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-hqgx-p3r3-2cfg",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140246",
-   "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-gvrf-jx37-rjv5",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140247",
-   "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-6wwr-g865-f46r",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140248",
-   "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-6wwr-g865-f46r",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": ">= 7.5.22, < 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-4pf9-5fpx-xmr6",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140249",
-   "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": ">= 7.5.5, < 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-3wwj-8j6r-q339",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140250",
-   "summary": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-3wwj-8j6r-q339",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": ">= 7.5.5, < 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-98v3-7xjr-fg83",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140251",
-   "summary": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
-   "severity": "HIGH",
-   "score": 7.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-98v3-7xjr-fg83",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": ">= 7.5.22, < 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-pj28-6c95-2682",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-141468",
-   "summary": "Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
-   "severity": "MEDIUM",
-   "score": 6.1,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-pj28-6c95-2682",
-   "kev": false,
-   "packages": [
-    {
-     "name": "bootstrap",
-     "range": ">= 6.0.0-alpha.1, < 6.0.0-alpha.2",
-     "fixed": "6.0.0-alpha.2"
-    }
-   ],
-   "first_seen": "2026-12-02"
   }
  ],
  "eol": {

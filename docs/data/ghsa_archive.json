@@ -1,5 +1,124 @@
 [
  {
+  "id": "GHSA-8hq6-r8cw-gqwh",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-130175",
+  "summary": "Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
+  "severity": "HIGH",
+  "score": 8.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:L",
+  "published": "2026-12-12",
+  "url": "https://github.com/advisories/GHSA-8hq6-r8cw-gqwh",
+  "kev": false,
+  "packages": [
+   {
+    "name": "snipe/snipe-it",
+    "range": ">= 8.7.0, < 8.8.0",
+    "fixed": "8.8.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-qw8j-4xj7-6f28",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
+  "severity": "HIGH",
+  "score": 7.7,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-12",
+  "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
+  "kev": false,
+  "packages": [
+   {
+    "name": "convex",
+    "range": ">= 1.41.0, < 1.48.0",
+    "fixed": "1.48.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-p8mc-r577-q897",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+  "severity": "HIGH",
+  "score": 8.7,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-12",
+  "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
+  "kev": false,
+  "packages": [
+   {
+    "name": "convex",
+    "range": ">= 1.22.0, < 1.41.0",
+    "fixed": "1.41.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-wpxp-gqx6-4p5w",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "convex-helpers: Default-deny RLS bypass via ID-only database calls",
+  "severity": "MEDIUM",
+  "score": 5.9,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:L/A:N",
+  "published": "2026-12-12",
+  "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w",
+  "kev": false,
+  "packages": [
+   {
+    "name": "convex-helpers",
+    "range": ">= 0.1.104, < 0.1.132",
+    "fixed": "0.1.132"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hmvv-g278-4x95",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
+  "severity": "CRITICAL",
+  "score": 9.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-12",
+  "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@convex-dev/auth",
+    "range": ">= 0.0.25, < 0.0.98",
+    "fixed": "0.0.98"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-mf59-3w52-vvfv",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
+  "severity": "MEDIUM",
+  "score": 4.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+  "published": "2026-12-12",
+  "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@wbce-d9/api",
+    "range": "<= 12.9.1",
+    "fixed": "12.9.2"
+   },
+   {
+    "name": "@wbce-d9/directus9",
+    "range": "<= 12.0.29",
+    "fixed": "12.0.30"
+   }
+  ]
+ },
+ {
   "id": "GHSA-c84m-p8px-4wpx",
   "ecosystem": "composer",
   "cve": "CVE-2026-77402",
@@ -286,6 +405,393 @@
   ]
  },
  {
+  "id": "GHSA-r2r4-v3vq-qv2g",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-96635",
+  "summary": "AdminNeo: X-Forwarded-Prefix open redirect",
+  "severity": "MEDIUM",
+  "score": 4.7,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-r2r4-v3vq-qv2g",
+  "kev": false,
+  "packages": [
+   {
+    "name": "adminneo-org/adminneo",
+    "range": ">= 4.6.0, < 5.5.1",
+    "fixed": "5.5.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-j4r8-p2w5-vqg7",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
+  "severity": "MEDIUM",
+  "score": 6.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@wbce-d9/api",
+    "range": "<= 12.9.1",
+    "fixed": "12.9.2"
+   },
+   {
+    "name": "@wbce-d9/directus9",
+    "range": "<= 12.0.29",
+    "fixed": "12.0.30"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-xgcf-vwwf-555c",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "d9: Directus GraphQL Field Duplication Denial of Service",
+  "severity": "MEDIUM",
+  "score": 6.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@wbce-d9/api",
+    "range": "<= 12.9.0",
+    "fixed": "12.9.1"
+   },
+   {
+    "name": "@wbce-d9/directus9",
+    "range": "<= 12.0.28",
+    "fixed": "12.0.29"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-3422-566c-6jgv",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@wbce-d9/api",
+    "range": "<= 12.9.0",
+    "fixed": "12.9.1"
+   },
+   {
+    "name": "@wbce-d9/directus9",
+    "range": "<= 12.0.28",
+    "fixed": "12.0.29"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-vj8w-6ggc-jp53",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@wbce-d9/api",
+    "range": "<= 12.9.0",
+    "fixed": "12.9.1"
+   },
+   {
+    "name": "@wbce-d9/directus9",
+    "range": "<= 12.0.28",
+    "fixed": "12.0.29"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-x6rf-prwv-q8pp",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@wbce-d9/api",
+    "range": "<= 12.9.0",
+    "fixed": "12.9.1"
+   },
+   {
+    "name": "@wbce-d9/directus9",
+    "range": "<= 12.0.28",
+    "fixed": "12.0.29"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8fq9-3c25-x53p",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
+  "severity": "MEDIUM",
+  "score": 6.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@wbce-d9/api",
+    "range": "<= 12.9.1",
+    "fixed": "12.9.2"
+   },
+   {
+    "name": "@wbce-d9/directus9",
+    "range": "<= 12.0.29",
+    "fixed": "12.0.30"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8882-8vh7-g5jc",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "d9: Public registration sends the verification email to the submitted address instead of the matched account",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-8882-8vh7-g5jc",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@wbce-d9/api",
+    "range": "<= 12.9.1",
+    "fixed": "12.9.2"
+   },
+   {
+    "name": "@wbce-d9/directus9",
+    "range": "<= 12.0.29",
+    "fixed": "12.0.30"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-x9gr-mm2r-m58r",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
+  "severity": "MEDIUM",
+  "score": 6.8,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-x9gr-mm2r-m58r",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@wbce-d9/api",
+    "range": "<= 12.9.1",
+    "fixed": "12.9.2"
+   },
+   {
+    "name": "@wbce-d9/directus9",
+    "range": "<= 12.0.29",
+    "fixed": "12.0.30"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-g5c8-w9fp-h5vm",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "convex-helpers stream and paginator cursors can bypass index range constraints",
+  "severity": "HIGH",
+  "score": 8.8,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-g5c8-w9fp-h5vm",
+  "kev": false,
+  "packages": [
+   {
+    "name": "convex-helpers",
+    "range": ">= 0.1.64, < 0.1.127",
+    "fixed": "0.1.127"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-xv5j-cwgj-22r4",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-95858",
+  "summary": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+  "severity": "CRITICAL",
+  "score": 9.0,
+  "vector": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@circleci/mcp-server-circleci",
+    "range": ">= 0.16.1, <= 0.19.1",
+    "fixed": "0.19.2"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-4pxc-9x5p-39fc",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-95857",
+  "summary": "CircleCI MCP Server: Path Traversal / Arbitrary File Write",
+  "severity": "HIGH",
+  "score": 8.8,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-4pxc-9x5p-39fc",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@circleci/mcp-server-circleci",
+    "range": "< 0.19.1",
+    "fixed": "0.19.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-5j8x-q7q6-58j5",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-87001",
+  "summary": "OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field",
+  "severity": "MEDIUM",
+  "score": 4.7,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-5j8x-q7q6-58j5",
+  "kev": false,
+  "packages": [
+   {
+    "name": "openlore",
+    "range": "<= 2.1.7",
+    "fixed": "2.1.8"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-qh3v-q696-68m4",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-85710",
+  "summary": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
+  "severity": "HIGH",
+  "score": 7.4,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-qh3v-q696-68m4",
+  "kev": false,
+  "packages": [
+   {
+    "name": "middleware-if-unless",
+    "range": "= 1.6.0",
+    "fixed": "1.6.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hvvp-67p3-j379",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-67532",
+  "summary": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+  "severity": "HIGH",
+  "score": 8.1,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@frontmcp/auth",
+    "range": "< 1.5.4",
+    "fixed": "1.5.4"
+   },
+   {
+    "name": "@frontmcp/sdk",
+    "range": "< 1.5.4",
+    "fixed": "1.5.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-fph3-ppxq-vg3g",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-97383",
+  "summary": "AbstractIntegratedModule: Exposed authentication Security Vulnerability in the P2P Layer",
+  "severity": "MEDIUM",
+  "score": 5.7,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-fph3-ppxq-vg3g",
+  "kev": false,
+  "packages": [
+   {
+    "name": "AbstractIntegratedModule",
+    "range": ">= 0.1.0, < 0.8.2",
+    "fixed": "0.8.2"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-94v4-2fvf-ff8p",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-75515",
+  "summary": "async-upnp-client: SSRF via unvalidated service URLs and weak discovery-location validation",
+  "severity": "LOW",
+  "score": 3.1,
+  "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-94v4-2fvf-ff8p",
+  "kev": false,
+  "packages": [
+   {
+    "name": "async-upnp-client",
+    "range": "<= 0.47.0",
+    "fixed": "0.47.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-vr25-6vrh-869j",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-86057",
+  "summary": "btrfs-backup-ng: Raw-target encryption silently ignored — backups written in plaintext",
+  "severity": "MEDIUM",
+  "score": 6.7,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-vr25-6vrh-869j",
+  "kev": false,
+  "packages": [
+   {
+    "name": "btrfs-backup-ng",
+    "range": "< 0.8.4",
+    "fixed": "0.8.4"
+   }
+  ]
+ },
+ {
   "id": "GHSA-2v85-79j8-g549",
   "ecosystem": "composer",
   "cve": "CVE-2026-141398",
@@ -440,7 +946,7 @@
  {
   "id": "GHSA-vwcw-r26r-22cc",
   "ecosystem": "pip",
-  "cve": null,
+  "cve": "CVE-2026-149038",
   "summary": "Delegated django CMS administrators can take over superuser accounts",
   "severity": "HIGH",
   "score": 7.2,
@@ -1871,8 +2377,8 @@
   "packages": [
    {
     "name": "unzipper",
-    "range": "<= 0.12.3",
-    "fixed": "0.12.4"
+    "range": "<= 0.12.4",
+    "fixed": "0.12.5"
    }
   ]
  },
@@ -3260,8 +3766,8 @@
   "packages": [
    {
     "name": "tastyigniter/ti-ext-payregister",
-    "range": ">= 4.0.0, < 4.3.1",
-    "fixed": null
+    "range": ">= 4.0.0, < 4.1.2",
+    "fixed": "4.1.2"
    }
   ]
  },
@@ -4747,6 +5253,209 @@
     "name": "magique",
     "range": "= 0.6.9",
     "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hp5x-9rj6-742r",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-132809",
+  "summary": "Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB",
+  "severity": "MEDIUM",
+  "score": 6.9,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-hp5x-9rj6-742r",
+  "kev": false,
+  "packages": [
+   {
+    "name": "Django",
+    "range": ">= 5.2, < 5.2.20",
+    "fixed": "5.2.20"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.0, < 6.0.11",
+    "fixed": "6.0.11"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.1, < 6.1.4",
+    "fixed": "6.1.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-6v66-qxmf-99r3",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-125673",
+  "summary": "Django cache poisoning via incorrect normalization of dot-segment request paths",
+  "severity": "MEDIUM",
+  "score": 6.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-6v66-qxmf-99r3",
+  "kev": false,
+  "packages": [
+   {
+    "name": "Django",
+    "range": ">= 5.2, < 5.2.20",
+    "fixed": "5.2.20"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.0, < 6.0.11",
+    "fixed": "6.0.11"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.1, < 6.1.4",
+    "fixed": "6.1.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-863v-qwvv-xg3r",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-127929",
+  "summary": "Django admin changelist allows staff users to enumerate model values via reverse-relation lookups",
+  "severity": "MEDIUM",
+  "score": 5.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-863v-qwvv-xg3r",
+  "kev": false,
+  "packages": [
+   {
+    "name": "Django",
+    "range": ">= 5.2, < 5.2.20",
+    "fixed": "5.2.20"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.0, < 6.0.11",
+    "fixed": "6.0.11"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.1, < 6.1.4",
+    "fixed": "6.1.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-fh3p-824r-m74q",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-124827",
+  "summary": "Django GIS RasterField allows arbitrary file creation at attacker-controlled locations",
+  "severity": "HIGH",
+  "score": 8.7,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-fh3p-824r-m74q",
+  "kev": false,
+  "packages": [
+   {
+    "name": "Django",
+    "range": ">= 5.2, < 5.2.20",
+    "fixed": "5.2.20"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.0, < 6.0.11",
+    "fixed": "6.0.11"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.1, < 6.1.4",
+    "fixed": "6.1.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-q4vj-h54x-h77f",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-119642",
+  "summary": "Django admin changelist allows related model data enumeration through pk alias lookups",
+  "severity": "MEDIUM",
+  "score": 5.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-q4vj-h54x-h77f",
+  "kev": false,
+  "packages": [
+   {
+    "name": "Django",
+    "range": ">= 5.2, < 5.2.20",
+    "fixed": "5.2.20"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.0, < 6.0.11",
+    "fixed": "6.0.11"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.1, < 6.1.4",
+    "fixed": "6.1.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c7wh-8726-4mmj",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-132092",
+  "summary": "Django vulnerable to SQL injection in range and in lookups involving percent signs",
+  "severity": "CRITICAL",
+  "score": 9.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
+  "kev": false,
+  "packages": [
+   {
+    "name": "Django",
+    "range": ">= 5.2, < 5.2.20",
+    "fixed": "5.2.20"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.0, < 6.0.11",
+    "fixed": "6.0.11"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.1, < 6.1.4",
+    "fixed": "6.1.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-2q44-jvmf-fqjp",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-115868",
+  "summary": "Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes",
+  "severity": "MEDIUM",
+  "score": 5.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+  "published": "2026-12-02",
+  "url": "https://github.com/advisories/GHSA-2q44-jvmf-fqjp",
+  "kev": false,
+  "packages": [
+   {
+    "name": "Django",
+    "range": ">= 5.2, < 5.2.20",
+    "fixed": "5.2.20"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.0, < 6.0.11",
+    "fixed": "6.0.11"
+   },
+   {
+    "name": "Django",
+    "range": ">= 6.1, < 6.1.4",
+    "fixed": "6.1.4"
    }
   ]
  },

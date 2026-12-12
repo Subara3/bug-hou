@@ -4,8 +4,15 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/@convex-dev__auth.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/npm/@convex-dev__auth.xml</id>
-<updated>2026-12-03T00:00:00Z</updated>
+<updated>2026-12-12T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>npm: Convex-dev/auth: Account takeover via verification-code brute force (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-hmvv-g278-4x95"/>
+<id>urn:bug-hou:GHSA-hmvv-g278-4x95</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@convex-dev/auth &amp;gt;= 0.0.25, &amp;lt; 0.0.98 → 0.0.98&lt;/p&gt;&lt;p&gt;GHSA-hmvv-g278-4x95&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] npm: Convex Auth: Sign-in rate limiting bypass allows verification code brute force (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-c3rg-jwq9-3233"/>

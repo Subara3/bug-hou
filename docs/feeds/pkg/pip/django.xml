@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜Django（pip）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/django.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/pip/django.xml</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>pip: Django admin changelist allows related model data enumeration through pk alias lookups (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-q4vj-h54x-h77f"/>
+<id>urn:bug-hou:GHSA-q4vj-h54x-h77f</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-119642&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-hp5x-9rj6-742r"/>
+<id>urn:bug-hou:GHSA-hp5x-9rj6-742r</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-132809&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: Django GIS RasterField allows arbitrary file creation at attacker-controlled locations (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-fh3p-824r-m74q"/>
+<id>urn:bug-hou:GHSA-fh3p-824r-m74q</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-124827&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: Django vulnerable to SQL injection in range and in lookups involving percent signs (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-c7wh-8726-4mmj"/>
+<id>urn:bug-hou:GHSA-c7wh-8726-4mmj</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-132092&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: Django admin changelist allows staff users to enumerate model values via reverse-relation lookups (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-863v-qwvv-xg3r"/>
+<id>urn:bug-hou:GHSA-863v-qwvv-xg3r</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-127929&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: Django cache poisoning via incorrect normalization of dot-segment request paths (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-6v66-qxmf-99r3"/>
+<id>urn:bug-hou:GHSA-6v66-qxmf-99r3</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-125673&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-2q44-jvmf-fqjp"/>
+<id>urn:bug-hou:GHSA-2q44-jvmf-fqjp</id>
+<updated>2026-12-12T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-115868&lt;/p&gt;</content>
+</entry>
+</feed>
