@@ -276,23 +276,6 @@
     "CWE-59"
    ],
    "first_seen": "0000-00-00"
-  },
-  {
-   "id": "CVE-2026-82049",
-   "published": "2026-09-14",
-   "modified": "2026-10-11",
-   "status": "Awaiting Analysis",
-   "score": 8.4,
-   "severity": "HIGH",
-   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "cvss": "4.0",
-   "desc": "In CPython 3.13 and earlier, the tarfile module's data and tar extraction filters are vulnerable to crafted archives containing a hard link to a symbolic link. Such archives may cause extraction to modify the permissions or modification time of a file outside the destination directory, or expose the contents of that file within the extracted tree.",
-   "kev": false,
-   "affects": [],
-   "cwe": [
-    "CWE-59"
-   ],
-   "first_seen": "0000-00-00"
   }
  ],
  "ghsa": [
