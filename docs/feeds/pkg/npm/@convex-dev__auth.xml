@@ -7,25 +7,25 @@
 <updated>2026-12-15T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Convex Auth v1: Account takeover with phone sign-in (CRITICAL)</title>
+<title>[要確認] npm: Convex Auth v1: Account takeover with phone sign-in (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"/>
 <id>urn:bug-hou:GHSA-v5f6-vr9p-5pr6</id>
 <updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-v5f6-vr9p-5pr6&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex Authで電話番号サインインを使う場合に乗っ取りの恐れ。利用者は限られる&lt;br&gt;→ @convex-dev/authを0.0.99に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-v5f6-vr9p-5pr6&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Convex Auth v1: Password brute force bypassing the sign-in rate limit (CRITICAL)</title>
+<title>[要確認] npm: Convex Auth v1: Password brute force bypassing the sign-in rate limit (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-8294-qrgq-r2pw"/>
 <id>urn:bug-hou:GHSA-8294-qrgq-r2pw</id>
 <updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-8294-qrgq-r2pw&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex Authでパスワードの試行回数制限をすり抜けられる。利用者は限られる&lt;br&gt;→ @convex-dev/authを0.0.99に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-8294-qrgq-r2pw&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs (HIGH)</title>
+<title>[要確認] npm: convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-579h-4cfp-fh53"/>
 <id>urn:bug-hou:GHSA-579h-4cfp-fh53</id>
 <updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.96 → 0.0.96&lt;/p&gt;&lt;p&gt;GHSA-579h-4cfp-fh53&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex Authで別テーブルの文書を書き換えられる。利用者は限られる&lt;br&gt;→ @convex-dev/authを0.0.96に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.96 → 0.0.96&lt;/p&gt;&lt;p&gt;GHSA-579h-4cfp-fh53&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要対応] npm: Convex-dev/auth: Account takeover via verification-code brute force (CRITICAL)</title>
@@ -35,10 +35,10 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; @convex-dev/authで確認コードの総当たりによりアカウントを乗っ取れるCRITICAL&lt;br&gt;→ @convex-dev/authを0.0.98に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;gt;= 0.0.25, &amp;lt; 0.0.98 → 0.0.98&lt;/p&gt;&lt;p&gt;GHSA-hmvv-g278-4x95&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] npm: Convex Auth: Sign-in rate limiting bypass allows verification code brute force (HIGH)</title>
+<title>npm: Convex Auth: Sign-in rate limiting bypass allows verification code brute force (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-c3rg-jwq9-3233"/>
 <id>urn:bug-hou:GHSA-c3rg-jwq9-3233</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex Authでログインの回数制限をすり抜け、確認コードを総当たりできる。HIGH&lt;br&gt;→ @convex-dev/authを0.0.95に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.95 → 0.0.95&lt;/p&gt;&lt;p&gt;CVE-2026-141544&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.95 → 0.0.95&lt;/p&gt;&lt;p&gt;CVE-2026-141544&lt;/p&gt;</content>
 </entry>
 </feed>

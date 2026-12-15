@@ -7,67 +7,67 @@
 <updated>2026-12-15T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Node.js: Convex CLI hardcoded local deployment secret enables code execution via malicious websites (HIGH)</title>
+<title>[要確認] Node.js: Convex CLI hardcoded local deployment secret enables code execution via malicious websites (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-x7w9-v9f4-288p"/>
 <id>urn:bug-hou:GHSA-x7w9-v9f4-288p</id>
 <updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;convex &amp;gt;= 1.15.0, &amp;lt; 1.41.0 → 1.41.0&lt;/p&gt;&lt;p&gt;GHSA-x7w9-v9f4-288p&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex CLIのローカル開発環境で悪意あるサイトからコード実行の恐れ&lt;br&gt;→ convexを1.41.0に更新&lt;/p&gt;&lt;p&gt;convex &amp;gt;= 1.15.0, &amp;lt; 1.41.0 → 1.41.0&lt;/p&gt;&lt;p&gt;GHSA-x7w9-v9f4-288p&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Convex Auth v1: Account takeover with phone sign-in (CRITICAL)</title>
+<title>[要確認] Node.js: Convex Auth v1: Account takeover with phone sign-in (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"/>
 <id>urn:bug-hou:GHSA-v5f6-vr9p-5pr6</id>
 <updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-v5f6-vr9p-5pr6&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex Authで電話番号サインインを使う場合に乗っ取りの恐れ。利用者は限られる&lt;br&gt;→ @convex-dev/authを0.0.99に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-v5f6-vr9p-5pr6&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Duplicate Advisory: Unbounded array index in field names causes event loop DoS (HIGH)</title>
+<title>[要確認] Node.js: Duplicate Advisory: Unbounded array index in field names causes event loop DoS (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-rxmq-gmrf-5fpx"/>
 <id>urn:bug-hou:GHSA-rxmq-gmrf-5fpx</id>
 <updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;parse-nested-form-data &amp;lt;= 1.0.1 → 1.1.0&lt;/p&gt;&lt;p&gt;GHSA-rxmq-gmrf-5fpx&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; parse-nested-form-dataのサービス停止（重複の告知）&lt;br&gt;→ parse-nested-form-dataを1.1.0に更新&lt;/p&gt;&lt;p&gt;parse-nested-form-data &amp;lt;= 1.0.1 → 1.1.0&lt;/p&gt;&lt;p&gt;GHSA-rxmq-gmrf-5fpx&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Convex CLI improperly validates local deployment backend versions (MEDIUM)</title>
+<title>[様子見] Node.js: Convex CLI improperly validates local deployment backend versions (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-9mw5-7p28-rvv4"/>
 <id>urn:bug-hou:GHSA-9mw5-7p28-rvv4</id>
 <updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;convex &amp;gt;= 1.32.0, &amp;lt; 1.48.0 → 1.48.0&lt;/p&gt;&lt;p&gt;GHSA-9mw5-7p28-rvv4&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Convex CLIのローカル環境のバージョン確認不備。MEDIUM&lt;br&gt;→ convexを1.48.0に更新&lt;/p&gt;&lt;p&gt;convex &amp;gt;= 1.32.0, &amp;lt; 1.48.0 → 1.48.0&lt;/p&gt;&lt;p&gt;GHSA-9mw5-7p28-rvv4&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Convex Auth v1: Password brute force bypassing the sign-in rate limit (CRITICAL)</title>
+<title>[要確認] Node.js: Convex Auth v1: Password brute force bypassing the sign-in rate limit (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-8294-qrgq-r2pw"/>
 <id>urn:bug-hou:GHSA-8294-qrgq-r2pw</id>
 <updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-8294-qrgq-r2pw&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex Authでパスワードの試行回数制限をすり抜けられる。利用者は限られる&lt;br&gt;→ @convex-dev/authを0.0.99に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-8294-qrgq-r2pw&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE (HIGH)</title>
+<title>[要確認] Node.js: Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-667v-p4hv-c6vx"/>
 <id>urn:bug-hou:GHSA-667v-p4hv-c6vx</id>
 <updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tedious &amp;lt;= 20.4.0&lt;/p&gt;&lt;p&gt;GHSA-667v-p4hv-c6vx&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; tediousの無限ループ（GHSA-2mw9-3rwf-qwcgと重複の告知）&lt;br&gt;→ tediousを20.4.1に更新（重複元の告知による）&lt;/p&gt;&lt;p&gt;tedious &amp;lt;= 20.4.0&lt;/p&gt;&lt;p&gt;GHSA-667v-p4hv-c6vx&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs (HIGH)</title>
+<title>[要確認] Node.js: convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-579h-4cfp-fh53"/>
 <id>urn:bug-hou:GHSA-579h-4cfp-fh53</id>
 <updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.96 → 0.0.96&lt;/p&gt;&lt;p&gt;GHSA-579h-4cfp-fh53&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex Authで別テーブルの文書を書き換えられる。利用者は限られる&lt;br&gt;→ @convex-dev/authを0.0.96に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.96 → 0.0.96&lt;/p&gt;&lt;p&gt;GHSA-579h-4cfp-fh53&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE (HIGH)</title>
+<title>[要確認] Node.js: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-2mw9-3rwf-qwcg"/>
 <id>urn:bug-hou:GHSA-2mw9-3rwf-qwcg</id>
 <updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tedious &amp;lt;= 20.4.0 → 20.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-150442&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; SQL Server接続用tediousの無限ループ。HIGHだが外から直接は狙いにくい&lt;br&gt;→ tediousを20.4.1に更新&lt;/p&gt;&lt;p&gt;tedious &amp;lt;= 20.4.0 → 20.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-150442&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: parse-nested-form-data vulnerable to denial of service via large array indices (HIGH)</title>
+<title>[要確認] Node.js: parse-nested-form-data vulnerable to denial of service via large array indices (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-27g4-8gfp-mm2j"/>
 <id>urn:bug-hou:GHSA-27g4-8gfp-mm2j</id>
 <updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;parse-nested-form-data &amp;gt;= 1.0.0, &amp;lt; 1.1.0 → 1.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-150447&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; parse-nested-form-dataで大きな配列番号を送るとサービス停止&lt;br&gt;→ parse-nested-form-dataを1.1.0に更新&lt;/p&gt;&lt;p&gt;parse-nested-form-data &amp;gt;= 1.0.0, &amp;lt; 1.1.0 → 1.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-150447&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass) (CRITICAL)</title>
