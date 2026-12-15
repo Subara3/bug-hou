@@ -4,8 +4,71 @@
 <link href="https://subara3.github.io/bug-hou/#nodejs"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/nodejs.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/nodejs.xml</id>
-<updated>2026-12-12T00:00:00Z</updated>
+<updated>2026-12-15T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Node.js: Convex CLI hardcoded local deployment secret enables code execution via malicious websites (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-x7w9-v9f4-288p"/>
+<id>urn:bug-hou:GHSA-x7w9-v9f4-288p</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;convex &amp;gt;= 1.15.0, &amp;lt; 1.41.0 → 1.41.0&lt;/p&gt;&lt;p&gt;GHSA-x7w9-v9f4-288p&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Convex Auth v1: Account takeover with phone sign-in (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"/>
+<id>urn:bug-hou:GHSA-v5f6-vr9p-5pr6</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-v5f6-vr9p-5pr6&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Duplicate Advisory: Unbounded array index in field names causes event loop DoS (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-rxmq-gmrf-5fpx"/>
+<id>urn:bug-hou:GHSA-rxmq-gmrf-5fpx</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;parse-nested-form-data &amp;lt;= 1.0.1 → 1.1.0&lt;/p&gt;&lt;p&gt;GHSA-rxmq-gmrf-5fpx&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Convex CLI improperly validates local deployment backend versions (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-9mw5-7p28-rvv4"/>
+<id>urn:bug-hou:GHSA-9mw5-7p28-rvv4</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;convex &amp;gt;= 1.32.0, &amp;lt; 1.48.0 → 1.48.0&lt;/p&gt;&lt;p&gt;GHSA-9mw5-7p28-rvv4&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Convex Auth v1: Password brute force bypassing the sign-in rate limit (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-8294-qrgq-r2pw"/>
+<id>urn:bug-hou:GHSA-8294-qrgq-r2pw</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-8294-qrgq-r2pw&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-667v-p4hv-c6vx"/>
+<id>urn:bug-hou:GHSA-667v-p4hv-c6vx</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tedious &amp;lt;= 20.4.0&lt;/p&gt;&lt;p&gt;GHSA-667v-p4hv-c6vx&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-579h-4cfp-fh53"/>
+<id>urn:bug-hou:GHSA-579h-4cfp-fh53</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.96 → 0.0.96&lt;/p&gt;&lt;p&gt;GHSA-579h-4cfp-fh53&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-2mw9-3rwf-qwcg"/>
+<id>urn:bug-hou:GHSA-2mw9-3rwf-qwcg</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tedious &amp;lt;= 20.4.0 → 20.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-150442&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: parse-nested-form-data vulnerable to denial of service via large array indices (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-27g4-8gfp-mm2j"/>
+<id>urn:bug-hou:GHSA-27g4-8gfp-mm2j</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;parse-nested-form-data &amp;gt;= 1.0.0, &amp;lt; 1.1.0 → 1.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-150447&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] Node.js: CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass) (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-xv5j-cwgj-22r4"/>
@@ -292,68 +355,5 @@
 <id>urn:bug-hou:GHSA-9j36-46c5-8qff</id>
 <updated>2026-12-10T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; css-whatで深い入れ子のセレクタを文字列化するとスタックが溢れるMEDIUM&lt;br&gt;→ css-what 8.1.0に更新&lt;/p&gt;&lt;p&gt;css-what &amp;gt;= 3.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141399&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-8xjg-jpfh-5257"/>
-<id>urn:bug-hou:GHSA-8xjg-jpfh-5257</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; CircleCI MCPサーバーの破壊的なツールに注記がないMEDIUM&lt;br&gt;→ @circleci/mcp-server-circleci 0.18.0に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.18.0 → 0.18.0&lt;/p&gt;&lt;p&gt;CVE-2026-95854&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: protobufjs: Malformed protobuf input can be decoded across field and message boundaries (LOW)</title>
-<link href="https://github.com/advisories/GHSA-85hq-9rm8-3w8q"/>
-<id>urn:bug-hou:GHSA-85hq-9rm8-3w8q</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; protobufjsで壊れた入力が境界を越えて読まれるLOW&lt;br&gt;→ protobufjs 8.8.0 / 7.6.6に更新&lt;/p&gt;&lt;p&gt;protobufjs &amp;gt;= 8.0.0, &amp;lt;= 8.7.2 → 8.8.0, protobufjs &amp;lt;= 7.6.5 → 7.6.6&lt;/p&gt;&lt;p&gt;CVE-2026-137193&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-7w35-v7pm-5hfg"/>
-<id>urn:bug-hou:GHSA-7w35-v7pm-5hfg</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)のGraphQLに問い合わせの重さの制限がないMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / directus9 12.0.25に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-7w35-v7pm-5hfg&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-7h2h-f5h3-mjg5"/>
-<id>urn:bug-hou:GHSA-7h2h-f5h3-mjg5</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ない@enclave-vm/coreのサンドボックス脱出CRITICAL&lt;br&gt;→ @enclave-vm/core 2.19.0に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129311&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map() (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-6mpw-63xj-mghh"/>
-<id>urn:bug-hou:GHSA-6mpw-63xj-mghh</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないenclave-vmのサンドボックス脱出CRITICAL&lt;br&gt;→ enclave-vm 2.15.0に更新&lt;/p&gt;&lt;p&gt;enclave-vm &amp;lt; 2.15.0 → 2.15.0&lt;/p&gt;&lt;p&gt;CVE-2026-85283&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-5554-xpxf-j3jr"/>
-<id>urn:bug-hou:GHSA-5554-xpxf-j3jr</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MongooseのsanitizeProjectionが式を消さず別キーで値を読めるMEDIUM&lt;br&gt;→ mongoose 9.12.2 / 8.24.10 / 7.8.14に更新。6系は修正版なし&lt;/p&gt;&lt;p&gt;mongoose &amp;lt;= 6.13.13, mongoose &amp;gt;= 7.0.0-rc0, &amp;lt; 7.8.14 → 7.8.14, mongoose &amp;gt;= 8.0.0-rc0, &amp;lt; 8.24.10 → 8.24.10, mongoose &amp;gt;= 9.0.0-rc0, &amp;lt; 9.12.2 → 9.12.2&lt;/p&gt;&lt;p&gt;CVE-2026-142597&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-4x64-245j-54h4"/>
-<id>urn:bug-hou:GHSA-4x64-245j-54h4</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; css-whatがセレクタ内の区切り文字をそのまま通すMEDIUM&lt;br&gt;→ css-what 8.1.0に更新&lt;/p&gt;&lt;p&gt;css-what &amp;gt;= 3.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141401&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-3hmc-phch-vq53"/>
-<id>urn:bug-hou:GHSA-3hmc-phch-vq53</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; d9(Directus)でログインなしにGraphQLの別名でサービス停止にできるHIGH&lt;br&gt;→ @wbce-d9/api 12.7.3 / directus9 12.0.25に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-3hmc-phch-vq53&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: css-what: Deeply nested selectors overflow the parser call stack (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-2xp8-p559-r942"/>
-<id>urn:bug-hou:GHSA-2xp8-p559-r942</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; css-whatで深い入れ子のセレクタが解析時にスタックを溢れさせるMEDIUM&lt;br&gt;→ css-what 8.1.0に更新&lt;/p&gt;&lt;p&gt;css-what &amp;gt;= 2.0.0, &amp;lt; 8.1.0 → 8.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-141400&lt;/p&gt;</content>
 </entry>
 </feed>

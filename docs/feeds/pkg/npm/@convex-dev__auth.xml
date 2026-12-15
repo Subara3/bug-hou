@@ -4,8 +4,29 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/@convex-dev__auth.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/npm/@convex-dev__auth.xml</id>
-<updated>2026-12-12T00:00:00Z</updated>
+<updated>2026-12-15T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>npm: Convex Auth v1: Account takeover with phone sign-in (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"/>
+<id>urn:bug-hou:GHSA-v5f6-vr9p-5pr6</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-v5f6-vr9p-5pr6&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Convex Auth v1: Password brute force bypassing the sign-in rate limit (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-8294-qrgq-r2pw"/>
+<id>urn:bug-hou:GHSA-8294-qrgq-r2pw</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-8294-qrgq-r2pw&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-579h-4cfp-fh53"/>
+<id>urn:bug-hou:GHSA-579h-4cfp-fh53</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.96 → 0.0.96&lt;/p&gt;&lt;p&gt;GHSA-579h-4cfp-fh53&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要対応] npm: Convex-dev/auth: Account takeover via verification-code brute force (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-hmvv-g278-4x95"/>

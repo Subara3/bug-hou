@@ -52,6 +52,146 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-2mw9-3rwf-qwcg",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-150442",
+   "summary": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+   "severity": "HIGH",
+   "score": 8.2,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-14",
+   "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tedious",
+     "range": "<= 20.4.0",
+     "fixed": "20.4.1"
+    }
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "GHSA-27g4-8gfp-mm2j",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-150447",
+   "summary": "parse-nested-form-data vulnerable to denial of service via large array indices",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-14",
+   "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j",
+   "kev": false,
+   "packages": [
+    {
+     "name": "parse-nested-form-data",
+     "range": ">= 1.0.0, < 1.1.0",
+     "fixed": "1.1.0"
+    }
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "GHSA-v5f6-vr9p-5pr6",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "Convex Auth v1: Account takeover with phone sign-in",
+   "severity": "CRITICAL",
+   "score": 9.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-14",
+   "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@convex-dev/auth",
+     "range": "< 0.0.99",
+     "fixed": "0.0.99"
+    }
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "GHSA-8294-qrgq-r2pw",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+   "severity": "CRITICAL",
+   "score": 9.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-14",
+   "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@convex-dev/auth",
+     "range": "< 0.0.99",
+     "fixed": "0.0.99"
+    }
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "GHSA-x7w9-v9f4-288p",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+   "severity": "HIGH",
+   "score": 8.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-14",
+   "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
+   "kev": false,
+   "packages": [
+    {
+     "name": "convex",
+     "range": ">= 1.15.0, < 1.41.0",
+     "fixed": "1.41.0"
+    }
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "GHSA-9mw5-7p28-rvv4",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "Convex CLI improperly validates local deployment backend versions",
+   "severity": "MEDIUM",
+   "score": 6.7,
+   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-14",
+   "url": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4",
+   "kev": false,
+   "packages": [
+    {
+     "name": "convex",
+     "range": ">= 1.32.0, < 1.48.0",
+     "fixed": "1.48.0"
+    }
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "GHSA-579h-4cfp-fh53",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+   "published": "2026-12-14",
+   "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@convex-dev/auth",
+     "range": "< 0.0.96",
+     "fixed": "0.0.96"
+    }
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "GHSA-qw8j-4xj7-6f28",
    "ecosystem": "npm",
    "cve": null,
@@ -435,6 +575,46 @@
     }
    ],
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-rxmq-gmrf-5fpx",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "Duplicate Advisory: Unbounded array index in field names causes event loop DoS",
+   "severity": "HIGH",
+   "score": 8.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-rxmq-gmrf-5fpx",
+   "kev": false,
+   "packages": [
+    {
+     "name": "parse-nested-form-data",
+     "range": "<= 1.0.1",
+     "fixed": "1.1.0"
+    }
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "GHSA-667v-p4hv-c6vx",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+   "severity": "HIGH",
+   "score": 8.2,
+   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-667v-p4hv-c6vx",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tedious",
+     "range": "<= 20.4.0",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-15"
   },
   {
    "id": "GHSA-qh3v-q696-68m4",
@@ -2345,196 +2525,6 @@
     }
    ],
    "first_seen": "2026-12-04"
-  },
-  {
-   "id": "GHSA-hrxw-jjj6-2g2j",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-144292",
-   "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
-   "severity": "HIGH",
-   "score": 7.6,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-03",
-   "url": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j",
-   "kev": false,
-   "packages": [
-    {
-     "name": "dompurify",
-     "range": "< 3.5.0",
-     "fixed": "3.5.0"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "GHSA-qm7q-q8h9-jg8q",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140391",
-   "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
-   "severity": "MEDIUM",
-   "score": 5.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
-   "published": "2026-12-03",
-   "url": "https://github.com/advisories/GHSA-qm7q-q8h9-jg8q",
-   "kev": false,
-   "packages": [
-    {
-     "name": "dompurify",
-     "range": "< 3.4.18",
-     "fixed": "3.4.18"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "GHSA-j7r2-xppq-m353",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140000",
-   "summary": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-12-03",
-   "url": "https://github.com/advisories/GHSA-j7r2-xppq-m353",
-   "kev": false,
-   "packages": [
-    {
-     "name": "websocket-driver",
-     "range": "< 0.8.2",
-     "fixed": "0.8.2"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "GHSA-2m57-xxmh-v696",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-10055",
-   "summary": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
-   "severity": "HIGH",
-   "score": 8.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
-   "published": "2026-12-03",
-   "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@theia/core",
-     "range": ">= 1.26.0, < 1.73.0",
-     "fixed": "1.73.0"
-    },
-    {
-     "name": "@theia/request",
-     "range": ">= 1.26.0, < 1.73.0",
-     "fixed": "1.73.0"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "GHSA-78g8-vm3p-97c6",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-10054",
-   "summary": "Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
-   "severity": "HIGH",
-   "score": 8.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-   "published": "2026-12-03",
-   "url": "https://github.com/advisories/GHSA-78g8-vm3p-97c6",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@theia/core",
-     "range": ">= 1.8.1, < 1.73.0",
-     "fixed": "1.73.0"
-    },
-    {
-     "name": "@theia/terminal",
-     "range": ">= 1.8.1, < 1.73.0",
-     "fixed": "1.73.0"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "GHSA-rxm2-55pg-68q6",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-142608",
-   "summary": "Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command",
-   "severity": "LOW",
-   "score": null,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
-   "published": "2026-12-03",
-   "url": "https://github.com/advisories/GHSA-rxm2-55pg-68q6",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mongoose",
-     "range": ">= 6.3.5, < 6.13.13",
-     "fixed": "6.13.13"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "GHSA-7w94-hxwm-gg99",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-64671",
-   "summary": "Waline: UserList stored XSS via unescaped commenter fields",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-7w94-hxwm-gg99",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@waline/client",
-     "range": "<= 3.16.3",
-     "fixed": null
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "GHSA-c3rg-jwq9-3233",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-141544",
-   "summary": "Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
-   "severity": "HIGH",
-   "score": 7.4,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-c3rg-jwq9-3233",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@convex-dev/auth",
-     "range": "< 0.0.95",
-     "fixed": "0.0.95"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "GHSA-xm6h-2993-3ch9",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140230",
-   "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
-   "severity": "HIGH",
-   "score": 7.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-xm6h-2993-3ch9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-03"
   }
  ],
  "eol": {

@@ -15,22 +15,6 @@
   },
   "checked": "2026-12-14"
  },
- "CVE-2026-10054": {
-  "ssvc": {
-   "exploitation": "none",
-   "automatable": "no",
-   "impact": "total"
-  },
-  "checked": "2026-12-10"
- },
- "CVE-2026-10055": {
-  "ssvc": {
-   "exploitation": "none",
-   "automatable": "no",
-   "impact": "partial"
-  },
-  "checked": "2026-12-10"
- },
  "CVE-2026-101019": {
   "ssvc": {
    "exploitation": "none",
@@ -69,7 +53,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-103934": {
   "ssvc": {
@@ -109,7 +93,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-104883": {
   "ssvc": {
@@ -237,7 +221,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-114495": {
   "ssvc": {
@@ -245,7 +229,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-114496": {
   "ssvc": {
@@ -253,7 +237,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-114497": {
   "ssvc": {
@@ -261,7 +245,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-114499": {
   "ssvc": {
@@ -269,7 +253,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-114583": {
   "ssvc": {
@@ -277,7 +261,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-115463": {
   "ssvc": {
@@ -293,7 +277,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-115559": {
   "ssvc": {
@@ -301,7 +285,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-115560": {
   "ssvc": {
@@ -317,7 +301,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-115868": {
   "ssvc": {
@@ -801,7 +785,7 @@
  },
  "CVE-2026-130902": {
   "ssvc": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-15"
  },
  "CVE-2026-132092": {
   "ssvc": {
@@ -857,7 +841,7 @@
    "automatable": "yes",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-134021": {
   "ssvc": {
@@ -865,7 +849,7 @@
    "automatable": "yes",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-134022": {
   "ssvc": {
@@ -873,7 +857,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-134023": {
   "ssvc": {
@@ -881,7 +865,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-134024": {
   "ssvc": {
@@ -889,11 +873,11 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-135118": {
   "ssvc": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-15"
  },
  "CVE-2026-136269": {
   "ssvc": {
@@ -1015,17 +999,9 @@
   },
   "checked": "2026-12-10"
  },
- "CVE-2026-140000": {
-  "ssvc": {
-   "exploitation": "none",
-   "automatable": "yes",
-   "impact": "partial"
-  },
-  "checked": "2026-12-10"
- },
  "CVE-2026-140065": {
   "ssvc": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-15"
  },
  "CVE-2026-140095": {
   "ssvc": {
@@ -1049,7 +1025,7 @@
    "automatable": "yes",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-140119": {
   "ssvc": {
@@ -1057,7 +1033,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-140229": {
   "ssvc": {
@@ -1067,14 +1043,6 @@
   },
   "checked": "2026-12-12"
  },
- "CVE-2026-140230": {
-  "ssvc": {
-   "exploitation": "poc",
-   "automatable": "no",
-   "impact": "partial"
-  },
-  "checked": "2026-12-11"
- },
  "CVE-2026-140253": {
   "ssvc": {
    "exploitation": "none",
@@ -1082,14 +1050,6 @@
    "impact": "partial"
   },
   "checked": "2026-12-10"
- },
- "CVE-2026-140391": {
-  "ssvc": {
-   "exploitation": "poc",
-   "automatable": "no",
-   "impact": "partial"
-  },
-  "checked": "2026-12-11"
  },
  "CVE-2026-141128": {
   "ssvc": {
@@ -1179,10 +1139,6 @@
   },
   "checked": "2026-12-12"
  },
- "CVE-2026-141544": {
-  "ssvc": null,
-  "checked": "2026-12-14"
- },
  "CVE-2026-141546": {
   "ssvc": {
    "exploitation": "poc",
@@ -1270,14 +1226,6 @@
    "impact": "partial"
   },
   "checked": "2026-12-10"
- },
- "CVE-2026-142608": {
-  "ssvc": {
-   "exploitation": "poc",
-   "automatable": "no",
-   "impact": "partial"
-  },
-  "checked": "2026-12-11"
  },
  "CVE-2026-142610": {
   "ssvc": {
@@ -1470,14 +1418,6 @@
    "impact": "partial"
   },
   "checked": "2026-12-12"
- },
- "CVE-2026-144292": {
-  "ssvc": {
-   "exploitation": "poc",
-   "automatable": "no",
-   "impact": "total"
-  },
-  "checked": "2026-12-11"
  },
  "CVE-2026-144302": {
   "ssvc": {
@@ -1809,11 +1749,11 @@
  },
  "CVE-2026-145478": {
   "ssvc": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-15"
  },
  "CVE-2026-145479": {
   "ssvc": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-15"
  },
  "CVE-2026-147483": {
   "ssvc": {
@@ -1825,7 +1765,7 @@
  },
  "CVE-2026-149038": {
   "ssvc": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-15"
  },
  "CVE-2026-14967": {
   "ssvc": {
@@ -1834,6 +1774,22 @@
    "impact": "partial"
   },
   "checked": "2026-12-10"
+ },
+ "CVE-2026-150442": {
+  "ssvc": {
+   "exploitation": "poc",
+   "automatable": "no",
+   "impact": "partial"
+  },
+  "checked": "2026-12-15"
+ },
+ "CVE-2026-150447": {
+  "ssvc": {
+   "exploitation": "none",
+   "automatable": "yes",
+   "impact": "partial"
+  },
+  "checked": "2026-12-15"
  },
  "CVE-2026-15176": {
   "ssvc": {
@@ -1873,7 +1829,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-19552": {
   "ssvc": {
@@ -1973,7 +1929,7 @@
  },
  "CVE-2026-58577": {
   "ssvc": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-15"
  },
  "CVE-2026-59191": {
   "ssvc": {
@@ -1989,7 +1945,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-59685": {
   "ssvc": {
@@ -2013,7 +1969,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-6103": {
   "ssvc": {
@@ -2029,11 +1985,15 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-62678": {
-  "ssvc": null,
-  "checked": "2026-12-14"
+  "ssvc": {
+   "exploitation": "poc",
+   "automatable": "no",
+   "impact": "total"
+  },
+  "checked": "2026-12-15"
  },
  "CVE-2026-62955": {
   "ssvc": {
@@ -2041,7 +2001,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-62970": {
   "ssvc": {
@@ -2073,7 +2033,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-63012": {
   "ssvc": {
@@ -2121,7 +2081,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-63305": {
   "ssvc": {
@@ -2129,7 +2089,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-63389": {
   "ssvc": {
@@ -2145,7 +2105,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-63412": {
   "ssvc": {
@@ -2177,7 +2137,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-63686": {
   "ssvc": {
@@ -2194,14 +2154,6 @@
    "impact": "partial"
   },
   "checked": "2026-12-14"
- },
- "CVE-2026-64671": {
-  "ssvc": {
-   "exploitation": "poc",
-   "automatable": "yes",
-   "impact": "partial"
-  },
-  "checked": "2026-12-10"
  },
  "CVE-2026-64855": {
   "ssvc": {
@@ -2357,7 +2309,7 @@
  },
  "CVE-2026-77284": {
   "ssvc": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-15"
  },
  "CVE-2026-77304": {
   "ssvc": {
@@ -2381,7 +2333,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-77378": {
   "ssvc": {
@@ -2493,7 +2445,7 @@
    "automatable": "yes",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-85273": {
   "ssvc": {
@@ -2505,7 +2457,7 @@
  },
  "CVE-2026-85276": {
   "ssvc": null,
-  "checked": "2026-12-14"
+  "checked": "2026-12-15"
  },
  "CVE-2026-85281": {
   "ssvc": {
@@ -2513,7 +2465,7 @@
    "automatable": "yes",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-85282": {
   "ssvc": {
@@ -2609,15 +2561,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
- },
- "CVE-2026-90439": {
-  "ssvc": {
-   "exploitation": "none",
-   "automatable": "yes",
-   "impact": "partial"
-  },
-  "checked": "2026-12-14"
+  "checked": "2026-12-15"
  },
  "CVE-2026-90797": {
   "ssvc": {
@@ -2657,7 +2601,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-91184": {
   "ssvc": {
@@ -2753,7 +2697,7 @@
    "automatable": "yes",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-94562": {
   "ssvc": {
@@ -2761,7 +2705,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-94563": {
   "ssvc": {
@@ -2769,7 +2713,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-94564": {
   "ssvc": {
@@ -2777,7 +2721,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-94565": {
   "ssvc": {
@@ -2785,7 +2729,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-94566": {
   "ssvc": {
@@ -2793,7 +2737,7 @@
    "automatable": "yes",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-94567": {
   "ssvc": {
@@ -2801,7 +2745,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-94597": {
   "ssvc": {
@@ -2809,7 +2753,7 @@
    "automatable": "no",
    "impact": "total"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-94598": {
   "ssvc": {
@@ -2817,7 +2761,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-94599": {
   "ssvc": {
@@ -2825,7 +2769,7 @@
    "automatable": "no",
    "impact": "partial"
   },
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
  },
  "CVE-2026-95101": {
   "ssvc": {
@@ -2844,8 +2788,12 @@
   "checked": "2026-12-10"
  },
  "CVE-2026-95855": {
-  "ssvc": null,
-  "checked": "2026-12-14"
+  "ssvc": {
+   "exploitation": "none",
+   "automatable": "no",
+   "impact": "total"
+  },
+  "checked": "2026-12-15"
  },
  "CVE-2026-95856": {
   "ssvc": {
@@ -2896,8 +2844,12 @@
   "checked": "2026-12-14"
  },
  "CVE-2026-97383": {
-  "ssvc": null,
-  "checked": "2026-12-14"
+  "ssvc": {
+   "exploitation": "none",
+   "automatable": "no",
+   "impact": "partial"
+  },
+  "checked": "2026-12-15"
  },
  "CVE-2026-97388": {
   "ssvc": {

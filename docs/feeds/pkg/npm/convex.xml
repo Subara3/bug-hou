@@ -4,8 +4,22 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/convex.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/npm/convex.xml</id>
-<updated>2026-12-12T00:00:00Z</updated>
+<updated>2026-12-15T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>npm: Convex CLI hardcoded local deployment secret enables code execution via malicious websites (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-x7w9-v9f4-288p"/>
+<id>urn:bug-hou:GHSA-x7w9-v9f4-288p</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;convex &amp;gt;= 1.15.0, &amp;lt; 1.41.0 → 1.41.0&lt;/p&gt;&lt;p&gt;GHSA-x7w9-v9f4-288p&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Convex CLI improperly validates local deployment backend versions (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-9mw5-7p28-rvv4"/>
+<id>urn:bug-hou:GHSA-9mw5-7p28-rvv4</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<content type="html">&lt;p&gt;convex &amp;gt;= 1.32.0, &amp;lt; 1.48.0 → 1.48.0&lt;/p&gt;&lt;p&gt;GHSA-9mw5-7p28-rvv4&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] npm: convex: DNS rebinding can execute code on a developer’s computer in anonymous mode (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-qw8j-4xj7-6f28"/>

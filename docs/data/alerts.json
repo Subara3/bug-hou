@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://www.jpcert.or.jp/at/2026/at260039.html",
+  "org": "JPCERT/CC",
+  "title": ".NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起",
+  "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+  "date": "2026-12-15",
+  "updated": true,
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "first": "2026-12-10"
+ },
+ {
   "id": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
   "org": "IPA",
   "title": "Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -8,18 +20,6 @@
   "updated": true,
   "cves": [],
   "first": "2026-12-09"
- },
- {
-  "id": "https://www.jpcert.or.jp/at/2026/at260039.html",
-  "org": "JPCERT/CC",
-  "title": ".NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起",
-  "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
-  "date": "2026-12-11",
-  "updated": true,
-  "cves": [
-   "CVE-2026-142748"
-  ],
-  "first": "2026-12-10"
  },
  {
   "id": "https://www.jpcert.or.jp/at/2026/at260036.html",
