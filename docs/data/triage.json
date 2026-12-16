@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T18:46:51Z",
+ "updated_at": "2026-12-16T12:46:38Z",
  "items": {
   "CVE-2025-1218": {
    "level": "watch",
@@ -908,13 +908,6 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-25v4-hrwm-qj9f": {
-   "level": "watch",
-   "reason": "MEDIUM。MongooseのsanitizeFilterを内部演算子ですり抜ける",
-   "todo": "6.13.13 / 7.8.14 / 8.24.10 / 9.12.2 以降に更新",
-   "kev": false,
-   "at": "2026-12-04"
-  },
   "GHSA-2756-j7rr-9464": {
    "level": "check",
    "reason": "unzipperの展開時にパス検査をすり抜けて任意の場所へ書き込める",
@@ -1068,6 +1061,13 @@
    "todo": "@wbce-d9/api 12.6.1 / directus9 12.0.21 以降に更新",
    "kev": false,
    "at": "2026-12-09"
+  },
+  "GHSA-3jf7-33vc-hgf4": {
+   "level": "check",
+   "reason": "network-aiのAPSAdapterで署名検証が失敗しても通り、権限昇格できる（HIGH）",
+   "todo": "network-ai を 5.13.4 以降に更新",
+   "kev": false,
+   "at": "2026-12-16"
   },
   "GHSA-3pfc-79r8-p8r7": {
    "level": "check",
@@ -1706,6 +1706,13 @@
    "kev": false,
    "at": "2026-12-15"
   },
+  "GHSA-9q2g-22gh-hmgg": {
+   "level": "check",
+   "reason": "CoderのVS Code拡張で、ワークスペース設定からコマンド実行できる（HIGH）",
+   "todo": "coder.coder-remote を使っているなら 1.14.6 以降に更新",
+   "kev": false,
+   "at": "2026-12-16"
+  },
   "GHSA-9qc3-h48f-7h96": {
    "level": "check",
    "reason": "sanitizeTranslatedHtmlを使う場合にHTML除去をすり抜けられる。HIGH",
@@ -2293,6 +2300,13 @@
    "kev": false,
    "at": "2026-12-02"
   },
+  "GHSA-m4jg-6w3q-gm86": {
+   "level": "watch",
+   "reason": "network-aiのApprovalInboxで認証設定があっても内容が読める。MEDIUM",
+   "todo": "network-ai を 5.13.4 以降に更新",
+   "kev": false,
+   "at": "2026-12-16"
+  },
   "GHSA-m5w3-5gq7-2crg": {
    "level": "watch",
    "reason": "MEDIUM。URLスキームの制御文字で保存型XSS",
@@ -2306,13 +2320,6 @@
    "todo": "ficklingを0.1.11に更新",
    "kev": false,
    "at": "2026-12-03"
-  },
-  "GHSA-m6qr-m48x-3xhh": {
-   "level": "check",
-   "reason": "cross-spawnのWindowsでの引数注入。Windowsで動かす場合のみ",
-   "todo": "7.1.0（6系は6.0.7）以降に更新",
-   "kev": false,
-   "at": "2026-12-04"
   },
   "GHSA-m6xr-c2x3-g93f": {
    "level": "check",
@@ -2432,13 +2439,6 @@
    "todo": "5.0.12 / 5.1.3 以降に更新",
    "kev": false,
    "at": "2026-12-09"
-  },
-  "GHSA-pr4x-6fj4-gm4h": {
-   "level": "watch",
-   "reason": "EGroupwareのSAML認証で利用者がIdPを選べてしまう。MEDIUM",
-   "todo": "使っているなら23.1.20260601 / 26.6.20260616 に更新",
-   "kev": false,
-   "at": "2026-11-18"
   },
   "GHSA-prhx-9q2h-ph2x": {
    "level": "check",
@@ -2624,6 +2624,13 @@
    "kev": false,
    "at": "2026-11-21"
   },
+  "GHSA-rfgr-cjwv-66j6": {
+   "level": "watch",
+   "reason": "semverの範囲解析のReDoS。MEDIUM",
+   "todo": "semver を 5.7.3 / 6.3.2 / 7.8.6 以降に更新",
+   "kev": false,
+   "at": "2026-12-16"
+  },
   "GHSA-rfq9-vxwf-vmg8": {
    "level": "watch",
    "reason": "MEDIUM。TastyIgniterの外部URL取得でSSRFにつながるおそれ",
@@ -2644,6 +2651,15 @@
    "todo": "parse-nested-form-dataを1.1.0に更新",
    "kev": false,
    "at": "2026-12-15"
+  },
+  "GHSA-rxxp-22w8-2353": {
+   "level": "action",
+   "reason": "Drupal Coreのアクセス制御の不備で、KEVに載っている（CRITICAL）",
+   "todo": "drupal/core を 10.6.22 / 11.3.22 / 11.4.13 以降に更新",
+   "kev": true,
+   "at": "2026-12-16",
+   "urgency": "now",
+   "comment": "悪用されているので、Drupalを外に公開しているなら今すぐ更新して"
   },
   "GHSA-v5ch-g375-82r6": {
    "level": "watch",
@@ -2749,13 +2765,6 @@
    "todo": "1.4.8 以降に更新",
    "kev": false,
    "at": "2026-12-04"
-  },
-  "GHSA-w3gc-668g-rf8f": {
-   "level": "check",
-   "reason": "cross-spawnのコマンド注入。Windowsでコマンドが単純な名前やパスでないときだけ影響するHIGH",
-   "todo": "cross-spawnを7.1.1以降（6系は6.0.8以降）に更新",
-   "kev": false,
-   "at": "2026-12-05"
   },
   "GHSA-w5x6-r6v9-m8mg": {
    "level": "watch",
@@ -2903,13 +2912,6 @@
    "todo": "使っていれば7.12.0に更新",
    "kev": false,
    "at": "2026-11-20"
-  },
-  "GHSA-xfcm-rmv3-crmq": {
-   "level": "check",
-   "reason": "MongooseのsanitizeProjectionで隠した項目が見えるHIGH",
-   "todo": "8.24.10 / 9.12.2 以降に更新",
-   "kev": false,
-   "at": "2026-12-04"
   },
   "GHSA-xgcf-vwwf-555c": {
    "level": "watch",
