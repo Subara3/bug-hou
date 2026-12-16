@@ -1,5 +1,91 @@
 [
  {
+  "id": "GHSA-rfgr-cjwv-66j6",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-137201",
+  "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+  "severity": "MEDIUM",
+  "score": 6.2,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-15",
+  "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+  "kev": false,
+  "packages": [
+   {
+    "name": "semver",
+    "range": "< 5.7.3",
+    "fixed": "5.7.3"
+   },
+   {
+    "name": "semver",
+    "range": ">= 6.0.0, < 6.3.2",
+    "fixed": "6.3.2"
+   },
+   {
+    "name": "semver",
+    "range": ">= 7.0.0, < 7.8.6",
+    "fixed": "7.8.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-9q2g-22gh-hmgg",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-69154",
+  "summary": "Coder VS Code extension allowed workspace settings to trigger command execution",
+  "severity": "HIGH",
+  "score": 7.8,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "published": "2026-12-15",
+  "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "coder.coder-remote",
+    "range": ">= 0.1.20, < 1.14.6",
+    "fixed": "1.14.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-3jf7-33vc-hgf4",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+  "severity": "HIGH",
+  "score": 8.6,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L",
+  "published": "2026-12-15",
+  "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4",
+  "kev": false,
+  "packages": [
+   {
+    "name": "network-ai",
+    "range": "<= 5.13.3",
+    "fixed": "5.13.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-m4jg-6w3q-gm86",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
+  "severity": "MEDIUM",
+  "score": 6.9,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-15",
+  "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86",
+  "kev": false,
+  "packages": [
+   {
+    "name": "network-ai",
+    "range": ">= 5.12.2, < 5.13.4",
+    "fixed": "5.13.4"
+   }
+  ]
+ },
+ {
   "id": "GHSA-2mw9-3rwf-qwcg",
   "ecosystem": "npm",
   "cve": "CVE-2026-150442",
@@ -3198,16 +3284,6 @@
   "packages": [
    {
     "name": "vue-i18n",
-    "range": ">= 7.0.0, < 9.0.0",
-    "fixed": null
-   },
-   {
-    "name": "vue-i18n",
-    "range": ">= 9.0.0, <= 11.4.13",
-    "fixed": "11.4.14"
-   },
-   {
-    "name": "vue-i18n",
     "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4",
     "fixed": "12.0.0-alpha.5"
    },
@@ -3235,6 +3311,11 @@
     "name": "vue-i18n-bridge",
     "range": "<= 10.0.0-alpha.1",
     "fixed": null
+   },
+   {
+    "name": "vue-i18n",
+    "range": ">= 7.0.0, <= 11.4.13",
+    "fixed": "11.4.14"
    }
   ]
  },
@@ -7675,6 +7756,35 @@
     "name": "jupyter-mcp-server",
     "range": "< 2.1.3",
     "fixed": "2.1.3"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-rxxp-22w8-2353",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-132165",
+  "summary": "Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels",
+  "severity": "CRITICAL",
+  "score": 9.8,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-11-26",
+  "url": "https://github.com/advisories/GHSA-rxxp-22w8-2353",
+  "kev": true,
+  "packages": [
+   {
+    "name": "drupal/core",
+    "range": "< 10.6.22",
+    "fixed": "10.6.22"
+   },
+   {
+    "name": "drupal/core",
+    "range": ">= 11.0.0, < 11.3.22",
+    "fixed": "11.3.22"
+   },
+   {
+    "name": "drupal/core",
+    "range": ">= 11.4.0, < 11.4.13",
+    "fixed": "11.4.13"
    }
   ]
  },

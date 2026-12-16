@@ -2905,6 +2905,36 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "GHSA-rxxp-22w8-2353",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-132165",
+   "summary": "Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels",
+   "severity": "CRITICAL",
+   "score": 9.8,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-11-26",
+   "url": "https://github.com/advisories/GHSA-rxxp-22w8-2353",
+   "kev": true,
+   "packages": [
+    {
+     "name": "drupal/core",
+     "range": "< 10.6.22",
+     "fixed": "10.6.22"
+    },
+    {
+     "name": "drupal/core",
+     "range": ">= 11.0.0, < 11.3.22",
+     "fixed": "11.3.22"
+    },
+    {
+     "name": "drupal/core",
+     "range": ">= 11.4.0, < 11.4.13",
+     "fixed": "11.4.13"
+    }
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "GHSA-rj59-9f77-mvg5",
    "ecosystem": "composer",
    "cve": "CVE-2026-69181",
@@ -3630,31 +3660,6 @@
      "name": "awcodes/filament-curator",
      "range": ">= 3.2.4, < 3.7.8",
      "fixed": "3.7.8"
-    }
-   ],
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "GHSA-pr4x-6fj4-gm4h",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-63672",
-   "summary": "EGroupware: User-Controlled Identity Provider Selection in SAML Authentication",
-   "severity": "MEDIUM",
-   "score": 6.1,
-   "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
-   "published": "2026-11-17",
-   "url": "https://github.com/advisories/GHSA-pr4x-6fj4-gm4h",
-   "kev": false,
-   "packages": [
-    {
-     "name": "egroupware/egroupware",
-     "range": "< 23.1.20260601",
-     "fixed": "23.1.20260601"
-    },
-    {
-     "name": "egroupware/egroupware",
-     "range": ">= 26.0.20251208, < 26.6.20260616",
-     "fixed": "26.6.20260616"
     }
    ],
    "first_seen": "2026-11-17"

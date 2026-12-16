@@ -52,6 +52,96 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-rfgr-cjwv-66j6",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-137201",
+   "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+   "severity": "MEDIUM",
+   "score": 6.2,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-15",
+   "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+   "kev": false,
+   "packages": [
+    {
+     "name": "semver",
+     "range": "< 5.7.3",
+     "fixed": "5.7.3"
+    },
+    {
+     "name": "semver",
+     "range": ">= 6.0.0, < 6.3.2",
+     "fixed": "6.3.2"
+    },
+    {
+     "name": "semver",
+     "range": ">= 7.0.0, < 7.8.6",
+     "fixed": "7.8.6"
+    }
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "GHSA-9q2g-22gh-hmgg",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-69154",
+   "summary": "Coder VS Code extension allowed workspace settings to trigger command execution",
+   "severity": "HIGH",
+   "score": 7.8,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "published": "2026-12-15",
+   "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
+   "kev": false,
+   "packages": [
+    {
+     "name": "coder.coder-remote",
+     "range": ">= 0.1.20, < 1.14.6",
+     "fixed": "1.14.6"
+    }
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "GHSA-3jf7-33vc-hgf4",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+   "severity": "HIGH",
+   "score": 8.6,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L",
+   "published": "2026-12-15",
+   "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4",
+   "kev": false,
+   "packages": [
+    {
+     "name": "network-ai",
+     "range": "<= 5.13.3",
+     "fixed": "5.13.4"
+    }
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "GHSA-m4jg-6w3q-gm86",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
+   "severity": "MEDIUM",
+   "score": 6.9,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-15",
+   "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86",
+   "kev": false,
+   "packages": [
+    {
+     "name": "network-ai",
+     "range": ">= 5.12.2, < 5.13.4",
+     "fixed": "5.13.4"
+    }
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "GHSA-2mw9-3rwf-qwcg",
    "ecosystem": "npm",
    "cve": "CVE-2026-150442",
@@ -2375,16 +2465,6 @@
    "packages": [
     {
      "name": "vue-i18n",
-     "range": ">= 7.0.0, < 9.0.0",
-     "fixed": null
-    },
-    {
-     "name": "vue-i18n",
-     "range": ">= 9.0.0, <= 11.4.13",
-     "fixed": "11.4.14"
-    },
-    {
-     "name": "vue-i18n",
      "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4",
      "fixed": "12.0.0-alpha.5"
     },
@@ -2412,119 +2492,14 @@
      "name": "vue-i18n-bridge",
      "range": "<= 10.0.0-alpha.1",
      "fixed": null
+    },
+    {
+     "name": "vue-i18n",
+     "range": ">= 7.0.0, <= 11.4.13",
+     "fixed": "11.4.14"
     }
    ],
    "first_seen": "2026-12-05"
-  },
-  {
-   "id": "GHSA-w3gc-668g-rf8f",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-137197",
-   "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
-   "severity": "HIGH",
-   "score": 8.1,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
-   "kev": false,
-   "packages": [
-    {
-     "name": "cross-spawn",
-     "range": ">= 7.0.0, < 7.1.1",
-     "fixed": "7.1.1"
-    },
-    {
-     "name": "cross-spawn",
-     "range": "< 6.0.8",
-     "fixed": "6.0.8"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "GHSA-m6qr-m48x-3xhh",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-137198",
-   "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
-   "severity": "HIGH",
-   "score": 8.3,
-   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
-   "kev": false,
-   "packages": [
-    {
-     "name": "cross-spawn",
-     "range": ">= 7.0.4, < 7.1.0",
-     "fixed": "7.1.0"
-    },
-    {
-     "name": "cross-spawn",
-     "range": "= 6.0.6",
-     "fixed": "6.0.7"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "GHSA-25v4-hrwm-qj9f",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-142595",
-   "summary": "Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mongoose",
-     "range": "< 6.13.13",
-     "fixed": "6.13.13"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 7.0.0, < 7.8.14",
-     "fixed": "7.8.14"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 8.0.0, < 8.24.10",
-     "fixed": "8.24.10"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 9.0.0, < 9.12.2",
-     "fixed": "9.12.2"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "GHSA-xfcm-rmv3-crmq",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-142596",
-   "summary": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
-   "kev": false,
-   "packages": [
-    {
-     "name": "mongoose",
-     "range": ">= 8.5.0, < 8.24.10",
-     "fixed": "8.24.10"
-    },
-    {
-     "name": "mongoose",
-     "range": ">= 9.0.0, < 9.12.2",
-     "fixed": "9.12.2"
-    }
-   ],
-   "first_seen": "2026-12-04"
   }
  ],
  "eol": {
