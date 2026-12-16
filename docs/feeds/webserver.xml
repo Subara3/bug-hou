@@ -4,10 +4,17 @@
 <link href="https://subara3.github.io/bug-hou/#webserver"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/webserver.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/webserver.xml</id>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-16T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>[様子見] Apache / nginx: CVE-2026-58577</title>
+<title>[悪用確認] Apache / nginx: CVE-2024-38474 Apache HTTP Server</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2024-38474"/>
+<id>urn:bug-hou:kev:CVE-2024-38474</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability&lt;/p&gt;&lt;p&gt;Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.&lt;/p&gt;&lt;p&gt;対応期限 2026-12-19&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>[様子見] Apache / nginx: CVE-2026-58577 3.7 LOW</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58577"/>
 <id>urn:bug-hou:CVE-2026-58577</id>
 <updated>2026-12-10T00:00:00Z</updated>
@@ -127,7 +134,7 @@ unauthenticated attacker to restart the NGINX worker process. There is no contro
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] Apache / nginx: CVE-2026-140065</title>
+<title>[要確認] Apache / nginx: CVE-2026-140065 3.1 LOW</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-140065"/>
 <id>urn:bug-hou:CVE-2026-140065</id>
 <updated>2026-12-10T00:00:00Z</updated>
@@ -240,7 +247,7 @@ An authenticated attacker may prevent NGF from applying configuration updates to
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] Apache / nginx: CVE-2026-135118</title>
+<title>[要確認] Apache / nginx: CVE-2026-135118 3.7 LOW</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-135118"/>
 <id>urn:bug-hou:CVE-2026-135118</id>
 <updated>2026-12-10T00:00:00Z</updated>
@@ -267,7 +274,7 @@ An authenticated attacker may execute code with the privileges of the NGINX prox
 Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[様子見] Apache / nginx: CVE-2026-130902</title>
+<title>[様子見] Apache / nginx: CVE-2026-130902 2.5 LOW</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-130902"/>
 <id>urn:bug-hou:CVE-2026-130902</id>
 <updated>2026-12-10T00:00:00Z</updated>
@@ -693,21 +700,6 @@ Impact
 A remote authenticated attacker can send crafted requests to configure NGINX Gateway Fabric AuthenticationFilter CRD and may be able to read every co-located tenant's mounted secrets, SSRF via proxy_pass, reading the pod ServiceAccount token, or hijacking other tenants' routes. There is no data plane exposure; this is a control plane issue only.
 
 
-
-
-
-
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Apache / nginx: CVE-2026-15176 9.2 CRITICAL</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-15176"/>
-<id>urn:bug-hou:CVE-2026-15176</id>
-<updated>2026-10-14T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; aliasとrewriteで$request_filenameを使う設定のnginxのみ影響&lt;br&gt;→ 該当する設定がないか確認&lt;/p&gt;&lt;p&gt;A vulnerability exists in NGINX Plus and NGINX Open Source when a location is configured that uses the alias directive together with rewrite and a set or return directive referencing the $request_filename variable. Alternatively, the same result could be achieved when the $request_filename variable is used in an access log format directive. An unauthenticated attacker along with conditions beyond their control can exploit this vulnerability by sending crafted HTTP requests. This may cause a heap buffer overflow in the NGINX worker process leading to a restart. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.
-
-Impact:
-This vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or to possibly trigger a code execution. There is no control plane exposure; this is a data plane issue only.
 
 
 

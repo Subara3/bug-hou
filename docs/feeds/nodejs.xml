@@ -14,6 +14,13 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; semverの範囲解析のReDoS。MEDIUM&lt;br&gt;→ semver を 5.7.3 / 6.3.2 / 7.8.6 以降に更新&lt;/p&gt;&lt;p&gt;semver &amp;lt; 5.7.3 → 5.7.3, semver &amp;gt;= 6.0.0, &amp;lt; 6.3.2 → 6.3.2, semver &amp;gt;= 7.0.0, &amp;lt; 7.8.6 → 7.8.6&lt;/p&gt;&lt;p&gt;CVE-2026-137201&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Node.js: Vite: Network-exposed development server permits remote code execution (CRITICAL) ⚠KEV</title>
+<link href="https://github.com/advisories/GHSA-p4f5-76q4-ffq7"/>
+<id>urn:bug-hou:GHSA-p4f5-76q4-ffq7</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<content type="html">&lt;p&gt;vite &amp;gt;= 8.3.0, &amp;lt; 8.3.7 → 8.3.7, vite &amp;gt;= 8.2.0, &amp;lt; 8.2.5 → 8.2.5, vite &amp;gt;= 8.0.0, &amp;lt; 8.1.7 → 8.1.7, vite &amp;gt;= 7.0.0, &amp;lt; 7.3.8 → 7.3.8, vite &amp;gt;= 4.0.0, &amp;lt; 6.4.6 → 6.4.6, vite-plus &amp;lt; 1.5.1 → 1.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-140097&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>[様子見] Node.js: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-m4jg-6w3q-gm86"/>
 <id>urn:bug-hou:GHSA-m4jg-6w3q-gm86</id>
@@ -348,12 +355,5 @@
 <id>urn:bug-hou:GHSA-j3v4-xfqw-7r96</id>
 <updated>2026-12-10T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @enclave-vm/coreでNode.js 24上で繰り返し実行するとホストが落ちるHIGH&lt;br&gt;→ @enclave-vm/core 2.19.0に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129310&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: d9: Directus's S3 assets become unavailable after a burst of HEAD requests (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-hf4r-j8mx-g7pj"/>
-<id>urn:bug-hou:GHSA-hf4r-j8mx-g7pj</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)でHEADリクエストが続くとS3の画像が使えなくなるMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-hf4r-j8mx-g7pj&lt;/p&gt;</content>
 </entry>
 </feed>

@@ -1,5 +1,87 @@
 [
  {
+  "id": "GHSA-p4f5-76q4-ffq7",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-140097",
+  "summary": "Vite: Network-exposed development server permits remote code execution",
+  "severity": "CRITICAL",
+  "score": 9.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-16",
+  "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+  "kev": true,
+  "packages": [
+   {
+    "name": "vite",
+    "range": ">= 8.3.0, < 8.3.7",
+    "fixed": "8.3.7"
+   },
+   {
+    "name": "vite",
+    "range": ">= 8.2.0, < 8.2.5",
+    "fixed": "8.2.5"
+   },
+   {
+    "name": "vite",
+    "range": ">= 8.0.0, < 8.1.7",
+    "fixed": "8.1.7"
+   },
+   {
+    "name": "vite",
+    "range": ">= 7.0.0, < 7.3.8",
+    "fixed": "7.3.8"
+   },
+   {
+    "name": "vite",
+    "range": ">= 4.0.0, < 6.4.6",
+    "fixed": "6.4.6"
+   },
+   {
+    "name": "vite-plus",
+    "range": "< 1.5.1",
+    "fixed": "1.5.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-v267-gpq6-pvhv",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-59719",
+  "summary": "vllm: Oversized images can exhaust server memory and disrupt service",
+  "severity": "HIGH",
+  "score": 8.2,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-16",
+  "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+  "kev": false,
+  "packages": [
+   {
+    "name": "vllm",
+    "range": "< 0.25.0",
+    "fixed": "0.25.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-984c-w4rc-mv87",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-59718",
+  "summary": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+  "severity": "MEDIUM",
+  "score": 6.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-16",
+  "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+  "kev": false,
+  "packages": [
+   {
+    "name": "vllm",
+    "range": ">= 0.22.0, < 0.25.0",
+    "fixed": "0.25.0"
+   }
+  ]
+ },
+ {
   "id": "GHSA-rfgr-cjwv-66j6",
   "ecosystem": "npm",
   "cve": "CVE-2026-137201",

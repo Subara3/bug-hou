@@ -52,6 +52,51 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-p4f5-76q4-ffq7",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-140097",
+   "summary": "Vite: Network-exposed development server permits remote code execution",
+   "severity": "CRITICAL",
+   "score": 9.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-16",
+   "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+   "kev": true,
+   "packages": [
+    {
+     "name": "vite",
+     "range": ">= 8.3.0, < 8.3.7",
+     "fixed": "8.3.7"
+    },
+    {
+     "name": "vite",
+     "range": ">= 8.2.0, < 8.2.5",
+     "fixed": "8.2.5"
+    },
+    {
+     "name": "vite",
+     "range": ">= 8.0.0, < 8.1.7",
+     "fixed": "8.1.7"
+    },
+    {
+     "name": "vite",
+     "range": ">= 7.0.0, < 7.3.8",
+     "fixed": "7.3.8"
+    },
+    {
+     "name": "vite",
+     "range": ">= 4.0.0, < 6.4.6",
+     "fixed": "6.4.6"
+    },
+    {
+     "name": "vite-plus",
+     "range": "< 1.5.1",
+     "fixed": "1.5.1"
+    }
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "GHSA-rfgr-cjwv-66j6",
    "ecosystem": "npm",
    "cve": "CVE-2026-137201",
@@ -2447,56 +2492,6 @@
      "name": "glob",
      "range": "<= 14.0.5",
      "fixed": "14.0.6"
-    }
-   ],
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "GHSA-mp7h-j8pr-w35w",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-144409",
-   "summary": "Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat`",
-   "severity": "HIGH",
-   "score": 7.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-mp7h-j8pr-w35w",
-   "kev": false,
-   "packages": [
-    {
-     "name": "vue-i18n",
-     "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4",
-     "fixed": "12.0.0-alpha.5"
-    },
-    {
-     "name": "petite-vue-i18n",
-     "range": ">= 9.2.0-alpha.7, <= 11.4.13",
-     "fixed": "11.4.14"
-    },
-    {
-     "name": "petite-vue-i18n",
-     "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4",
-     "fixed": "12.0.0-alpha.5"
-    },
-    {
-     "name": "@intlify/vue-i18n-core",
-     "range": ">= 9.2.0-alpha.7, <= 11.4.13",
-     "fixed": "11.4.14"
-    },
-    {
-     "name": "@intlify/vue-i18n-core",
-     "range": ">= 12.0.0-alpha.1, <= 12.0.0-alpha.4",
-     "fixed": "12.0.0-alpha.5"
-    },
-    {
-     "name": "vue-i18n-bridge",
-     "range": "<= 10.0.0-alpha.1",
-     "fixed": null
-    },
-    {
-     "name": "vue-i18n",
-     "range": ">= 7.0.0, <= 11.4.13",
-     "fixed": "11.4.14"
     }
    ],
    "first_seen": "2026-12-05"
