@@ -7,32 +7,32 @@
 <updated>2026-12-16T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Node.js: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing (MEDIUM)</title>
+<title>[様子見] Node.js: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-rfgr-cjwv-66j6"/>
 <id>urn:bug-hou:GHSA-rfgr-cjwv-66j6</id>
 <updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;semver &amp;lt; 5.7.3 → 5.7.3, semver &amp;gt;= 6.0.0, &amp;lt; 6.3.2 → 6.3.2, semver &amp;gt;= 7.0.0, &amp;lt; 7.8.6 → 7.8.6&lt;/p&gt;&lt;p&gt;CVE-2026-137201&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; semverの範囲解析のReDoS。MEDIUM&lt;br&gt;→ semver を 5.7.3 / 6.3.2 / 7.8.6 以降に更新&lt;/p&gt;&lt;p&gt;semver &amp;lt; 5.7.3 → 5.7.3, semver &amp;gt;= 6.0.0, &amp;lt; 6.3.2 → 6.3.2, semver &amp;gt;= 7.0.0, &amp;lt; 7.8.6 → 7.8.6&lt;/p&gt;&lt;p&gt;CVE-2026-137201&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication (MEDIUM)</title>
+<title>[様子見] Node.js: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-m4jg-6w3q-gm86"/>
 <id>urn:bug-hou:GHSA-m4jg-6w3q-gm86</id>
 <updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;network-ai &amp;gt;= 5.12.2, &amp;lt; 5.13.4 → 5.13.4&lt;/p&gt;&lt;p&gt;GHSA-m4jg-6w3q-gm86&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; network-aiのApprovalInboxで認証設定があっても内容が読める。MEDIUM&lt;br&gt;→ network-ai を 5.13.4 以降に更新&lt;/p&gt;&lt;p&gt;network-ai &amp;gt;= 5.12.2, &amp;lt; 5.13.4 → 5.13.4&lt;/p&gt;&lt;p&gt;GHSA-m4jg-6w3q-gm86&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Coder VS Code extension allowed workspace settings to trigger command execution (HIGH)</title>
+<title>[要確認] Node.js: Coder VS Code extension allowed workspace settings to trigger command execution (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-9q2g-22gh-hmgg"/>
 <id>urn:bug-hou:GHSA-9q2g-22gh-hmgg</id>
 <updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;coder.coder-remote &amp;gt;= 0.1.20, &amp;lt; 1.14.6 → 1.14.6&lt;/p&gt;&lt;p&gt;CVE-2026-69154&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; CoderのVS Code拡張で、ワークスペース設定からコマンド実行できる（HIGH）&lt;br&gt;→ coder.coder-remote を使っているなら 1.14.6 以降に更新&lt;/p&gt;&lt;p&gt;coder.coder-remote &amp;gt;= 0.1.20, &amp;lt; 1.14.6 → 1.14.6&lt;/p&gt;&lt;p&gt;CVE-2026-69154&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: network-ai: APSAdapter fail-open signature verification enables privilege escalation (HIGH)</title>
+<title>[要確認] Node.js: network-ai: APSAdapter fail-open signature verification enables privilege escalation (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-3jf7-33vc-hgf4"/>
 <id>urn:bug-hou:GHSA-3jf7-33vc-hgf4</id>
 <updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;network-ai &amp;lt;= 5.13.3 → 5.13.4&lt;/p&gt;&lt;p&gt;GHSA-3jf7-33vc-hgf4&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; network-aiのAPSAdapterで署名検証が失敗しても通り、権限昇格できる（HIGH）&lt;br&gt;→ network-ai を 5.13.4 以降に更新&lt;/p&gt;&lt;p&gt;network-ai &amp;lt;= 5.13.3 → 5.13.4&lt;/p&gt;&lt;p&gt;GHSA-3jf7-33vc-hgf4&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: Convex CLI hardcoded local deployment secret enables code execution via malicious websites (HIGH)</title>

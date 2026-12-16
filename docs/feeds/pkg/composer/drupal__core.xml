@@ -7,10 +7,10 @@
 <updated>2026-12-16T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>composer: Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels (CRITICAL) ⚠KEV</title>
+<title>[要対応] composer: Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels (CRITICAL) ⚠KEV</title>
 <link href="https://github.com/advisories/GHSA-rxxp-22w8-2353"/>
 <id>urn:bug-hou:GHSA-rxxp-22w8-2353</id>
 <updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;drupal/core &amp;lt; 10.6.22 → 10.6.22, drupal/core &amp;gt;= 11.0.0, &amp;lt; 11.3.22 → 11.3.22, drupal/core &amp;gt;= 11.4.0, &amp;lt; 11.4.13 → 11.4.13&lt;/p&gt;&lt;p&gt;CVE-2026-132165&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; Drupal Coreのアクセス制御の不備で、KEVに載っている（CRITICAL）&lt;br&gt;→ drupal/core を 10.6.22 / 11.3.22 / 11.4.13 以降に更新&lt;/p&gt;&lt;p&gt;drupal/core &amp;lt; 10.6.22 → 10.6.22, drupal/core &amp;gt;= 11.0.0, &amp;lt; 11.3.22 → 11.3.22, drupal/core &amp;gt;= 11.4.0, &amp;lt; 11.4.13 → 11.4.13&lt;/p&gt;&lt;p&gt;CVE-2026-132165&lt;/p&gt;</content>
 </entry>
 </feed>

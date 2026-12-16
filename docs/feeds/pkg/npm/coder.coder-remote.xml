@@ -7,10 +7,10 @@
 <updated>2026-12-16T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Coder VS Code extension allowed workspace settings to trigger command execution (HIGH)</title>
+<title>[要確認] npm: Coder VS Code extension allowed workspace settings to trigger command execution (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-9q2g-22gh-hmgg"/>
 <id>urn:bug-hou:GHSA-9q2g-22gh-hmgg</id>
 <updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;coder.coder-remote &amp;gt;= 0.1.20, &amp;lt; 1.14.6 → 1.14.6&lt;/p&gt;&lt;p&gt;CVE-2026-69154&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; CoderのVS Code拡張で、ワークスペース設定からコマンド実行できる（HIGH）&lt;br&gt;→ coder.coder-remote を使っているなら 1.14.6 以降に更新&lt;/p&gt;&lt;p&gt;coder.coder-remote &amp;gt;= 0.1.20, &amp;lt; 1.14.6 → 1.14.6&lt;/p&gt;&lt;p&gt;CVE-2026-69154&lt;/p&gt;</content>
 </entry>
 </feed>
