@@ -7,18 +7,18 @@
 <updated>2026-12-16T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Python: vllm: Oversized images can exhaust server memory and disrupt service (HIGH)</title>
+<title>[要確認] Python: vllm: Oversized images can exhaust server memory and disrupt service (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-v267-gpq6-pvhv"/>
 <id>urn:bug-hou:GHSA-v267-gpq6-pvhv</id>
 <updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;vllm &amp;lt; 0.25.0 → 0.25.0&lt;/p&gt;&lt;p&gt;CVE-2026-59719&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; vllmのHIGH。大きすぎる画像でメモリを使い切りサービスが止まる&lt;br&gt;→ 0.25.0に更新&lt;/p&gt;&lt;p&gt;vllm &amp;lt; 0.25.0 → 0.25.0&lt;/p&gt;&lt;p&gt;CVE-2026-59719&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption (MEDIUM)</title>
+<title>[様子見] Python: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-984c-w4rc-mv87"/>
 <id>urn:bug-hou:GHSA-984c-w4rc-mv87</id>
 <updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;vllm &amp;gt;= 0.22.0, &amp;lt; 0.25.0 → 0.25.0&lt;/p&gt;&lt;p&gt;CVE-2026-59718&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。トークナイザーの処理で資源を使いすぎる&lt;br&gt;→ 0.25.0に更新&lt;/p&gt;&lt;p&gt;vllm &amp;gt;= 0.22.0, &amp;lt; 0.25.0 → 0.25.0&lt;/p&gt;&lt;p&gt;CVE-2026-59718&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Python: btrfs-backup-ng: Raw-target encryption silently ignored — backups written in plaintext (MEDIUM)</title>
