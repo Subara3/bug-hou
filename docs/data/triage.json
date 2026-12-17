@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T12:46:38Z",
+ "updated_at": "2026-12-17T00:46:34Z",
  "items": {
   "CVE-2025-1218": {
    "level": "watch",
@@ -1153,13 +1153,6 @@
    "kev": false,
    "at": "2026-12-10"
   },
-  "GHSA-53pm-wgxf-c6qf": {
-   "level": "watch",
-   "reason": "wcmatchで外から来た名前を照合すると処理が重くなる。深刻度は中",
-   "todo": "wcmatchを11.2に更新",
-   "kev": false,
-   "at": "2026-11-21"
-  },
   "GHSA-5554-xpxf-j3jr": {
    "level": "watch",
    "reason": "MongooseのsanitizeProjectionが式を消さず別キーで値を読めるMEDIUM",
@@ -1496,13 +1489,6 @@
    "kev": false,
    "at": "2026-12-11"
   },
-  "GHSA-859w-52fx-hcm6": {
-   "level": "check",
-   "reason": "HIGH。soapbarの署名検証で埋め込み証明書を信じてしまい、署名の偽造や認証のすり抜けが起きる",
-   "todo": "soapbar を 0.13.0 以降に更新",
-   "kev": false,
-   "at": "2026-11-25"
-  },
   "GHSA-85hq-9rm8-3w8q": {
    "level": "watch",
    "reason": "protobufjsで壊れた入力が境界を越えて読まれるLOW",
@@ -1677,6 +1663,13 @@
    "todo": "5.0.12 / 5.1.3 以降に更新",
    "kev": false,
    "at": "2026-12-09"
+  },
+  "GHSA-984c-w4rc-mv87": {
+   "level": "watch",
+   "reason": "MEDIUM。トークナイザーの処理で資源を使いすぎる",
+   "todo": "0.25.0に更新",
+   "kev": false,
+   "at": "2026-12-17"
   },
   "GHSA-9966-43cq-4mpr": {
    "level": "watch",
@@ -2363,13 +2356,6 @@
    "kev": false,
    "at": "2026-12-10"
   },
-  "GHSA-mp7h-j8pr-w35w": {
-   "level": "check",
-   "reason": "mergeLocaleMessageなどのlocale引数でプロトタイプ汚染。HIGH",
-   "todo": "vue-i18n・petite-vue-i18n 11.4.14に更新。8系以前は修正版なし",
-   "kev": false,
-   "at": "2026-12-05"
-  },
   "GHSA-mpqv-hhgh-5rvm": {
    "level": "watch",
    "reason": "d9(Directus)の共有機能で権限を上げられるMEDIUM",
@@ -2397,6 +2383,15 @@
    "todo": "websocket-driver 0.8.3に更新",
    "kev": false,
    "at": "2026-12-05"
+  },
+  "GHSA-p4f5-76q4-ffq7": {
+   "level": "action",
+   "reason": "KEV掲載。ネットワークに公開した開発サーバーで遠隔コード実行",
+   "todo": "8.3.7 / 8.2.5 / 8.1.7 / 7.3.8 / 6.4.6 以降に更新",
+   "kev": true,
+   "at": "2026-12-17",
+   "urgency": "now",
+   "comment": "開発サーバーを外から見える状態にしているなら、今すぐ止めて更新して"
   },
   "GHSA-p7cw-whjw-crcm": {
    "level": "check",
@@ -2660,6 +2655,13 @@
    "at": "2026-12-16",
    "urgency": "now",
    "comment": "悪用されているので、Drupalを外に公開しているなら今すぐ更新して"
+  },
+  "GHSA-v267-gpq6-pvhv": {
+   "level": "check",
+   "reason": "vllmのHIGH。大きすぎる画像でメモリを使い切りサービスが止まる",
+   "todo": "0.25.0に更新",
+   "kev": false,
+   "at": "2026-12-17"
   },
   "GHSA-v5ch-g375-82r6": {
    "level": "watch",
