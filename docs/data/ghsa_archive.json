@@ -82,6 +82,25 @@
   ]
  },
  {
+  "id": "GHSA-qc22-rmgc-vg94",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-133968",
+  "summary": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+  "severity": "CRITICAL",
+  "score": 9.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-16",
+  "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
+  "kev": true,
+  "packages": [
+   {
+    "name": "monailabel",
+    "range": "< 0.8.6",
+    "fixed": "0.8.6"
+   }
+  ]
+ },
+ {
   "id": "GHSA-rfgr-cjwv-66j6",
   "ecosystem": "npm",
   "cve": "CVE-2026-137201",
