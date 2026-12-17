@@ -1,5 +1,43 @@
 [
  {
+  "id": "GHSA-fr98-mjq9-7jmj",
+  "ecosystem": "composer",
+  "cve": null,
+  "summary": "AVideo: SSRF in encoder URL fetch after incomplete fix",
+  "severity": "MEDIUM",
+  "score": 6.4,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+  "published": "2026-12-17",
+  "url": "https://github.com/advisories/GHSA-fr98-mjq9-7jmj",
+  "kev": false,
+  "packages": [
+   {
+    "name": "wwbn/avideo",
+    "range": "< 29.1.0",
+    "fixed": "29.1.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-rhpm-4qpj-gpx6",
+  "ecosystem": "composer",
+  "cve": null,
+  "summary": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
+  "severity": "MEDIUM",
+  "score": 6.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "published": "2026-12-17",
+  "url": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6",
+  "kev": false,
+  "packages": [
+   {
+    "name": "j0k3r/graby",
+    "range": "< 2.5.2",
+    "fixed": "2.5.2"
+   }
+  ]
+ },
+ {
   "id": "GHSA-p4f5-76q4-ffq7",
   "ecosystem": "npm",
   "cve": "CVE-2026-140097",
@@ -7886,6 +7924,45 @@
     "name": "drupal/core",
     "range": ">= 11.4.0, < 11.4.13",
     "fixed": "11.4.13"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-qqvx-wc6h-6prm",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-136716",
+  "summary": "Drupal core allows site takeover via the installer in unusual or incomplete install states",
+  "severity": "HIGH",
+  "score": 8.1,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-11-26",
+  "url": "https://github.com/advisories/GHSA-qqvx-wc6h-6prm",
+  "kev": true,
+  "packages": [
+   {
+    "name": "drupal/core",
+    "range": "< 10.6.23",
+    "fixed": "10.6.23"
+   },
+   {
+    "name": "drupal/core",
+    "range": ">= 11.0.0-alpha1, < 11.3.23",
+    "fixed": "11.3.23"
+   },
+   {
+    "name": "drupal/core",
+    "range": ">= 11.4.0-beta1, < 11.4.14",
+    "fixed": "11.4.14"
+   },
+   {
+    "name": "drupal/core",
+    "range": ">= 11.5.0-beta1, < 11.5.0-rc1",
+    "fixed": "11.5.0-rc1"
+   },
+   {
+    "name": "drupal/core",
+    "range": ">= 12.0.0-alpha1, < 12.0.0-rc1",
+    "fixed": "12.0.0-rc1"
    }
   ]
  },

@@ -4,8 +4,194 @@
 <link href="https://subara3.github.io/bug-hou/#php"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/php.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/php.xml</id>
-<updated>2026-12-16T00:00:00Z</updated>
+<updated>2026-12-17T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>PHP: Graby: Stored cross-site scripting via ineffective HTML sanitization (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-rhpm-4qpj-gpx6"/>
+<id>urn:bug-hou:GHSA-rhpm-4qpj-gpx6</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;j0k3r/graby &amp;lt; 2.5.2 → 2.5.2&lt;/p&gt;&lt;p&gt;GHSA-rhpm-4qpj-gpx6&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: Drupal core allows site takeover via the installer in unusual or incomplete install states (HIGH) ⚠KEV</title>
+<link href="https://github.com/advisories/GHSA-qqvx-wc6h-6prm"/>
+<id>urn:bug-hou:GHSA-qqvx-wc6h-6prm</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;drupal/core &amp;lt; 10.6.23 → 10.6.23, drupal/core &amp;gt;= 11.0.0-alpha1, &amp;lt; 11.3.23 → 11.3.23, drupal/core &amp;gt;= 11.4.0-beta1, &amp;lt; 11.4.14 → 11.4.14, drupal/core &amp;gt;= 11.5.0-beta1, &amp;lt; 11.5.0-rc1 → 11.5.0-rc1, drupal/core &amp;gt;= 12.0.0-alpha1, &amp;lt; 12.0.0-rc1 → 12.0.0-rc1&lt;/p&gt;&lt;p&gt;CVE-2026-136716&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: AVideo: SSRF in encoder URL fetch after incomplete fix (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-fr98-mjq9-7jmj"/>
+<id>urn:bug-hou:GHSA-fr98-mjq9-7jmj</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;wwbn/avideo &amp;lt; 29.1.0 → 29.1.0&lt;/p&gt;&lt;p&gt;GHSA-fr98-mjq9-7jmj&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-151113 9.2 CRITICAL</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-151113"/>
+<id>urn:bug-hou:CVE-2026-151113</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;PHP Apache module use-after-free during internal redirects.
+
+PHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as a PHP-backed ErrorDocument 500, need a trigger in the application. PHP-FPM and PHP-CGI are not affected.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-151112 6.9 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-151112"/>
+<id>urn:bug-hou:CVE-2026-151112</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;PDO Firebird BLOB fetch can return uninitialized memory.
+
+When fetching a BLOB column, the PDO Firebird driver allocates a string of the length announced by the server without clearing it, and returns it with that length even when fewer bytes are delivered or reading the BLOB fails. A malicious or compromised Firebird server, or an attacker impersonating it on the network path, can thereby make the column value contain a chosen amount of stale heap memory, which can hold data of earlier requests and heap addresses. The memory is disclosed only if the application sends the value somewhere the attacker can read it, for example back to the database or in a response.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-151083 6.9 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-151083"/>
+<id>urn:bug-hou:CVE-2026-151083</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Mysqlnd over-reads in greeting and column definition packets.
+
+The MySQL native driver (mysqlnd), used by mysqli and PDO_MySQL, reads past the end of a server greeting packet that ends inside the authentication scramble, and of a result set column definition packet that is one byte short. A malicious or compromised MySQL server, or an attacker impersonating it, can recover up to 11 bytes of stale stack or heap memory per connection from the mysql_native_password response of the client if it knows the account password or its stored hash, and can learn whether one byte after a column definition has a specific value. No memory is written.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-151070 9.3 CRITICAL</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-151070"/>
+<id>urn:bug-hou:CVE-2026-151070</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;MySQL string escaping bypass with the gb18030 charset can lead to SQL injection.
+
+The MySQL native driver (mysqlnd) does not escape a gb18030 lead byte that is not followed by a valid continuation, so the MySQL server can combine it with the backslash that PHP adds in front of a following quote. On a connection that uses the gb18030 character set, an attacker who controls a string that is escaped with mysqli_real_escape_string() or PDO::quote(), or bound to a PDO_MySQL emulated prepared statement (the default), can end the string literal and inject SQL, which can expose or modify data in the database. Statements prepared on the server and other connection character sets are not affected.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-151056 6.9 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-151056"/>
+<id>urn:bug-hou:CVE-2026-151056</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;SOAP WSDL schema group references resolved without a depth limit can crash PHP.
+
+The SOAP extension follows xsd:group and xsd:attributeGroup references in the schema of a WSDL document without a depth limit. A group that refers back to itself, or a long chain of groups that refer to one another, exhausts the native stack and terminates the PHP process. An attacker who controls a WSDL that an application loads with SoapClient or SoapServer, for example through a malicious SOAP service, a WSDL fetched over plain HTTP or a WSDL location supplied by users, can crash the process handling the request. On thread-based deployments other requests in the same process fail as well.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-151055 6.9 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-151055"/>
+<id>urn:bug-hou:CVE-2026-151055</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;SOAP WSDL schema attribute that refers to itself can crash PHP.
+
+The SOAP extension accepts a top-level xsd:attribute declaration with a ref instead of a name in the schema of a WSDL document and stores it under the name it refers to. Resolving the reference then finds the declaration itself and recurses until the native stack is exhausted and the PHP process is terminated. An attacker who controls a WSDL that an application loads with SoapClient or SoapServer, for example through a malicious SOAP service, a WSDL fetched over plain HTTP or a WSDL location supplied by users, can crash the process handling the request. On thread-based deployments other requests in the same process fail as well.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-150739 8.2 HIGH</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-150739"/>
+<id>urn:bug-hou:CVE-2026-150739</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Unbounded loop in DateTimeZone::getTransitions() can lead to denial of service.
+
+DateTimeZone::getTransitions() and timezone_transitions_get() compute the daylight saving transitions of a time zone year by year up to the requested end timestamp, without limiting the number of years. An application that passes a request-controlled timestamp to them for a time zone with a daylight saving rule allows an attacker to keep a PHP worker at full CPU load for hours or indefinitely, or to make it allocate memory until the hard memory limit terminates the process, which on thread-safe builds ends every request the process serves. Calls without arguments are not affected. Only availability is affected.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-150728 6.3 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-150728"/>
+<id>urn:bug-hou:CVE-2026-150728</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Session files handler leaks path existence in strict mode.
+
+With session.use_strict_mode enabled, which is not the default, the files session handler checks whether a supplied session ID exists before validating its characters. A session ID that contains directory traversal sequences makes this check reach paths outside session.save_path, and the response, including whether PHP sends a new session cookie, shows whether the path exists. An unauthenticated remote attacker can thus test for the existence of files and directories accessible to PHP, provided that a known, traversable directory whose name begins with sess_ exists in the session storage location. File contents are not disclosed.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-150691 9.2 CRITICAL</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-150691"/>
+<id>urn:bug-hou:CVE-2026-150691</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;JIT memory corruption after a process is terminated during a compilation.
+
+While the OPcache JIT compiles a function or a trace at run time, it stores pointers to memory of the compiling process in shared memory. If that process is terminated before the compilation finishes, other PHP processes sharing the OPcache instance, as with PHP-FPM or the Apache module, use the stale pointers in their own compilations. They crash until PHP is restarted, or corrupt memory, which may allow remote code execution. The JIT has to be enabled, which is not the default, and an attacker cannot cause the termination directly. It can follow from an unrelated crash on a threaded server or from request_terminate_timeout in PHP-FPM.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-150690 6.3 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-150690"/>
+<id>urn:bug-hou:CVE-2026-150690</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;OPcache shared cache type confusion can crash PHP workers.
+
+OPcache lets processes or threads read its shared script cache while another one adds or changes an entry. A new entry can become visible before all its fields are set, and the data pointer of a changed entry and the flag describing it are updated separately, so a reader can treat an entry as a compiled script and access invalid memory. An unauthenticated remote attacker can increase the chance of a worker crash by sending concurrent requests while previously uncached scripts are loaded, for example during a deployment. An invalid alias chain can make further requests fail until the cache is cleared.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-150630 9.2 CRITICAL</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-150630"/>
+<id>urn:bug-hou:CVE-2026-150630</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;PHP Apache module memory corruption after an included script is aborted.
+
+PHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal error, an exceeded execution time limit or, unless ignore_user_abort is enabled, a closed client connection. The aborted include leaves shared variables and the VM stack in an invalid state, so the including script can access freed values or write out of bounds. A remote attacker who can abort such an include may crash the worker, disclose process memory or execute arbitrary code with the privileges of the Apache worker. PHP-FPM and PHP-CGI are not affected.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-150387 5.3 MEDIUM</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-150387"/>
+<id>urn:bug-hou:CVE-2026-150387</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;PHP-FPM sample status page XSS via status values inserted as HTML.
+
+The sample status page installed with PHP-FPM (status.html) inserts the values of the JSON status response into the page as HTML. An unauthenticated remote attacker can place markup in a worker's scoreboard entry, for example through the query string of an ordinary request to any PHP script of the pool, and it runs as JavaScript in the browser of an operator who later loads status data in that page. The status endpoint has to be enabled and the operator has to serve the page, which is not done by default. The script can read the status data and, on an origin shared with an application, act with the operator's session.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-150185 8.7 HIGH</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-150185"/>
+<id>urn:bug-hou:CVE-2026-150185</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Stale multibyte state in shell escaping can hang requests on ZTS builds.
+
+On thread-safe (ZTS) builds, escapeshellarg() and escapeshellcmd() keep the multibyte conversion state of the worker thread between calls and requests. An argument that ends in an incomplete multibyte character, escaped after the application selected a multibyte locale such as GBK, GB18030, Big5 or Shift_JIS with setlocale(), leaves that state pending. Once the locale is restored at the end of the request, the next call to either function on the same thread can hang. An attacker who controls such an argument can hang the worker threads one by one until the server is restarted. Non-thread-safe builds with glibc are not affected.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2026-128988 9.2 CRITICAL</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-128988"/>
+<id>urn:bug-hou:CVE-2026-128988</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Shell escaping bypass with legacy charsets can lead to command injection.
+
+escapeshellcmd(), escapeshellarg() and the escaping of the fifth argument of mail() copy the bytes of a multibyte character, as determined by the LC_CTYPE locale, without checking them for shell metacharacters, and assume that the shell uses the same charset. With a charset whose trail bytes include ASCII, such as GBK, GB18030, Big5 or Shift_JIS, selected with setlocale(), inherited by a locale-aware /bin/sh such as bash, or used as a double-byte Windows ANSI code page, a metacharacter or the closing quote can remain unescaped. An attacker who controls data escaped this way for a shell command can execute arbitrary commands with the privileges of the PHP process.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: CVE-2024-8928 8.7 HIGH</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2024-8928"/>
+<id>urn:bug-hou:CVE-2024-8928</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;Temporary files left behind by aborted requests can fill the disk.
+
+PHP stores uploaded files and buffered request bodies in temporary files before the script starts. The CGI, FPM and LiteSpeed SAPIs skip request shutdown when request startup fails, for example when parsing a multipart request exceeds memory_limit after its file parts have been written, so these files are never removed. An unauthenticated remote attacker can repeat such a request and exhaust disk space or inodes in the upload or system temporary directory. Uploads require file_uploads, which is enabled by default. Temporary files are also left behind when the hard timeout or the hard memory limit terminates the PHP process.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要対応] PHP: Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels (CRITICAL) ⚠KEV</title>
 <link href="https://github.com/advisories/GHSA-rxxp-22w8-2353"/>
@@ -229,131 +415,5 @@
 <id>urn:bug-hou:GHSA-5xc4-gpwg-p8wq</id>
 <updated>2026-12-04T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。Bladeのキャッシュ時にMarkdownの安全な変換が効かない&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142626&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-559m-v249-7qw2"/>
-<id>urn:bug-hou:GHSA-559m-v249-7qw2</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。TrustProxiesのForge/Vapor自動判定でIPを偽れる&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142635&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: symbiote/silverstripe-advancedworkflow allows server-side code execution through Notify Users email templates (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-32cf-mp5x-gv7j"/>
-<id>urn:bug-hou:GHSA-32cf-mp5x-gv7j</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; advancedworkflowの通知メールテンプレートでコード実行できるHIGH&lt;br&gt;→ 6.4.6 / 7.2.4 以降に更新&lt;/p&gt;&lt;p&gt;symbiote/silverstripe-advancedworkflow &amp;lt; 6.4.6 → 6.4.6, symbiote/silverstripe-advancedworkflow &amp;gt;= 7.0.0-alpha1, &amp;lt; 7.2.4 → 7.2.4&lt;/p&gt;&lt;p&gt;CVE-2026-88990&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: TYPO3 CMS backend exposes restricted page information through the localization wizard (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-x5pg-547h-6r2p"/>
-<id>urn:bug-hou:GHSA-x5pg-547h-6r2p</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; TYPO3の翻訳ウィザードで制限されたページ情報が見える。MEDIUM&lt;br&gt;→ typo3/cms-backendを13.4.35 / 14.3.7に更新（10〜12系は修正版の記載なし）&lt;/p&gt;&lt;p&gt;typo3/cms-backend &amp;gt;= 10.0.0, &amp;lt;= 10.4.37, typo3/cms-backend &amp;gt;= 11.0.0, &amp;lt;= 11.5.41, typo3/cms-backend &amp;gt;= 12.0.0, &amp;lt;= 12.4.45, typo3/cms-backend &amp;gt;= 13.0.0, &amp;lt; 13.4.35 → 13.4.35, typo3/cms-backend &amp;gt;= 14.0.0, &amp;lt; 14.3.7 → 14.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-77132&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-v7c9-gjc9-fv7g"/>
-<id>urn:bug-hou:GHSA-v7c9-gjc9-fv7g</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; TastyIgniterの決済拡張で偽のWebhookにより未払い注文が通る。利用者の少ないパッケージのHIGH&lt;br&gt;→ ti-ext-payregisterの4.3.1未満が影響。修正版の記載はないので配布元を確認&lt;/p&gt;&lt;p&gt;tastyigniter/ti-ext-payregister &amp;gt;= 4.0.0, &amp;lt; 4.1.2 → 4.1.2&lt;/p&gt;&lt;p&gt;CVE-2026-69180&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Laravel: Empty array key validation bypass (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-cq3g-fj94-c8p3"/>
-<id>urn:bug-hou:GHSA-cq3g-fj94-c8p3</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Laravelで空の配列キーにより入力チェックをすり抜ける。MEDIUM&lt;br&gt;→ laravel/frameworkを13.43.0 / 12.73.0に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142611&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-8jw7-8qw5-gqr3"/>
-<id>urn:bug-hou:GHSA-8jw7-8qw5-gqr3</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; TYPO3のLowlevelでSchedulerを通じて許可のない設定変更ができる。HIGH&lt;br&gt;→ typo3/cms-lowlevelを14.3.7に更新&lt;/p&gt;&lt;p&gt;typo3/cms-lowlevel &amp;gt;= 14.2.0, &amp;lt; 14.3.7 → 14.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-85400&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: Laravel: Denial of service via crafted JSON request body (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-8h64-cpq2-9h2g"/>
-<id>urn:bug-hou:GHSA-8h64-cpq2-9h2g</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Laravelで細工したJSONの送信によりサービス停止。HIGHだがCRITICALではない&lt;br&gt;→ laravel/frameworkを13.38.0 / 12.74.0に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.38.0 → 13.38.0, laravel/framework &amp;lt; 12.74.0 → 12.74.0&lt;/p&gt;&lt;p&gt;CVE-2026-142612&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-xqw3-x93m-887x"/>
-<id>urn:bug-hou:GHSA-xqw3-x93m-887x</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Symfonyのルーティングでホストの置き換えがパスに掛かり、パスでの制限をすり抜け。MEDIUM&lt;br&gt;→ symfony/routing 5.4.56/6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/routing &amp;lt; 5.4.56 → 5.4.56, symfony/routing &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/routing &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/routing &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-118516&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for CVE-2026-48761 (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-wm2w-4mgj-vw33"/>
-<id>urn:bug-hou:GHSA-wm2w-4mgj-vw33</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; SymfonyのHtmlSanitizerでmeta refreshの判定漏れ。以前の修正漏れ。MEDIUM&lt;br&gt;→ symfony/html-sanitizer 6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/html-sanitizer &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/html-sanitizer &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/html-sanitizer &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-121373&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request (LOW)</title>
-<link href="https://github.com/advisories/GHSA-wg5q-m2ww-f3c9"/>
-<id>urn:bug-hou:GHSA-wg5q-m2ww-f3c9</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Symfonyのインラインフラグメントで転送ヘッダーからURLのホストを変えられる。LOW&lt;br&gt;→ symfony/http-kernel 5.4.56/6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/http-kernel &amp;lt; 5.4.56 → 5.4.56, symfony/http-kernel &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/http-kernel &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/http-kernel &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-123339&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass (LOW)</title>
-<link href="https://github.com/advisories/GHSA-q8jq-xrf4-v5j8"/>
-<id>urn:bug-hou:GHSA-q8jq-xrf4-v5j8</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; SymfonyのHtmlSanitizerでsrcsetの許可リストをすり抜け。LOW&lt;br&gt;→ symfony/html-sanitizer 6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/html-sanitizer &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/html-sanitizer &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/html-sanitizer &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-121949&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-hqp2-7rr8-hf26"/>
-<id>urn:bug-hou:GHSA-hqp2-7rr8-hf26</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; SymfonyのObjectNormalizerでドット区切りのキーから#[Ignore]をすり抜け。MEDIUM&lt;br&gt;→ symfony/serializer 5.4.56/6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/serializer &amp;lt; 5.4.56 → 5.4.56, symfony/serializer &amp;gt;= 6.4.9, &amp;lt; 6.4.50 → 6.4.50, symfony/serializer &amp;gt;= 7.0.9, &amp;lt; 7.1.0 → 7.1.0, symfony/serializer &amp;gt;= 7.1.2, &amp;lt; 7.4.23 → 7.4.23, symfony/serializer &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.4.9, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.9, &amp;lt; 7.1.0 → 7.1.0, symfony/symfony &amp;gt;= 7.1.2, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-122053&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server File (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-h38r-xrmh-cwhr"/>
-<id>urn:bug-hou:GHSA-h38r-xrmh-cwhr</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; SymfonyのSerializerで、送られたデータからサーバー上の任意のファイルをアップロード扱いにされる。HIGH&lt;br&gt;→ symfony/serializer 5.4.56/6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/serializer &amp;lt; 5.4.56 → 5.4.56, symfony/serializer &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/serializer &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/serializer &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-118515&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-gq53-v8w2-gjhj"/>
-<id>urn:bug-hou:GHSA-gq53-v8w2-gjhj</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; SymfonyのScopingHttpClientが既定スコープの認証情報を別の宛先に送る。HIGH&lt;br&gt;→ symfony/http-client 5.4.56/6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/http-client &amp;lt; 5.4.56 → 5.4.56, symfony/http-client &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/http-client &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/http-client &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-121971&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Symfony: NoPrivateNetworkHttpClient Does Not Pin the Checked IP of Cached Hosts, Letting DNS Rebinding Enumerate Internal Ports: Incomplete Fix for CVE-2024-50342 (LOW)</title>
-<link href="https://github.com/advisories/GHSA-c7hm-wqwp-f9v8"/>
-<id>urn:bug-hou:GHSA-c7hm-wqwp-f9v8</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; SymfonyのNoPrivateNetworkHttpClientがDNSリバインディングで内部を探られる。LOW&lt;br&gt;→ symfony/http-client 5.4.56/6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/http-client &amp;lt; 5.4.56 → 5.4.56, symfony/http-client &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/http-client &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/http-client &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-123119&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Authority: Incomplete Fix for CVE-2026-45066 (LOW)</title>
-<link href="https://github.com/advisories/GHSA-c76g-9c4c-gxrw"/>
-<id>urn:bug-hou:GHSA-c76g-9c4c-gxrw</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; SymfonyのHtmlSanitizerで許可ホストの制限をすり抜け。以前の修正漏れ。LOW&lt;br&gt;→ symfony/html-sanitizer 6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/html-sanitizer &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/html-sanitizer &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/html-sanitizer &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-118517&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers (LOW)</title>
-<link href="https://github.com/advisories/GHSA-8f57-m8wj-x65w"/>
-<id>urn:bug-hou:GHSA-8f57-m8wj-x65w</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Symfonyのプログラムからのログインでユーザーチェッカーの事後確認が飛ばされる。LOW&lt;br&gt;→ symfony/security-http 5.4.56/6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/security-http &amp;lt; 5.4.56 → 5.4.56, symfony/security-http &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/security-http &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/security-http &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-123746&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-5w3m-mfwg-9f8r"/>
-<id>urn:bug-hou:GHSA-5w3m-mfwg-9f8r</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; SymfonyのX509認証で証明書のDNを読み違える。X509認証を使う場合のみ。HIGH&lt;br&gt;→ symfony/security-http 5.4.56/6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/security-http &amp;lt; 5.4.56 → 5.4.56, symfony/security-http &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/security-http &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/security-http &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-118513&lt;/p&gt;</content>
 </entry>
 </feed>
