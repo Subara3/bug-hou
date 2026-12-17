@@ -1,5 +1,29 @@
 [
  {
+  "id": "https://www.jpcert.or.jp/at/2026/at260040.html",
+  "org": "JPCERT/CC",
+  "title": "Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起",
+  "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
+  "date": "2026-12-17",
+  "updated": false,
+  "cves": [
+   "CVE-2026-131524"
+  ],
+  "first": "2026-12-17"
+ },
+ {
+  "id": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
+  "org": "IPA",
+  "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
+  "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
+  "date": "2026-12-17",
+  "updated": false,
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "first": "2026-12-17"
+ },
+ {
   "id": "https://www.jpcert.or.jp/at/2026/at260039.html",
   "org": "JPCERT/CC",
   "title": ".NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起",
