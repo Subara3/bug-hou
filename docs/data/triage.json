@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T00:46:34Z",
+ "updated_at": "2026-12-17T06:46:43Z",
  "items": {
   "CVE-2025-1218": {
    "level": "watch",
@@ -1948,13 +1948,6 @@
    "kev": false,
    "at": "2026-12-02"
   },
-  "GHSA-f8rf-rcrx-h6r9": {
-   "level": "check",
-   "reason": "Jupyter MCP ServerでHostヘッダーの偽装により以前の修正をすり抜けるCRITICAL",
-   "todo": "jupyter-mcp-serverを2.1.3に更新",
-   "kev": false,
-   "at": "2026-12-01"
-  },
   "GHSA-fcw5-h6vw-hqqh": {
    "level": "watch",
    "reason": "MEDIUM。--webhook利用時、細工したURLでGitHubトークンが漏れる",
@@ -2497,6 +2490,15 @@
    "todo": "使っていれば7.12.0に更新",
    "kev": false,
    "at": "2026-11-20"
+  },
+  "GHSA-qc22-rmgc-vg94": {
+   "level": "action",
+   "reason": "MONAILabelのアップロードでパストラバーサル、任意のファイルを書ける。KEV掲載",
+   "todo": "monailabelを0.8.6以降に上げる",
+   "kev": true,
+   "at": "2026-12-17",
+   "urgency": "now",
+   "comment": "MONAILabelを外に公開しているなら、更新するまで今すぐ止めたほうがいい"
   },
   "GHSA-qchf-7rv9-8wmm": {
    "level": "watch",
