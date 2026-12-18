@@ -7,10 +7,10 @@
 <updated>2026-12-18T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>composer: baserCMS Admin API SQL injection via unvalidated query conditions (HIGH)</title>
+<title>[要確認] composer: baserCMS Admin API SQL injection via unvalidated query conditions (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-w8m6-r35w-9xrq"/>
 <id>urn:bug-hou:GHSA-w8m6-r35w-9xrq</id>
 <updated>2026-12-18T00:00:00Z</updated>
-<content type="html">&lt;p&gt;baserproject/basercms &amp;gt;= 5.0.0, &amp;lt;= 5.2.9 → 5.2.10&lt;/p&gt;&lt;p&gt;CVE-2026-59872&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; baserCMSの管理APIでSQLインジェクション。HIGHだが利用者の多いパッケージではない&lt;br&gt;→ baserCMSを使っているなら5.2.10に更新&lt;/p&gt;&lt;p&gt;baserproject/basercms &amp;gt;= 5.0.0, &amp;lt;= 5.2.9 → 5.2.10&lt;/p&gt;&lt;p&gt;CVE-2026-59872&lt;/p&gt;</content>
 </entry>
 </feed>
