@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-17T06:46:43Z",
+ "updated_at": "2026-12-18T00:47:09Z",
  "items": {
+  "CVE-2024-8928": {
+   "level": "action",
+   "reason": "PHP本体。ログインなしで一時ファイルを残させてディスクを埋められる。HIGH",
+   "todo": "8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18",
+   "urgency": "later",
+   "comment": "データ上は手が空いたらでいいが、アップロードを受けるサイトなら次の更新で早めに"
+  },
   "CVE-2025-1218": {
    "level": "watch",
    "reason": "悪意あるMySQLサーバー接続時の境界外読み。MEDIUM",
@@ -301,6 +310,13 @@
    "kev": false,
    "at": "2026-12-11"
   },
+  "CVE-2026-128988": {
+   "level": "check",
+   "reason": "Shift_JISやGBKなどのロケールでシェル用エスケープがすり抜ける。該当設定時のみ",
+   "todo": "ロケール設定を確認し、8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
+  },
   "CVE-2026-129182": {
    "level": "check",
    "reason": "ディレクトリごとの設定や.user.iniで特定の項目を変えている場合だけ影響",
@@ -553,6 +569,97 @@
    "todo": "",
    "kev": false,
    "at": "2026-12-12"
+  },
+  "CVE-2026-150185": {
+   "level": "check",
+   "reason": "スレッド版(ZTS)でマルチバイトロケール時、シェル用エスケープで処理が止まる",
+   "todo": "ZTS版とsetlocaleの利用を確認し、8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
+  },
+  "CVE-2026-150387": {
+   "level": "watch",
+   "reason": "PHP-FPMの見本ステータス画面のXSS。既定では無効。MEDIUM",
+   "todo": "status.htmlを公開していないか確認",
+   "kev": false,
+   "at": "2026-12-18"
+  },
+  "CVE-2026-150630": {
+   "level": "check",
+   "reason": "Apacheモジュール版でvirtual()やSSIの読み込みが中断されるとメモリ破損",
+   "todo": "virtual()/SSIの利用を確認し、8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
+  },
+  "CVE-2026-150690": {
+   "level": "watch",
+   "reason": "OPcacheの共有キャッシュの競合でワーカーが落ちることがある。MEDIUM",
+   "todo": "8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
+  },
+  "CVE-2026-150691": {
+   "level": "check",
+   "reason": "OPcache JITを有効にしている場合のみ。既定では無効",
+   "todo": "JITの設定を確認し、8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
+  },
+  "CVE-2026-150728": {
+   "level": "watch",
+   "reason": "セッションのstrictモード時にファイルの有無が分かる。中身は漏れない。MEDIUM",
+   "todo": "8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
+  },
+  "CVE-2026-150739": {
+   "level": "check",
+   "reason": "getTransitions()に外からの値を渡すアプリだけCPUを使い切られる",
+   "todo": "使い方を確認し、8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
+  },
+  "CVE-2026-151055": {
+   "level": "watch",
+   "reason": "SOAP拡張で細工したWSDLを読むと落ちる。MEDIUM",
+   "todo": "8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
+  },
+  "CVE-2026-151056": {
+   "level": "watch",
+   "reason": "SOAP拡張で細工したWSDLを読むと落ちる。MEDIUM",
+   "todo": "8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
+  },
+  "CVE-2026-151070": {
+   "level": "check",
+   "reason": "MySQL接続の文字コードがgb18030のときだけSQLインジェクション",
+   "todo": "接続の文字コードを確認し、8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
+  },
+  "CVE-2026-151083": {
+   "level": "watch",
+   "reason": "悪意あるMySQLサーバー接続時にメモリが少し読まれる。MEDIUM",
+   "todo": "8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
+  },
+  "CVE-2026-151112": {
+   "level": "watch",
+   "reason": "悪意あるFirebirdサーバー接続時に古いメモリが返る。MEDIUM",
+   "todo": "8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
+  },
+  "CVE-2026-151113": {
+   "level": "check",
+   "reason": "Apacheモジュール版でErrorDocumentをPHPで処理しているとき解放後使用",
+   "todo": "ErrorDocument設定を確認し、8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
   },
   "CVE-2026-15176": {
    "level": "check",
@@ -1461,13 +1568,6 @@
    "kev": false,
    "at": "2026-11-26"
   },
-  "GHSA-828w-6qgx-3rcf": {
-   "level": "watch",
-   "reason": "Filament Curatorの検索で別テナントのメディア情報が見える。MEDIUM",
-   "todo": "使っているなら5.1.1 / 4.1.1 / 3.7.8 に更新",
-   "kev": false,
-   "at": "2026-11-18"
-  },
   "GHSA-8294-qrgq-r2pw": {
    "level": "check",
    "reason": "Convex Authでパスワードの試行回数制限をすり抜けられる。利用者は限られる",
@@ -1600,13 +1700,6 @@
    "todo": "5.0.11 / 5.1.2 以降に更新",
    "kev": false,
    "at": "2026-12-09"
-  },
-  "GHSA-8vm9-f75m-5h2m": {
-   "level": "watch",
-   "reason": "Filament CuratorでSVGアップロードによる保存型XSS。MEDIUM",
-   "todo": "使っているなら5.1.2 / 4.1.2 / 3.7.9 に更新",
-   "kev": false,
-   "at": "2026-11-18"
   },
   "GHSA-8xch-674f-grqr": {
    "level": "check",
@@ -1989,6 +2082,13 @@
    "todo": "llm-council-coreを0.39.0に更新",
    "kev": false,
    "at": "2026-12-08"
+  },
+  "GHSA-fr98-mjq9-7jmj": {
+   "level": "watch",
+   "reason": "AVideoのエンコーダーURL取得でSSRF。MEDIUM",
+   "todo": "wwbn/avideoを29.1.0以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
   },
   "GHSA-fv38-chg5-6pg2": {
    "level": "check",
@@ -2558,6 +2658,15 @@
    "kev": false,
    "at": "2026-12-08"
   },
+  "GHSA-qqvx-wc6h-6prm": {
+   "level": "action",
+   "reason": "KEV掲載。Drupal本体のインストーラー経由でサイトを乗っ取られる",
+   "todo": "drupal/coreを10.6.23/11.3.23/11.4.14以降に更新",
+   "kev": true,
+   "at": "2026-12-18",
+   "urgency": "now",
+   "comment": "Drupalを外に公開しているなら今すぐ更新を。できないなら止めたほうがいい"
+  },
   "GHSA-qvr7-q37g-v896": {
    "level": "check",
    "reason": "HIGH。Cross-Origin Opener Policyが設定されていない",
@@ -2607,13 +2716,6 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-r7hw-jx6r-756g": {
-   "level": "check",
-   "reason": "simplesamlphp/saml2でHTTP-Artifactの署名確認をすり抜けられる。以前の修正が不十分だった",
-   "todo": "6.2.4以降、7系は7.0.0-rc2以降に更新",
-   "kev": false,
-   "at": "2026-11-18"
-  },
   "GHSA-r9qp-pqx5-8369": {
    "level": "check",
    "reason": "Contaoの管理者でない利用者が自分を管理者相当にできる。ログインが必要",
@@ -2634,6 +2736,13 @@
    "todo": "tastyigniter/coreを4.4.4に更新",
    "kev": false,
    "at": "2026-12-01"
+  },
+  "GHSA-rhpm-4qpj-gpx6": {
+   "level": "watch",
+   "reason": "GrabyのHTML無害化が効かず保存型XSS。MEDIUM",
+   "todo": "j0k3r/grabyを2.5.2以降に更新",
+   "kev": false,
+   "at": "2026-12-18"
   },
   "GHSA-rj59-9f77-mvg5": {
    "level": "check",
