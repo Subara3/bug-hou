@@ -38,6 +38,25 @@
   ]
  },
  {
+  "id": "GHSA-w8m6-r35w-9xrq",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-59872",
+  "summary": "baserCMS Admin API SQL injection via unvalidated query conditions",
+  "severity": "HIGH",
+  "score": 8.6,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-17",
+  "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
+  "kev": false,
+  "packages": [
+   {
+    "name": "baserproject/basercms",
+    "range": ">= 5.0.0, <= 5.2.9",
+    "fixed": "5.2.10"
+   }
+  ]
+ },
+ {
   "id": "GHSA-p4f5-76q4-ffq7",
   "ecosystem": "npm",
   "cve": "CVE-2026-140097",

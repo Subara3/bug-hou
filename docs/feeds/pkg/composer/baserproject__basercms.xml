@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜baserproject/basercms（composer）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/composer/baserproject__basercms.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/composer/baserproject__basercms.xml</id>
+<updated>2026-12-18T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>composer: baserCMS Admin API SQL injection via unvalidated query conditions (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-w8m6-r35w-9xrq"/>
+<id>urn:bug-hou:GHSA-w8m6-r35w-9xrq</id>
+<updated>2026-12-18T00:00:00Z</updated>
+<content type="html">&lt;p&gt;baserproject/basercms &amp;gt;= 5.0.0, &amp;lt;= 5.2.9 → 5.2.10&lt;/p&gt;&lt;p&gt;CVE-2026-59872&lt;/p&gt;</content>
+</entry>
+</feed>

@@ -169,7 +169,7 @@
   {
    "id": "CVE-2026-128988",
    "published": "2026-12-17",
-   "modified": "2026-12-17",
+   "modified": "2026-12-18",
    "status": "Awaiting Analysis",
    "score": 9.2,
    "severity": "CRITICAL",
@@ -221,7 +221,7 @@
   {
    "id": "CVE-2026-150630",
    "published": "2026-12-17",
-   "modified": "2026-12-17",
+   "modified": "2026-12-18",
    "status": "Awaiting Analysis",
    "score": 9.2,
    "severity": "CRITICAL",
@@ -257,7 +257,7 @@
   {
    "id": "CVE-2026-150691",
    "published": "2026-12-17",
-   "modified": "2026-12-17",
+   "modified": "2026-12-18",
    "status": "Awaiting Analysis",
    "score": 9.2,
    "severity": "CRITICAL",
@@ -345,7 +345,7 @@
   {
    "id": "CVE-2026-151070",
    "published": "2026-12-17",
-   "modified": "2026-12-17",
+   "modified": "2026-12-18",
    "status": "Awaiting Analysis",
    "score": 9.3,
    "severity": "CRITICAL",
@@ -399,7 +399,7 @@
   {
    "id": "CVE-2026-151113",
    "published": "2026-12-17",
-   "modified": "2026-12-17",
+   "modified": "2026-12-18",
    "status": "Awaiting Analysis",
    "score": 9.2,
    "severity": "CRITICAL",
@@ -1220,6 +1220,26 @@
   }
  ],
  "ghsa": [
+  {
+   "id": "GHSA-w8m6-r35w-9xrq",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-59872",
+   "summary": "baserCMS Admin API SQL injection via unvalidated query conditions",
+   "severity": "HIGH",
+   "score": 8.6,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-17",
+   "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
+   "kev": false,
+   "packages": [
+    {
+     "name": "baserproject/basercms",
+     "range": ">= 5.0.0, <= 5.2.9",
+     "fixed": "5.2.10"
+    }
+   ],
+   "first_seen": "2026-12-18"
+  },
   {
    "id": "GHSA-fr98-mjq9-7jmj",
    "ecosystem": "composer",
@@ -3904,26 +3924,6 @@
     }
    ],
    "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-82w8-65qw-gch6",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-71481",
-   "summary": "ALTCHA PHP: verifySolution bypasses HMAC signature check when challenge signature is absent",
-   "severity": "HIGH",
-   "score": 7.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
-   "published": "2026-11-18",
-   "url": "https://github.com/advisories/GHSA-82w8-65qw-gch6",
-   "kev": false,
-   "packages": [
-    {
-     "name": "altcha-org/altcha",
-     "range": ">= 2.0.0, < 2.0.3",
-     "fixed": "2.0.3"
-    }
-   ],
-   "first_seen": "2026-11-19"
   }
  ],
  "eol": {
@@ -4021,6 +4021,16 @@
   }
  ],
  "alerts": [
+  {
+   "id": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
+   "org": "IPA",
+   "title": "PHPの脆弱性対策について（2026年12月）",
+   "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
+   "date": "2026-12-18",
+   "updated": false,
+   "cves": [],
+   "first": "2026-12-18"
+  },
   {
    "id": "https://www.jpcert.or.jp/at/2026/at260033.html",
    "org": "JPCERT/CC",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T22:08:55Z",
+ "updated_at": "2026-12-18T05:27:51Z",
  "items": {
   "CVE-2024-8928": {
    "u": "later",
@@ -2446,17 +2446,6 @@
    "imp": "total",
    "imp_src": "CVSS"
   },
-  "GHSA-82w8-65qw-gch6": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0028,
-   "pct": 0.2187
-  },
   "GHSA-82ww-mx23-fmq6": {
    "u": "later",
    "exp": "none",
@@ -4453,6 +4442,15 @@
    "imp_src": "CISA",
    "epss": 0.004,
    "pct": 0.3669
+  },
+  "GHSA-w8m6-r35w-9xrq": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "",
+   "auto": "no",
+   "auto_src": "CVSS",
+   "imp": "total",
+   "imp_src": "CVSS"
   },
   "GHSA-wc4h-jrwv-c2rx": {
    "u": "later",
