@@ -7,11 +7,29 @@
 <updated>2026-12-17T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
+<title>[要対応] PHP: Drupal core allows site takeover via the installer in unusual or incomplete install states (HIGH) ⚠KEV</title>
+<link href="https://github.com/advisories/GHSA-qqvx-wc6h-6prm"/>
+<id>urn:bug-hou:GHSA-qqvx-wc6h-6prm</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; KEV掲載。Drupal本体のインストーラー経由でサイトを乗っ取られる&lt;br&gt;→ drupal/coreを10.6.23/11.3.23/11.4.14以降に更新&lt;/p&gt;&lt;p&gt;drupal/core &amp;lt; 10.6.23 → 10.6.23, drupal/core &amp;gt;= 11.0.0-alpha1, &amp;lt; 11.3.23 → 11.3.23, drupal/core &amp;gt;= 11.4.0-beta1, &amp;lt; 11.4.14 → 11.4.14, drupal/core &amp;gt;= 11.5.0-beta1, &amp;lt; 11.5.0-rc1 → 11.5.0-rc1, drupal/core &amp;gt;= 12.0.0-alpha1, &amp;lt; 12.0.0-rc1 → 12.0.0-rc1&lt;/p&gt;&lt;p&gt;CVE-2026-136716&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>[要対応] Python: MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write (CRITICAL) ⚠KEV</title>
 <link href="https://github.com/advisories/GHSA-qc22-rmgc-vg94"/>
 <id>urn:bug-hou:GHSA-qc22-rmgc-vg94</id>
 <updated>2026-12-17T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; MONAILabelのアップロードでパストラバーサル、任意のファイルを書ける。KEV掲載&lt;br&gt;→ monailabelを0.8.6以降に上げる&lt;/p&gt;&lt;p&gt;monailabel &amp;lt; 0.8.6 → 0.8.6&lt;/p&gt;&lt;p&gt;CVE-2026-133968&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>[要対応] PHP: CVE-2024-8928 8.7 HIGH</title>
+<link href="https://nvd.nist.gov/vuln/detail/CVE-2024-8928"/>
+<id>urn:bug-hou:CVE-2024-8928</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; PHP本体。ログインなしで一時ファイルを残させてディスクを埋められる。HIGH&lt;br&gt;→ 8.2.37/8.3.38/8.4.29/8.5.14/8.6.1以降に更新&lt;/p&gt;&lt;p&gt;Temporary files left behind by aborted requests can fill the disk.
+
+PHP stores uploaded files and buffered request bodies in temporary files before the script starts. The CGI, FPM and LiteSpeed SAPIs skip request shutdown when request startup fails, for example when parsing a multipart request exceeds memory_limit after its file parts have been written, so these files are never removed. An unauthenticated remote attacker can repeat such a request and exhaust disk space or inodes in the upload or system temporary directory. Uploads require file_uploads, which is enabled by default. Temporary files are also left behind when the hard timeout or the hard memory limit terminates the PHP process.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要対応] PHP: Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels (CRITICAL) ⚠KEV</title>

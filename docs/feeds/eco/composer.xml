@@ -7,25 +7,25 @@
 <updated>2026-12-17T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>PHP: Graby: Stored cross-site scripting via ineffective HTML sanitization (MEDIUM)</title>
+<title>[様子見] PHP: Graby: Stored cross-site scripting via ineffective HTML sanitization (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-rhpm-4qpj-gpx6"/>
 <id>urn:bug-hou:GHSA-rhpm-4qpj-gpx6</id>
 <updated>2026-12-17T00:00:00Z</updated>
-<content type="html">&lt;p&gt;j0k3r/graby &amp;lt; 2.5.2 → 2.5.2&lt;/p&gt;&lt;p&gt;GHSA-rhpm-4qpj-gpx6&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; GrabyのHTML無害化が効かず保存型XSS。MEDIUM&lt;br&gt;→ j0k3r/grabyを2.5.2以降に更新&lt;/p&gt;&lt;p&gt;j0k3r/graby &amp;lt; 2.5.2 → 2.5.2&lt;/p&gt;&lt;p&gt;GHSA-rhpm-4qpj-gpx6&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: Drupal core allows site takeover via the installer in unusual or incomplete install states (HIGH) ⚠KEV</title>
+<title>[要対応] PHP: Drupal core allows site takeover via the installer in unusual or incomplete install states (HIGH) ⚠KEV</title>
 <link href="https://github.com/advisories/GHSA-qqvx-wc6h-6prm"/>
 <id>urn:bug-hou:GHSA-qqvx-wc6h-6prm</id>
 <updated>2026-12-17T00:00:00Z</updated>
-<content type="html">&lt;p&gt;drupal/core &amp;lt; 10.6.23 → 10.6.23, drupal/core &amp;gt;= 11.0.0-alpha1, &amp;lt; 11.3.23 → 11.3.23, drupal/core &amp;gt;= 11.4.0-beta1, &amp;lt; 11.4.14 → 11.4.14, drupal/core &amp;gt;= 11.5.0-beta1, &amp;lt; 11.5.0-rc1 → 11.5.0-rc1, drupal/core &amp;gt;= 12.0.0-alpha1, &amp;lt; 12.0.0-rc1 → 12.0.0-rc1&lt;/p&gt;&lt;p&gt;CVE-2026-136716&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; KEV掲載。Drupal本体のインストーラー経由でサイトを乗っ取られる&lt;br&gt;→ drupal/coreを10.6.23/11.3.23/11.4.14以降に更新&lt;/p&gt;&lt;p&gt;drupal/core &amp;lt; 10.6.23 → 10.6.23, drupal/core &amp;gt;= 11.0.0-alpha1, &amp;lt; 11.3.23 → 11.3.23, drupal/core &amp;gt;= 11.4.0-beta1, &amp;lt; 11.4.14 → 11.4.14, drupal/core &amp;gt;= 11.5.0-beta1, &amp;lt; 11.5.0-rc1 → 11.5.0-rc1, drupal/core &amp;gt;= 12.0.0-alpha1, &amp;lt; 12.0.0-rc1 → 12.0.0-rc1&lt;/p&gt;&lt;p&gt;CVE-2026-136716&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: AVideo: SSRF in encoder URL fetch after incomplete fix (MEDIUM)</title>
+<title>[様子見] PHP: AVideo: SSRF in encoder URL fetch after incomplete fix (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-fr98-mjq9-7jmj"/>
 <id>urn:bug-hou:GHSA-fr98-mjq9-7jmj</id>
 <updated>2026-12-17T00:00:00Z</updated>
-<content type="html">&lt;p&gt;wwbn/avideo &amp;lt; 29.1.0 → 29.1.0&lt;/p&gt;&lt;p&gt;GHSA-fr98-mjq9-7jmj&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; AVideoのエンコーダーURL取得でSSRF。MEDIUM&lt;br&gt;→ wwbn/avideoを29.1.0以降に更新&lt;/p&gt;&lt;p&gt;wwbn/avideo &amp;lt; 29.1.0 → 29.1.0&lt;/p&gt;&lt;p&gt;GHSA-fr98-mjq9-7jmj&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要対応] PHP: Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels (CRITICAL) ⚠KEV</title>

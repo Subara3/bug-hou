@@ -7,11 +7,11 @@
 <updated>2026-12-17T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>composer: Drupal core allows site takeover via the installer in unusual or incomplete install states (HIGH) ⚠KEV</title>
+<title>[要対応] composer: Drupal core allows site takeover via the installer in unusual or incomplete install states (HIGH) ⚠KEV</title>
 <link href="https://github.com/advisories/GHSA-qqvx-wc6h-6prm"/>
 <id>urn:bug-hou:GHSA-qqvx-wc6h-6prm</id>
 <updated>2026-12-17T00:00:00Z</updated>
-<content type="html">&lt;p&gt;drupal/core &amp;lt; 10.6.23 → 10.6.23, drupal/core &amp;gt;= 11.0.0-alpha1, &amp;lt; 11.3.23 → 11.3.23, drupal/core &amp;gt;= 11.4.0-beta1, &amp;lt; 11.4.14 → 11.4.14, drupal/core &amp;gt;= 11.5.0-beta1, &amp;lt; 11.5.0-rc1 → 11.5.0-rc1, drupal/core &amp;gt;= 12.0.0-alpha1, &amp;lt; 12.0.0-rc1 → 12.0.0-rc1&lt;/p&gt;&lt;p&gt;CVE-2026-136716&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; KEV掲載。Drupal本体のインストーラー経由でサイトを乗っ取られる&lt;br&gt;→ drupal/coreを10.6.23/11.3.23/11.4.14以降に更新&lt;/p&gt;&lt;p&gt;drupal/core &amp;lt; 10.6.23 → 10.6.23, drupal/core &amp;gt;= 11.0.0-alpha1, &amp;lt; 11.3.23 → 11.3.23, drupal/core &amp;gt;= 11.4.0-beta1, &amp;lt; 11.4.14 → 11.4.14, drupal/core &amp;gt;= 11.5.0-beta1, &amp;lt; 11.5.0-rc1 → 11.5.0-rc1, drupal/core &amp;gt;= 12.0.0-alpha1, &amp;lt; 12.0.0-rc1 → 12.0.0-rc1&lt;/p&gt;&lt;p&gt;CVE-2026-136716&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要対応] composer: Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels (CRITICAL) ⚠KEV</title>
