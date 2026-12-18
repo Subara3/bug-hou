@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T00:47:09Z",
+ "updated_at": "2026-12-18T06:46:41Z",
  "items": {
   "CVE-2024-8928": {
    "level": "action",
@@ -1575,13 +1575,6 @@
    "kev": false,
    "at": "2026-12-15"
   },
-  "GHSA-82w8-65qw-gch6": {
-   "level": "check",
-   "reason": "ALTCHAの検証で、署名がないと署名チェックが飛ばされる",
-   "todo": "altcha-org/altchaを2.0.3に更新",
-   "kev": false,
-   "at": "2026-11-19"
-  },
   "GHSA-82ww-mx23-fmq6": {
    "level": "watch",
    "reason": "MEDIUM。--webhook利用時、細工したクローンURLでコード実行",
@@ -2885,6 +2878,13 @@
    "todo": "ti-ext-userを4.2.0、ti-theme-orangeを4.3.0に更新",
    "kev": false,
    "at": "2026-12-01"
+  },
+  "GHSA-w8m6-r35w-9xrq": {
+   "level": "check",
+   "reason": "baserCMSの管理APIでSQLインジェクション。HIGHだが利用者の多いパッケージではない",
+   "todo": "baserCMSを使っているなら5.2.10に更新",
+   "kev": false,
+   "at": "2026-12-18"
   },
   "GHSA-wc4h-jrwv-c2rx": {
    "level": "watch",
