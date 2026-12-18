@@ -1,5 +1,153 @@
 [
  {
+  "id": "GHSA-gwfx-7pfc-xg68",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-91860",
+  "summary": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+  "severity": "MEDIUM",
+  "score": 6.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-18",
+  "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
+  "kev": false,
+  "packages": [
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 23.0.0, < 23.6.14",
+    "fixed": "23.6.14"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.0.0, < 24.9.21",
+    "fixed": "24.9.21"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.10.0, < 24.10.10",
+    "fixed": "24.10.10"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.0.0, < 25.1.12",
+    "fixed": "25.1.12"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.2.0, < 25.2.7",
+    "fixed": "25.2.7"
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 24.7.0, < 24.9.21",
+    "fixed": "24.9.21"
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 24.10.0, < 24.10.10",
+    "fixed": "24.10.10"
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 25.0.0, < 25.1.12",
+    "fixed": "25.1.12"
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 25.2.0, < 25.2.7",
+    "fixed": "25.2.7"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 23.0.0, < 23.6.14",
+    "fixed": "23.6.14"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 24.0.0, < 24.9.21",
+    "fixed": "24.9.21"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 24.10.0, < 24.10.10",
+    "fixed": "24.10.10"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 25.0.0, < 25.1.12",
+    "fixed": "25.1.12"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 25.2.0, < 25.2.7",
+    "fixed": "25.2.7"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 23.0.0, < 23.6.5",
+    "fixed": "23.6.5"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 24.0.0, < 24.9.18",
+    "fixed": "24.9.18"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 24.10.0, < 24.10.5",
+    "fixed": "24.10.5"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 25.0.0, < 25.1.12",
+    "fixed": "25.1.12"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 25.2.0, < 25.2.9",
+    "fixed": "25.2.9"
+   },
+   {
+    "name": "@vaadin/component-base",
+    "range": ">= 24.7.0, < 24.9.18",
+    "fixed": "24.9.18"
+   },
+   {
+    "name": "@vaadin/component-base",
+    "range": ">= 24.10.0, < 24.10.5",
+    "fixed": "24.10.5"
+   },
+   {
+    "name": "@vaadin/component-base",
+    "range": ">= 25.0.0, < 25.1.12",
+    "fixed": "25.1.12"
+   },
+   {
+    "name": "@vaadin/component-base",
+    "range": ">= 25.2.0, < 25.2.9",
+    "fixed": "25.2.9"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-5948-5q78-cvg6",
+  "ecosystem": "pip",
+  "cve": null,
+  "summary": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+  "severity": "HIGH",
+  "score": 8.7,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+  "published": "2026-12-18",
+  "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
+  "kev": false,
+  "packages": [
+   {
+    "name": "pretalx",
+    "range": "< 2026.2.0",
+    "fixed": "2026.2.0"
+   }
+  ]
+ },
+ {
   "id": "GHSA-fr98-mjq9-7jmj",
   "ecosystem": "composer",
   "cve": null,
@@ -53,6 +201,25 @@
     "name": "baserproject/basercms",
     "range": ">= 5.0.0, <= 5.2.9",
     "fixed": "5.2.10"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-x786-6gw9-p85p",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-143945",
+  "summary": "Node.js: V8's JSON parser has a use-after-free",
+  "severity": "CRITICAL",
+  "score": 9.8,
+  "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-17",
+  "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node",
+    "range": ">= 26.0.0, < 26.15.1",
+    "fixed": "26.15.1"
    }
   ]
  },

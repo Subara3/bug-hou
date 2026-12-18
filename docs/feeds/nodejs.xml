@@ -4,8 +4,22 @@
 <link href="https://subara3.github.io/bug-hou/#nodejs"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/nodejs.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/nodejs.xml</id>
-<updated>2026-12-16T00:00:00Z</updated>
+<updated>2026-12-18T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Node.js: Node.js: V8's JSON parser has a use-after-free (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-x786-6gw9-p85p"/>
+<id>urn:bug-hou:GHSA-x786-6gw9-p85p</id>
+<updated>2026-12-18T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node &amp;gt;= 26.0.0, &amp;lt; 26.15.1 → 26.15.1&lt;/p&gt;&lt;p&gt;CVE-2026-143945&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Prototype pollution in Vaadin Charts and Component Base deep merge helpers (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-gwfx-7pfc-xg68"/>
+<id>urn:bug-hou:GHSA-gwfx-7pfc-xg68</id>
+<updated>2026-12-18T00:00:00Z</updated>
+<content type="html">&lt;p&gt;com.vaadin:vaadin &amp;gt;= 23.0.0, &amp;lt; 23.6.14 → 23.6.14, com.vaadin:vaadin &amp;gt;= 24.0.0, &amp;lt; 24.9.21 → 24.9.21, com.vaadin:vaadin &amp;gt;= 24.10.0, &amp;lt; 24.10.10 → 24.10.10, com.vaadin:vaadin &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, com.vaadin:vaadin &amp;gt;= 25.2.0, &amp;lt; 25.2.7 → 25.2.7, com.vaadin:vaadin-core &amp;gt;= 24.7.0, &amp;lt; 24.9.21 → 24.9.21, com.vaadin:vaadin-core &amp;gt;= 24.10.0, &amp;lt; 24.10.10 → 24.10.10, com.vaadin:vaadin-core &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, com.vaadin:vaadin-core &amp;gt;= 25.2.0, &amp;lt; 25.2.7 → 25.2.7, com.vaadin:vaadin-charts-flow &amp;gt;= 23.0.0, &amp;lt; 23.6.14 → 23.6.14, com.vaadin:vaadin-charts-flow &amp;gt;= 24.0.0, &amp;lt; 24.9.21 → 24.9.21, com.vaadin:vaadin-charts-flow &amp;gt;= 24.10.0, &amp;lt; 24.10.10 → 24.10.10, com.vaadin:vaadin-charts-flow &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, com.vaadin:vaadin-charts-flow &amp;gt;= 25.2.0, &amp;lt; 25.2.7 → 25.2.7, @vaadin/charts &amp;gt;= 23.0.0, &amp;lt; 23.6.5 → 23.6.5, @vaadin/charts &amp;gt;= 24.0.0, &amp;lt; 24.9.18 → 24.9.18, @vaadin/charts &amp;gt;= 24.10.0, &amp;lt; 24.10.5 → 24.10.5, @vaadin/charts &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, @vaadin/charts &amp;gt;= 25.2.0, &amp;lt; 25.2.9 → 25.2.9, @vaadin/component-base &amp;gt;= 24.7.0, &amp;lt; 24.9.18 → 24.9.18, @vaadin/component-base &amp;gt;= 24.10.0, &amp;lt; 24.10.5 → 24.10.5, @vaadin/component-base &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, @vaadin/component-base &amp;gt;= 25.2.0, &amp;lt; 25.2.9 → 25.2.9&lt;/p&gt;&lt;p&gt;CVE-2026-91860&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] Node.js: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-rfgr-cjwv-66j6"/>
@@ -341,19 +355,5 @@
 <id>urn:bug-hou:GHSA-m9x7-h9px-p447</id>
 <updated>2026-12-10T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないCircleCI MCPサーバーのコマンド注入CRITICAL&lt;br&gt;→ @circleci/mcp-server-circleci 0.16.1以降に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.16.1 → 0.16.1&lt;/p&gt;&lt;p&gt;CVE-2026-95856&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-jwj7-74jh-p5c4"/>
-<id>urn:bug-hou:GHSA-jwj7-74jh-p5c4</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないCircleCI MCPサーバーでDNSリバインディングによりツールを呼べるCRITICAL&lt;br&gt;→ @circleci/mcp-server-circleci 0.17.0以降に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.17.0 → 0.17.0&lt;/p&gt;&lt;p&gt;CVE-2026-95855&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-j3v4-xfqw-7r96"/>
-<id>urn:bug-hou:GHSA-j3v4-xfqw-7r96</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @enclave-vm/coreでNode.js 24上で繰り返し実行するとホストが落ちるHIGH&lt;br&gt;→ @enclave-vm/core 2.19.0に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129310&lt;/p&gt;</content>
 </entry>
 </feed>

@@ -52,6 +52,156 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-gwfx-7pfc-xg68",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-91860",
+   "summary": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+   "severity": "MEDIUM",
+   "score": 6.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
+   "published": "2026-12-18",
+   "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
+   "kev": false,
+   "packages": [
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 23.0.0, < 23.6.14",
+     "fixed": "23.6.14"
+    },
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 24.0.0, < 24.9.21",
+     "fixed": "24.9.21"
+    },
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 24.10.0, < 24.10.10",
+     "fixed": "24.10.10"
+    },
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 25.0.0, < 25.1.12",
+     "fixed": "25.1.12"
+    },
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 25.2.0, < 25.2.7",
+     "fixed": "25.2.7"
+    },
+    {
+     "name": "com.vaadin:vaadin-core",
+     "range": ">= 24.7.0, < 24.9.21",
+     "fixed": "24.9.21"
+    },
+    {
+     "name": "com.vaadin:vaadin-core",
+     "range": ">= 24.10.0, < 24.10.10",
+     "fixed": "24.10.10"
+    },
+    {
+     "name": "com.vaadin:vaadin-core",
+     "range": ">= 25.0.0, < 25.1.12",
+     "fixed": "25.1.12"
+    },
+    {
+     "name": "com.vaadin:vaadin-core",
+     "range": ">= 25.2.0, < 25.2.7",
+     "fixed": "25.2.7"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 23.0.0, < 23.6.14",
+     "fixed": "23.6.14"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 24.0.0, < 24.9.21",
+     "fixed": "24.9.21"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 24.10.0, < 24.10.10",
+     "fixed": "24.10.10"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 25.0.0, < 25.1.12",
+     "fixed": "25.1.12"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 25.2.0, < 25.2.7",
+     "fixed": "25.2.7"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 23.0.0, < 23.6.5",
+     "fixed": "23.6.5"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 24.0.0, < 24.9.18",
+     "fixed": "24.9.18"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 24.10.0, < 24.10.5",
+     "fixed": "24.10.5"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 25.0.0, < 25.1.12",
+     "fixed": "25.1.12"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 25.2.0, < 25.2.9",
+     "fixed": "25.2.9"
+    },
+    {
+     "name": "@vaadin/component-base",
+     "range": ">= 24.7.0, < 24.9.18",
+     "fixed": "24.9.18"
+    },
+    {
+     "name": "@vaadin/component-base",
+     "range": ">= 24.10.0, < 24.10.5",
+     "fixed": "24.10.5"
+    },
+    {
+     "name": "@vaadin/component-base",
+     "range": ">= 25.0.0, < 25.1.12",
+     "fixed": "25.1.12"
+    },
+    {
+     "name": "@vaadin/component-base",
+     "range": ">= 25.2.0, < 25.2.9",
+     "fixed": "25.2.9"
+    }
+   ],
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "GHSA-x786-6gw9-p85p",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-143945",
+   "summary": "Node.js: V8's JSON parser has a use-after-free",
+   "severity": "CRITICAL",
+   "score": 9.8,
+   "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-12-17",
+   "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
+   "kev": false,
+   "packages": [
+    {
+     "name": "node",
+     "range": ">= 26.0.0, < 26.15.1",
+     "fixed": "26.15.1"
+    }
+   ],
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "GHSA-p4f5-76q4-ffq7",
    "ecosystem": "npm",
    "cve": "CVE-2026-140097",
@@ -2452,46 +2602,6 @@
      "name": "engine.io",
      "range": "< 6.6.13",
      "fixed": "6.6.13"
-    }
-   ],
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "GHSA-3924-r96c-gp9w",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-141514",
-   "summary": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
-   "severity": "LOW",
-   "score": 3.7,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-3924-r96c-gp9w",
-   "kev": false,
-   "packages": [
-    {
-     "name": "minimatch",
-     "range": ">= 11.0.6, <= 11.0.9",
-     "fixed": "11.0.10"
-    }
-   ],
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "GHSA-c6wh-w8c3-cv3g",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-144291",
-   "summary": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
-   "severity": "MEDIUM",
-   "score": 6.3,
-   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
-   "kev": false,
-   "packages": [
-    {
-     "name": "glob",
-     "range": "<= 14.0.5",
-     "fixed": "14.0.6"
     }
    ],
    "first_seen": "2026-12-05"

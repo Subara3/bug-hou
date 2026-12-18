@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T05:27:51Z",
+ "updated_at": "2026-12-18T22:01:31Z",
  "items": {
   "CVE-2024-8928": {
    "u": "later",
@@ -8,7 +8,9 @@
    "auto": "yes",
    "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0057,
+   "pct": 0.485
   },
   "CVE-2025-1218": {
    "u": "later",
@@ -19,7 +21,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0032,
-   "pct": 0.2731
+   "pct": 0.2732
   },
   "CVE-2025-14181": {
    "u": "later",
@@ -30,7 +32,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0032,
-   "pct": 0.2709
+   "pct": 0.271
   },
   "CVE-2026-101019": {
    "u": "later",
@@ -41,7 +43,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0021,
-   "pct": 0.1147
+   "pct": 0.1148
   },
   "CVE-2026-101025": {
    "u": "later",
@@ -52,7 +54,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0032,
-   "pct": 0.2615
+   "pct": 0.2616
   },
   "CVE-2026-103995": {
    "u": "later",
@@ -63,7 +65,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0039,
-   "pct": 0.3488
+   "pct": 0.3489
   },
   "CVE-2026-104939": {
    "u": "later",
@@ -96,7 +98,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0062,
-   "pct": 0.5121
+   "pct": 0.5126
   },
   "CVE-2026-107784": {
    "u": "later",
@@ -107,7 +109,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.012,
-   "pct": 0.6969
+   "pct": 0.6974
   },
   "CVE-2026-109163": {
    "u": "later",
@@ -118,7 +120,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0047,
-   "pct": 0.4209
+   "pct": 0.4212
   },
   "CVE-2026-109618": {
    "u": "now",
@@ -173,7 +175,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0025,
-   "pct": 0.1732
+   "pct": 0.1734
   },
   "CVE-2026-115557": {
    "u": "later",
@@ -184,7 +186,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0087,
-   "pct": 0.6061
+   "pct": 0.6067
   },
   "CVE-2026-115559": {
    "u": "later",
@@ -195,7 +197,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.002,
-   "pct": 0.1023
+   "pct": 0.1024
   },
   "CVE-2026-115560": {
    "u": "later",
@@ -228,7 +230,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0026,
-   "pct": 0.1829
+   "pct": 0.183
   },
   "CVE-2026-118899": {
    "u": "later",
@@ -239,7 +241,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0448,
-   "pct": 0.9189
+   "pct": 0.919
   },
   "CVE-2026-119170": {
    "u": "later",
@@ -250,7 +252,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0047,
-   "pct": 0.4221
+   "pct": 0.4224
   },
   "CVE-2026-119618": {
    "u": "later",
@@ -261,7 +263,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.2822,
-   "pct": 0.9819
+   "pct": 0.982
   },
   "CVE-2026-119977": {
    "u": "now",
@@ -283,7 +285,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0047,
-   "pct": 0.4196
+   "pct": 0.4199
   },
   "CVE-2026-120993": {
    "u": "later",
@@ -294,7 +296,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0199,
-   "pct": 0.8168
+   "pct": 0.8171
   },
   "CVE-2026-121810": {
    "u": "later",
@@ -316,7 +318,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0093,
-   "pct": 0.6239
+   "pct": 0.6244
   },
   "CVE-2026-123007": {
    "u": "later",
@@ -338,7 +340,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0036,
-   "pct": 0.312
+   "pct": 0.3121
   },
   "CVE-2026-123633": {
    "u": "later",
@@ -349,7 +351,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.2426,
-   "pct": 0.9795
+   "pct": 0.9796
   },
   "CVE-2026-123634": {
    "u": "later",
@@ -371,7 +373,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0068,
-   "pct": 0.5427
+   "pct": 0.5433
   },
   "CVE-2026-124249": {
    "u": "later",
@@ -382,7 +384,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0031,
-   "pct": 0.2484
+   "pct": 0.2485
   },
   "CVE-2026-125283": {
    "u": "later",
@@ -393,7 +395,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0159,
-   "pct": 0.7698
+   "pct": 0.7702
   },
   "CVE-2026-126714": {
    "u": "soon",
@@ -404,7 +406,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.316,
-   "pct": 0.9836,
+   "pct": 0.9837,
    "hist": [
     {
      "at": "2026-11-26",
@@ -426,7 +428,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0043,
-   "pct": 0.3891
+   "pct": 0.3893
   },
   "CVE-2026-128064": {
    "u": "later",
@@ -437,7 +439,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.003,
-   "pct": 0.2408
+   "pct": 0.241
   },
   "CVE-2026-128090": {
    "u": "later",
@@ -448,7 +450,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0032,
-   "pct": 0.2645
+   "pct": 0.2646
   },
   "CVE-2026-128881": {
    "u": "later",
@@ -459,7 +461,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.006,
-   "pct": 0.5006
+   "pct": 0.5011
   },
   "CVE-2026-128988": {
    "u": "later",
@@ -468,7 +470,9 @@
    "auto": "no",
    "auto_src": "CISA",
    "imp": "total",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0116,
+   "pct": 0.6889
   },
   "CVE-2026-129182": {
    "u": "soon",
@@ -479,7 +483,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.2398,
-   "pct": 0.9793,
+   "pct": 0.9794,
    "hist": [
     {
      "at": "2026-11-26",
@@ -523,7 +527,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0188,
-   "pct": 0.8053
+   "pct": 0.8056
   },
   "CVE-2026-129292": {
    "u": "later",
@@ -534,7 +538,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0107,
-   "pct": 0.6653
+   "pct": 0.6662
   },
   "CVE-2026-129438": {
    "u": "later",
@@ -545,7 +549,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0056,
-   "pct": 0.4825
+   "pct": 0.4829
   },
   "CVE-2026-129474": {
    "u": "later",
@@ -556,7 +560,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.2117,
-   "pct": 0.9769
+   "pct": 0.977
   },
   "CVE-2026-129481": {
    "u": "later",
@@ -567,7 +571,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0864,
-   "pct": 0.9533
+   "pct": 0.9534
   },
   "CVE-2026-129496": {
    "u": "later",
@@ -578,7 +582,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.1107,
-   "pct": 0.9612
+   "pct": 0.9613
   },
   "CVE-2026-129501": {
    "u": "later",
@@ -589,7 +593,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0065,
-   "pct": 0.5281
+   "pct": 0.5286
   },
   "CVE-2026-129506": {
    "u": "later",
@@ -600,7 +604,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0194,
-   "pct": 0.8118
+   "pct": 0.8122
   },
   "CVE-2026-129538": {
    "u": "later",
@@ -622,7 +626,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0075,
-   "pct": 0.5665
+   "pct": 0.567
   },
   "CVE-2026-130807": {
    "u": "soon",
@@ -633,7 +637,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0152,
-   "pct": 0.7589
+   "pct": 0.7593
   },
   "CVE-2026-130902": {
    "u": "later",
@@ -644,7 +648,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0018,
-   "pct": 0.0756
+   "pct": 0.0755
   },
   "CVE-2026-132779": {
    "u": "later",
@@ -655,7 +659,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0061,
-   "pct": 0.5083
+   "pct": 0.5088
   },
   "CVE-2026-133570": {
    "u": "later",
@@ -666,7 +670,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0099,
-   "pct": 0.6412
+   "pct": 0.6417
   },
   "CVE-2026-133949": {
    "u": "soon",
@@ -677,7 +681,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0058,
-   "pct": 0.4935
+   "pct": 0.4939
   },
   "CVE-2026-135118": {
    "u": "later",
@@ -688,7 +692,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0041,
-   "pct": 0.3683
+   "pct": 0.3684
   },
   "CVE-2026-136269": {
    "u": "later",
@@ -699,7 +703,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.007,
-   "pct": 0.5491
+   "pct": 0.5496
   },
   "CVE-2026-136280": {
    "u": "later",
@@ -710,7 +714,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0063,
-   "pct": 0.5192
+   "pct": 0.5197
   },
   "CVE-2026-137447": {
    "u": "later",
@@ -721,7 +725,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0088,
-   "pct": 0.609
+   "pct": 0.6095
   },
   "CVE-2026-137663": {
    "u": "later",
@@ -732,7 +736,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0091,
-   "pct": 0.616
+   "pct": 0.6165
   },
   "CVE-2026-137827": {
    "u": "soon",
@@ -743,7 +747,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0288,
-   "pct": 0.8757
+   "pct": 0.8759
   },
   "CVE-2026-137884": {
    "u": "later",
@@ -754,7 +758,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.009,
-   "pct": 0.6144
+   "pct": 0.6149
   },
   "CVE-2026-138782": {
    "u": "later",
@@ -765,7 +769,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0085,
-   "pct": 0.5984
+   "pct": 0.599
   },
   "CVE-2026-138785": {
    "u": "later",
@@ -776,7 +780,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.006,
-   "pct": 0.5007
+   "pct": 0.5011
   },
   "CVE-2026-140065": {
    "u": "later",
@@ -787,7 +791,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0024,
-   "pct": 0.1547
+   "pct": 0.1548
   },
   "CVE-2026-141128": {
    "u": "later",
@@ -798,7 +802,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0075,
-   "pct": 0.5677
+   "pct": 0.5683
   },
   "CVE-2026-141132": {
    "u": "later",
@@ -809,7 +813,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0129,
-   "pct": 0.7173
+   "pct": 0.7178
   },
   "CVE-2026-141133": {
    "u": "later",
@@ -820,7 +824,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0159,
-   "pct": 0.7693
+   "pct": 0.7697
   },
   "CVE-2026-141135": {
    "u": "later",
@@ -831,7 +835,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0082,
-   "pct": 0.5907
+   "pct": 0.5912
   },
   "CVE-2026-141138": {
    "u": "later",
@@ -842,7 +846,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0028,
-   "pct": 0.2102
+   "pct": 0.2103
   },
   "CVE-2026-141404": {
    "u": "later",
@@ -853,7 +857,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0109,
-   "pct": 0.6706
+   "pct": 0.6711
   },
   "CVE-2026-144316": {
    "u": "later",
@@ -864,7 +868,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0062,
-   "pct": 0.5139
+   "pct": 0.5144
   },
   "CVE-2026-147483": {
    "u": "later",
@@ -875,7 +879,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0077,
-   "pct": 0.5748
+   "pct": 0.5754
   },
   "CVE-2026-150185": {
    "u": "later",
@@ -884,7 +888,9 @@
    "auto": "yes",
    "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0043,
+   "pct": 0.3883
   },
   "CVE-2026-150387": {
    "u": "later",
@@ -893,7 +899,9 @@
    "auto": "no",
    "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.006,
+   "pct": 0.5012
   },
   "CVE-2026-150630": {
    "u": "later",
@@ -902,7 +910,9 @@
    "auto": "no",
    "auto_src": "CISA",
    "imp": "total",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0051,
+   "pct": 0.4529
   },
   "CVE-2026-150690": {
    "u": "later",
@@ -911,7 +921,9 @@
    "auto": "no",
    "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0042,
+   "pct": 0.3817
   },
   "CVE-2026-150691": {
    "u": "later",
@@ -920,7 +932,9 @@
    "auto": "no",
    "auto_src": "CISA",
    "imp": "total",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0051,
+   "pct": 0.4529
   },
   "CVE-2026-150728": {
    "u": "later",
@@ -929,7 +943,9 @@
    "auto": "no",
    "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0105,
+   "pct": 0.6591
   },
   "CVE-2026-150739": {
    "u": "later",
@@ -938,7 +954,9 @@
    "auto": "no",
    "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0033,
+   "pct": 0.2799
   },
   "CVE-2026-151055": {
    "u": "later",
@@ -947,7 +965,9 @@
    "auto": "yes",
    "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0043,
+   "pct": 0.3883
   },
   "CVE-2026-151056": {
    "u": "later",
@@ -956,7 +976,9 @@
    "auto": "yes",
    "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0043,
+   "pct": 0.3883
   },
   "CVE-2026-151070": {
    "u": "soon",
@@ -965,7 +987,9 @@
    "auto": "yes",
    "auto_src": "CISA",
    "imp": "total",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0041,
+   "pct": 0.3709
   },
   "CVE-2026-151083": {
    "u": "later",
@@ -974,7 +998,9 @@
    "auto": "yes",
    "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0054,
+   "pct": 0.469
   },
   "CVE-2026-151112": {
    "u": "later",
@@ -983,7 +1009,9 @@
    "auto": "yes",
    "auto_src": "CISA",
    "imp": "partial",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0043,
+   "pct": 0.3883
   },
   "CVE-2026-151113": {
    "u": "later",
@@ -992,7 +1020,9 @@
    "auto": "no",
    "auto_src": "CISA",
    "imp": "total",
-   "imp_src": "CISA"
+   "imp_src": "CISA",
+   "epss": 0.0053,
+   "pct": 0.466
   },
   "CVE-2026-15176": {
    "u": "later",
@@ -1003,7 +1033,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0098,
-   "pct": 0.6403
+   "pct": 0.6408
   },
   "CVE-2026-15353": {
    "u": "later",
@@ -1014,7 +1044,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0084,
-   "pct": 0.596
+   "pct": 0.5966
   },
   "CVE-2026-16052": {
    "u": "later",
@@ -1025,7 +1055,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0038,
-   "pct": 0.3346
+   "pct": 0.3347
   },
   "CVE-2026-17545": {
    "u": "later",
@@ -1036,7 +1066,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0038,
-   "pct": 0.3409
+   "pct": 0.341
   },
   "CVE-2026-19445": {
    "u": "later",
@@ -1047,7 +1077,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0067,
-   "pct": 0.5389
+   "pct": 0.5394
   },
   "CVE-2026-19552": {
    "u": "later",
@@ -1057,8 +1087,8 @@
    "auto_src": "CISA",
    "imp": "partial",
    "imp_src": "CISA",
-   "epss": 0.0029,
-   "pct": 0.2283
+   "epss": 0.0034,
+   "pct": 0.293
   },
   "CVE-2026-19553": {
    "u": "later",
@@ -1069,7 +1099,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0057,
-   "pct": 0.4858
+   "pct": 0.4862
   },
   "CVE-2026-42356": {
    "u": "later",
@@ -1080,7 +1110,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0045,
-   "pct": 0.4068
+   "pct": 0.4071
   },
   "CVE-2026-42528": {
    "u": "later",
@@ -1091,7 +1121,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0056,
-   "pct": 0.4834
+   "pct": 0.4838
   },
   "CVE-2026-46729": {
    "u": "later",
@@ -1102,7 +1132,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0047,
-   "pct": 0.421
+   "pct": 0.4213
   },
   "CVE-2026-47360": {
    "u": "later",
@@ -1113,7 +1143,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0039,
-   "pct": 0.3457
+   "pct": 0.3458
   },
   "CVE-2026-48005": {
    "u": "later",
@@ -1124,7 +1154,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0059,
-   "pct": 0.4964
+   "pct": 0.4968
   },
   "CVE-2026-56153": {
    "u": "later",
@@ -1135,7 +1165,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0046,
-   "pct": 0.4186
+   "pct": 0.4189
   },
   "CVE-2026-56154": {
    "u": "soon",
@@ -1146,7 +1176,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0056,
-   "pct": 0.4792
+   "pct": 0.4795
   },
   "CVE-2026-56449": {
    "u": "later",
@@ -1157,7 +1187,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0063,
-   "pct": 0.5195
+   "pct": 0.5201
   },
   "CVE-2026-57941": {
    "u": "soon",
@@ -1168,7 +1198,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0065,
-   "pct": 0.5269
+   "pct": 0.5274
   },
   "CVE-2026-58415": {
    "u": "later",
@@ -1179,7 +1209,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0048,
-   "pct": 0.4311
+   "pct": 0.4314
   },
   "CVE-2026-58577": {
    "u": "later",
@@ -1190,7 +1220,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0057,
-   "pct": 0.4881
+   "pct": 0.4885
   },
   "CVE-2026-59685": {
    "u": "later",
@@ -1201,7 +1231,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0046,
-   "pct": 0.4186
+   "pct": 0.4189
   },
   "CVE-2026-59797": {
    "u": "soon",
@@ -1212,7 +1242,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0052,
-   "pct": 0.4537
+   "pct": 0.4541
   },
   "CVE-2026-6103": {
    "u": "later",
@@ -1223,7 +1253,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0021,
-   "pct": 0.1154
+   "pct": 0.1155
   },
   "CVE-2026-63045": {
    "u": "later",
@@ -1234,7 +1264,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0046,
-   "pct": 0.4129
+   "pct": 0.4131
   },
   "CVE-2026-63292": {
    "u": "later",
@@ -1245,7 +1275,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0088,
-   "pct": 0.6096
+   "pct": 0.6102
   },
   "CVE-2026-63686": {
    "u": "later",
@@ -1256,7 +1286,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0057,
-   "pct": 0.4877
+   "pct": 0.4881
   },
   "CVE-2026-63718": {
    "u": "later",
@@ -1267,7 +1297,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0043,
-   "pct": 0.3934
+   "pct": 0.3936
   },
   "CVE-2026-73636": {
    "u": "later",
@@ -1289,7 +1319,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0048,
-   "pct": 0.4328
+   "pct": 0.4331
   },
   "CVE-2026-79768": {
    "u": "later",
@@ -1300,7 +1330,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0055,
-   "pct": 0.4757
+   "pct": 0.476
   },
   "CVE-2026-87902": {
    "u": "now",
@@ -1322,7 +1352,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0067,
-   "pct": 0.5362
+   "pct": 0.5367
   },
   "CVE-2026-90799": {
    "u": "later",
@@ -1333,7 +1363,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0064,
-   "pct": 0.5252
+   "pct": 0.5257
   },
   "CVE-2026-90800": {
    "u": "later",
@@ -1344,7 +1374,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0063,
-   "pct": 0.5196
+   "pct": 0.5201
   },
   "CVE-2026-91184": {
    "u": "later",
@@ -1355,7 +1385,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0048,
-   "pct": 0.4316
+   "pct": 0.4319
   },
   "CVE-2026-91765": {
    "u": "later",
@@ -1366,7 +1396,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0039,
-   "pct": 0.353
+   "pct": 0.3531
   },
   "CVE-2026-91766": {
    "u": "later",
@@ -1377,7 +1407,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.003,
-   "pct": 0.2371
+   "pct": 0.2373
   },
   "CVE-2026-91767": {
    "u": "later",
@@ -1388,7 +1418,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0014,
-   "pct": 0.0333
+   "pct": 0.0331
   },
   "CVE-2026-91768": {
    "u": "later",
@@ -1421,7 +1451,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0028,
-   "pct": 0.2109
+   "pct": 0.211
   },
   "CVE-2026-93479": {
    "u": "later",
@@ -1432,7 +1462,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.014,
-   "pct": 0.7399
+   "pct": 0.7402
   },
   "CVE-2026-93546": {
    "u": "later",
@@ -1443,7 +1473,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0062,
-   "pct": 0.5138
+   "pct": 0.5143
   },
   "CVE-2026-93682": {
    "u": "soon",
@@ -1454,7 +1484,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0042,
-   "pct": 0.3773
+   "pct": 0.3774
   },
   "CVE-2026-94197": {
    "u": "later",
@@ -1465,7 +1495,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0039,
-   "pct": 0.3545
+   "pct": 0.3546
   },
   "CVE-2026-95101": {
    "u": "later",
@@ -1476,7 +1506,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0033,
-   "pct": 0.2807
+   "pct": 0.2808
   },
   "CVE-2026-96615": {
    "u": "later",
@@ -1487,7 +1517,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0026,
-   "pct": 0.1792
+   "pct": 0.1793
   },
   "CVE-2026-97205": {
    "u": "later",
@@ -1498,7 +1528,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0058,
-   "pct": 0.494
+   "pct": 0.4944
   },
   "CVE-2026-97629": {
    "u": "later",
@@ -1509,7 +1539,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0046,
-   "pct": 0.4107
+   "pct": 0.411
   },
   "GHSA-22wc-j8c9-7gxg": {
    "u": "later",
@@ -1531,7 +1561,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.006,
-   "pct": 0.5027
+   "pct": 0.5032
   },
   "GHSA-2535-j2pq-qq4r": {
    "u": "later",
@@ -1542,7 +1572,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0035,
-   "pct": 0.3022
+   "pct": 0.3023
   },
   "GHSA-2756-j7rr-9464": {
    "u": "later",
@@ -1553,7 +1583,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0119,
-   "pct": 0.695
+   "pct": 0.6955
   },
   "GHSA-27g4-8gfp-mm2j": {
    "u": "later",
@@ -1564,7 +1594,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0105,
-   "pct": 0.6588
+   "pct": 0.6594
   },
   "GHSA-298x-3jqf-3wvc": {
    "u": "later",
@@ -1584,7 +1614,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0047,
-   "pct": 0.4248
+   "pct": 0.4251
   },
   "GHSA-2cv2-jjxv-85fg": {
    "u": "later",
@@ -1604,7 +1634,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0078,
-   "pct": 0.5784
+   "pct": 0.5789
   },
   "GHSA-2mh4-2jfx-3h7r": {
    "u": "later",
@@ -1624,7 +1654,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0096,
-   "pct": 0.6322
+   "pct": 0.6328
   },
   "GHSA-2pj4-v76f-wjvx": {
    "u": "soon",
@@ -1635,7 +1665,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0109,
-   "pct": 0.6698,
+   "pct": 0.6703,
    "hist": [
     {
      "at": "2026-11-24",
@@ -1657,7 +1687,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0054,
-   "pct": 0.4722
+   "pct": 0.4725
   },
   "GHSA-2v85-79j8-g549": {
    "u": "soon",
@@ -1668,7 +1698,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0084,
-   "pct": 0.5964
+   "pct": 0.597
   },
   "GHSA-2vj2-hwgx-6f23": {
    "u": "later",
@@ -1679,7 +1709,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0029,
-   "pct": 0.2338
+   "pct": 0.2339
   },
   "GHSA-2xp8-p559-r942": {
    "u": "soon",
@@ -1690,7 +1720,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.008,
-   "pct": 0.5828
+   "pct": 0.5833
   },
   "GHSA-32cf-mp5x-gv7j": {
    "u": "later",
@@ -1701,7 +1731,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0104,
-   "pct": 0.6555
+   "pct": 0.6561
   },
   "GHSA-33x2-jv8j-4cxv": {
    "u": "soon",
@@ -1712,7 +1742,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0035,
-   "pct": 0.2992,
+   "pct": 0.2994,
    "hist": [
     {
      "at": "2026-12-15",
@@ -1743,7 +1773,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0083,
-   "pct": 0.5921
+   "pct": 0.5927
   },
   "GHSA-34rq-ghfm-r98r": {
    "u": "later",
@@ -1754,7 +1784,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.005,
-   "pct": 0.4422
+   "pct": 0.4426
   },
   "GHSA-386w-3w6q-9c53": {
    "u": "later",
@@ -1766,17 +1796,6 @@
    "imp_src": "CISA",
    "epss": 0.0017,
    "pct": 0.059
-  },
-  "GHSA-3924-r96c-gp9w": {
-   "u": "later",
-   "exp": "poc",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0057,
-   "pct": 0.4901
   },
   "GHSA-3hmc-phch-vq53": {
    "u": "later",
@@ -1814,7 +1833,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0072,
-   "pct": 0.5578
+   "pct": 0.5584
   },
   "GHSA-3q6c-wfxw-7hj6": {
    "u": "later",
@@ -1825,7 +1844,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0055,
-   "pct": 0.476
+   "pct": 0.4763
   },
   "GHSA-3qgw-g8j9-rcg4": {
    "u": "soon",
@@ -1836,7 +1855,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0086,
-   "pct": 0.603,
+   "pct": 0.6036,
    "hist": [
     {
      "at": "2026-12-04",
@@ -1849,17 +1868,6 @@
     }
    ]
   },
-  "GHSA-3r7g-mq96-7hhc": {
-   "u": "soon",
-   "exp": "poc",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "total",
-   "imp_src": "CISA",
-   "epss": 0.0124,
-   "pct": 0.7071
-  },
   "GHSA-3r9g-pfhv-3228": {
    "u": "later",
    "exp": "none",
@@ -1869,7 +1877,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0051,
-   "pct": 0.4532
+   "pct": 0.4536
   },
   "GHSA-3xcw-6mj4-4c25": {
    "u": "later",
@@ -1900,7 +1908,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0077,
-   "pct": 0.573
+   "pct": 0.5736
   },
   "GHSA-48qj-5wxh-m8hc": {
    "u": "later",
@@ -1911,7 +1919,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0067,
-   "pct": 0.5353
+   "pct": 0.5359
   },
   "GHSA-4pxc-9x5p-39fc": {
    "u": "later",
@@ -1922,7 +1930,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0076,
-   "pct": 0.5705
+   "pct": 0.571
   },
   "GHSA-4qpf-57w4-m3wc": {
    "u": "later",
@@ -1933,7 +1941,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0021,
-   "pct": 0.1111
+   "pct": 0.1112
   },
   "GHSA-4x64-245j-54h4": {
    "u": "soon",
@@ -1944,7 +1952,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.006,
-   "pct": 0.5051
+   "pct": 0.5056
   },
   "GHSA-5554-xpxf-j3jr": {
    "u": "soon",
@@ -1955,7 +1963,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0077,
-   "pct": 0.5754
+   "pct": 0.576
   },
   "GHSA-559m-v249-7qw2": {
    "u": "later",
@@ -1986,7 +1994,16 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0026,
-   "pct": 0.1868
+   "pct": 0.187
+  },
+  "GHSA-5948-5q78-cvg6": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "",
+   "auto": "no",
+   "auto_src": "CVSS",
+   "imp": "total",
+   "imp_src": "CVSS"
   },
   "GHSA-5gvf-7wqf-r4cv": {
    "u": "later",
@@ -1997,7 +2014,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0048,
-   "pct": 0.4288
+   "pct": 0.4291
   },
   "GHSA-5j8x-q7q6-58j5": {
    "u": "later",
@@ -2019,7 +2036,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0027,
-   "pct": 0.2052
+   "pct": 0.2054
   },
   "GHSA-5m4p-gmwq-gpww": {
    "u": "later",
@@ -2030,7 +2047,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0053,
-   "pct": 0.4636
+   "pct": 0.4639
   },
   "GHSA-5qxg-3g64-7g62": {
    "u": "later",
@@ -2041,7 +2058,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0028,
-   "pct": 0.2114
+   "pct": 0.2115
   },
   "GHSA-5qxq-cgm8-6j7r": {
    "u": "later",
@@ -2052,7 +2069,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0083,
-   "pct": 0.5921
+   "pct": 0.5927
   },
   "GHSA-5r4m-2pw8-7gvw": {
    "u": "soon",
@@ -2063,7 +2080,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0082,
-   "pct": 0.591
+   "pct": 0.5916
   },
   "GHSA-5w3m-mfwg-9f8r": {
    "u": "later",
@@ -2074,7 +2091,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0032,
-   "pct": 0.2689
+   "pct": 0.269
   },
   "GHSA-5xc4-gpwg-p8wq": {
    "u": "later",
@@ -2085,7 +2102,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0035,
-   "pct": 0.3092
+   "pct": 0.3093
   },
   "GHSA-6358-jg5p-hmjj": {
    "u": "soon",
@@ -2096,7 +2113,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0044,
-   "pct": 0.4007
+   "pct": 0.4009
   },
   "GHSA-636h-q6wh-5978": {
    "u": "later",
@@ -2116,7 +2133,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0127,
-   "pct": 0.713
+   "pct": 0.7135
   },
   "GHSA-662q-v5rm-78gm": {
    "u": "soon",
@@ -2127,7 +2144,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0082,
-   "pct": 0.5898
+   "pct": 0.5904
   },
   "GHSA-667v-p4hv-c6vx": {
    "u": "later",
@@ -2147,7 +2164,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0037,
-   "pct": 0.3325
+   "pct": 0.3326
   },
   "GHSA-68x5-h4fj-7x4j": {
    "u": "soon",
@@ -2158,7 +2175,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0079,
-   "pct": 0.5801
+   "pct": 0.5806
   },
   "GHSA-69rv-9gxw-r2jh": {
    "u": "later",
@@ -2169,7 +2186,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.002,
-   "pct": 0.1063
+   "pct": 0.1064
   },
   "GHSA-6hxh-7x44-pwfg": {
    "u": "later",
@@ -2191,7 +2208,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.008,
-   "pct": 0.5835
+   "pct": 0.584
   },
   "GHSA-6mpw-63xj-mghh": {
    "u": "soon",
@@ -2202,7 +2219,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0133,
-   "pct": 0.7257
+   "pct": 0.7261
   },
   "GHSA-6pxv-c29g-cc5h": {
    "u": "later",
@@ -2213,7 +2230,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0046,
-   "pct": 0.4134
+   "pct": 0.4137
   },
   "GHSA-6rv8-qj5v-p8ch": {
    "u": "later",
@@ -2235,7 +2252,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0112,
-   "pct": 0.6782
+   "pct": 0.6787
   },
   "GHSA-6w35-hmhh-pv63": {
    "u": "later",
@@ -2246,7 +2263,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0046,
-   "pct": 0.4131
+   "pct": 0.4134
   },
   "GHSA-6w8w-m5rc-xhvp": {
    "u": "later",
@@ -2257,7 +2274,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0018,
-   "pct": 0.0735
+   "pct": 0.0734
   },
   "GHSA-6x95-wq6m-qwpf": {
    "u": "later",
@@ -2268,7 +2285,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0089,
-   "pct": 0.6109
+   "pct": 0.6114
   },
   "GHSA-743w-g9pf-8p94": {
    "u": "soon",
@@ -2279,7 +2296,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0087,
-   "pct": 0.6067,
+   "pct": 0.6072,
    "hist": [
     {
      "at": "2026-12-05",
@@ -2310,7 +2327,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0035,
-   "pct": 0.3057
+   "pct": 0.3058
   },
   "GHSA-783c-g97w-mq7q": {
    "u": "later",
@@ -2330,7 +2347,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0057,
-   "pct": 0.4884
+   "pct": 0.4888
   },
   "GHSA-79vf-xh44-8cpm": {
    "u": "later",
@@ -2350,7 +2367,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0063,
-   "pct": 0.5173,
+   "pct": 0.5179,
    "hist": [
     {
      "at": "2026-12-11",
@@ -2393,7 +2410,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0036,
-   "pct": 0.3185
+   "pct": 0.3186
   },
   "GHSA-7mx6-8qvh-pvc4": {
    "u": "later",
@@ -2404,7 +2421,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0019,
-   "pct": 0.084
+   "pct": 0.0839
   },
   "GHSA-7pv3-g7fw-7xhq": {
    "u": "later",
@@ -2415,7 +2432,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.006,
-   "pct": 0.5004
+   "pct": 0.5009
   },
   "GHSA-7w35-v7pm-5hfg": {
    "u": "later",
@@ -2435,7 +2452,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0093,
-   "pct": 0.6224
+   "pct": 0.6229
   },
   "GHSA-8294-qrgq-r2pw": {
    "u": "soon",
@@ -2455,7 +2472,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0159,
-   "pct": 0.7689
+   "pct": 0.7692
   },
   "GHSA-85hq-9rm8-3w8q": {
    "u": "later",
@@ -2466,7 +2483,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0053,
-   "pct": 0.4626
+   "pct": 0.4629
   },
   "GHSA-863v-qwvv-xg3r": {
    "u": "later",
@@ -2477,7 +2494,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0111,
-   "pct": 0.6749
+   "pct": 0.6754
   },
   "GHSA-8882-8vh7-g5jc": {
    "u": "later",
@@ -2497,7 +2514,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0126,
-   "pct": 0.7108
+   "pct": 0.7112
   },
   "GHSA-8f2v-28m2-26xx": {
    "u": "later",
@@ -2519,7 +2536,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0108,
-   "pct": 0.6687
+   "pct": 0.6692
   },
   "GHSA-8f57-m8wj-x65w": {
    "u": "later",
@@ -2530,7 +2547,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0034,
-   "pct": 0.2876
+   "pct": 0.2877
   },
   "GHSA-8f7q-f7xm-6c38": {
    "u": "later",
@@ -2559,7 +2576,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0021,
-   "pct": 0.1098
+   "pct": 0.1099
   },
   "GHSA-8h64-cpq2-9h2g": {
    "u": "later",
@@ -2570,7 +2587,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0064,
-   "pct": 0.5245
+   "pct": 0.525
   },
   "GHSA-8hq6-r8cw-gqwh": {
    "u": "later",
@@ -2581,7 +2598,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0088,
-   "pct": 0.608
+   "pct": 0.6086
   },
   "GHSA-8hwc-9vw4-p6q9": {
    "u": "later",
@@ -2592,7 +2609,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0095,
-   "pct": 0.6307
+   "pct": 0.6313
   },
   "GHSA-8jw7-8qw5-gqr3": {
    "u": "later",
@@ -2603,7 +2620,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0043,
-   "pct": 0.3903
+   "pct": 0.3905
   },
   "GHSA-8q4p-mhxr-fq83": {
    "u": "later",
@@ -2614,7 +2631,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0067,
-   "pct": 0.5369
+   "pct": 0.5374
   },
   "GHSA-8rrx-5c4m-whxc": {
    "u": "later",
@@ -2634,7 +2651,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0056,
-   "pct": 0.4802
+   "pct": 0.4805
   },
   "GHSA-8xjg-jpfh-5257": {
    "u": "later",
@@ -2645,7 +2662,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0024,
-   "pct": 0.1544
+   "pct": 0.1545
   },
   "GHSA-8xwq-xv2x-853r": {
    "u": "later",
@@ -2656,7 +2673,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0024,
-   "pct": 0.1539
+   "pct": 0.154
   },
   "GHSA-9239-v992-p74f": {
    "u": "later",
@@ -2667,7 +2684,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.008,
-   "pct": 0.5836
+   "pct": 0.5842
   },
   "GHSA-94v4-2fvf-ff8p": {
    "u": "later",
@@ -2689,7 +2706,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.009,
-   "pct": 0.6142
+   "pct": 0.6148
   },
   "GHSA-96p7-33vc-xgf2": {
    "u": "later",
@@ -2700,7 +2717,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0088,
-   "pct": 0.6074
+   "pct": 0.608
   },
   "GHSA-976q-w6ch-6w82": {
    "u": "later",
@@ -2729,7 +2746,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0029,
-   "pct": 0.2306
+   "pct": 0.2308
   },
   "GHSA-9cxw-hp3c-637x": {
    "u": "later",
@@ -2740,7 +2757,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0069,
-   "pct": 0.5464
+   "pct": 0.5469
   },
   "GHSA-9j36-46c5-8qff": {
    "u": "later",
@@ -2751,7 +2768,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0053,
-   "pct": 0.4636
+   "pct": 0.4639
   },
   "GHSA-9mw5-7p28-rvv4": {
    "u": "later",
@@ -2771,7 +2788,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0019,
-   "pct": 0.0859
+   "pct": 0.0858
   },
   "GHSA-9qc3-h48f-7h96": {
    "u": "later",
@@ -2782,7 +2799,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0043,
-   "pct": 0.3901
+   "pct": 0.3902
   },
   "GHSA-9v9p-pxh4-qxj9": {
    "u": "later",
@@ -2802,7 +2819,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0097,
-   "pct": 0.6365
+   "pct": 0.6371
   },
   "GHSA-c25c-x5r7-2v5m": {
    "u": "later",
@@ -2813,7 +2830,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0108,
-   "pct": 0.669
+   "pct": 0.6695
   },
   "GHSA-c3cj-3p6p-j822": {
    "u": "later",
@@ -2824,7 +2841,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0051,
-   "pct": 0.4522
+   "pct": 0.4526
   },
   "GHSA-c57w-9q2x-54pc": {
    "u": "later",
@@ -2835,7 +2852,7 @@
    "imp": "total",
    "imp_src": "CVSS",
    "epss": 0.0091,
-   "pct": 0.6181
+   "pct": 0.6187
   },
   "GHSA-c5cf-gf4q-92vj": {
    "u": "later",
@@ -2846,18 +2863,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0035,
-   "pct": 0.3093
-  },
-  "GHSA-c6wh-w8c3-cv3g": {
-   "u": "later",
-   "exp": "poc",
-   "exp_src": "CISA",
-   "auto": "no",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.009,
-   "pct": 0.6153
+   "pct": 0.3094
   },
   "GHSA-c76g-9c4c-gxrw": {
    "u": "later",
@@ -2868,7 +2874,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0026,
-   "pct": 0.1885
+   "pct": 0.1886
   },
   "GHSA-c7hh-3mcg-3rjx": {
    "u": "later",
@@ -2879,7 +2885,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0049,
-   "pct": 0.4363
+   "pct": 0.4366
   },
   "GHSA-c7hm-wqwp-f9v8": {
    "u": "later",
@@ -2901,7 +2907,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0028,
-   "pct": 0.2117
+   "pct": 0.2118
   },
   "GHSA-c7wh-8726-4mmj": {
    "u": "soon",
@@ -2912,7 +2918,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0194,
-   "pct": 0.812
+   "pct": 0.8124
   },
   "GHSA-c84m-p8px-4wpx": {
    "u": "soon",
@@ -2923,7 +2929,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0138,
-   "pct": 0.7346
+   "pct": 0.7351
   },
   "GHSA-c8pq-854x-25q2": {
    "u": "later",
@@ -2934,7 +2940,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0081,
-   "pct": 0.5875
+   "pct": 0.588
   },
   "GHSA-ccf2-6mf6-j78j": {
    "u": "soon",
@@ -2945,7 +2951,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0074,
-   "pct": 0.5641
+   "pct": 0.5646
   },
   "GHSA-ccv3-xq4j-5gw7": {
    "u": "later",
@@ -2956,7 +2962,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0052,
-   "pct": 0.4597
+   "pct": 0.46
   },
   "GHSA-cffv-grgg-g429": {
    "u": "soon",
@@ -2967,7 +2973,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0041,
-   "pct": 0.3696
+   "pct": 0.3698
   },
   "GHSA-cgwv-q695-mj8g": {
    "u": "later",
@@ -2978,7 +2984,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0053,
-   "pct": 0.4636
+   "pct": 0.4639
   },
   "GHSA-ch34-gjmh-c4hp": {
    "u": "later",
@@ -2989,7 +2995,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0033,
-   "pct": 0.2755
+   "pct": 0.2757
   },
   "GHSA-cjhf-76h2-4hwg": {
    "u": "later",
@@ -3000,7 +3006,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0029,
-   "pct": 0.2275
+   "pct": 0.2276
   },
   "GHSA-cp55-wmv6-wxpp": {
    "u": "soon",
@@ -3011,7 +3017,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0088,
-   "pct": 0.6088
+   "pct": 0.6094
   },
   "GHSA-cq3g-fj94-c8p3": {
    "u": "later",
@@ -3022,7 +3028,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0043,
-   "pct": 0.3864
+   "pct": 0.3866
   },
   "GHSA-cvfq-f547-rv2g": {
    "u": "later",
@@ -3033,7 +3039,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0054,
-   "pct": 0.4684
+   "pct": 0.4687
   },
   "GHSA-cx2x-xp53-fq3w": {
    "u": "later",
@@ -3044,7 +3050,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0027,
-   "pct": 0.1979
+   "pct": 0.1981
   },
   "GHSA-cx9c-3cc5-gg94": {
    "u": "later",
@@ -3084,7 +3090,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.004,
-   "pct": 0.3566
+   "pct": 0.3567
   },
   "GHSA-f42p-ffpq-jh5c": {
    "u": "later",
@@ -3104,7 +3110,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0064,
-   "pct": 0.5211
+   "pct": 0.5216
   },
   "GHSA-f5rx-pv38-28f9": {
    "u": "later",
@@ -3115,7 +3121,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0105,
-   "pct": 0.6595
+   "pct": 0.6601
   },
   "GHSA-f65c-c2qh-wf3m": {
    "u": "later",
@@ -3126,7 +3132,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0028,
-   "pct": 0.2114
+   "pct": 0.2115
   },
   "GHSA-f858-585q-v7xp": {
    "u": "later",
@@ -3146,7 +3152,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0088,
-   "pct": 0.6084
+   "pct": 0.6089
   },
   "GHSA-fff3-xpx8-wvvv": {
    "u": "later",
@@ -3168,7 +3174,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0335,
-   "pct": 0.8928
+   "pct": 0.893
   },
   "GHSA-fmp2-7mgr-gp5h": {
    "u": "later",
@@ -3179,7 +3185,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0021,
-   "pct": 0.118
+   "pct": 0.1181
   },
   "GHSA-fph3-ppxq-vg3g": {
    "u": "later",
@@ -3190,7 +3196,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0035,
-   "pct": 0.3005
+   "pct": 0.3006
   },
   "GHSA-fpxw-qr53-pxfp": {
    "u": "later",
@@ -3201,7 +3207,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0025,
-   "pct": 0.1746
+   "pct": 0.1748
   },
   "GHSA-fr98-mjq9-7jmj": {
    "u": "later",
@@ -3221,7 +3227,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0047,
-   "pct": 0.4226
+   "pct": 0.4229
   },
   "GHSA-g52p-phr3-hvx9": {
    "u": "later",
@@ -3250,7 +3256,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0177,
-   "pct": 0.7926
+   "pct": 0.7929
   },
   "GHSA-gq53-v8w2-gjhj": {
    "u": "later",
@@ -3261,7 +3267,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0039,
-   "pct": 0.3536
+   "pct": 0.3537
   },
   "GHSA-gqj6-5294-r46r": {
    "u": "later",
@@ -3272,7 +3278,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0024,
-   "pct": 0.1577
+   "pct": 0.1578
   },
   "GHSA-grm3-hcqf-hm28": {
    "u": "later",
@@ -3283,7 +3289,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0079,
-   "pct": 0.5806
+   "pct": 0.5811
   },
   "GHSA-grmc-r8vw-226r": {
    "u": "soon",
@@ -3294,7 +3300,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0086,
-   "pct": 0.603
+   "pct": 0.6035
   },
   "GHSA-gvhc-qmqx-22pq": {
    "u": "later",
@@ -3305,7 +3311,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0015,
-   "pct": 0.0411
+   "pct": 0.041
   },
   "GHSA-gvpq-g4gw-8p4x": {
    "u": "later",
@@ -3316,7 +3322,18 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0059,
-   "pct": 0.4953
+   "pct": 0.4956
+  },
+  "GHSA-gwfx-7pfc-xg68": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0047,
+   "pct": 0.4204
   },
   "GHSA-h2hg-mfj4-rg7q": {
    "u": "later",
@@ -3327,7 +3344,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0062,
-   "pct": 0.5135
+   "pct": 0.5141
   },
   "GHSA-h359-45mw-f872": {
    "u": "later",
@@ -3349,7 +3366,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0054,
-   "pct": 0.4713
+   "pct": 0.4716
   },
   "GHSA-h4mc-mqxc-5vrm": {
    "u": "later",
@@ -3360,7 +3377,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0021,
-   "pct": 0.1075
+   "pct": 0.1076
   },
   "GHSA-h57j-5f5m-789v": {
    "u": "later",
@@ -3371,7 +3388,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0044,
-   "pct": 0.3949
+   "pct": 0.3951
   },
   "GHSA-h746-qpxh-ph7g": {
    "u": "later",
@@ -3382,7 +3399,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0053,
-   "pct": 0.4611
+   "pct": 0.4614
   },
   "GHSA-h84h-g58v-xg2h": {
    "u": "later",
@@ -3393,7 +3410,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0059,
-   "pct": 0.4979
+   "pct": 0.4983
   },
   "GHSA-h8wf-g76c-wjwg": {
    "u": "soon",
@@ -3404,7 +3421,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.005,
-   "pct": 0.4452
+   "pct": 0.4455
   },
   "GHSA-h8xp-g5cq-35xw": {
    "u": "later",
@@ -3415,7 +3432,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0039,
-   "pct": 0.3523
+   "pct": 0.3524
   },
   "GHSA-h939-v5pf-p5xq": {
    "u": "soon",
@@ -3426,7 +3443,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0062,
-   "pct": 0.5105,
+   "pct": 0.5111,
    "hist": [
     {
      "at": "2026-12-11",
@@ -3457,7 +3474,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0057,
-   "pct": 0.4901
+   "pct": 0.4905
   },
   "GHSA-hjx8-83j4-9x3q": {
    "u": "later",
@@ -3479,7 +3496,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0104,
-   "pct": 0.6568
+   "pct": 0.6574
   },
   "GHSA-hmj2-jgmw-v4m4": {
    "u": "later",
@@ -3490,7 +3507,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0069,
-   "pct": 0.5448
+   "pct": 0.5454
   },
   "GHSA-hmvv-g278-4x95": {
    "u": "soon",
@@ -3510,7 +3527,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0244,
-   "pct": 0.8514
+   "pct": 0.8516
   },
   "GHSA-hq9r-72jq-2pxp": {
    "u": "later",
@@ -3521,7 +3538,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0062,
-   "pct": 0.5143
+   "pct": 0.5148
   },
   "GHSA-hqp2-7rr8-hf26": {
    "u": "later",
@@ -3532,7 +3549,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0033,
-   "pct": 0.2756
+   "pct": 0.2757
   },
   "GHSA-hv67-wfqj-w9xv": {
    "u": "later",
@@ -3543,7 +3560,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.003,
-   "pct": 0.2396
+   "pct": 0.2398
   },
   "GHSA-hvvp-67p3-j379": {
    "u": "soon",
@@ -3554,7 +3571,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0068,
-   "pct": 0.5402
+   "pct": 0.5407
   },
   "GHSA-hxc4-wvjf-r59p": {
    "u": "later",
@@ -3565,7 +3582,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0043,
-   "pct": 0.3876
+   "pct": 0.3878
   },
   "GHSA-j3v4-xfqw-7r96": {
    "u": "later",
@@ -3576,7 +3593,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.008,
-   "pct": 0.5831
+   "pct": 0.5836
   },
   "GHSA-j44m-77cc-p3cc": {
    "u": "soon",
@@ -3587,7 +3604,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0173,
-   "pct": 0.7882,
+   "pct": 0.7885,
    "hist": [
     {
      "at": "2026-11-24",
@@ -3618,7 +3635,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0028,
-   "pct": 0.2114
+   "pct": 0.2115
   },
   "GHSA-j79f-jrwm-2f2h": {
    "u": "later",
@@ -3629,7 +3646,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0044,
-   "pct": 0.4024
+   "pct": 0.4026
   },
   "GHSA-jcf5-mpj4-xfg8": {
    "u": "later",
@@ -3640,7 +3657,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0028,
-   "pct": 0.2114
+   "pct": 0.2115
   },
   "GHSA-jcqr-c9r9-vgjh": {
    "u": "later",
@@ -3651,7 +3668,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0026,
-   "pct": 0.1868
+   "pct": 0.187
   },
   "GHSA-jw9g-h6rh-jp8v": {
    "u": "later",
@@ -3662,7 +3679,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0018,
-   "pct": 0.0735
+   "pct": 0.0734
   },
   "GHSA-jwj7-74jh-p5c4": {
    "u": "later",
@@ -3673,7 +3690,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0039,
-   "pct": 0.3499
+   "pct": 0.35
   },
   "GHSA-jwjq-c2gw-w78m": {
    "u": "later",
@@ -3702,7 +3719,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0026,
-   "pct": 0.1798
+   "pct": 0.1799
   },
   "GHSA-m6fh-58r7-x697": {
    "u": "soon",
@@ -3713,7 +3730,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0043,
-   "pct": 0.3915
+   "pct": 0.3916
   },
   "GHSA-m6xr-c2x3-g93f": {
    "u": "later",
@@ -3733,7 +3750,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.008,
-   "pct": 0.5836
+   "pct": 0.5841
   },
   "GHSA-m7hp-ffpv-6jhv": {
    "u": "later",
@@ -3753,7 +3770,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0126,
-   "pct": 0.7112
+   "pct": 0.7116
   },
   "GHSA-mf59-3w52-vvfv": {
    "u": "later",
@@ -3791,7 +3808,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0085,
-   "pct": 0.6009
+   "pct": 0.6015
   },
   "GHSA-mqwx-84vv-mp26": {
    "u": "later",
@@ -3802,7 +3819,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0057,
-   "pct": 0.4894
+   "pct": 0.4898
   },
   "GHSA-mxfr-rg9v-vp3c": {
    "u": "soon",
@@ -3813,7 +3830,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0095,
-   "pct": 0.6314
+   "pct": 0.6319
   },
   "GHSA-p4f5-76q4-ffq7": {
    "u": "now",
@@ -3835,7 +3852,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0061,
-   "pct": 0.508
+   "pct": 0.5085
   },
   "GHSA-p8mc-r577-q897": {
    "u": "later",
@@ -3866,7 +3883,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0095,
-   "pct": 0.6314
+   "pct": 0.6319
   },
   "GHSA-pmhq-qp9h-4gr9": {
    "u": "later",
@@ -3895,7 +3912,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0046,
-   "pct": 0.4146
+   "pct": 0.4149
   },
   "GHSA-q27g-6v5j-m8v3": {
    "u": "later",
@@ -3915,7 +3932,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0122,
-   "pct": 0.7024
+   "pct": 0.7029
   },
   "GHSA-q4vj-h54x-h77f": {
    "u": "later",
@@ -3926,7 +3943,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0103,
-   "pct": 0.6544
+   "pct": 0.6549
   },
   "GHSA-q5j8-xrw5-8mhf": {
    "u": "later",
@@ -3948,7 +3965,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0052,
-   "pct": 0.4557,
+   "pct": 0.456,
    "hist": [
     {
      "at": "2026-12-11",
@@ -3970,7 +3987,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.004,
-   "pct": 0.3638
+   "pct": 0.3639
   },
   "GHSA-q8jq-xrf4-v5j8": {
    "u": "later",
@@ -3981,7 +3998,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0024,
-   "pct": 0.1571
+   "pct": 0.1572
   },
   "GHSA-q8v2-3j4h-xg2p": {
    "u": "soon",
@@ -3992,7 +4009,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0051,
-   "pct": 0.4484
+   "pct": 0.4488
   },
   "GHSA-qc22-rmgc-vg94": {
    "u": "now",
@@ -4043,7 +4060,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.011,
-   "pct": 0.6735
+   "pct": 0.674
   },
   "GHSA-qhq2-c99f-cqjv": {
    "u": "later",
@@ -4054,7 +4071,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0031,
-   "pct": 0.2504
+   "pct": 0.2505
   },
   "GHSA-qmhq-mh7j-xr7c": {
    "u": "later",
@@ -4065,7 +4082,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0024,
-   "pct": 0.1613
+   "pct": 0.1614
   },
   "GHSA-qmjc-65wp-7v34": {
    "u": "later",
@@ -4094,7 +4111,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.5534,
-   "pct": 0.9907
+   "pct": 0.9908
   },
   "GHSA-qvr7-q37g-v896": {
    "u": "later",
@@ -4123,7 +4140,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0025,
-   "pct": 0.1722
+   "pct": 0.1723
   },
   "GHSA-r2r4-v3vq-qv2g": {
    "u": "later",
@@ -4134,7 +4151,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0057,
-   "pct": 0.4855
+   "pct": 0.4859
   },
   "GHSA-r2vf-x7cg-3g52": {
    "u": "soon",
@@ -4145,7 +4162,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0053,
-   "pct": 0.4601
+   "pct": 0.4605
   },
   "GHSA-r4h7-v3cc-86rw": {
    "u": "later",
@@ -4165,7 +4182,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0029,
-   "pct": 0.2284
+   "pct": 0.2286
   },
   "GHSA-r9qp-pqx5-8369": {
    "u": "later",
@@ -4176,7 +4193,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0107,
-   "pct": 0.6652
+   "pct": 0.6661
   },
   "GHSA-rfgr-cjwv-66j6": {
    "u": "later",
@@ -4198,7 +4215,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0046,
-   "pct": 0.4181
+   "pct": 0.4183
   },
   "GHSA-rhpm-4qpj-gpx6": {
    "u": "later",
@@ -4218,7 +4235,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0077,
-   "pct": 0.5749
+   "pct": 0.5754
   },
   "GHSA-rxmq-gmrf-5fpx": {
    "u": "later",
@@ -4278,7 +4295,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.002,
-   "pct": 0.1063
+   "pct": 0.1064
   },
   "GHSA-v773-3wx6-qc35": {
    "u": "later",
@@ -4289,7 +4306,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0053,
-   "pct": 0.4636
+   "pct": 0.4639
   },
   "GHSA-v7c9-gjc9-fv7g": {
    "u": "soon",
@@ -4300,7 +4317,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0036,
-   "pct": 0.316,
+   "pct": 0.3161,
    "hist": [
     {
      "at": "2026-12-04",
@@ -4322,7 +4339,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0049,
-   "pct": 0.4338
+   "pct": 0.4341
   },
   "GHSA-vfxr-r8f8-gfmp": {
    "u": "later",
@@ -4333,7 +4350,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0042,
-   "pct": 0.3851
+   "pct": 0.3852
   },
   "GHSA-vggp-mrgc-7g8j": {
    "u": "later",
@@ -4344,7 +4361,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.002,
-   "pct": 0.1063
+   "pct": 0.1064
   },
   "GHSA-vj8w-6ggc-jp53": {
    "u": "later",
@@ -4375,7 +4392,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0039,
-   "pct": 0.3496
+   "pct": 0.3497
   },
   "GHSA-vr25-6vrh-869j": {
    "u": "later",
@@ -4386,7 +4403,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0012,
-   "pct": 0.0186
+   "pct": 0.0185
   },
   "GHSA-vr58-973w-rrxh": {
    "u": "later",
@@ -4397,7 +4414,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0086,
-   "pct": 0.6026
+   "pct": 0.6031
   },
   "GHSA-vwcw-r26r-22cc": {
    "u": "soon",
@@ -4408,7 +4425,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0119,
-   "pct": 0.696,
+   "pct": 0.6965,
    "hist": [
     {
      "at": "2026-12-16",
@@ -4441,7 +4458,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.004,
-   "pct": 0.3669
+   "pct": 0.367
   },
   "GHSA-w8m6-r35w-9xrq": {
    "u": "later",
@@ -4470,7 +4487,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.004,
-   "pct": 0.3626
+   "pct": 0.3628
   },
   "GHSA-wg5q-m2ww-f3c9": {
    "u": "later",
@@ -4481,7 +4498,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0023,
-   "pct": 0.1484
+   "pct": 0.1485
   },
   "GHSA-wgvx-x5g3-9v29": {
    "u": "later",
@@ -4492,7 +4509,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0047,
-   "pct": 0.4196
+   "pct": 0.4199
   },
   "GHSA-whc7-2g23-hfwj": {
    "u": "soon",
@@ -4514,7 +4531,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0085,
-   "pct": 0.5994
+   "pct": 0.6
   },
   "GHSA-wpxp-gqx6-4p5w": {
    "u": "later",
@@ -4545,7 +4562,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0044,
-   "pct": 0.3986
+   "pct": 0.3988
   },
   "GHSA-wwxm-35r5-c6vw": {
    "u": "later",
@@ -4556,7 +4573,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0164,
-   "pct": 0.777
+   "pct": 0.7774
   },
   "GHSA-x3f4-g3q6-f985": {
    "u": "later",
@@ -4578,7 +4595,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0026,
-   "pct": 0.185
+   "pct": 0.1852
   },
   "GHSA-x6qc-fv74-f8r2": {
    "u": "later",
@@ -4589,7 +4606,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0046,
-   "pct": 0.4175
+   "pct": 0.4178
   },
   "GHSA-x6rf-prwv-q8pp": {
    "u": "later",
@@ -4599,6 +4616,17 @@
    "auto_src": "CVSS",
    "imp": "partial",
    "imp_src": "CVSS"
+  },
+  "GHSA-x786-6gw9-p85p": {
+   "u": "soon",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "yes",
+   "auto_src": "CISA",
+   "imp": "total",
+   "imp_src": "CISA",
+   "epss": 0.0122,
+   "pct": 0.7036
   },
   "GHSA-x7w9-v9f4-288p": {
    "u": "later",
@@ -4618,7 +4646,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.008,
-   "pct": 0.5849,
+   "pct": 0.5854,
    "hist": [
     {
      "at": "2026-12-11",
@@ -4640,7 +4668,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0021,
-   "pct": 0.1098
+   "pct": 0.1099
   },
   "GHSA-x9gr-mm2r-m58r": {
    "u": "later",
@@ -4660,7 +4688,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0032,
-   "pct": 0.2722
+   "pct": 0.2723
   },
   "GHSA-x9xr-53qx-9qcf": {
    "u": "soon",
@@ -4671,7 +4699,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0047,
-   "pct": 0.4211
+   "pct": 0.4214
   },
   "GHSA-xgcf-vwwf-555c": {
    "u": "later",
@@ -4700,7 +4728,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0057,
-   "pct": 0.4904
+   "pct": 0.4908
   },
   "GHSA-xmvp-c3mm-c5m6": {
    "u": "later",
@@ -4720,7 +4748,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0047,
-   "pct": 0.4235
+   "pct": 0.4239
   },
   "GHSA-xqw3-x93m-887x": {
    "u": "later",
@@ -4731,7 +4759,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0047,
-   "pct": 0.4236
+   "pct": 0.4239
   },
   "GHSA-xr6g-7g83-j865": {
    "u": "later",
@@ -4753,7 +4781,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0078,
-   "pct": 0.5777
+   "pct": 0.5782
   },
   "GHSA-xvm9-4w4p-2x45": {
    "u": "later",
@@ -4773,7 +4801,7 @@
    "imp": "total",
    "imp_src": "CISA",
    "epss": 0.0051,
-   "pct": 0.4484
+   "pct": 0.4488
   },
   "GHSA-xwg7-7579-vg67": {
    "u": "later",
@@ -4795,7 +4823,7 @@
    "imp": "partial",
    "imp_src": "CISA",
    "epss": 0.0053,
-   "pct": 0.4603
+   "pct": 0.4606
   }
  }
 }

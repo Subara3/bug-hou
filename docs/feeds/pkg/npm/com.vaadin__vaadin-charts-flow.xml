@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜com.vaadin:vaadin-charts-flow（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/com.vaadin__vaadin-charts-flow.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/com.vaadin__vaadin-charts-flow.xml</id>
+<updated>2026-12-18T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: Prototype pollution in Vaadin Charts and Component Base deep merge helpers (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-gwfx-7pfc-xg68"/>
+<id>urn:bug-hou:GHSA-gwfx-7pfc-xg68</id>
+<updated>2026-12-18T00:00:00Z</updated>
+<content type="html">&lt;p&gt;com.vaadin:vaadin &amp;gt;= 23.0.0, &amp;lt; 23.6.14 → 23.6.14, com.vaadin:vaadin &amp;gt;= 24.0.0, &amp;lt; 24.9.21 → 24.9.21, com.vaadin:vaadin &amp;gt;= 24.10.0, &amp;lt; 24.10.10 → 24.10.10, com.vaadin:vaadin &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, com.vaadin:vaadin &amp;gt;= 25.2.0, &amp;lt; 25.2.7 → 25.2.7, com.vaadin:vaadin-core &amp;gt;= 24.7.0, &amp;lt; 24.9.21 → 24.9.21, com.vaadin:vaadin-core &amp;gt;= 24.10.0, &amp;lt; 24.10.10 → 24.10.10, com.vaadin:vaadin-core &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, com.vaadin:vaadin-core &amp;gt;= 25.2.0, &amp;lt; 25.2.7 → 25.2.7, com.vaadin:vaadin-charts-flow &amp;gt;= 23.0.0, &amp;lt; 23.6.14 → 23.6.14, com.vaadin:vaadin-charts-flow &amp;gt;= 24.0.0, &amp;lt; 24.9.21 → 24.9.21, com.vaadin:vaadin-charts-flow &amp;gt;= 24.10.0, &amp;lt; 24.10.10 → 24.10.10, com.vaadin:vaadin-charts-flow &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, com.vaadin:vaadin-charts-flow &amp;gt;= 25.2.0, &amp;lt; 25.2.7 → 25.2.7, @vaadin/charts &amp;gt;= 23.0.0, &amp;lt; 23.6.5 → 23.6.5, @vaadin/charts &amp;gt;= 24.0.0, &amp;lt; 24.9.18 → 24.9.18, @vaadin/charts &amp;gt;= 24.10.0, &amp;lt; 24.10.5 → 24.10.5, @vaadin/charts &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, @vaadin/charts &amp;gt;= 25.2.0, &amp;lt; 25.2.9 → 25.2.9, @vaadin/component-base &amp;gt;= 24.7.0, &amp;lt; 24.9.18 → 24.9.18, @vaadin/component-base &amp;gt;= 24.10.0, &amp;lt; 24.10.5 → 24.10.5, @vaadin/component-base &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, @vaadin/component-base &amp;gt;= 25.2.0, &amp;lt; 25.2.9 → 25.2.9&lt;/p&gt;&lt;p&gt;CVE-2026-91860&lt;/p&gt;</content>
+</entry>
+</feed>
