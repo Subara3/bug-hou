@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T06:46:41Z",
+ "updated_at": "2026-12-19T00:46:36Z",
  "items": {
   "CVE-2024-8928": {
    "level": "action",
@@ -1148,13 +1148,6 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-3924-r96c-gp9w": {
-   "level": "watch",
-   "reason": "LOW。minimatchのキャッシュの重み付けをずらせる",
-   "todo": "minimatch 11.0.10に更新",
-   "kev": false,
-   "at": "2026-12-05"
-  },
   "GHSA-3hmc-phch-vq53": {
    "level": "check",
    "reason": "d9(Directus)でログインなしにGraphQLの別名でサービス停止にできるHIGH",
@@ -1196,13 +1189,6 @@
    "todo": "semverを3.1.3に更新",
    "kev": false,
    "at": "2026-12-02"
-  },
-  "GHSA-3r7g-mq96-7hhc": {
-   "level": "check",
-   "reason": "PyTablesでHDF5の属性を自動でunpickleしてコード実行。利用者の少ないパッケージのCRITICAL",
-   "todo": "修正版の記載なし。信頼できないHDF5ファイルを開かない",
-   "kev": false,
-   "at": "2026-12-01"
   },
   "GHSA-3r9g-pfhv-3228": {
    "level": "watch",
@@ -1287,6 +1273,13 @@
    "todo": "filelock 4.3.0に更新",
    "kev": false,
    "at": "2026-12-05"
+  },
+  "GHSA-5948-5q78-cvg6": {
+   "level": "check",
+   "reason": "pretalxの主催者向け管理画面に保存型XSS。HIGH",
+   "todo": "pretalxを使っていれば2026.2.0に更新",
+   "kev": false,
+   "at": "2026-12-19"
   },
   "GHSA-5gvf-7wqf-r4cv": {
    "level": "watch",
@@ -1841,13 +1834,6 @@
    "kev": false,
    "at": "2026-12-11"
   },
-  "GHSA-c6wh-w8c3-cv3g": {
-   "level": "watch",
-   "reason": "MEDIUM。パスに波かっこがあるとignore指定が効かない",
-   "todo": "glob 14.0.6に更新",
-   "kev": false,
-   "at": "2026-12-05"
-  },
   "GHSA-c76g-9c4c-gxrw": {
    "level": "watch",
    "reason": "SymfonyのHtmlSanitizerで許可ホストの制限をすり抜け。以前の修正漏れ。LOW",
@@ -2152,6 +2138,13 @@
    "todo": "12.67.0 / 13.26.0 以降に更新",
    "kev": false,
    "at": "2026-12-04"
+  },
+  "GHSA-gwfx-7pfc-xg68": {
+   "level": "watch",
+   "reason": "MEDIUM。Vaadin Charts などのdeep mergeのプロトタイプ汚染",
+   "todo": "Vaadinを使っていれば23.6.14 / 24.9.21 / 24.10.10 / 25.1.12 / 25.2.7に更新",
+   "kev": false,
+   "at": "2026-12-19"
   },
   "GHSA-h2hg-mfj4-rg7q": {
    "level": "watch",
@@ -2983,6 +2976,15 @@
    "todo": "d9を使っていれば@wbce-d9/api 12.9.1以降に更新",
    "kev": false,
    "at": "2026-12-12"
+  },
+  "GHSA-x786-6gw9-p85p": {
+   "level": "action",
+   "reason": "Node.js本体（V8のJSONパーサー）のuse-after-freeでCRITICAL",
+   "todo": "Node.js 26系は26.15.1に更新",
+   "kev": false,
+   "at": "2026-12-19",
+   "urgency": "soon",
+   "comment": "今週中に上げたい。Node.js 26系を外に公開して動かしているなら早めに"
   },
   "GHSA-x7w9-v9f4-288p": {
    "level": "check",
