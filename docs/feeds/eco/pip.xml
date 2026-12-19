@@ -7,11 +7,11 @@
 <updated>2026-12-18T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Python: pretalx: Stored Cross-Site Scripting in Organiser Backend (HIGH)</title>
+<title>[要確認] Python: pretalx: Stored Cross-Site Scripting in Organiser Backend (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-5948-5q78-cvg6"/>
 <id>urn:bug-hou:GHSA-5948-5q78-cvg6</id>
 <updated>2026-12-18T00:00:00Z</updated>
-<content type="html">&lt;p&gt;pretalx &amp;lt; 2026.2.0 → 2026.2.0&lt;/p&gt;&lt;p&gt;GHSA-5948-5q78-cvg6&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; pretalxの主催者向け管理画面に保存型XSS。HIGH&lt;br&gt;→ pretalxを使っていれば2026.2.0に更新&lt;/p&gt;&lt;p&gt;pretalx &amp;lt; 2026.2.0 → 2026.2.0&lt;/p&gt;&lt;p&gt;GHSA-5948-5q78-cvg6&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要対応] Python: MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write (CRITICAL) ⚠KEV</title>
