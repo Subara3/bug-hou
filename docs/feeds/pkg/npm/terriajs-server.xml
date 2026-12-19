@@ -7,10 +7,10 @@
 <updated>2026-12-19T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering (HIGH)</title>
+<title>[要確認] npm: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-r86g-382c-jjp2"/>
 <id>urn:bug-hou:GHSA-r86g-382c-jjp2</id>
 <updated>2026-12-19T00:00:00Z</updated>
-<content type="html">&lt;p&gt;terriajs-server &amp;lt; 5.0.0-alpha.2 → 5.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-34583&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGHのSSRF。予約済みIPの除外が不完全。利用者の少ないパッケージ&lt;br&gt;→ terriajs-serverを5.0.0-alpha.2に更新&lt;/p&gt;&lt;p&gt;terriajs-server &amp;lt; 5.0.0-alpha.2 → 5.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-34583&lt;/p&gt;</content>
 </entry>
 </feed>
