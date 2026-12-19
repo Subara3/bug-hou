@@ -4,8 +4,29 @@
 <link href="https://subara3.github.io/bug-hou/#nodejs"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/nodejs.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/nodejs.xml</id>
-<updated>2026-12-18T00:00:00Z</updated>
+<updated>2026-12-19T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Node.js: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-r86g-382c-jjp2"/>
+<id>urn:bug-hou:GHSA-r86g-382c-jjp2</id>
+<updated>2026-12-19T00:00:00Z</updated>
+<content type="html">&lt;p&gt;terriajs-server &amp;lt; 5.0.0-alpha.2 → 5.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-34583&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property (LOW)</title>
+<link href="https://github.com/advisories/GHSA-4j9p-q6f9-vmwg"/>
+<id>urn:bug-hou:GHSA-4j9p-q6f9-vmwg</id>
+<updated>2026-12-19T00:00:00Z</updated>
+<content type="html">&lt;p&gt;com.vaadin:vaadin &amp;gt;= 24.2.0, &amp;lt;= 24.2.13, com.vaadin:vaadin &amp;gt;= 24.3.0, &amp;lt;= 24.3.21, com.vaadin:vaadin &amp;gt;= 24.4.0, &amp;lt; 24.4.29 → 24.4.29, com.vaadin:vaadin &amp;gt;= 24.5.0, &amp;lt;= 24.5.15, com.vaadin:vaadin &amp;gt;= 24.6.0, &amp;lt;= 24.6.13, com.vaadin:vaadin &amp;gt;= 24.7.0, &amp;lt; 24.7.20 → 24.7.20, com.vaadin:vaadin &amp;gt;= 24.8.0, &amp;lt;= 24.8.17, com.vaadin:vaadin &amp;gt;= 24.9.0, &amp;lt; 24.9.27 → 24.9.27, com.vaadin:vaadin &amp;gt;= 24.10.0, &amp;lt; 24.10.15 → 24.10.15, com.vaadin:vaadin &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin &amp;gt;= 25.2.0, &amp;lt;= 25.2.14, com.vaadin:vaadin &amp;gt;= 25.3.0, &amp;lt; 25.3.6 → 25.3.6, com.vaadin:vaadin-core &amp;gt;= 24.2.0, &amp;lt;= 24.2.13, com.vaadin:vaadin-core &amp;gt;= 24.3.0, &amp;lt;= 24.3.21, com.vaadin:vaadin-core &amp;gt;= 24.4.0, &amp;lt; 24.4.29 → 24.4.29, com.vaadin:vaadin-core &amp;gt;= 24.5.0, &amp;lt;= 24.5.15, com.vaadin:vaadin-core &amp;gt;= 24.6.0, &amp;lt;= 24.6.13, com.vaadin:vaadin-core &amp;gt;= 24.7.0, &amp;lt; 24.7.20 → 24.7.20, com.vaadin:vaadin-core &amp;gt;= 24.8.0, &amp;lt;= 24.8.17, com.vaadin:vaadin-core &amp;gt;= 24.9.0, &amp;lt; 24.9.27 → 24.9.27, com.vaadin:vaadin-core &amp;gt;= 24.10.0, &amp;lt; 24.10.15 → 24.10.15, com.vaadin:vaadin-core &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-core &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-core &amp;gt;= 25.2.0, &amp;lt;= 25.2.14, com.vaadin:vaadin-core &amp;gt;= 25.3.0, &amp;lt; 25.3.6 → 25.3.6, com.vaadin:vaadin-icons-flow &amp;gt;= 24.2.0, &amp;lt;= 24.2.12, com.vaadin:vaadin-icons-flow &amp;gt;= 24.3.0, &amp;lt;= 24.3.20, com.vaadin:vaadin-icons-flow &amp;gt;= 24.4.0, &amp;lt; 24.4.29 → 24.4.29, com.vaadin:vaadin-icons-flow &amp;gt;= 24.5.0, &amp;lt;= 24.5.14, com.vaadin:vaadin-icons-flow &amp;gt;= 24.6.0, &amp;lt;= 24.6.12, com.vaadin:vaadin-icons-flow &amp;gt;= 24.7.0, &amp;lt; 24.7.20 → 24.7.20, com.vaadin:vaadin-icons-flow &amp;gt;= 24.8.0, &amp;lt;= 24.8.16, com.vaadin:vaadin-icons-flow &amp;gt;= 24.9.0, &amp;lt; 24.9.27 → 24.9.27, com.vaadin:vaadin-icons-flow &amp;gt;= 24.10.0, &amp;lt; 24.10.15 → 24.10.15, com.vaadin:vaadin-icons-flow &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-icons-flow &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-icons-flow &amp;gt;= 25.2.0, &amp;lt;= 25.2.13, com.vaadin:vaadin-icons-flow &amp;gt;= 25.3.0, &amp;lt; 25.3.6 → 25.3.6, @vaadin/icon &amp;gt;= 24.2.0, &amp;lt;= 24.2.9, @vaadin/icon &amp;gt;= 24.3.0, &amp;lt;= 24.3.22, @vaadin/icon &amp;gt;= 24.4.0, &amp;lt; 24.4.22 → 24.4.22, @vaadin/icon &amp;gt;= 24.5.0, &amp;lt;= 24.5.12, @vaadin/icon &amp;gt;= 24.6.0, &amp;lt;= 24.6.11, @vaadin/icon &amp;gt;= 24.7.0, &amp;lt; 24.7.14 → 24.7.14, @vaadin/icon &amp;gt;= 24.8.0, &amp;lt;= 24.8.14, @vaadin/icon &amp;gt;= 24.9.0, &amp;lt; 24.9.23 → 24.9.23, @vaadin/icon &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, @vaadin/icon &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, @vaadin/icon &amp;gt;= 25.1.0, &amp;lt;= 25.1.14, @vaadin/icon &amp;gt;= 25.2.0, &amp;lt;= 25.2.17, @vaadin/icon &amp;gt;= 25.3.0, &amp;lt; 25.3.6 → 25.3.6&lt;/p&gt;&lt;p&gt;CVE-2026-136173&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Vaadin Rich Text Editor video embeds enable stored cross-site scripting (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-25pm-c39m-65gr"/>
+<id>urn:bug-hou:GHSA-25pm-c39m-65gr</id>
+<updated>2026-12-19T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@vaadin/rich-text-editor &amp;gt;= 25.2.0, &amp;lt; 25.2.17 → 25.2.17, @vaadin/rich-text-editor &amp;gt;= 25.3.0, &amp;lt; 25.3.5 → 25.3.5, @vaadin/rich-text-editor &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, @vaadin/rich-text-editor &amp;gt;= 25.1.0, &amp;lt;= 25.1.14, com.vaadin:vaadin-rich-text-editor-flow &amp;gt;= 25.2.0, &amp;lt; 25.2.13 → 25.2.13, com.vaadin:vaadin-rich-text-editor-flow &amp;gt;= 25.3.0, &amp;lt; 25.3.5 → 25.3.5, com.vaadin:vaadin-rich-text-editor-flow &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-rich-text-editor-flow &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin &amp;gt;= 25.2.0, &amp;lt; 25.2.13 → 25.2.13, com.vaadin:vaadin &amp;gt;= 25.3.0, &amp;lt; 25.3.5 → 25.3.5, com.vaadin:vaadin &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-core &amp;gt;= 25.2.0, &amp;lt; 25.2.13 → 25.2.13, com.vaadin:vaadin-core &amp;gt;= 25.3.0, &amp;lt; 25.3.5 → 25.3.5, com.vaadin:vaadin-core &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-core &amp;gt;= 25.1.0, &amp;lt;= 25.1.13&lt;/p&gt;&lt;p&gt;CVE-2026-120350&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要対応] Node.js: Node.js: V8's JSON parser has a use-after-free (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-x786-6gw9-p85p"/>
@@ -334,26 +355,5 @@
 <id>urn:bug-hou:GHSA-q786-2x7v-hqmc</id>
 <updated>2026-12-10T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; ContractCaseのローカルgRPC経由でプラグインを読み込ませてコード実行できるHIGH&lt;br&gt;→ @contract-case/case-connector 0.30.0に更新&lt;/p&gt;&lt;p&gt;@contract-case/case-connector &amp;gt;= 0.16.0, &amp;lt; 0.30.0 → 0.30.0, io.contract-testing.contractcase:contract-case &amp;gt;= 0.19.0, &amp;lt; 0.30.0 → 0.30.0&lt;/p&gt;&lt;p&gt;CVE-2026-71484&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: d9: Directus's S3 assets become unavailable after a burst of malformed transformations (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-q27g-6v5j-m8v3"/>
-<id>urn:bug-hou:GHSA-q27g-6v5j-m8v3</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)で不正な変換要求が続くとS3の画像が使えなくなるMEDIUM&lt;br&gt;→ @wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.7.2 → 12.7.3, @wbce-d9/storage-driver-s3 &amp;lt;= 10.0.5 → 10.0.6, @wbce-d9/directus9 &amp;lt;= 12.0.24 → 12.0.25&lt;/p&gt;&lt;p&gt;GHSA-q27g-6v5j-m8v3&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: d9: Directus allows privilege escalation using Share feature (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-mpqv-hhgh-5rvm"/>
-<id>urn:bug-hou:GHSA-mpqv-hhgh-5rvm</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9(Directus)の共有機能で権限を上げられるMEDIUM&lt;br&gt;→ @wbce-d9/app 11.3.0に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/app &amp;lt;= 11.2.0 → 11.3.0&lt;/p&gt;&lt;p&gt;GHSA-mpqv-hhgh-5rvm&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-m9x7-h9px-p447"/>
-<id>urn:bug-hou:GHSA-m9x7-h9px-p447</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないCircleCI MCPサーバーのコマンド注入CRITICAL&lt;br&gt;→ @circleci/mcp-server-circleci 0.16.1以降に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.16.1 → 0.16.1&lt;/p&gt;&lt;p&gt;CVE-2026-95856&lt;/p&gt;</content>
 </entry>
 </feed>

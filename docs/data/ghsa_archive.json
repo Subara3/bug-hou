@@ -148,6 +148,393 @@
   ]
  },
  {
+  "id": "GHSA-4j9p-q6f9-vmwg",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-136173",
+  "summary": "Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+  "severity": "LOW",
+  "score": 2.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+  "published": "2026-12-18",
+  "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.2.0, <= 24.2.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.3.0, <= 24.3.21",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.4.0, < 24.4.29",
+    "fixed": "24.4.29"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.5.0, <= 24.5.15",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.6.0, <= 24.6.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.7.0, < 24.7.20",
+    "fixed": "24.7.20"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.8.0, <= 24.8.17",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.9.0, < 24.9.27",
+    "fixed": "24.9.27"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.10.0, < 24.10.15",
+    "fixed": "24.10.15"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.0.0, <= 25.0.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.1.0, <= 25.1.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.2.0, <= 25.2.14",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.3.0, < 25.3.6",
+    "fixed": "25.3.6"
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 24.2.0, <= 24.2.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 24.3.0, <= 24.3.21",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 24.4.0, < 24.4.29",
+    "fixed": "24.4.29"
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 24.5.0, <= 24.5.15",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 24.6.0, <= 24.6.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 24.7.0, < 24.7.20",
+    "fixed": "24.7.20"
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 24.8.0, <= 24.8.17",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 24.9.0, < 24.9.27",
+    "fixed": "24.9.27"
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 24.10.0, < 24.10.15",
+    "fixed": "24.10.15"
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 25.0.0, <= 25.0.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 25.1.0, <= 25.1.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 25.2.0, <= 25.2.14",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 25.3.0, < 25.3.6",
+    "fixed": "25.3.6"
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 24.2.0, <= 24.2.12",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 24.3.0, <= 24.3.20",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 24.4.0, < 24.4.29",
+    "fixed": "24.4.29"
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 24.5.0, <= 24.5.14",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 24.6.0, <= 24.6.12",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 24.7.0, < 24.7.20",
+    "fixed": "24.7.20"
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 24.8.0, <= 24.8.16",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 24.9.0, < 24.9.27",
+    "fixed": "24.9.27"
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 24.10.0, < 24.10.15",
+    "fixed": "24.10.15"
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 25.0.0, <= 25.0.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 25.1.0, <= 25.1.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 25.2.0, <= 25.2.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-icons-flow",
+    "range": ">= 25.3.0, < 25.3.6",
+    "fixed": "25.3.6"
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 24.2.0, <= 24.2.9",
+    "fixed": null
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 24.3.0, <= 24.3.22",
+    "fixed": null
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 24.4.0, < 24.4.22",
+    "fixed": "24.4.22"
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 24.5.0, <= 24.5.12",
+    "fixed": null
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 24.6.0, <= 24.6.11",
+    "fixed": null
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 24.7.0, < 24.7.14",
+    "fixed": "24.7.14"
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 24.8.0, <= 24.8.14",
+    "fixed": null
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 24.9.0, < 24.9.23",
+    "fixed": "24.9.23"
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 24.10.0, < 24.10.11",
+    "fixed": "24.10.11"
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 25.0.0, <= 25.0.13",
+    "fixed": null
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 25.1.0, <= 25.1.14",
+    "fixed": null
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 25.2.0, <= 25.2.17",
+    "fixed": null
+   },
+   {
+    "name": "@vaadin/icon",
+    "range": ">= 25.3.0, < 25.3.6",
+    "fixed": "25.3.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-25pm-c39m-65gr",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-120350",
+  "summary": "Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
+  "severity": "MEDIUM",
+  "score": 5.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+  "published": "2026-12-18",
+  "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@vaadin/rich-text-editor",
+    "range": ">= 25.2.0, < 25.2.17",
+    "fixed": "25.2.17"
+   },
+   {
+    "name": "@vaadin/rich-text-editor",
+    "range": ">= 25.3.0, < 25.3.5",
+    "fixed": "25.3.5"
+   },
+   {
+    "name": "@vaadin/rich-text-editor",
+    "range": ">= 25.0.0, <= 25.0.13",
+    "fixed": null
+   },
+   {
+    "name": "@vaadin/rich-text-editor",
+    "range": ">= 25.1.0, <= 25.1.14",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-rich-text-editor-flow",
+    "range": ">= 25.2.0, < 25.2.13",
+    "fixed": "25.2.13"
+   },
+   {
+    "name": "com.vaadin:vaadin-rich-text-editor-flow",
+    "range": ">= 25.3.0, < 25.3.5",
+    "fixed": "25.3.5"
+   },
+   {
+    "name": "com.vaadin:vaadin-rich-text-editor-flow",
+    "range": ">= 25.0.0, <= 25.0.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-rich-text-editor-flow",
+    "range": ">= 25.1.0, <= 25.1.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.2.0, < 25.2.13",
+    "fixed": "25.2.13"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.3.0, < 25.3.5",
+    "fixed": "25.3.5"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.0.0, <= 25.0.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.1.0, <= 25.1.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 25.2.0, < 25.2.13",
+    "fixed": "25.2.13"
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 25.3.0, < 25.3.5",
+    "fixed": "25.3.5"
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 25.0.0, <= 25.0.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-core",
+    "range": ">= 25.1.0, <= 25.1.13",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-r86g-382c-jjp2",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-34583",
+  "summary": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "published": "2026-12-18",
+  "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
+  "kev": false,
+  "packages": [
+   {
+    "name": "terriajs-server",
+    "range": "< 5.0.0-alpha.2",
+    "fixed": "5.0.0-alpha.2"
+   }
+  ]
+ },
+ {
   "id": "GHSA-fr98-mjq9-7jmj",
   "ecosystem": "composer",
   "cve": null,

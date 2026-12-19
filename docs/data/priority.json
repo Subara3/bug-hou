@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:01:31Z",
+ "updated_at": "2026-12-19T05:16:47Z",
  "items": {
   "CVE-2024-8928": {
    "u": "later",
@@ -1574,6 +1574,17 @@
    "epss": 0.0035,
    "pct": 0.3023
   },
+  "GHSA-25pm-c39m-65gr": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0034,
+   "pct": 0.2872
+  },
   "GHSA-2756-j7rr-9464": {
    "u": "later",
    "exp": "poc",
@@ -1920,6 +1931,17 @@
    "imp_src": "CISA",
    "epss": 0.0067,
    "pct": 0.5359
+  },
+  "GHSA-4j9p-q6f9-vmwg": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "CISA",
+   "auto": "no",
+   "auto_src": "CISA",
+   "imp": "partial",
+   "imp_src": "CISA",
+   "epss": 0.0068,
+   "pct": 0.5427
   },
   "GHSA-4pxc-9x5p-39fc": {
    "u": "later",
@@ -2844,15 +2866,26 @@
    "pct": 0.4526
   },
   "GHSA-c57w-9q2x-54pc": {
-   "u": "later",
+   "u": "soon",
    "exp": "none",
-   "exp_src": "",
-   "auto": "no",
-   "auto_src": "CVSS",
+   "exp_src": "CISA",
+   "auto": "yes",
+   "auto_src": "CISA",
    "imp": "total",
-   "imp_src": "CVSS",
+   "imp_src": "CISA",
    "epss": 0.0091,
-   "pct": 0.6187
+   "pct": 0.6187,
+   "hist": [
+    {
+     "at": "2026-12-19",
+     "from": "later",
+     "to": "soon",
+     "why": [
+      "auto:no>yes"
+     ],
+     "src": ""
+    }
+   ]
   },
   "GHSA-c5cf-gf4q-92vj": {
    "u": "later",
@@ -2930,17 +2963,6 @@
    "imp_src": "CISA",
    "epss": 0.0138,
    "pct": 0.7351
-  },
-  "GHSA-c8pq-854x-25q2": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0081,
-   "pct": 0.588
   },
   "GHSA-ccf2-6mf6-j78j": {
    "u": "soon",
@@ -3821,17 +3843,6 @@
    "epss": 0.0057,
    "pct": 0.4898
   },
-  "GHSA-mxfr-rg9v-vp3c": {
-   "u": "soon",
-   "exp": "poc",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0095,
-   "pct": 0.6319
-  },
   "GHSA-p4f5-76q4-ffq7": {
    "u": "now",
    "exp": "active",
@@ -3873,17 +3884,6 @@
    "imp_src": "CISA",
    "epss": 0.0019,
    "pct": 0.0846
-  },
-  "GHSA-pgmr-8h6h-x8vv": {
-   "u": "soon",
-   "exp": "poc",
-   "exp_src": "CISA",
-   "auto": "yes",
-   "auto_src": "CISA",
-   "imp": "partial",
-   "imp_src": "CISA",
-   "epss": 0.0095,
-   "pct": 0.6319
   },
   "GHSA-pmhq-qp9h-4gr9": {
    "u": "later",
@@ -4183,6 +4183,15 @@
    "imp_src": "CISA",
    "epss": 0.0029,
    "pct": 0.2286
+  },
+  "GHSA-r86g-382c-jjp2": {
+   "u": "later",
+   "exp": "none",
+   "exp_src": "",
+   "auto": "yes",
+   "auto_src": "CVSS",
+   "imp": "partial",
+   "imp_src": "CVSS"
   },
   "GHSA-r9qp-pqx5-8369": {
    "u": "later",
