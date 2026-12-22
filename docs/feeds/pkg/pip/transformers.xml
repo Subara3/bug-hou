@@ -7,10 +7,10 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution (HIGH)</title>
+<title>[要確認] pip: Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-p9cj-vqc4-6qf6"/>
 <id>urn:bug-hou:GHSA-p9cj-vqc4-6qf6</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;transformers &amp;lt; 5.25.0 → 5.25.0&lt;/p&gt;&lt;p&gt;CVE-2026-145808&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。serve機能でモデル指定を回避して任意のモデルを読める&lt;br&gt;→ transformersを5.25.0に更新&lt;/p&gt;&lt;p&gt;transformers &amp;lt; 5.25.0 → 5.25.0&lt;/p&gt;&lt;p&gt;CVE-2026-145808&lt;/p&gt;</content>
 </entry>
 </feed>

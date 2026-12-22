@@ -7,10 +7,10 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()` (MEDIUM)</title>
+<title>[様子見] npm: cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()` (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-r9w7-75q6-r884"/>
 <id>urn:bug-hou:GHSA-r9w7-75q6-r884</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;cron-parser &amp;lt;= 5.10.0 → 5.10.1&lt;/p&gt;&lt;p&gt;CVE-2026-137058&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。cron式の解析でメモリを使い切る&lt;br&gt;→ cron-parserを5.10.1に更新&lt;/p&gt;&lt;p&gt;cron-parser &amp;lt;= 5.10.0 → 5.10.1&lt;/p&gt;&lt;p&gt;CVE-2026-137058&lt;/p&gt;</content>
 </entry>
 </feed>

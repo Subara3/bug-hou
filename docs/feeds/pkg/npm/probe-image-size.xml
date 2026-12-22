@@ -7,24 +7,24 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s) (HIGH)</title>
+<title>[要確認] npm: probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-gvwc-5hr5-44p8"/>
 <id>urn:bug-hou:GHSA-gvwc-5hr5-44p8</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134164&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。小さなJPEGで処理が長く止まる。主要パッケージではない&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134164&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit (LOW)</title>
+<title>[様子見] npm: probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit (LOW)</title>
 <link href="https://github.com/advisories/GHSA-7pqp-3q23-mwr8"/>
 <id>urn:bug-hou:GHSA-7pqp-3q23-mwr8</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134165&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。AVIF読み取りでftypを上限なしにため込む&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134165&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit (LOW)</title>
+<title>[様子見] npm: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit (LOW)</title>
 <link href="https://github.com/advisories/GHSA-5v8x-rm7w-m4c7"/>
 <id>urn:bug-hou:GHSA-5v8x-rm7w-m4c7</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134166&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。WebP読み取りでEXIFを上限なしにため込む&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134166&lt;/p&gt;</content>
 </entry>
 </feed>

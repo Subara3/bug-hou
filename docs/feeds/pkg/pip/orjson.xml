@@ -7,31 +7,31 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: orjson: Use-after-free in orjson.loads() when decoding a released memoryview (MEDIUM)</title>
+<title>[様子見] pip: orjson: Use-after-free in orjson.loads() when decoding a released memoryview (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-xx49-6mph-j9xm"/>
 <id>urn:bug-hou:GHSA-xx49-6mph-j9xm</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;orjson &amp;gt;= 3.5.0, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-111189&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。解放済みのmemoryviewを読むと解放後使用&lt;br&gt;→ 修正版の情報なし&lt;/p&gt;&lt;p&gt;orjson &amp;gt;= 3.5.0, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-111189&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: orjson: compact serializer can write past the output buffer when closing nested arrays (CRITICAL)</title>
+<title>[要対応] pip: orjson: compact serializer can write past the output buffer when closing nested arrays (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-x24x-6cph-g679"/>
 <id>urn:bug-hou:GHSA-x24x-6cph-g679</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;orjson &amp;gt;= 3.10.6, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-120506&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; CRITICAL。入れ子の配列を閉じるときに出力バッファの外へ書き込む&lt;br&gt;→ 修正版の情報なし。公開されたらすぐ更新&lt;/p&gt;&lt;p&gt;orjson &amp;gt;= 3.10.6, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-120506&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: orjson: Heap buffer overflow in orjson.dumps() when serializing strings followed by numbers (HIGH)</title>
+<title>[要確認] pip: orjson: Heap buffer overflow in orjson.dumps() when serializing strings followed by numbers (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-gxwc-9pfr-x84p"/>
 <id>urn:bug-hou:GHSA-gxwc-9pfr-x84p</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;orjson &amp;gt;= 3.12.0, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-111186&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。文字列の後に数値を書き出すとヒープがあふれる&lt;br&gt;→ 修正版の情報なし。3.12.0以降を使っているか確認&lt;/p&gt;&lt;p&gt;orjson &amp;gt;= 3.12.0, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-111186&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: orjson can reuse the wrong JSON object key after a hash collision (HIGH)</title>
+<title>[要確認] pip: orjson can reuse the wrong JSON object key after a hash collision (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-8w9h-qcf8-jg86"/>
 <id>urn:bug-hou:GHSA-8w9h-qcf8-jg86</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;orjson &amp;gt;= 2.0.10, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-111182&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。ハッシュが衝突すると別のJSONキーを使ってしまう&lt;br&gt;→ 修正版の情報なし。orjsonを使っているか確認&lt;/p&gt;&lt;p&gt;orjson &amp;gt;= 2.0.10, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-111182&lt;/p&gt;</content>
 </entry>
 </feed>

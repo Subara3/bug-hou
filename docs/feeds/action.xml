@@ -4,8 +4,15 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/action.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/action.xml</id>
-<updated>2026-12-18T00:00:00Z</updated>
+<updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>[要対応] Python: orjson: compact serializer can write past the output buffer when closing nested arrays (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-x24x-6cph-g679"/>
+<id>urn:bug-hou:GHSA-x24x-6cph-g679</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; CRITICAL。入れ子の配列を閉じるときに出力バッファの外へ書き込む&lt;br&gt;→ 修正版の情報なし。公開されたらすぐ更新&lt;/p&gt;&lt;p&gt;orjson &amp;gt;= 3.10.6, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-120506&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要対応] Node.js: Node.js: V8's JSON parser has a use-after-free (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-x786-6gw9-p85p"/>

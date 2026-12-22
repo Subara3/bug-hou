@@ -7,46 +7,46 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Node.js: cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()` (MEDIUM)</title>
+<title>[様子見] Node.js: cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()` (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-r9w7-75q6-r884"/>
 <id>urn:bug-hou:GHSA-r9w7-75q6-r884</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;cron-parser &amp;lt;= 5.10.0 → 5.10.1&lt;/p&gt;&lt;p&gt;CVE-2026-137058&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。cron式の解析でメモリを使い切る&lt;br&gt;→ cron-parserを5.10.1に更新&lt;/p&gt;&lt;p&gt;cron-parser &amp;lt;= 5.10.0 → 5.10.1&lt;/p&gt;&lt;p&gt;CVE-2026-137058&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s) (HIGH)</title>
+<title>[要確認] Node.js: probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-gvwc-5hr5-44p8"/>
 <id>urn:bug-hou:GHSA-gvwc-5hr5-44p8</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134164&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。小さなJPEGで処理が長く止まる。主要パッケージではない&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134164&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode (HIGH)</title>
+<title>[要確認] Node.js: mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-f763-mv98-7rv9"/>
 <id>urn:bug-hou:GHSA-f763-mv98-7rv9</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mysql2 &amp;lt;= 3.24.6 → 3.25.0&lt;/p&gt;&lt;p&gt;CVE-2026-139877&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。MySQLをNO_BACKSLASH_ESCAPESモードで使う場合のみSQLインジェクション&lt;br&gt;→ mysql2を3.25.0に更新&lt;/p&gt;&lt;p&gt;mysql2 &amp;lt;= 3.24.6 → 3.25.0&lt;/p&gt;&lt;p&gt;CVE-2026-139877&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Highcharts library bundled with Vaadin Charts has multiple vulnerabilities (LOW)</title>
+<title>[様子見] Node.js: Highcharts library bundled with Vaadin Charts has multiple vulnerabilities (LOW)</title>
 <link href="https://github.com/advisories/GHSA-cfx6-c7xx-c77g"/>
 <id>urn:bug-hou:GHSA-cfx6-c7xx-c77g</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;com.vaadin:vaadin &amp;gt;= 22.0.0, &amp;lt; 23.6.16 → 23.6.16, com.vaadin:vaadin &amp;gt;= 24.0.0, &amp;lt; 24.4.24 → 24.4.24, com.vaadin:vaadin &amp;gt;= 24.5.0, &amp;lt; 24.7.16 → 24.7.16, com.vaadin:vaadin &amp;gt;= 24.8.0, &amp;lt; 24.9.23 → 24.9.23, com.vaadin:vaadin &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, com.vaadin:vaadin &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin &amp;gt;= 25.2.0, &amp;lt; 25.2.10 → 25.2.10, com.vaadin:vaadin &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1, com.vaadin:vaadin-charts-flow &amp;gt;= 22.0.0, &amp;lt; 23.6.16 → 23.6.16, com.vaadin:vaadin-charts-flow &amp;gt;= 24.0.0, &amp;lt; 24.4.24 → 24.4.24, com.vaadin:vaadin-charts-flow &amp;gt;= 24.5.0, &amp;lt; 24.7.15 → 24.7.15, com.vaadin:vaadin-charts-flow &amp;gt;= 24.8.0, &amp;lt; 24.9.23 → 24.9.23, com.vaadin:vaadin-charts-flow &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, com.vaadin:vaadin-charts-flow &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-charts-flow &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-charts-flow &amp;gt;= 25.2.0, &amp;lt; 25.2.10 → 25.2.10, com.vaadin:vaadin-charts-flow &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 21.0.0, &amp;lt; 23.6.16 → 23.6.16, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.0.0, &amp;lt; 24.4.24 → 24.4.24, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.5.0, &amp;lt; 24.7.15 → 24.7.15, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.8.0, &amp;lt; 24.9.23 → 24.9.23, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.2.0, &amp;lt; 25.2.10 → 25.2.10, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1, @vaadin/charts &amp;gt;= 22.0.0, &amp;lt; 23.6.7 → 23.6.7, @vaadin/charts &amp;gt;= 24.0.0, &amp;lt; 24.4.19 → 24.4.19, @vaadin/charts &amp;gt;= 24.5.0, &amp;lt; 24.7.13 → 24.7.13, @vaadin/charts &amp;gt;= 24.8.0, &amp;lt; 24.9.19 → 24.9.19, @vaadin/charts &amp;gt;= 24.10.0, &amp;lt; 24.10.7 → 24.10.7, @vaadin/charts &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, @vaadin/charts &amp;gt;= 25.1.0, &amp;lt; 25.1.15 → 25.1.15, @vaadin/charts &amp;gt;= 25.2.0, &amp;lt; 25.2.14 → 25.2.14, @vaadin/charts &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-107588&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。Vaadin Chartsに同梱のHighchartsの問題&lt;br&gt;→ Vaadinを23.6.16、24.4.24、24.7.16、24.9.23、24.10.11以降に更新&lt;/p&gt;&lt;p&gt;com.vaadin:vaadin &amp;gt;= 22.0.0, &amp;lt; 23.6.16 → 23.6.16, com.vaadin:vaadin &amp;gt;= 24.0.0, &amp;lt; 24.4.24 → 24.4.24, com.vaadin:vaadin &amp;gt;= 24.5.0, &amp;lt; 24.7.16 → 24.7.16, com.vaadin:vaadin &amp;gt;= 24.8.0, &amp;lt; 24.9.23 → 24.9.23, com.vaadin:vaadin &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, com.vaadin:vaadin &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin &amp;gt;= 25.2.0, &amp;lt; 25.2.10 → 25.2.10, com.vaadin:vaadin &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1, com.vaadin:vaadin-charts-flow &amp;gt;= 22.0.0, &amp;lt; 23.6.16 → 23.6.16, com.vaadin:vaadin-charts-flow &amp;gt;= 24.0.0, &amp;lt; 24.4.24 → 24.4.24, com.vaadin:vaadin-charts-flow &amp;gt;= 24.5.0, &amp;lt; 24.7.15 → 24.7.15, com.vaadin:vaadin-charts-flow &amp;gt;= 24.8.0, &amp;lt; 24.9.23 → 24.9.23, com.vaadin:vaadin-charts-flow &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, com.vaadin:vaadin-charts-flow &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-charts-flow &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-charts-flow &amp;gt;= 25.2.0, &amp;lt; 25.2.10 → 25.2.10, com.vaadin:vaadin-charts-flow &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 21.0.0, &amp;lt; 23.6.16 → 23.6.16, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.0.0, &amp;lt; 24.4.24 → 24.4.24, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.5.0, &amp;lt; 24.7.15 → 24.7.15, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.8.0, &amp;lt; 24.9.23 → 24.9.23, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.2.0, &amp;lt; 25.2.10 → 25.2.10, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1, @vaadin/charts &amp;gt;= 22.0.0, &amp;lt; 23.6.7 → 23.6.7, @vaadin/charts &amp;gt;= 24.0.0, &amp;lt; 24.4.19 → 24.4.19, @vaadin/charts &amp;gt;= 24.5.0, &amp;lt; 24.7.13 → 24.7.13, @vaadin/charts &amp;gt;= 24.8.0, &amp;lt; 24.9.19 → 24.9.19, @vaadin/charts &amp;gt;= 24.10.0, &amp;lt; 24.10.7 → 24.10.7, @vaadin/charts &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, @vaadin/charts &amp;gt;= 25.1.0, &amp;lt; 25.1.15 → 25.1.15, @vaadin/charts &amp;gt;= 25.2.0, &amp;lt; 25.2.14 → 25.2.14, @vaadin/charts &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-107588&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit (LOW)</title>
+<title>[様子見] Node.js: probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit (LOW)</title>
 <link href="https://github.com/advisories/GHSA-7pqp-3q23-mwr8"/>
 <id>urn:bug-hou:GHSA-7pqp-3q23-mwr8</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134165&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。AVIF読み取りでftypを上限なしにため込む&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134165&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit (LOW)</title>
+<title>[様子見] Node.js: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit (LOW)</title>
 <link href="https://github.com/advisories/GHSA-5v8x-rm7w-m4c7"/>
 <id>urn:bug-hou:GHSA-5v8x-rm7w-m4c7</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134166&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。WebP読み取りでEXIFを上限なしにため込む&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134166&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering (HIGH)</title>

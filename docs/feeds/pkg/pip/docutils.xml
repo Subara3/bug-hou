@@ -7,17 +7,17 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: Docutils: HTML writers allow XSS through unescaped image alt text (MEDIUM)</title>
+<title>[様子見] pip: Docutils: HTML writers allow XSS through unescaped image alt text (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-v94f-35v7-v735"/>
 <id>urn:bug-hou:GHSA-v94f-35v7-v735</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;docutils &amp;lt; 0.23.1 → 0.23.1&lt;/p&gt;&lt;p&gt;CVE-2026-144966&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。HTML出力で画像のaltがエスケープされずXSS&lt;br&gt;→ docutilsを0.23.1に更新&lt;/p&gt;&lt;p&gt;docutils &amp;lt; 0.23.1 → 0.23.1&lt;/p&gt;&lt;p&gt;CVE-2026-144966&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: Docutils has TeX injection in the LaTeX writer through image URIs (HIGH)</title>
+<title>[要確認] pip: Docutils has TeX injection in the LaTeX writer through image URIs (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-c3cf-rq9c-2hg9"/>
 <id>urn:bug-hou:GHSA-c3cf-rq9c-2hg9</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;docutils &amp;lt; 0.23.1 → 0.23.1&lt;/p&gt;&lt;p&gt;CVE-2026-144963&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。LaTeX出力を使う場合のみ画像URIでTeXを差し込める&lt;br&gt;→ docutilsを0.23.1に更新&lt;/p&gt;&lt;p&gt;docutils &amp;lt; 0.23.1 → 0.23.1&lt;/p&gt;&lt;p&gt;CVE-2026-144963&lt;/p&gt;</content>
 </entry>
 </feed>
