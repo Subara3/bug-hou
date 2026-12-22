@@ -1,5 +1,361 @@
 [
  {
+  "id": "GHSA-cfx6-c7xx-c77g",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-107588",
+  "summary": "Highcharts library bundled with Vaadin Charts has multiple vulnerabilities",
+  "severity": "LOW",
+  "score": 2.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+  "published": "2026-12-22",
+  "url": "https://github.com/advisories/GHSA-cfx6-c7xx-c77g",
+  "kev": false,
+  "packages": [
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 22.0.0, < 23.6.16",
+    "fixed": "23.6.16"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.0.0, < 24.4.24",
+    "fixed": "24.4.24"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.5.0, < 24.7.16",
+    "fixed": "24.7.16"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.8.0, < 24.9.23",
+    "fixed": "24.9.23"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 24.10.0, < 24.10.11",
+    "fixed": "24.10.11"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.0.0, <= 25.0.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.1.0, <= 25.1.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.2.0, < 25.2.10",
+    "fixed": "25.2.10"
+   },
+   {
+    "name": "com.vaadin:vaadin",
+    "range": ">= 25.3.0, < 25.3.1",
+    "fixed": "25.3.1"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 22.0.0, < 23.6.16",
+    "fixed": "23.6.16"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 24.0.0, < 24.4.24",
+    "fixed": "24.4.24"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 24.5.0, < 24.7.15",
+    "fixed": "24.7.15"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 24.8.0, < 24.9.23",
+    "fixed": "24.9.23"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 24.10.0, < 24.10.11",
+    "fixed": "24.10.11"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 25.0.0, <= 25.0.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 25.1.0, <= 25.1.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 25.2.0, < 25.2.10",
+    "fixed": "25.2.10"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow",
+    "range": ">= 25.3.0, < 25.3.1",
+    "fixed": "25.3.1"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+    "range": ">= 21.0.0, < 23.6.16",
+    "fixed": "23.6.16"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+    "range": ">= 24.0.0, < 24.4.24",
+    "fixed": "24.4.24"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+    "range": ">= 24.5.0, < 24.7.15",
+    "fixed": "24.7.15"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+    "range": ">= 24.8.0, < 24.9.23",
+    "fixed": "24.9.23"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+    "range": ">= 24.10.0, < 24.10.11",
+    "fixed": "24.10.11"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+    "range": ">= 25.0.0, <= 25.0.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+    "range": ">= 25.1.0, <= 25.1.13",
+    "fixed": null
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+    "range": ">= 25.2.0, < 25.2.10",
+    "fixed": "25.2.10"
+   },
+   {
+    "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+    "range": ">= 25.3.0, < 25.3.1",
+    "fixed": "25.3.1"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 22.0.0, < 23.6.7",
+    "fixed": "23.6.7"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 24.0.0, < 24.4.19",
+    "fixed": "24.4.19"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 24.5.0, < 24.7.13",
+    "fixed": "24.7.13"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 24.8.0, < 24.9.19",
+    "fixed": "24.9.19"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 24.10.0, < 24.10.7",
+    "fixed": "24.10.7"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 25.0.0, <= 25.0.13",
+    "fixed": null
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 25.1.0, < 25.1.15",
+    "fixed": "25.1.15"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 25.2.0, < 25.2.14",
+    "fixed": "25.2.14"
+   },
+   {
+    "name": "@vaadin/charts",
+    "range": ">= 25.3.0, < 25.3.1",
+    "fixed": "25.3.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-rr9w-vmjp-9cg9",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-137940",
+  "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+  "severity": "MEDIUM",
+  "score": 5.7,
+  "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-22",
+  "url": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9",
+  "kev": false,
+  "packages": [
+   {
+    "name": "pillow",
+    "range": "<= 13.0.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-5v8x-rm7w-m4c7",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-134166",
+  "summary": "probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-21",
+  "url": "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7",
+  "kev": false,
+  "packages": [
+   {
+    "name": "probe-image-size",
+    "range": "<= 7.4.0",
+    "fixed": "7.5.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-7pqp-3q23-mwr8",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-134165",
+  "summary": "probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-21",
+  "url": "https://github.com/advisories/GHSA-7pqp-3q23-mwr8",
+  "kev": false,
+  "packages": [
+   {
+    "name": "probe-image-size",
+    "range": "<= 7.4.0",
+    "fixed": "7.5.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-gvwc-5hr5-44p8",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-134164",
+  "summary": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-21",
+  "url": "https://github.com/advisories/GHSA-gvwc-5hr5-44p8",
+  "kev": false,
+  "packages": [
+   {
+    "name": "probe-image-size",
+    "range": "<= 7.4.0",
+    "fixed": "7.5.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-r9w7-75q6-r884",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-137058",
+  "summary": "cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-21",
+  "url": "https://github.com/advisories/GHSA-r9w7-75q6-r884",
+  "kev": false,
+  "packages": [
+   {
+    "name": "cron-parser",
+    "range": "<= 5.10.0",
+    "fixed": "5.10.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-f763-mv98-7rv9",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-139877",
+  "summary": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+  "severity": "HIGH",
+  "score": 7.4,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-21",
+  "url": "https://github.com/advisories/GHSA-f763-mv98-7rv9",
+  "kev": false,
+  "packages": [
+   {
+    "name": "mysql2",
+    "range": "<= 3.24.6",
+    "fixed": "3.25.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-jqc8-qjfv-5m6r",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-149205",
+  "summary": "numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+  "severity": "HIGH",
+  "score": 8.8,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "published": "2026-12-21",
+  "url": "https://github.com/advisories/GHSA-jqc8-qjfv-5m6r",
+  "kev": false,
+  "packages": [
+   {
+    "name": "numcodecs",
+    "range": ">= 0.17.0, < 0.17.1",
+    "fixed": "0.17.1"
+   },
+   {
+    "name": "numcodecs",
+    "range": ">= 0.16.0, < 0.16.6",
+    "fixed": "0.16.6"
+   },
+   {
+    "name": "numcodecs",
+    "range": ">= 0.1.0, < 0.15.2",
+    "fixed": "0.15.2"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8g3h-c45c-7pg3",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-145573",
+  "summary": "ultrajson leaks objects returned by a recursive `default` handler",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-21",
+  "url": "https://github.com/advisories/GHSA-8g3h-c45c-7pg3",
+  "kev": false,
+  "packages": [
+   {
+    "name": "ultrajson",
+    "range": ">= 4.2.0, < 6.0.0",
+    "fixed": "6.0.0"
+   }
+  ]
+ },
+ {
   "id": "GHSA-gwfx-7pfc-xg68",
   "ecosystem": "npm",
   "cve": "CVE-2026-91860",
@@ -1761,6 +2117,30 @@
   ]
  },
  {
+  "id": "GHSA-28fh-3wp4-rx6v",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-150441",
+  "summary": "MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
+  "severity": "HIGH",
+  "score": 7.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-11",
+  "url": "https://github.com/advisories/GHSA-28fh-3wp4-rx6v",
+  "kev": false,
+  "packages": [
+   {
+    "name": "mlflow-skinny",
+    "range": ">= 3.7.0, < 3.18.0",
+    "fixed": "3.18.0"
+   },
+   {
+    "name": "mlflow",
+    "range": ">= 3.7.0, < 3.18.0",
+    "fixed": "3.18.0"
+   }
+  ]
+ },
+ {
   "id": "GHSA-2v85-79j8-g549",
   "ecosystem": "composer",
   "cve": "CVE-2026-141398",
@@ -1909,6 +2289,82 @@
     "name": "mongodb",
     "range": ">= 6.7.0, < 7.9.0",
     "fixed": "7.9.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-xx49-6mph-j9xm",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-111189",
+  "summary": "orjson: Use-after-free in orjson.loads() when decoding a released memoryview",
+  "severity": "MEDIUM",
+  "score": 6.8,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+  "published": "2026-12-10",
+  "url": "https://github.com/advisories/GHSA-xx49-6mph-j9xm",
+  "kev": false,
+  "packages": [
+   {
+    "name": "orjson",
+    "range": ">= 3.5.0, <= 3.13.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-gxwc-9pfr-x84p",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-111186",
+  "summary": "orjson: Heap buffer overflow in orjson.dumps() when serializing strings followed by numbers",
+  "severity": "HIGH",
+  "score": 8.4,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-10",
+  "url": "https://github.com/advisories/GHSA-gxwc-9pfr-x84p",
+  "kev": false,
+  "packages": [
+   {
+    "name": "orjson",
+    "range": ">= 3.12.0, <= 3.13.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8w9h-qcf8-jg86",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-111182",
+  "summary": "orjson can reuse the wrong JSON object key after a hash collision",
+  "severity": "HIGH",
+  "score": 8.2,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+  "published": "2026-12-10",
+  "url": "https://github.com/advisories/GHSA-8w9h-qcf8-jg86",
+  "kev": false,
+  "packages": [
+   {
+    "name": "orjson",
+    "range": ">= 2.0.10, <= 3.13.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-jhx3-h4jg-xvj3",
+  "ecosystem": "pip",
+  "cve": null,
+  "summary": "Duplicate Advisory: numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+  "severity": "HIGH",
+  "score": 8.7,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "published": "2026-12-10",
+  "url": "https://github.com/advisories/GHSA-jhx3-h4jg-xvj3",
+  "kev": false,
+  "packages": [
+   {
+    "name": "numcodecs",
+    "range": ">= 0.1.0, < 0.15.2",
+    "fixed": null
    }
   ]
  },
@@ -3276,6 +3732,25 @@
   ]
  },
  {
+  "id": "GHSA-x24x-6cph-g679",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-120506",
+  "summary": "orjson: compact serializer can write past the output buffer when closing nested arrays",
+  "severity": "CRITICAL",
+  "score": 9.8,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-08",
+  "url": "https://github.com/advisories/GHSA-x24x-6cph-g679",
+  "kev": false,
+  "packages": [
+   {
+    "name": "orjson",
+    "range": ">= 3.10.6, <= 3.13.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
   "id": "GHSA-9cxw-hp3c-637x",
   "ecosystem": "composer",
   "cve": "CVE-2026-63008",
@@ -3471,6 +3946,25 @@
   ]
  },
  {
+  "id": "GHSA-p9cj-vqc4-6qf6",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-145808",
+  "summary": "Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+  "severity": "HIGH",
+  "score": 8.7,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-06",
+  "url": "https://github.com/advisories/GHSA-p9cj-vqc4-6qf6",
+  "kev": false,
+  "packages": [
+   {
+    "name": "transformers",
+    "range": "< 5.25.0",
+    "fixed": "5.25.0"
+   }
+  ]
+ },
+ {
   "id": "GHSA-9239-v992-p74f",
   "ecosystem": "npm",
   "cve": "CVE-2026-140229",
@@ -3486,6 +3980,25 @@
     "name": "tar",
     "range": "< 8.0.0",
     "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-2rgv-xv42-4wpf",
+  "ecosystem": "pip",
+  "cve": null,
+  "summary": "Duplicate Advisory: ultrajson leaks objects returned by a recursive `default` handler",
+  "severity": "MEDIUM",
+  "score": 6.3,
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "published": "2026-12-05",
+  "url": "https://github.com/advisories/GHSA-2rgv-xv42-4wpf",
+  "kev": false,
+  "packages": [
+   {
+    "name": "ujson",
+    "range": ">= 4.2.0, < 6.0.0",
+    "fixed": null
    }
   ]
  },
@@ -4674,6 +5187,44 @@
     "name": "filelock",
     "range": ">= 4.2.1, <= 4.2.12",
     "fixed": "4.3.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-v94f-35v7-v735",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144966",
+  "summary": "Docutils: HTML writers allow XSS through unescaped image alt text",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-v94f-35v7-v735",
+  "kev": false,
+  "packages": [
+   {
+    "name": "docutils",
+    "range": "< 0.23.1",
+    "fixed": "0.23.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c3cf-rq9c-2hg9",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-144963",
+  "summary": "Docutils has TeX injection in the LaTeX writer through image URIs",
+  "severity": "HIGH",
+  "score": 8.2,
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-04",
+  "url": "https://github.com/advisories/GHSA-c3cf-rq9c-2hg9",
+  "kev": false,
+  "packages": [
+   {
+    "name": "docutils",
+    "range": "< 0.23.1",
+    "fixed": "0.23.1"
    }
   ]
  },

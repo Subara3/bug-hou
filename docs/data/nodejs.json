@@ -52,6 +52,301 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-cfx6-c7xx-c77g",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-107588",
+   "summary": "Highcharts library bundled with Vaadin Charts has multiple vulnerabilities",
+   "severity": "LOW",
+   "score": 2.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-cfx6-c7xx-c77g",
+   "kev": false,
+   "packages": [
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 22.0.0, < 23.6.16",
+     "fixed": "23.6.16"
+    },
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 24.0.0, < 24.4.24",
+     "fixed": "24.4.24"
+    },
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 24.5.0, < 24.7.16",
+     "fixed": "24.7.16"
+    },
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 24.8.0, < 24.9.23",
+     "fixed": "24.9.23"
+    },
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 24.10.0, < 24.10.11",
+     "fixed": "24.10.11"
+    },
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 25.0.0, <= 25.0.13",
+     "fixed": null
+    },
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 25.1.0, <= 25.1.13",
+     "fixed": null
+    },
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 25.2.0, < 25.2.10",
+     "fixed": "25.2.10"
+    },
+    {
+     "name": "com.vaadin:vaadin",
+     "range": ">= 25.3.0, < 25.3.1",
+     "fixed": "25.3.1"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 22.0.0, < 23.6.16",
+     "fixed": "23.6.16"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 24.0.0, < 24.4.24",
+     "fixed": "24.4.24"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 24.5.0, < 24.7.15",
+     "fixed": "24.7.15"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 24.8.0, < 24.9.23",
+     "fixed": "24.9.23"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 24.10.0, < 24.10.11",
+     "fixed": "24.10.11"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 25.0.0, <= 25.0.13",
+     "fixed": null
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 25.1.0, <= 25.1.13",
+     "fixed": null
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 25.2.0, < 25.2.10",
+     "fixed": "25.2.10"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow",
+     "range": ">= 25.3.0, < 25.3.1",
+     "fixed": "25.3.1"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+     "range": ">= 21.0.0, < 23.6.16",
+     "fixed": "23.6.16"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+     "range": ">= 24.0.0, < 24.4.24",
+     "fixed": "24.4.24"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+     "range": ">= 24.5.0, < 24.7.15",
+     "fixed": "24.7.15"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+     "range": ">= 24.8.0, < 24.9.23",
+     "fixed": "24.9.23"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+     "range": ">= 24.10.0, < 24.10.11",
+     "fixed": "24.10.11"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+     "range": ">= 25.0.0, <= 25.0.13",
+     "fixed": null
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+     "range": ">= 25.1.0, <= 25.1.13",
+     "fixed": null
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+     "range": ">= 25.2.0, < 25.2.10",
+     "fixed": "25.2.10"
+    },
+    {
+     "name": "com.vaadin:vaadin-charts-flow-svg-generator",
+     "range": ">= 25.3.0, < 25.3.1",
+     "fixed": "25.3.1"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 22.0.0, < 23.6.7",
+     "fixed": "23.6.7"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 24.0.0, < 24.4.19",
+     "fixed": "24.4.19"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 24.5.0, < 24.7.13",
+     "fixed": "24.7.13"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 24.8.0, < 24.9.19",
+     "fixed": "24.9.19"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 24.10.0, < 24.10.7",
+     "fixed": "24.10.7"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 25.0.0, <= 25.0.13",
+     "fixed": null
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 25.1.0, < 25.1.15",
+     "fixed": "25.1.15"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 25.2.0, < 25.2.14",
+     "fixed": "25.2.14"
+    },
+    {
+     "name": "@vaadin/charts",
+     "range": ">= 25.3.0, < 25.3.1",
+     "fixed": "25.3.1"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-5v8x-rm7w-m4c7",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-134166",
+   "summary": "probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
+   "severity": "LOW",
+   "score": 3.7,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-21",
+   "url": "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7",
+   "kev": false,
+   "packages": [
+    {
+     "name": "probe-image-size",
+     "range": "<= 7.4.0",
+     "fixed": "7.5.0"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-7pqp-3q23-mwr8",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-134165",
+   "summary": "probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+   "severity": "LOW",
+   "score": 3.7,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-21",
+   "url": "https://github.com/advisories/GHSA-7pqp-3q23-mwr8",
+   "kev": false,
+   "packages": [
+    {
+     "name": "probe-image-size",
+     "range": "<= 7.4.0",
+     "fixed": "7.5.0"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-gvwc-5hr5-44p8",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-134164",
+   "summary": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-21",
+   "url": "https://github.com/advisories/GHSA-gvwc-5hr5-44p8",
+   "kev": false,
+   "packages": [
+    {
+     "name": "probe-image-size",
+     "range": "<= 7.4.0",
+     "fixed": "7.5.0"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-r9w7-75q6-r884",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-137058",
+   "summary": "cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-21",
+   "url": "https://github.com/advisories/GHSA-r9w7-75q6-r884",
+   "kev": false,
+   "packages": [
+    {
+     "name": "cron-parser",
+     "range": "<= 5.10.0",
+     "fixed": "5.10.1"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-f763-mv98-7rv9",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-139877",
+   "summary": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+   "severity": "HIGH",
+   "score": 7.4,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+   "published": "2026-12-21",
+   "url": "https://github.com/advisories/GHSA-f763-mv98-7rv9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mysql2",
+     "range": "<= 3.24.6",
+     "fixed": "3.25.0"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "GHSA-4j9p-q6f9-vmwg",
    "ecosystem": "npm",
    "cve": "CVE-2026-136173",
@@ -2585,356 +2880,6 @@
     }
    ],
    "first_seen": "2026-12-08"
-  },
-  {
-   "id": "GHSA-2756-j7rr-9464",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-59972",
-   "summary": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
-   "severity": "HIGH",
-   "score": 8.1,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
-   "published": "2026-12-07",
-   "url": "https://github.com/advisories/GHSA-2756-j7rr-9464",
-   "kev": false,
-   "packages": [
-    {
-     "name": "unzipper",
-     "range": "<= 0.12.4",
-     "fixed": "0.12.5"
-    }
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "GHSA-5qxq-cgm8-6j7r",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140119",
-   "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
-   "severity": "HIGH",
-   "score": 7.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-07",
-   "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "GHSA-343g-5v7x-x325",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140118",
-   "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
-   "severity": "HIGH",
-   "score": 7.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-07",
-   "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "GHSA-9239-v992-p74f",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-140229",
-   "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-   "severity": "HIGH",
-   "score": 7.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-05",
-   "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
-   "kev": false,
-   "packages": [
-    {
-     "name": "tar",
-     "range": "< 8.0.0",
-     "fixed": "8.0.0"
-    }
-   ],
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "GHSA-786j-gfwp-vhm5",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-144406",
-   "summary": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
-   "severity": "MEDIUM",
-   "score": 5.4,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
-   "kev": false,
-   "packages": [
-    {
-     "name": "vue-i18n",
-     "range": "= 9.14.5",
-     "fixed": null
-    },
-    {
-     "name": "vue-i18n",
-     "range": "= 10.0.8",
-     "fixed": null
-    },
-    {
-     "name": "vue-i18n",
-     "range": ">= 11.1.10, < 11.4.22",
-     "fixed": "11.4.22"
-    },
-    {
-     "name": "vue-i18n",
-     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
-     "fixed": "12.0.0-alpha.13"
-    },
-    {
-     "name": "petite-vue-i18n",
-     "range": "= 9.14.5",
-     "fixed": null
-    },
-    {
-     "name": "petite-vue-i18n",
-     "range": "= 10.0.8",
-     "fixed": null
-    },
-    {
-     "name": "petite-vue-i18n",
-     "range": ">= 11.1.10, < 11.4.22",
-     "fixed": "11.4.22"
-    },
-    {
-     "name": "petite-vue-i18n",
-     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
-     "fixed": "12.0.0-alpha.13"
-    },
-    {
-     "name": "@intlify/core-base",
-     "range": "= 9.14.5",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/core-base",
-     "range": "= 10.0.8",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/core-base",
-     "range": ">= 11.1.10, < 11.4.22",
-     "fixed": "11.4.22"
-    },
-    {
-     "name": "@intlify/core-base",
-     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
-     "fixed": "12.0.0-alpha.13"
-    },
-    {
-     "name": "@intlify/core",
-     "range": "= 9.14.5",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/core",
-     "range": "= 10.0.8",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/core",
-     "range": ">= 11.1.10, < 11.4.22",
-     "fixed": "11.4.22"
-    },
-    {
-     "name": "@intlify/core",
-     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
-     "fixed": "12.0.0-alpha.13"
-    },
-    {
-     "name": "@intlify/vue-i18n-core",
-     "range": "= 9.14.5",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/vue-i18n-core",
-     "range": "= 10.0.8",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/vue-i18n-core",
-     "range": ">= 11.1.10, < 11.4.22",
-     "fixed": "11.4.22"
-    },
-    {
-     "name": "@intlify/vue-i18n-core",
-     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
-     "fixed": "12.0.0-alpha.13"
-    },
-    {
-     "name": "@intlify/shared",
-     "range": "= 9.14.5",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/shared",
-     "range": "= 10.0.8",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/shared",
-     "range": ">= 11.1.10, < 11.4.22",
-     "fixed": "11.4.22"
-    },
-    {
-     "name": "@intlify/shared",
-     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.13",
-     "fixed": "12.0.0-alpha.13"
-    }
-   ],
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "GHSA-9qc3-h48f-7h96",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-144408",
-   "summary": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-9qc3-h48f-7h96",
-   "kev": false,
-   "packages": [
-    {
-     "name": "vue-i18n",
-     "range": "= 9.14.5",
-     "fixed": null
-    },
-    {
-     "name": "vue-i18n",
-     "range": "= 10.0.8",
-     "fixed": null
-    },
-    {
-     "name": "vue-i18n",
-     "range": ">= 11.1.10, < 11.4.19",
-     "fixed": "11.4.19"
-    },
-    {
-     "name": "vue-i18n",
-     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
-     "fixed": "12.0.0-alpha.10"
-    },
-    {
-     "name": "petite-vue-i18n",
-     "range": "= 9.14.5",
-     "fixed": null
-    },
-    {
-     "name": "petite-vue-i18n",
-     "range": "= 10.0.8",
-     "fixed": null
-    },
-    {
-     "name": "petite-vue-i18n",
-     "range": ">= 11.1.10, < 11.4.19",
-     "fixed": "11.4.19"
-    },
-    {
-     "name": "petite-vue-i18n",
-     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
-     "fixed": "12.0.0-alpha.10"
-    },
-    {
-     "name": "@intlify/core-base",
-     "range": "= 9.14.5",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/core-base",
-     "range": "= 10.0.8",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/core-base",
-     "range": ">= 11.1.10, < 11.4.19",
-     "fixed": "11.4.19"
-    },
-    {
-     "name": "@intlify/core-base",
-     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
-     "fixed": "12.0.0-alpha.10"
-    },
-    {
-     "name": "@intlify/core",
-     "range": "= 9.14.5",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/core",
-     "range": "= 10.0.8",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/core",
-     "range": ">= 11.1.10, < 11.4.19",
-     "fixed": "11.4.19"
-    },
-    {
-     "name": "@intlify/core",
-     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
-     "fixed": "12.0.0-alpha.10"
-    },
-    {
-     "name": "@intlify/vue-i18n-core",
-     "range": "= 9.14.5",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/vue-i18n-core",
-     "range": "= 10.0.8",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/vue-i18n-core",
-     "range": ">= 11.1.10, < 11.4.19",
-     "fixed": "11.4.19"
-    },
-    {
-     "name": "@intlify/vue-i18n-core",
-     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
-     "fixed": "12.0.0-alpha.10"
-    },
-    {
-     "name": "@intlify/shared",
-     "range": "= 9.14.5",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/shared",
-     "range": "= 10.0.8",
-     "fixed": null
-    },
-    {
-     "name": "@intlify/shared",
-     "range": ">= 11.1.10, < 11.4.19",
-     "fixed": "11.4.19"
-    },
-    {
-     "name": "@intlify/shared",
-     "range": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
-     "fixed": "12.0.0-alpha.10"
-    }
-   ],
-   "first_seen": "2026-12-05"
   }
  ],
  "eol": {

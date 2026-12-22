@@ -68,11 +68,4 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 <updated>2026-10-21T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; PHP本体のメモリ不足時の処理の不備でRCE。KEV掲載&lt;br&gt;→ PHPを修正済みの版に更新&lt;/p&gt;&lt;p&gt;PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).&lt;/p&gt;</content>
 </entry>
-<entry>
-<title>[要対応] WordPress: CVE-2026-87902 8.1 HIGH ⚠KEV</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-87902"/>
-<id>urn:bug-hou:CVE-2026-87902</id>
-<updated>2026-09-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; WordPress本体でログインなしにローカルのPHPを読み込ませられる。KEV掲載&lt;br&gt;→ WordPressを修正済みの最新版に更新&lt;/p&gt;&lt;p&gt;An unauthenticated attacker can make `get_page_template()` page-template resolution include a chosen readable local `.php` file outside the active theme directories. If relevant pre-conditions for both the server and the active theme are met, this can lead to RCE.&lt;/p&gt;</content>
-</entry>
 </feed>

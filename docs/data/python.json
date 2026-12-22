@@ -7,7 +7,7 @@
   {
    "id": "CVE-2026-147483",
    "published": "2026-12-11",
-   "modified": "2026-12-16",
+   "modified": "2026-12-21",
    "status": "Awaiting Analysis",
    "score": 6.9,
    "severity": "MEDIUM",
@@ -24,7 +24,7 @@
   {
    "id": "CVE-2026-107784",
    "published": "2026-11-23",
-   "modified": "2026-11-24",
+   "modified": "2026-12-21",
    "status": "Awaiting Analysis",
    "score": 6.3,
    "severity": "MEDIUM",
@@ -76,7 +76,7 @@
   {
    "id": "CVE-2026-115791",
    "published": "2026-11-10",
-   "modified": "2026-11-11",
+   "modified": "2026-12-21",
    "status": "Awaiting Analysis",
    "score": 5.3,
    "severity": "MEDIUM",
@@ -93,7 +93,7 @@
   {
    "id": "CVE-2026-115559",
    "published": "2026-11-10",
-   "modified": "2026-11-16",
+   "modified": "2026-12-21",
    "status": "Awaiting Analysis",
    "score": 6.3,
    "severity": "MEDIUM",
@@ -127,7 +127,7 @@
   {
    "id": "CVE-2026-19552",
    "published": "2026-11-09",
-   "modified": "2026-12-18",
+   "modified": "2026-12-21",
    "status": "Awaiting Analysis",
    "score": 0.0,
    "severity": "NONE",
@@ -144,7 +144,7 @@
   {
    "id": "CVE-2026-119170",
    "published": "2026-11-06",
-   "modified": "2026-11-07",
+   "modified": "2026-12-21",
    "status": "Awaiting Analysis",
    "score": 8.2,
    "severity": "HIGH",
@@ -161,7 +161,7 @@
   {
    "id": "CVE-2026-116566",
    "published": "2026-10-29",
-   "modified": "2026-10-30",
+   "modified": "2026-12-21",
    "status": "Awaiting Analysis",
    "score": 5.3,
    "severity": "MEDIUM",
@@ -178,7 +178,7 @@
   {
    "id": "CVE-2026-103995",
    "published": "2026-10-27",
-   "modified": "2026-11-04",
+   "modified": "2026-12-21",
    "status": "Awaiting Analysis",
    "score": 2.0,
    "severity": "LOW",
@@ -195,7 +195,7 @@
   {
    "id": "CVE-2026-115557",
    "published": "2026-10-24",
-   "modified": "2026-11-02",
+   "modified": "2026-12-21",
    "status": "Awaiting Analysis",
    "score": 9.4,
    "severity": "CRITICAL",
@@ -212,7 +212,7 @@
   {
    "id": "CVE-2026-114583",
    "published": "2026-10-22",
-   "modified": "2026-11-02",
+   "modified": "2026-12-21",
    "status": "Awaiting Analysis",
    "score": 6.9,
    "severity": "MEDIUM",
@@ -279,6 +279,76 @@
   }
  ],
  "ghsa": [
+  {
+   "id": "GHSA-rr9w-vmjp-9cg9",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-137940",
+   "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+   "severity": "MEDIUM",
+   "score": 5.7,
+   "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "pillow",
+     "range": "<= 13.0.0",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-jqc8-qjfv-5m6r",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-149205",
+   "summary": "numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+   "severity": "HIGH",
+   "score": 8.8,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "published": "2026-12-21",
+   "url": "https://github.com/advisories/GHSA-jqc8-qjfv-5m6r",
+   "kev": false,
+   "packages": [
+    {
+     "name": "numcodecs",
+     "range": ">= 0.17.0, < 0.17.1",
+     "fixed": "0.17.1"
+    },
+    {
+     "name": "numcodecs",
+     "range": ">= 0.16.0, < 0.16.6",
+     "fixed": "0.16.6"
+    },
+    {
+     "name": "numcodecs",
+     "range": ">= 0.1.0, < 0.15.2",
+     "fixed": "0.15.2"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-8g3h-c45c-7pg3",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-145573",
+   "summary": "ultrajson leaks objects returned by a recursive `default` handler",
+   "severity": "LOW",
+   "score": 3.7,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-21",
+   "url": "https://github.com/advisories/GHSA-8g3h-c45c-7pg3",
+   "kev": false,
+   "packages": [
+    {
+     "name": "ultrajson",
+     "range": ">= 4.2.0, < 6.0.0",
+     "fixed": "6.0.0"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
   {
    "id": "GHSA-5948-5q78-cvg6",
    "ecosystem": "pip",
@@ -420,6 +490,31 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "GHSA-28fh-3wp4-rx6v",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-150441",
+   "summary": "MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
+   "severity": "HIGH",
+   "score": 7.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-28fh-3wp4-rx6v",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mlflow-skinny",
+     "range": ">= 3.7.0, < 3.18.0",
+     "fixed": "3.18.0"
+    },
+    {
+     "name": "mlflow",
+     "range": ">= 3.7.0, < 3.18.0",
+     "fixed": "3.18.0"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "GHSA-xwg7-7579-vg67",
    "ecosystem": "pip",
    "cve": "CVE-2026-85276",
@@ -558,6 +653,86 @@
     }
    ],
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "GHSA-xx49-6mph-j9xm",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-111189",
+   "summary": "orjson: Use-after-free in orjson.loads() when decoding a released memoryview",
+   "severity": "MEDIUM",
+   "score": 6.8,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+   "published": "2026-12-10",
+   "url": "https://github.com/advisories/GHSA-xx49-6mph-j9xm",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orjson",
+     "range": ">= 3.5.0, <= 3.13.0",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-gxwc-9pfr-x84p",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-111186",
+   "summary": "orjson: Heap buffer overflow in orjson.dumps() when serializing strings followed by numbers",
+   "severity": "HIGH",
+   "score": 8.4,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-12-10",
+   "url": "https://github.com/advisories/GHSA-gxwc-9pfr-x84p",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orjson",
+     "range": ">= 3.12.0, <= 3.13.0",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-8w9h-qcf8-jg86",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-111182",
+   "summary": "orjson can reuse the wrong JSON object key after a hash collision",
+   "severity": "HIGH",
+   "score": 8.2,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+   "published": "2026-12-10",
+   "url": "https://github.com/advisories/GHSA-8w9h-qcf8-jg86",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orjson",
+     "range": ">= 2.0.10, <= 3.13.0",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-jhx3-h4jg-xvj3",
+   "ecosystem": "pip",
+   "cve": null,
+   "summary": "Duplicate Advisory: numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+   "severity": "HIGH",
+   "score": 8.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "published": "2026-12-10",
+   "url": "https://github.com/advisories/GHSA-jhx3-h4jg-xvj3",
+   "kev": false,
+   "packages": [
+    {
+     "name": "numcodecs",
+     "range": ">= 0.1.0, < 0.15.2",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "GHSA-8hwc-9vw4-p6q9",
@@ -970,6 +1145,26 @@
    "first_seen": "2026-12-09"
   },
   {
+   "id": "GHSA-x24x-6cph-g679",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-120506",
+   "summary": "orjson: compact serializer can write past the output buffer when closing nested arrays",
+   "severity": "CRITICAL",
+   "score": 9.8,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-12-08",
+   "url": "https://github.com/advisories/GHSA-x24x-6cph-g679",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orjson",
+     "range": ">= 3.10.6, <= 3.13.0",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "GHSA-c57w-9q2x-54pc",
    "ecosystem": "pip",
    "cve": "CVE-2026-77284",
@@ -1053,6 +1248,46 @@
     }
    ],
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "GHSA-p9cj-vqc4-6qf6",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-145808",
+   "summary": "Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+   "severity": "HIGH",
+   "score": 8.7,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-06",
+   "url": "https://github.com/advisories/GHSA-p9cj-vqc4-6qf6",
+   "kev": false,
+   "packages": [
+    {
+     "name": "transformers",
+     "range": "< 5.25.0",
+     "fixed": "5.25.0"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-2rgv-xv42-4wpf",
+   "ecosystem": "pip",
+   "cve": null,
+   "summary": "Duplicate Advisory: ultrajson leaks objects returned by a recursive `default` handler",
+   "severity": "MEDIUM",
+   "score": 6.3,
+   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "published": "2026-12-05",
+   "url": "https://github.com/advisories/GHSA-2rgv-xv42-4wpf",
+   "kev": false,
+   "packages": [
+    {
+     "name": "ujson",
+     "range": ">= 4.2.0, < 6.0.0",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "GHSA-jcqr-c9r9-vgjh",
@@ -1735,6 +1970,46 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "GHSA-v94f-35v7-v735",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144966",
+   "summary": "Docutils: HTML writers allow XSS through unescaped image alt text",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-v94f-35v7-v735",
+   "kev": false,
+   "packages": [
+    {
+     "name": "docutils",
+     "range": "< 0.23.1",
+     "fixed": "0.23.1"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-c3cf-rq9c-2hg9",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-144963",
+   "summary": "Docutils has TeX injection in the LaTeX writer through image URIs",
+   "severity": "HIGH",
+   "score": 8.2,
+   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-04",
+   "url": "https://github.com/advisories/GHSA-c3cf-rq9c-2hg9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "docutils",
+     "range": "< 0.23.1",
+     "fixed": "0.23.1"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "GHSA-p9g8-wvh4-2jmx",
    "ecosystem": "pip",
    "cve": "CVE-2026-74870",
@@ -2128,341 +2403,6 @@
     }
    ],
    "first_seen": "2026-12-12"
-  },
-  {
-   "id": "GHSA-fh3p-824r-m74q",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-124827",
-   "summary": "Django GIS RasterField allows arbitrary file creation at attacker-controlled locations",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-fh3p-824r-m74q",
-   "kev": false,
-   "packages": [
-    {
-     "name": "Django",
-     "range": ">= 5.2, < 5.2.20",
-     "fixed": "5.2.20"
-    },
-    {
-     "name": "Django",
-     "range": ">= 6.0, < 6.0.11",
-     "fixed": "6.0.11"
-    },
-    {
-     "name": "Django",
-     "range": ">= 6.1, < 6.1.4",
-     "fixed": "6.1.4"
-    }
-   ],
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "GHSA-q4vj-h54x-h77f",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-119642",
-   "summary": "Django admin changelist allows related model data enumeration through pk alias lookups",
-   "severity": "MEDIUM",
-   "score": 5.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-q4vj-h54x-h77f",
-   "kev": false,
-   "packages": [
-    {
-     "name": "Django",
-     "range": ">= 5.2, < 5.2.20",
-     "fixed": "5.2.20"
-    },
-    {
-     "name": "Django",
-     "range": ">= 6.0, < 6.0.11",
-     "fixed": "6.0.11"
-    },
-    {
-     "name": "Django",
-     "range": ">= 6.1, < 6.1.4",
-     "fixed": "6.1.4"
-    }
-   ],
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "GHSA-c7wh-8726-4mmj",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-132092",
-   "summary": "Django vulnerable to SQL injection in range and in lookups involving percent signs",
-   "severity": "CRITICAL",
-   "score": 9.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
-   "kev": false,
-   "packages": [
-    {
-     "name": "Django",
-     "range": ">= 5.2, < 5.2.20",
-     "fixed": "5.2.20"
-    },
-    {
-     "name": "Django",
-     "range": ">= 6.0, < 6.0.11",
-     "fixed": "6.0.11"
-    },
-    {
-     "name": "Django",
-     "range": ">= 6.1, < 6.1.4",
-     "fixed": "6.1.4"
-    }
-   ],
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "GHSA-2q44-jvmf-fqjp",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-115868",
-   "summary": "Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes",
-   "severity": "MEDIUM",
-   "score": 5.1,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
-   "published": "2026-12-02",
-   "url": "https://github.com/advisories/GHSA-2q44-jvmf-fqjp",
-   "kev": false,
-   "packages": [
-    {
-     "name": "Django",
-     "range": ">= 5.2, < 5.2.20",
-     "fixed": "5.2.20"
-    },
-    {
-     "name": "Django",
-     "range": ">= 6.0, < 6.0.11",
-     "fixed": "6.0.11"
-    },
-    {
-     "name": "Django",
-     "range": ">= 6.1, < 6.1.4",
-     "fixed": "6.1.4"
-    }
-   ],
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "GHSA-jwjq-c2gw-w78m",
-   "ecosystem": "pip",
-   "cve": null,
-   "summary": "Malicious code in executor-engine (PyPI)",
-   "severity": "HIGH",
-   "score": 8.5,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-jwjq-c2gw-w78m",
-   "kev": false,
-   "packages": [
-    {
-     "name": "executor-engine",
-     "range": "= 0.3.4",
-     "fixed": null
-    },
-    {
-     "name": "executor-engine",
-     "range": "= 0.3.5",
-     "fixed": null
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-2cv2-jjxv-85fg",
-   "ecosystem": "pip",
-   "cve": null,
-   "summary": "Malicious code in funcdesc (PyPI)",
-   "severity": "HIGH",
-   "score": 8.5,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-2cv2-jjxv-85fg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "funcdesc",
-     "range": "= 0.2.2",
-     "fixed": null
-    },
-    {
-     "name": "funcdesc",
-     "range": "= 0.2.3",
-     "fixed": null
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-3qgw-g8j9-rcg4",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-140095",
-   "summary": "python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
-   "severity": "HIGH",
-   "score": 8.7,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-3qgw-g8j9-rcg4",
-   "kev": false,
-   "packages": [
-    {
-     "name": "semver",
-     "range": "<= 3.1.2",
-     "fixed": "3.1.3"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-f858-585q-v7xp",
-   "ecosystem": "pip",
-   "cve": null,
-   "summary": "FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec",
-   "severity": "HIGH",
-   "score": 8.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-f858-585q-v7xp",
-   "kev": false,
-   "packages": [
-    {
-     "name": "flexviz",
-     "range": ">= 0.1.0b1, <= 0.1.0b4",
-     "fixed": "0.1.0b5"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "GHSA-cjhf-76h2-4hwg",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-114499",
-   "summary": "codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
-   "severity": "MEDIUM",
-   "score": 5.5,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.10.0",
-     "fixed": "0.10.0"
-    },
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.10.0",
-     "fixed": "0.10.0"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-r2qv-x3rg-p49m",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-114497",
-   "summary": "codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
-   "severity": "MEDIUM",
-   "score": 5.5,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m",
-   "kev": false,
-   "packages": [
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.1-rc.1",
-     "fixed": "0.9.1-rc.1"
-    },
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.10.0",
-     "fixed": "0.10.0"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-2vj2-hwgx-6f23",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-114496",
-   "summary": "codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
-   "severity": "MEDIUM",
-   "score": 5.5,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-2vj2-hwgx-6f23",
-   "kev": false,
-   "packages": [
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.0",
-     "fixed": "0.9.0"
-    },
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.0",
-     "fixed": "0.9.0"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-8xwq-xv2x-853r",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-114495",
-   "summary": "codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
-   "severity": "HIGH",
-   "score": 7.8,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-8xwq-xv2x-853r",
-   "kev": false,
-   "packages": [
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.0",
-     "fixed": "0.9.0"
-    },
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.0",
-     "fixed": "0.9.0"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "GHSA-vpgh-g3jg-ggx9",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-114494",
-   "summary": "codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items",
-   "severity": "HIGH",
-   "score": 7.8,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-vpgh-g3jg-ggx9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.0",
-     "fixed": "0.9.0"
-    },
-    {
-     "name": "codebase-memory-mcp",
-     "range": "< 0.9.0",
-     "fixed": "0.9.0"
-    }
-   ],
-   "first_seen": "2026-12-01"
   }
  ],
  "eol": {

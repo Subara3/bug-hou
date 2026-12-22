@@ -60,13 +60,6 @@ This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; @convex-dev/authで確認コードの総当たりによりアカウントを乗っ取れるCRITICAL&lt;br&gt;→ @convex-dev/authを0.0.98に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;gt;= 0.0.25, &amp;lt; 0.0.98 → 0.0.98&lt;/p&gt;&lt;p&gt;GHSA-hmvv-g278-4x95&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要対応] Python: Django vulnerable to SQL injection in range and in lookups involving percent signs (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-c7wh-8726-4mmj"/>
-<id>urn:bug-hou:GHSA-c7wh-8726-4mmj</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; Djangoのrange・in検索で%を含むとSQLインジェクション。CRITICAL&lt;br&gt;→ 5.2.20 / 6.0.11 / 6.1.4に更新&lt;/p&gt;&lt;p&gt;Django &amp;gt;= 5.2, &amp;lt; 5.2.20 → 5.2.20, Django &amp;gt;= 6.0, &amp;lt; 6.0.11 → 6.0.11, Django &amp;gt;= 6.1, &amp;lt; 6.1.4 → 6.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-132092&lt;/p&gt;</content>
-</entry>
-<entry>
 <title>[要対応] PHP: Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-c84m-p8px-4wpx"/>
 <id>urn:bug-hou:GHSA-c84m-p8px-4wpx</id>
@@ -239,12 +232,5 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 
 
 This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要対応] WordPress: CVE-2026-87902 8.1 HIGH ⚠KEV</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-87902"/>
-<id>urn:bug-hou:CVE-2026-87902</id>
-<updated>2026-09-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; WordPress本体でログインなしにローカルのPHPを読み込ませられる。KEV掲載&lt;br&gt;→ WordPressを修正済みの最新版に更新&lt;/p&gt;&lt;p&gt;An unauthenticated attacker can make `get_page_template()` page-template resolution include a chosen readable local `.php` file outside the active theme directories. If relevant pre-conditions for both the server and the active theme are met, this can lead to RCE.&lt;/p&gt;</content>
 </entry>
 </feed>

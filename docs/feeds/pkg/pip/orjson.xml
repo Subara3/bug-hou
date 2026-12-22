@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜orjson（pip）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/orjson.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/pip/orjson.xml</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>pip: orjson: Use-after-free in orjson.loads() when decoding a released memoryview (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-xx49-6mph-j9xm"/>
+<id>urn:bug-hou:GHSA-xx49-6mph-j9xm</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;orjson &amp;gt;= 3.5.0, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-111189&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: orjson: compact serializer can write past the output buffer when closing nested arrays (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-x24x-6cph-g679"/>
+<id>urn:bug-hou:GHSA-x24x-6cph-g679</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;orjson &amp;gt;= 3.10.6, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-120506&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: orjson: Heap buffer overflow in orjson.dumps() when serializing strings followed by numbers (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-gxwc-9pfr-x84p"/>
+<id>urn:bug-hou:GHSA-gxwc-9pfr-x84p</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;orjson &amp;gt;= 3.12.0, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-111186&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: orjson can reuse the wrong JSON object key after a hash collision (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-8w9h-qcf8-jg86"/>
+<id>urn:bug-hou:GHSA-8w9h-qcf8-jg86</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;orjson &amp;gt;= 2.0.10, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-111182&lt;/p&gt;</content>
+</entry>
+</feed>
