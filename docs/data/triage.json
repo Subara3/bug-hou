@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T06:46:30Z",
+ "updated_at": "2026-12-22T00:47:04Z",
  "items": {
   "CVE-2024-8928": {
    "level": "action",
@@ -859,15 +859,6 @@
    "kev": false,
    "at": "2026-11-02"
   },
-  "CVE-2026-87902": {
-   "level": "action",
-   "reason": "WordPress本体でログインなしにローカルのPHPを読み込ませられる。KEV掲載",
-   "todo": "WordPressを修正済みの最新版に更新",
-   "kev": true,
-   "at": "2026-11-02",
-   "urgency": "now",
-   "comment": "悪用されているので、外に公開しているサイトはすぐ更新して"
-  },
   "CVE-2026-90797": {
    "level": "check",
    "reason": "CouchDBのgzip展開無制限で認証なしDoS。HIGH",
@@ -1022,19 +1013,19 @@
    "kev": false,
    "at": "2026-12-19"
   },
-  "GHSA-2756-j7rr-9464": {
-   "level": "check",
-   "reason": "unzipperの展開時にパス検査をすり抜けて任意の場所へ書き込める",
-   "todo": "unzipperを0.12.4に更新",
-   "kev": false,
-   "at": "2026-12-08"
-  },
   "GHSA-27g4-8gfp-mm2j": {
    "level": "check",
    "reason": "parse-nested-form-dataで大きな配列番号を送るとサービス停止",
    "todo": "parse-nested-form-dataを1.1.0に更新",
    "kev": false,
    "at": "2026-12-15"
+  },
+  "GHSA-28fh-3wp4-rx6v": {
+   "level": "check",
+   "reason": "HIGH。トレースのタグ書き換えで権限チェックを回避できる",
+   "todo": "mlflowとmlflow-skinnyを3.18.0に更新",
+   "kev": false,
+   "at": "2026-12-22"
   },
   "GHSA-298x-3jqf-3wvc": {
    "level": "check",
@@ -1049,13 +1040,6 @@
    "todo": "0.5.3 以降に更新",
    "kev": false,
    "at": "2026-12-09"
-  },
-  "GHSA-2cv2-jjxv-85fg": {
-   "level": "check",
-   "reason": "PyPIのfuncdescに悪意のあるコードが入っている。HIGH",
-   "todo": "funcdesc 0.2.2 / 0.2.3が入っていないか確認し、あれば削除",
-   "kev": false,
-   "at": "2026-12-02"
   },
   "GHSA-2cvj-x8hg-6wcq": {
    "level": "check",
@@ -1085,12 +1069,12 @@
    "kev": false,
    "at": "2026-11-20"
   },
-  "GHSA-2q44-jvmf-fqjp": {
+  "GHSA-2rgv-xv42-4wpf": {
    "level": "watch",
-   "reason": "Djangoのtruncatechars_htmlなどでHTML属性にXSS。MEDIUM",
-   "todo": "",
+   "reason": "MEDIUM。重複した勧告。再帰するdefault処理で解放もれ",
+   "todo": "ujsonを6.0.0に更新",
    "kev": false,
-   "at": "2026-12-12"
+   "at": "2026-12-22"
   },
   "GHSA-2v85-79j8-g549": {
    "level": "watch",
@@ -1098,13 +1082,6 @@
    "todo": "nesbot/carbon 3.15.2に更新",
    "kev": false,
    "at": "2026-12-10"
-  },
-  "GHSA-2vj2-hwgx-6f23": {
-   "level": "watch",
-   "reason": "MEDIUM。base_branchからgitのオプションを注入してプロジェクト外に書き込める",
-   "todo": "codebase-memory-mcpを0.9.0に更新",
-   "kev": false,
-   "at": "2026-12-01"
   },
   "GHSA-2xp8-p559-r942": {
    "level": "watch",
@@ -1133,13 +1110,6 @@
    "todo": "d9を使っていれば@wbce-d9/api 12.9.1以降に更新",
    "kev": false,
    "at": "2026-12-12"
-  },
-  "GHSA-343g-5v7x-x325": {
-   "level": "check",
-   "reason": "tarの非同期展開で長いリンク先パスによりメモリを使い切るDoS",
-   "todo": "tarを8.0.0に更新",
-   "kev": false,
-   "at": "2026-12-08"
   },
   "GHSA-34rq-ghfm-r98r": {
    "level": "watch",
@@ -1189,13 +1159,6 @@
    "todo": "4.5.13に更新。4.6系は修正版の記載なし",
    "kev": false,
    "at": "2026-12-01"
-  },
-  "GHSA-3qgw-g8j9-rcg4": {
-   "level": "check",
-   "reason": "python-semverでバージョン文字列の処理が極端に遅くなるReDoS。HIGH",
-   "todo": "semverを3.1.3に更新",
-   "kev": false,
-   "at": "2026-12-02"
   },
   "GHSA-3r9g-pfhv-3228": {
    "level": "watch",
@@ -1330,19 +1293,19 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-5qxq-cgm8-6j7r": {
-   "level": "check",
-   "reason": "tarの非同期展開で深いシンボリックリンクによりメモリを使い切るDoS",
-   "todo": "tarを8.0.0に更新",
-   "kev": false,
-   "at": "2026-12-08"
-  },
   "GHSA-5r4m-2pw8-7gvw": {
    "level": "check",
    "reason": "express-restify-mongooseでクエリ経由のNoSQLインジェクション",
    "todo": "express-restify-mongooseを9.0.13に更新",
    "kev": false,
    "at": "2026-12-08"
+  },
+  "GHSA-5v8x-rm7w-m4c7": {
+   "level": "watch",
+   "reason": "LOW。WebP読み取りでEXIFを上限なしにため込む",
+   "todo": "probe-image-sizeを7.5.0に更新",
+   "kev": false,
+   "at": "2026-12-22"
   },
   "GHSA-5w3m-mfwg-9f8r": {
    "level": "check",
@@ -1505,13 +1468,6 @@
    "kev": false,
    "at": "2026-12-09"
   },
-  "GHSA-786j-gfwp-vhm5": {
-   "level": "watch",
-   "reason": "MEDIUM。SSRでescapeParameterを使う場合の表示崩れ",
-   "todo": "vue-i18n 11.4.22に更新",
-   "kev": false,
-   "at": "2026-12-05"
-  },
   "GHSA-79vf-xh44-8cpm": {
    "level": "check",
    "reason": "django CMSでスタッフが制限付きプラグインの内容を見られる",
@@ -1553,6 +1509,13 @@
    "todo": "filelock 4.3.0に更新",
    "kev": false,
    "at": "2026-12-05"
+  },
+  "GHSA-7pqp-3q23-mwr8": {
+   "level": "watch",
+   "reason": "LOW。AVIF読み取りでftypを上限なしにため込む",
+   "todo": "probe-image-sizeを7.5.0に更新",
+   "kev": false,
+   "at": "2026-12-22"
   },
   "GHSA-7pv3-g7fw-7xhq": {
    "level": "check",
@@ -1652,6 +1615,13 @@
    "kev": false,
    "at": "2026-12-12"
   },
+  "GHSA-8g3h-c45c-7pg3": {
+   "level": "watch",
+   "reason": "LOW。再帰するdefault処理でオブジェクトが解放されない",
+   "todo": "ultrajsonを6.0.0に更新",
+   "kev": false,
+   "at": "2026-12-22"
+  },
   "GHSA-8gxc-gmm5-cjc4": {
    "level": "watch",
    "reason": "LOW。filelockのロック処理の問題で、影響は限られる",
@@ -1701,6 +1671,13 @@
    "kev": false,
    "at": "2026-12-09"
   },
+  "GHSA-8w9h-qcf8-jg86": {
+   "level": "check",
+   "reason": "HIGH。ハッシュが衝突すると別のJSONキーを使ってしまう",
+   "todo": "修正版の情報なし。orjsonを使っているか確認",
+   "kev": false,
+   "at": "2026-12-22"
+  },
   "GHSA-8xch-674f-grqr": {
    "level": "check",
    "reason": "NukeVietでログインなしのSSRF。X-Forwarded-Hostの修正が不完全。HIGH",
@@ -1714,20 +1691,6 @@
    "todo": "@circleci/mcp-server-circleci 0.18.0に更新",
    "kev": false,
    "at": "2026-12-10"
-  },
-  "GHSA-8xwq-xv2x-853r": {
-   "level": "check",
-   "reason": "codebase-memory-mcpの取り込み処理でヒープのバッファあふれ。HIGH",
-   "todo": "codebase-memory-mcpを0.9.0に更新",
-   "kev": false,
-   "at": "2026-12-01"
-  },
-  "GHSA-9239-v992-p74f": {
-   "level": "check",
-   "reason": "tarの展開でメモリを使い切らせるDoS。HIGH",
-   "todo": "tar 8.0.0に更新",
-   "kev": false,
-   "at": "2026-12-05"
   },
   "GHSA-94v4-2fvf-ff8p": {
    "level": "watch",
@@ -1799,13 +1762,6 @@
    "kev": false,
    "at": "2026-12-16"
   },
-  "GHSA-9qc3-h48f-7h96": {
-   "level": "check",
-   "reason": "sanitizeTranslatedHtmlを使う場合にHTML除去をすり抜けられる。HIGH",
-   "todo": "vue-i18n 11.4.19に更新。9.14.5と10.0.8は修正版なし",
-   "kev": false,
-   "at": "2026-12-05"
-  },
   "GHSA-9v9p-pxh4-qxj9": {
    "level": "watch",
    "reason": "d9(Directus)でファイル作成時のidにより他のファイルを消せるMEDIUM",
@@ -1826,6 +1782,13 @@
    "todo": "12.74.0 / 13.44.1 以降に更新",
    "kev": false,
    "at": "2026-12-04"
+  },
+  "GHSA-c3cf-rq9c-2hg9": {
+   "level": "check",
+   "reason": "HIGH。LaTeX出力を使う場合のみ画像URIでTeXを差し込める",
+   "todo": "docutilsを0.23.1に更新",
+   "kev": false,
+   "at": "2026-12-22"
   },
   "GHSA-c3cj-3p6p-j822": {
    "level": "check",
@@ -1876,15 +1839,6 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-c7wh-8726-4mmj": {
-   "level": "action",
-   "reason": "Djangoのrange・in検索で%を含むとSQLインジェクション。CRITICAL",
-   "todo": "5.2.20 / 6.0.11 / 6.1.4に更新",
-   "kev": false,
-   "at": "2026-12-12",
-   "urgency": "soon",
-   "comment": "外に公開しているDjangoなら今週中に上げておきたい"
-  },
   "GHSA-c84m-p8px-4wpx": {
    "level": "action",
    "reason": "セッションIDのパストラバーサルで任意のファイルを書き込めるCRITICAL",
@@ -1915,6 +1869,13 @@
    "kev": false,
    "at": "2026-12-03"
   },
+  "GHSA-cfx6-c7xx-c77g": {
+   "level": "watch",
+   "reason": "LOW。Vaadin Chartsに同梱のHighchartsの問題",
+   "todo": "Vaadinを23.6.16、24.4.24、24.7.16、24.9.23、24.10.11以降に更新",
+   "kev": false,
+   "at": "2026-12-22"
+  },
   "GHSA-cgwv-q695-mj8g": {
    "level": "watch",
    "reason": "MEDIUM。JsonSchemaの$ref連鎖でサービス停止のおそれ",
@@ -1928,13 +1889,6 @@
    "todo": "12.73.0 / 13.43.0 以降に更新",
    "kev": false,
    "at": "2026-12-04"
-  },
-  "GHSA-cjhf-76h2-4hwg": {
-   "level": "watch",
-   "reason": "MEDIUM。.gitignoreの照合が極端に遅くなりインデックス作成が止まる",
-   "todo": "codebase-memory-mcpを0.10.0に更新",
-   "kev": false,
-   "at": "2026-12-01"
   },
   "GHSA-cp55-wmv6-wxpp": {
    "level": "check",
@@ -2020,12 +1974,12 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-f858-585q-v7xp": {
+  "GHSA-f763-mv98-7rv9": {
    "level": "check",
-   "reason": "FlexVizで共有や読み込みのダッシュボードの地図スタイルからXSS。HIGH",
-   "todo": "flexvizを0.1.0b5に更新",
+   "reason": "HIGH。MySQLをNO_BACKSLASH_ESCAPESモードで使う場合のみSQLインジェクション",
+   "todo": "mysql2を3.25.0に更新",
    "kev": false,
-   "at": "2026-12-02"
+   "at": "2026-12-22"
   },
   "GHSA-fcw5-h6vw-hqqh": {
    "level": "watch",
@@ -2040,13 +1994,6 @@
    "todo": "filelock 4.3.0に更新",
    "kev": false,
    "at": "2026-12-05"
-  },
-  "GHSA-fh3p-824r-m74q": {
-   "level": "check",
-   "reason": "Django GISのRasterFieldを使う場合のみ、任意の場所にファイルを作られる。HIGH",
-   "todo": "GISの利用を確認し、5.2.20 / 6.0.11 / 6.1.4に更新",
-   "kev": false,
-   "at": "2026-12-12"
   },
   "GHSA-fmp2-7mgr-gp5h": {
    "level": "watch",
@@ -2146,12 +2093,26 @@
    "kev": false,
    "at": "2026-12-04"
   },
+  "GHSA-gvwc-5hr5-44p8": {
+   "level": "check",
+   "reason": "HIGH。小さなJPEGで処理が長く止まる。主要パッケージではない",
+   "todo": "probe-image-sizeを7.5.0に更新",
+   "kev": false,
+   "at": "2026-12-22"
+  },
   "GHSA-gwfx-7pfc-xg68": {
    "level": "watch",
    "reason": "MEDIUM。Vaadin Charts などのdeep mergeのプロトタイプ汚染",
    "todo": "Vaadinを使っていれば23.6.14 / 24.9.21 / 24.10.10 / 25.1.12 / 25.2.7に更新",
    "kev": false,
    "at": "2026-12-19"
+  },
+  "GHSA-gxwc-9pfr-x84p": {
+   "level": "check",
+   "reason": "HIGH。文字列の後に数値を書き出すとヒープがあふれる",
+   "todo": "修正版の情報なし。3.12.0以降を使っているか確認",
+   "kev": false,
+   "at": "2026-12-22"
   },
   "GHSA-h2hg-mfj4-rg7q": {
    "level": "watch",
@@ -2358,6 +2319,20 @@
    "kev": false,
    "at": "2026-12-05"
   },
+  "GHSA-jhx3-h4jg-xvj3": {
+   "level": "check",
+   "reason": "HIGH。重複した勧告。Pickleコーデック使用時だけ任意コード実行",
+   "todo": "numcodecsを0.15.2以降に更新",
+   "kev": false,
+   "at": "2026-12-22"
+  },
+  "GHSA-jqc8-qjfv-5m6r": {
+   "level": "check",
+   "reason": "HIGH。Pickleコーデックでデータを読むときだけ任意コード実行",
+   "todo": "numcodecsを0.17.1、0.16.6、0.15.2以降に更新",
+   "kev": false,
+   "at": "2026-12-22"
+  },
   "GHSA-jw9g-h6rh-jp8v": {
    "level": "watch",
    "reason": "LOW。filelockのロック処理の問題で、影響は限られる",
@@ -2371,13 +2346,6 @@
    "todo": "@circleci/mcp-server-circleci 0.17.0以降に更新",
    "kev": false,
    "at": "2026-12-10"
-  },
-  "GHSA-jwjq-c2gw-w78m": {
-   "level": "check",
-   "reason": "PyPIのexecutor-engineに悪意のあるコードが入っている。HIGH",
-   "todo": "executor-engine 0.3.4 / 0.3.5が入っていないか確認し、あれば削除",
-   "kev": false,
-   "at": "2026-12-02"
   },
   "GHSA-m4jg-6w3q-gm86": {
    "level": "watch",
@@ -2486,6 +2454,13 @@
    "kev": false,
    "at": "2026-12-12"
   },
+  "GHSA-p9cj-vqc4-6qf6": {
+   "level": "check",
+   "reason": "HIGH。serve機能でモデル指定を回避して任意のモデルを読める",
+   "todo": "transformersを5.25.0に更新",
+   "kev": false,
+   "at": "2026-12-22"
+  },
   "GHSA-p9g8-wvh4-2jmx": {
    "level": "watch",
    "reason": "LOW。HSM診断やデバッグログにハードウェア由来の情報が出る",
@@ -2527,13 +2502,6 @@
    "todo": "bracex を 2.7 以降に更新",
    "kev": false,
    "at": "2026-12-11"
-  },
-  "GHSA-q4vj-h54x-h77f": {
-   "level": "watch",
-   "reason": "Django管理画面でスタッフがpkの別名検索から関連データを探れる。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-12-12"
   },
   "GHSA-q5j8-xrw5-8mhf": {
    "level": "watch",
@@ -2660,13 +2628,6 @@
    "kev": false,
    "at": "2026-12-12"
   },
-  "GHSA-r2qv-x3rg-p49m": {
-   "level": "watch",
-   "reason": "MEDIUM。Windowsで画面のプロセス終了機能が所有者を確かめない",
-   "todo": "codebase-memory-mcpを0.10.0に更新",
-   "kev": false,
-   "at": "2026-12-01"
-  },
   "GHSA-r2r4-v3vq-qv2g": {
    "level": "watch",
    "reason": "AdminNeoのX-Forwarded-Prefixによるオープンリダイレクト。MEDIUM",
@@ -2709,6 +2670,13 @@
    "kev": false,
    "at": "2026-11-21"
   },
+  "GHSA-r9w7-75q6-r884": {
+   "level": "watch",
+   "reason": "MEDIUM。cron式の解析でメモリを使い切る",
+   "todo": "cron-parserを5.10.1に更新",
+   "kev": false,
+   "at": "2026-12-22"
+  },
   "GHSA-rfgr-cjwv-66j6": {
    "level": "watch",
    "reason": "semverの範囲解析のReDoS。MEDIUM",
@@ -2736,6 +2704,13 @@
    "todo": "tastyigniter/tastyigniter を 4.3.1 に更新",
    "kev": false,
    "at": "2026-11-26"
+  },
+  "GHSA-rr9w-vmjp-9cg9": {
+   "level": "watch",
+   "reason": "MEDIUM。ImageMathの割り算と余りで異常終了しうる",
+   "todo": "修正版の情報なし。ImageMathを使っているか確認",
+   "kev": false,
+   "at": "2026-12-22"
   },
   "GHSA-rxmq-gmrf-5fpx": {
    "level": "check",
@@ -2795,6 +2770,13 @@
    "kev": false,
    "at": "2026-12-03"
   },
+  "GHSA-v94f-35v7-v735": {
+   "level": "watch",
+   "reason": "MEDIUM。HTML出力で画像のaltがエスケープされずXSS",
+   "todo": "docutilsを0.23.1に更新",
+   "kev": false,
+   "at": "2026-12-22"
+  },
   "GHSA-vfhw-gfwp-vxfj": {
    "level": "watch",
    "reason": "lxml_html_cleanでcomments=False時にnoscriptを閉じるコメントでXSS。MEDIUM",
@@ -2829,13 +2811,6 @@
    "todo": "open-webui 0.12.0に更新",
    "kev": false,
    "at": "2026-12-10"
-  },
-  "GHSA-vpgh-g3jg-ggx9": {
-   "level": "check",
-   "reason": "codebase-memory-mcpのquery_graphでスタックの範囲外書き込み。HIGH",
-   "todo": "codebase-memory-mcpを0.9.0に更新",
-   "kev": false,
-   "at": "2026-12-01"
   },
   "GHSA-vr25-6vrh-869j": {
    "level": "watch",
@@ -2948,6 +2923,15 @@
    "todo": "holocron-sync を 1.4.1 以降に更新",
    "kev": false,
    "at": "2026-12-11"
+  },
+  "GHSA-x24x-6cph-g679": {
+   "level": "action",
+   "reason": "CRITICAL。入れ子の配列を閉じるときに出力バッファの外へ書き込む",
+   "todo": "修正版の情報なし。公開されたらすぐ更新",
+   "kev": false,
+   "at": "2026-12-22",
+   "urgency": "soon",
+   "comment": "修正版がまだない。外から受けたデータをorjsonで書き出しているなら今週中に使い方を見直して"
   },
   "GHSA-x3f4-g3q6-f985": {
    "level": "watch",
@@ -3111,6 +3095,13 @@
    "todo": "riari/laravel-forum を 7.0.4 / 8.0.2 以降に更新",
    "kev": false,
    "at": "2026-12-11"
+  },
+  "GHSA-xx49-6mph-j9xm": {
+   "level": "watch",
+   "reason": "MEDIUM。解放済みのmemoryviewを読むと解放後使用",
+   "todo": "修正版の情報なし",
+   "kev": false,
+   "at": "2026-12-22"
   }
  }
 }
