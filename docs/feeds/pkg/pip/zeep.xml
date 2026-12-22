@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜zeep（pip）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/zeep.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/pip/zeep.xml</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>pip: Duplicate Advisory: XML Signature Wrapping in WS-Security signature verification (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-6552-jmpc-7cjf"/>
+<id>urn:bug-hou:GHSA-6552-jmpc-7cjf</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;zeep &amp;gt;= 0.26.0, &amp;lt; 5.0.0&lt;/p&gt;&lt;p&gt;GHSA-6552-jmpc-7cjf&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: zeep: XML Signature Wrapping in WS-Security signature verification (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-26xg-pprf-xrpv"/>
+<id>urn:bug-hou:GHSA-26xg-pprf-xrpv</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;zeep &amp;gt;= 0.26.0, &amp;lt; 5.0.0 → 5.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-150361&lt;/p&gt;</content>
+</entry>
+</feed>

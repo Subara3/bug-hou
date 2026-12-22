@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜snowflake-connector-python（pip）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/snowflake-connector-python.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/pip/snowflake-connector-python.xml</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>pip: Snowflake drivers: Workload identity attestation generated before login host validation (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-q57w-g8rw-8595"/>
+<id>urn:bug-hou:GHSA-q57w-g8rw-8595</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;snowflake-sdk &amp;gt;= 2.1.1, &amp;lt; 3.3.0 → 3.3.0, snowflake-connector-python &amp;gt;= 3.14.1, &amp;lt; 4.7.3 → 4.7.3, net.snowflake:snowflake-jdbc &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, net.snowflake:snowflake-jdbc-thin &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, net.snowflake:snowflake-jdbc-fips &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, github.com/snowflakedb/gosnowflake &amp;gt;= 1.15.0, &amp;lt;= 1.19.1, Snowflake.Data &amp;gt;= 4.7.0, &amp;lt; 6.1.0 → 6.1.0, github.com/snowflakedb/gosnowflake/v2 &amp;lt; 2.2.0 → 2.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-86600&lt;/p&gt;</content>
+</entry>
+</feed>

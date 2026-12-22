@@ -103,13 +103,6 @@ Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; Apache本体のmod_sslで解放後メモリ使用。HTTP/2上で認証なしにRCEの恐れ。CRITICAL&lt;br&gt;→ 2.4.71以前が対象。修正版が出ていれば更新&lt;/p&gt;&lt;p&gt;Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要対応] Node.js: MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-qmhq-mh7j-xr7c"/>
-<id>urn:bug-hou:GHSA-qmhq-mh7j-xr7c</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; 広く使われるMongoDBドライバのCRITICAL。SRVの確認不足で通信先がずれる&lt;br&gt;→ mongodb 7.8.0 以降に更新&lt;/p&gt;&lt;p&gt;mongodb &amp;gt;= 3.3.3, &amp;lt; 7.8.0 → 7.8.0&lt;/p&gt;&lt;p&gt;CVE-2026-126837&lt;/p&gt;</content>
-</entry>
-<entry>
 <title>[要対応] Python: CVE-2026-133949 9.3 CRITICAL</title>
 <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133949"/>
 <id>urn:bug-hou:CVE-2026-133949</id>

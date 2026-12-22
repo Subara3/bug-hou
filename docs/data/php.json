@@ -1221,6 +1221,56 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-mrxc-hhfq-r2qm",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-152641",
+   "summary": "Contao: Stored cross-site scripting via the CSV import",
+   "severity": "MEDIUM",
+   "score": 5.4,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-mrxc-hhfq-r2qm",
+   "kev": false,
+   "packages": [
+    {
+     "name": "contao/core-bundle",
+     "range": ">= 4.0.0, < 5.3.56",
+     "fixed": "5.3.56"
+    },
+    {
+     "name": "contao/core-bundle",
+     "range": ">= 5.4.0, < 5.7.19",
+     "fixed": "5.7.19"
+    },
+    {
+     "name": "contao/core-bundle",
+     "range": ">= 6.0.0, < 6.0.9",
+     "fixed": "6.0.9"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "GHSA-2g6w-c7gx-fxj8",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-147643",
+   "summary": "Guzzle: Reparsed URI string can bypass host-based checks",
+   "severity": "MEDIUM",
+   "score": 5.4,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-2g6w-c7gx-fxj8",
+   "kev": false,
+   "packages": [
+    {
+     "name": "guzzlehttp/guzzle",
+     "range": ">= 8.0.0, < 8.5.5",
+     "fixed": "8.5.5"
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "GHSA-w8m6-r35w-9xrq",
    "ecosystem": "composer",
    "cve": "CVE-2026-59872",
@@ -1281,6 +1331,26 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "GHSA-pjrx-hg69-69c9",
+   "ecosystem": "composer",
+   "cve": null,
+   "summary": "Duplicate Advisory: Contao has stored cross-site scripting via backend CSV import",
+   "severity": "MEDIUM",
+   "score": 5.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "published": "2026-12-15",
+   "url": "https://github.com/advisories/GHSA-pjrx-hg69-69c9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "contao/contao",
+     "range": ">= 4.0.0, < 5.3.56",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "GHSA-8hq6-r8cw-gqwh",
    "ecosystem": "composer",
    "cve": "CVE-2026-130175",
@@ -1319,6 +1389,26 @@
     }
    ],
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "GHSA-73g8-hq76-gmpg",
+   "ecosystem": "composer",
+   "cve": null,
+   "summary": "Duplicate Advisory: Reparsed URI string can bypass host-based checks in guzzlehttp/guzzle",
+   "severity": "MEDIUM",
+   "score": 6.3,
+   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-73g8-hq76-gmpg",
+   "kev": false,
+   "packages": [
+    {
+     "name": "guzzlehttp/guzzle",
+     "range": ">= 8.0.0, < 8.5.5",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "GHSA-c84m-p8px-4wpx",
@@ -3839,91 +3929,6 @@
     }
    ],
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-mqwx-84vv-mp26",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-63193",
-   "summary": "October: Media Library Crop Handler Bypasses Upload Extension Allowlist",
-   "severity": "MEDIUM",
-   "score": 5.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:L/A:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-mqwx-84vv-mp26",
-   "kev": false,
-   "packages": [
-    {
-     "name": "october/october",
-     "range": "<= 3.7.13",
-     "fixed": null
-    },
-    {
-     "name": "october/october",
-     "range": ">= 4.0.0, <= 4.3.1",
-     "fixed": "4.3.2"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-q8v2-3j4h-xg2p",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-63412",
-   "summary": "Jane: Instantiation RCE via query parameter name -> raw PHPDoc */ breakout (jane-php/open-api-3)",
-   "severity": "CRITICAL",
-   "score": 9.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-q8v2-3j4h-xg2p",
-   "kev": false,
-   "packages": [
-    {
-     "name": "jane-php/open-api-3",
-     "range": "< 7.12.0",
-     "fixed": "7.12.0"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-x9xr-53qx-9qcf",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-63413",
-   "summary": "Jane: Instantiation RCE via header parameter name -> raw PHPDoc */ breakout (jane-php/open-api-3)",
-   "severity": "CRITICAL",
-   "score": 9.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-x9xr-53qx-9qcf",
-   "kev": false,
-   "packages": [
-    {
-     "name": "jane-php/open-api-3",
-     "range": "< 7.12.0",
-     "fixed": "7.12.0"
-    }
-   ],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "GHSA-xwcw-j52r-34x4",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-63411",
-   "summary": "Jane: Instantiation RCE via parameter description -> raw PHPDoc */ breakout (jane-php/open-api-3)",
-   "severity": "CRITICAL",
-   "score": 9.3,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-   "published": "2026-11-19",
-   "url": "https://github.com/advisories/GHSA-xwcw-j52r-34x4",
-   "kev": false,
-   "packages": [
-    {
-     "name": "jane-php/open-api-3",
-     "range": "< 7.12.0",
-     "fixed": "7.12.0"
-    }
-   ],
-   "first_seen": "2026-11-19"
   }
  ],
  "eol": {

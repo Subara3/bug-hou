@@ -7,11 +7,81 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
+<title>Node.js: chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-x439-jhfh-v9x2"/>
+<id>urn:bug-hou:GHSA-x439-jhfh-v9x2</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;chrome-devtools-axi &amp;lt;= 0.1.26 → 0.1.27&lt;/p&gt;&lt;p&gt;CVE-2026-102343&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Duplicate Advisory: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-wh4w-qw73-cw25"/>
+<id>urn:bug-hou:GHSA-wh4w-qw73-cw25</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;hono &amp;lt; 4.13.26&lt;/p&gt;&lt;p&gt;GHSA-wh4w-qw73-cw25&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>[様子見] Node.js: cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()` (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-r9w7-75q6-r884"/>
 <id>urn:bug-hou:GHSA-r9w7-75q6-r884</id>
 <updated>2026-12-22T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。cron式の解析でメモリを使い切る&lt;br&gt;→ cron-parserを5.10.1に更新&lt;/p&gt;&lt;p&gt;cron-parser &amp;lt;= 5.10.0 → 5.10.1&lt;/p&gt;&lt;p&gt;CVE-2026-137058&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: domutils: Deeply nested documents make find() and findAll() take quadratic time (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-qx47-vpjg-465w"/>
+<id>urn:bug-hou:GHSA-qx47-vpjg-465w</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;domutils &amp;gt;= 3.1.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145168&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: OpenClaw: Group activation changes could omit owner authorization (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-q9j5-4xr6-xqqw"/>
+<id>urn:bug-hou:GHSA-q9j5-4xr6-xqqw</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100593&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: better-auth: Phone numbers can be claimed before they are verified (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-q747-mqgr-4gh7"/>
+<id>urn:bug-hou:GHSA-q747-mqgr-4gh7</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;better-auth &amp;gt;= 0.4.12-beta.7, &amp;lt; 1.7.16 → 1.7.16, better-auth &amp;gt;= 1.8.0-beta.0, &amp;lt; 1.8.0-beta.5 → 1.8.0-beta.5&lt;/p&gt;&lt;p&gt;CVE-2026-141323&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Snowflake drivers: Workload identity attestation generated before login host validation (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-q57w-g8rw-8595"/>
+<id>urn:bug-hou:GHSA-q57w-g8rw-8595</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;snowflake-sdk &amp;gt;= 2.1.1, &amp;lt; 3.3.0 → 3.3.0, snowflake-connector-python &amp;gt;= 3.14.1, &amp;lt; 4.7.3 → 4.7.3, net.snowflake:snowflake-jdbc &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, net.snowflake:snowflake-jdbc-thin &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, net.snowflake:snowflake-jdbc-fips &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, github.com/snowflakedb/gosnowflake &amp;gt;= 1.15.0, &amp;lt;= 1.19.1, Snowflake.Data &amp;gt;= 4.7.0, &amp;lt; 6.1.0 → 6.1.0, github.com/snowflakedb/gosnowflake/v2 &amp;lt; 2.2.0 → 2.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-86600&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: domutils: Comparing the positions of deeply nested nodes takes quadratic time (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-pvqx-4ghw-x6gp"/>
+<id>urn:bug-hou:GHSA-pvqx-4ghw-x6gp</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;domutils &amp;gt;= 1.5.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145158&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-mc5p-3gj7-h877"/>
+<id>urn:bug-hou:GHSA-mc5p-3gj7-h877</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;es-toolkit &amp;gt;= 1.26.0, &amp;lt; 1.53.1 → 1.53.1&lt;/p&gt;&lt;p&gt;CVE-2026-144776&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-jg5c-8mvg-5wph"/>
+<id>urn:bug-hou:GHSA-jg5c-8mvg-5wph</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;pnpm &amp;gt;= 12.0.0, &amp;lt; 12.10.0 → 12.10.0&lt;/p&gt;&lt;p&gt;CVE-2026-145650&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-j89j-5m6r-cr2q"/>
+<id>urn:bug-hou:GHSA-j89j-5m6r-cr2q</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;vm2 &amp;lt;= 3.12.0 → 3.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-93603&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s) (HIGH)</title>
@@ -21,11 +91,39 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。小さなJPEGで処理が長く止まる。主要パッケージではない&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134164&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Node.js: Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (LOW)</title>
+<link href="https://github.com/advisories/GHSA-fchq-xxfc-3c5m"/>
+<id>urn:bug-hou:GHSA-fchq-xxfc-3c5m</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@hono/aws-lambda &amp;lt;= 1.0.2 → 1.0.3, @hono/lambda-edge &amp;lt;= 1.0.2 → 1.0.3, hono &amp;lt; 4.13.26 → 4.13.26&lt;/p&gt;&lt;p&gt;CVE-2026-154431&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>[要確認] Node.js: mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-f763-mv98-7rv9"/>
 <id>urn:bug-hou:GHSA-f763-mv98-7rv9</id>
 <updated>2026-12-22T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。MySQLをNO_BACKSLASH_ESCAPESモードで使う場合のみSQLインジェクション&lt;br&gt;→ mysql2を3.25.0に更新&lt;/p&gt;&lt;p&gt;mysql2 &amp;lt;= 3.24.6 → 3.25.0&lt;/p&gt;&lt;p&gt;CVE-2026-139877&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: domutils: Deeply nested documents overflow the call stack during text extraction (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-f3vc-4w2g-4762"/>
+<id>urn:bug-hou:GHSA-f3vc-4w2g-4762</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;domutils &amp;gt;= 1.1.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145167&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-f3h5-h6ch-chp2"/>
+<id>urn:bug-hou:GHSA-f3h5-h6ch-chp2</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;keyguard-express &amp;lt; 0.4.0 → 0.4.0&lt;/p&gt;&lt;p&gt;CVE-2026-81874&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: OpenClaw : OpenShell filesystem mutations could race path validation (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-crg9-c62w-j2p5"/>
+<id>urn:bug-hou:GHSA-crg9-c62w-j2p5</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100597&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Node.js: Highcharts library bundled with Vaadin Charts has multiple vulnerabilities (LOW)</title>
@@ -35,6 +133,20 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。Vaadin Chartsに同梱のHighchartsの問題&lt;br&gt;→ Vaadinを23.6.16、24.4.24、24.7.16、24.9.23、24.10.11以降に更新&lt;/p&gt;&lt;p&gt;com.vaadin:vaadin &amp;gt;= 22.0.0, &amp;lt; 23.6.16 → 23.6.16, com.vaadin:vaadin &amp;gt;= 24.0.0, &amp;lt; 24.4.24 → 24.4.24, com.vaadin:vaadin &amp;gt;= 24.5.0, &amp;lt; 24.7.16 → 24.7.16, com.vaadin:vaadin &amp;gt;= 24.8.0, &amp;lt; 24.9.23 → 24.9.23, com.vaadin:vaadin &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, com.vaadin:vaadin &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin &amp;gt;= 25.2.0, &amp;lt; 25.2.10 → 25.2.10, com.vaadin:vaadin &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1, com.vaadin:vaadin-charts-flow &amp;gt;= 22.0.0, &amp;lt; 23.6.16 → 23.6.16, com.vaadin:vaadin-charts-flow &amp;gt;= 24.0.0, &amp;lt; 24.4.24 → 24.4.24, com.vaadin:vaadin-charts-flow &amp;gt;= 24.5.0, &amp;lt; 24.7.15 → 24.7.15, com.vaadin:vaadin-charts-flow &amp;gt;= 24.8.0, &amp;lt; 24.9.23 → 24.9.23, com.vaadin:vaadin-charts-flow &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, com.vaadin:vaadin-charts-flow &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-charts-flow &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-charts-flow &amp;gt;= 25.2.0, &amp;lt; 25.2.10 → 25.2.10, com.vaadin:vaadin-charts-flow &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 21.0.0, &amp;lt; 23.6.16 → 23.6.16, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.0.0, &amp;lt; 24.4.24 → 24.4.24, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.5.0, &amp;lt; 24.7.15 → 24.7.15, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.8.0, &amp;lt; 24.9.23 → 24.9.23, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.2.0, &amp;lt; 25.2.10 → 25.2.10, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1, @vaadin/charts &amp;gt;= 22.0.0, &amp;lt; 23.6.7 → 23.6.7, @vaadin/charts &amp;gt;= 24.0.0, &amp;lt; 24.4.19 → 24.4.19, @vaadin/charts &amp;gt;= 24.5.0, &amp;lt; 24.7.13 → 24.7.13, @vaadin/charts &amp;gt;= 24.8.0, &amp;lt; 24.9.19 → 24.9.19, @vaadin/charts &amp;gt;= 24.10.0, &amp;lt; 24.10.7 → 24.10.7, @vaadin/charts &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, @vaadin/charts &amp;gt;= 25.1.0, &amp;lt; 25.1.15 → 25.1.15, @vaadin/charts &amp;gt;= 25.2.0, &amp;lt; 25.2.14 → 25.2.14, @vaadin/charts &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-107588&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Node.js: OpenClaw : Cron tool could accept mixed-case command payloads (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-8xxh-v4vc-qvm4"/>
+<id>urn:bug-hou:GHSA-8xxh-v4vc-qvm4</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100580&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: sanitize-html: SMIL attributeName extra-colon bypass (e.g. "xlink:href:x") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948 (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-8g6g-w2rq-xcmc"/>
+<id>urn:bug-hou:GHSA-8g6g-w2rq-xcmc</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;sanitize-html &amp;lt; 2.18.2 → 2.18.2&lt;/p&gt;&lt;p&gt;CVE-2026-145156&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>[様子見] Node.js: probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit (LOW)</title>
 <link href="https://github.com/advisories/GHSA-7pqp-3q23-mwr8"/>
 <id>urn:bug-hou:GHSA-7pqp-3q23-mwr8</id>
@@ -42,11 +154,88 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。AVIF読み取りでftypを上限なしにため込む&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134165&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Node.js: OpenClaw: Trusted-host DNS checks could admit unspecified addresses (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-72p2-79fg-pvph"/>
+<id>urn:bug-hou:GHSA-72p2-79fg-pvph</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.8.1 → 2026.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-100574&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-67xj-gfww-g738"/>
+<id>urn:bug-hou:GHSA-67xj-gfww-g738</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;postcss-selector-parser &amp;gt;= 4.0.0-rc.0, &amp;lt; 6.1.6 → 6.1.6, postcss-selector-parser &amp;gt;= 7.0.0, &amp;lt; 7.1.8 → 7.1.8&lt;/p&gt;&lt;p&gt;CVE-2026-144684&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: domutils: Nested feed items multiply media objects in getFeed() (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-67qx-9g9r-35qr"/>
+<id>urn:bug-hou:GHSA-67qx-9g9r-35qr</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;domutils &amp;gt;= 2.8.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145164&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-6746-99mh-37fc"/>
+<id>urn:bug-hou:GHSA-6746-99mh-37fc</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;axios &amp;gt;= 1.7.6, &amp;lt; 1.21.0 → 1.21.0&lt;/p&gt;&lt;p&gt;CVE-2026-139876&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: vm2 host Promise species handling allows sandbox escape (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-6454-5x88-m6jw"/>
+<id>urn:bug-hou:GHSA-6454-5x88-m6jw</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;vm2 &amp;lt;= 3.12.0 → 3.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-93606&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>[様子見] Node.js: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit (LOW)</title>
 <link href="https://github.com/advisories/GHSA-5v8x-rm7w-m4c7"/>
 <id>urn:bug-hou:GHSA-5v8x-rm7w-m4c7</id>
 <updated>2026-12-22T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。WebP読み取りでEXIFを上限なしにため込む&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134166&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-5pwf-qwq7-cwxj"/>
+<id>urn:bug-hou:GHSA-5pwf-qwq7-cwxj</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;domutils &amp;gt;= 1.0.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145166&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-5mrc-77hj-xjxv"/>
+<id>urn:bug-hou:GHSA-5mrc-77hj-xjxv</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;gt;= 2026.3.28, &amp;lt; 2026.8.1 → 2026.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-100570&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-5hp9-7522-fv96"/>
+<id>urn:bug-hou:GHSA-5hp9-7522-fv96</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129313&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: OpenClaw : message.action could trust spoofed requester provenance (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-4wvr-f35r-f8w4"/>
+<id>urn:bug-hou:GHSA-4wvr-f35r-f8w4</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100579&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: OpenClaw : Workspace dotenv files could override provider credentials (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-4pqj-3c56-5fqq"/>
+<id>urn:bug-hou:GHSA-4pqj-3c56-5fqq</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.5.28 → 2026.5.28&lt;/p&gt;&lt;p&gt;CVE-2026-59261&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-42h4-gpjh-8xhf"/>
+<id>urn:bug-hou:GHSA-42h4-gpjh-8xhf</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;domutils &amp;gt;= 1.3.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145165&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering (HIGH)</title>
@@ -166,194 +355,5 @@
 <id>urn:bug-hou:GHSA-579h-4cfp-fh53</id>
 <updated>2026-12-15T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex Authで別テーブルの文書を書き換えられる。利用者は限られる&lt;br&gt;→ @convex-dev/authを0.0.96に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.96 → 0.0.96&lt;/p&gt;&lt;p&gt;GHSA-579h-4cfp-fh53&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-2mw9-3rwf-qwcg"/>
-<id>urn:bug-hou:GHSA-2mw9-3rwf-qwcg</id>
-<updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; SQL Server接続用tediousの無限ループ。HIGHだが外から直接は狙いにくい&lt;br&gt;→ tediousを20.4.1に更新&lt;/p&gt;&lt;p&gt;tedious &amp;lt;= 20.4.0 → 20.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-150442&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: parse-nested-form-data vulnerable to denial of service via large array indices (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-27g4-8gfp-mm2j"/>
-<id>urn:bug-hou:GHSA-27g4-8gfp-mm2j</id>
-<updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; parse-nested-form-dataで大きな配列番号を送るとサービス停止&lt;br&gt;→ parse-nested-form-dataを1.1.0に更新&lt;/p&gt;&lt;p&gt;parse-nested-form-data &amp;gt;= 1.0.0, &amp;lt; 1.1.0 → 1.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-150447&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass) (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-xv5j-cwgj-22r4"/>
-<id>urn:bug-hou:GHSA-xv5j-cwgj-22r4</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; CircleCI MCP Serverでリクエスト認証を切っている場合のみ、外から使える&lt;br&gt;→ 認証の設定を確認し、0.19.2に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;gt;= 0.16.1, &amp;lt;= 0.19.1 → 0.19.2&lt;/p&gt;&lt;p&gt;CVE-2026-95858&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: d9: Directus GraphQL Field Duplication Denial of Service (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-xgcf-vwwf-555c"/>
-<id>urn:bug-hou:GHSA-xgcf-vwwf-555c</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9のGraphQLで項目を重複させるとサービスが止まる。MEDIUM&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.0 → 12.9.1, @wbce-d9/directus9 &amp;lt;= 12.0.28 → 12.0.29&lt;/p&gt;&lt;p&gt;GHSA-xgcf-vwwf-555c&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-x9gr-mm2r-m58r"/>
-<id>urn:bug-hou:GHSA-x9gr-mm2r-m58r</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9で招待の再送が権限を見ず、未登録アカウントを乗っ取れる。MEDIUM&lt;br&gt;→ d9を使っていれば@wbce-d9/api 12.9.2に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.1 → 12.9.2, @wbce-d9/directus9 &amp;lt;= 12.0.29 → 12.0.30&lt;/p&gt;&lt;p&gt;GHSA-x9gr-mm2r-m58r&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-x6rf-prwv-q8pp"/>
-<id>urn:bug-hou:GHSA-x6rf-prwv-q8pp</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; d9の画像変換で大きさを確認せず、サービスを止められる。HIGH&lt;br&gt;→ d9を使っていれば@wbce-d9/api 12.9.1以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.0 → 12.9.1, @wbce-d9/directus9 &amp;lt;= 12.0.28 → 12.0.29&lt;/p&gt;&lt;p&gt;GHSA-x6rf-prwv-q8pp&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: convex-helpers: Default-deny RLS bypass via ID-only database calls (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-wpxp-gqx6-4p5w"/>
-<id>urn:bug-hou:GHSA-wpxp-gqx6-4p5w</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; convex-helpersでIDだけの呼び出しが行レベルの制限をすり抜ける。MEDIUM&lt;/p&gt;&lt;p&gt;convex-helpers &amp;gt;= 0.1.104, &amp;lt; 0.1.132 → 0.1.132&lt;/p&gt;&lt;p&gt;GHSA-wpxp-gqx6-4p5w&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-vj8w-6ggc-jp53"/>
-<id>urn:bug-hou:GHSA-vj8w-6ggc-jp53</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; d9でログインなしにArgon2のハッシュ用エンドポイントでサービスを止められる。HIGH&lt;br&gt;→ d9を使っていれば@wbce-d9/api 12.9.1以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.0 → 12.9.1, @wbce-d9/directus9 &amp;lt;= 12.0.28 → 12.0.29&lt;/p&gt;&lt;p&gt;GHSA-vj8w-6ggc-jp53&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: convex: DNS rebinding can execute code on a developer’s computer in anonymous mode (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-qw8j-4xj7-6f28"/>
-<id>urn:bug-hou:GHSA-qw8j-4xj7-6f28</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; convexの匿名モードでDNSリバインディングにより開発者のPCでコードが動く。HIGH&lt;br&gt;→ convexを使っていれば1.48.0に更新&lt;/p&gt;&lt;p&gt;convex &amp;gt;= 1.41.0, &amp;lt; 1.48.0 → 1.48.0&lt;/p&gt;&lt;p&gt;GHSA-qw8j-4xj7-6f28&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-qh3v-q696-68m4"/>
-<id>urn:bug-hou:GHSA-qh3v-q696-68m4</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; middleware-if-unless 1.6.0でルートのキャッシュが混ざり認証をすり抜ける。HIGH&lt;br&gt;→ 1.6.0を使っていれば1.6.1に更新&lt;/p&gt;&lt;p&gt;middleware-if-unless = 1.6.0 → 1.6.1&lt;/p&gt;&lt;p&gt;CVE-2026-85710&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: convex: Cross-origin exposure of anonymous deployment keys enables local code execution (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-p8mc-r577-q897"/>
-<id>urn:bug-hou:GHSA-p8mc-r577-q897</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; convexの匿名デプロイキーが別オリジンから読まれ、PCでコードが動く。HIGH&lt;br&gt;→ convexを使っていれば1.41.0以降に更新&lt;/p&gt;&lt;p&gt;convex &amp;gt;= 1.22.0, &amp;lt; 1.41.0 → 1.41.0&lt;/p&gt;&lt;p&gt;GHSA-p8mc-r577-q897&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render) (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-mf59-3w52-vvfv"/>
-<id>urn:bug-hou:GHSA-mf59-3w52-vvfv</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9のメールテンプレート名がテンプレート用フォルダの外を指せる。MEDIUM&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.1 → 12.9.2, @wbce-d9/directus9 &amp;lt;= 12.0.29 → 12.0.30&lt;/p&gt;&lt;p&gt;GHSA-mf59-3w52-vvfv&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle) (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-j4r8-p2w5-vqg7"/>
-<id>urn:bug-hou:GHSA-j4r8-p2w5-vqg7</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9の条件付き更新・削除で読めない項目や行の中身を推測できる。MEDIUM&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.1 → 12.9.2, @wbce-d9/directus9 &amp;lt;= 12.0.29 → 12.0.30&lt;/p&gt;&lt;p&gt;GHSA-j4r8-p2w5-vqg7&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk` (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-hvvp-67p3-j379"/>
-<id>urn:bug-hou:GHSA-hvvp-67p3-j379</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; FrontMCPでJWTの発行元と宛先の確認をすり抜けられる。HIGH&lt;br&gt;→ @frontmcp/authと@frontmcp/sdkを1.5.4に更新&lt;/p&gt;&lt;p&gt;@frontmcp/auth &amp;lt; 1.5.4 → 1.5.4, @frontmcp/sdk &amp;lt; 1.5.4 → 1.5.4&lt;/p&gt;&lt;p&gt;CVE-2026-67532&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要対応] Node.js: Convex-dev/auth: Account takeover via verification-code brute force (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-hmvv-g278-4x95"/>
-<id>urn:bug-hou:GHSA-hmvv-g278-4x95</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; @convex-dev/authで確認コードの総当たりによりアカウントを乗っ取れるCRITICAL&lt;br&gt;→ @convex-dev/authを0.0.98に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;gt;= 0.0.25, &amp;lt; 0.0.98 → 0.0.98&lt;/p&gt;&lt;p&gt;GHSA-hmvv-g278-4x95&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: convex-helpers stream and paginator cursors can bypass index range constraints (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-g5c8-w9fp-h5vm"/>
-<id>urn:bug-hou:GHSA-g5c8-w9fp-h5vm</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; convex-helpersのstreamやページ送りのカーソルでインデックスの範囲を外せる。HIGH&lt;br&gt;→ convex-helpersを使っていれば0.1.127以降に更新&lt;/p&gt;&lt;p&gt;convex-helpers &amp;gt;= 0.1.64, &amp;lt; 0.1.127 → 0.1.127&lt;/p&gt;&lt;p&gt;GHSA-g5c8-w9fp-h5vm&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service) (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-8fq9-3c25-x53p"/>
-<id>urn:bug-hou:GHSA-8fq9-3c25-x53p</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9の一括書き込みで権限ルールが膨らみ、DB接続を使い切る。MEDIUM&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.1 → 12.9.2, @wbce-d9/directus9 &amp;lt;= 12.0.29 → 12.0.30&lt;/p&gt;&lt;p&gt;GHSA-8fq9-3c25-x53p&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: d9: Public registration sends the verification email to the submitted address instead of the matched account (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-8882-8vh7-g5jc"/>
-<id>urn:bug-hou:GHSA-8882-8vh7-g5jc</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; d9の公開登録で確認メールが入力したアドレスに送られる。MEDIUM&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.1 → 12.9.2, @wbce-d9/directus9 &amp;lt;= 12.0.29 → 12.0.30&lt;/p&gt;&lt;p&gt;GHSA-8882-8vh7-g5jc&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-5j8x-q7q6-58j5"/>
-<id>urn:bug-hou:GHSA-5j8x-q7q6-58j5</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; OpenLoreでLLMが出した値からパストラバーサル。MEDIUM&lt;/p&gt;&lt;p&gt;openlore &amp;lt;= 2.1.7 → 2.1.8&lt;/p&gt;&lt;p&gt;CVE-2026-87001&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: CircleCI MCP Server: Path Traversal / Arbitrary File Write (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-4pxc-9x5p-39fc"/>
-<id>urn:bug-hou:GHSA-4pxc-9x5p-39fc</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; CircleCI MCP Serverのパストラバーサルで任意のファイルを書き込める。HIGH&lt;br&gt;→ CircleCI MCP Serverを使っていれば0.19.1以降に更新&lt;/p&gt;&lt;p&gt;@circleci/mcp-server-circleci &amp;lt; 0.19.1 → 0.19.1&lt;/p&gt;&lt;p&gt;CVE-2026-95857&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-3422-566c-6jgv"/>
-<id>urn:bug-hou:GHSA-3422-566c-6jgv</id>
-<updated>2026-12-12T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; d9でログインなしにdeepパラメータからサービスを止め続けられる。HIGH&lt;br&gt;→ d9を使っていれば@wbce-d9/api 12.9.1以降に更新&lt;/p&gt;&lt;p&gt;@wbce-d9/api &amp;lt;= 12.9.0 → 12.9.1, @wbce-d9/directus9 &amp;lt;= 12.0.28 → 12.0.29&lt;/p&gt;&lt;p&gt;GHSA-3422-566c-6jgv&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid) (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-m735-6r63-9h7q"/>
-<id>urn:bug-hou:GHSA-m735-6r63-9h7q</id>
-<updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 期限切れの委任が有効と判定されるHIGH。利用者の少ないパッケージ&lt;br&gt;→ @opena2a/aim-sdk を 1.0.3 以降に更新&lt;/p&gt;&lt;p&gt;@opena2a/aim-sdk &amp;gt;= 1.0.0, &amp;lt; 1.0.3 → 1.0.3&lt;/p&gt;&lt;p&gt;CVE-2026-82400&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-h8xp-g5cq-35xw"/>
-<id>urn:bug-hou:GHSA-h8xp-g5cq-35xw</id>
-<updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Claude Agent SDKの計測でAPIキーがトレースに記録される場合がある&lt;br&gt;→ braintrust(npm) を 3.23.1 以降に更新&lt;/p&gt;&lt;p&gt;braintrust &amp;gt;= 0.4.0, &amp;lt; 3.23.1 → 3.23.1&lt;/p&gt;&lt;p&gt;CVE-2026-85273&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-c5cf-gf4q-92vj"/>
-<id>urn:bug-hou:GHSA-c5cf-gf4q-92vj</id>
-<updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。OIDC利用時にALLOWED_HOSTSを回避されトークンが漏れる&lt;br&gt;→ mongodb(npm) を 7.9.0 以降に更新&lt;/p&gt;&lt;p&gt;mongodb &amp;gt;= 6.7.0, &amp;lt; 7.9.0 → 7.9.0&lt;/p&gt;&lt;p&gt;CVE-2026-126835&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-8q4p-mhxr-fq83"/>
-<id>urn:bug-hou:GHSA-8q4p-mhxr-fq83</id>
-<updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。バックスラッシュを使ったオープンリダイレクト&lt;br&gt;→ @tinyhttp/res を 2.2.13 以降に更新&lt;/p&gt;&lt;p&gt;@tinyhttp/res &amp;gt;= 2.2.11, &amp;lt; 2.2.13 → 2.2.13&lt;/p&gt;&lt;p&gt;CVE-2026-85989&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified. (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-6j45-w2wp-gg6g"/>
-<id>urn:bug-hou:GHSA-6j45-w2wp-gg6g</id>
-<updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。root指定なしのsendFile・downloadでパストラバーサル&lt;br&gt;→ @tinyhttp/send を 2.2.6 以降に更新&lt;/p&gt;&lt;p&gt;@tinyhttp/send &amp;lt; 2.2.6 → 2.2.6&lt;/p&gt;&lt;p&gt;CVE-2026-85722&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-33x2-jv8j-4cxv"/>
-<id>urn:bug-hou:GHSA-33x2-jv8j-4cxv</id>
-<updated>2026-12-11T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; DNSリバインディングでrunCommand APIからコマンド実行できるHIGH&lt;br&gt;→ kanban を 0.1.66 以降に更新&lt;/p&gt;&lt;p&gt;kanban &amp;lt;= 0.1.65 → 0.1.66&lt;/p&gt;&lt;p&gt;CVE-2026-62678&lt;/p&gt;</content>
 </entry>
 </feed>

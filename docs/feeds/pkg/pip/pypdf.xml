@@ -4,8 +4,22 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/pypdf.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/pip/pypdf.xml</id>
-<updated>2026-10-30T00:00:00Z</updated>
+<updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>pip:  pypdf allows excessive memory use through crafted CMap entries (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-vxwm-8m4v-3m2w"/>
+<id>urn:bug-hou:GHSA-vxwm-8m4v-3m2w</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;pypdf &amp;lt; 7.2.0 → 7.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-150312&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: Duplicate Advisory:  pypdf allows excessive memory use through crafted CMap entries (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-3mrm-rpjc-6xv3"/>
+<id>urn:bug-hou:GHSA-3mrm-rpjc-6xv3</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;pypdf &amp;lt; 7.2.0&lt;/p&gt;&lt;p&gt;GHSA-3mrm-rpjc-6xv3&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>pip: pypdf has possible large memory usage when parsing cross-reference streams (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-x3rh-gjgm-fmqc"/>

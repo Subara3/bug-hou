@@ -4,8 +4,29 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/pip/abstractintegratedmodule.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/pip/abstractintegratedmodule.xml</id>
-<updated>2026-12-12T00:00:00Z</updated>
+<updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>pip: AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer (LOW)</title>
+<link href="https://github.com/advisories/GHSA-qmjv-pqjf-57mh"/>
+<id>urn:bug-hou:GHSA-qmjv-pqjf-57mh</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;AbstractIntegratedModule &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97384&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-cj6c-8r52-wgg4"/>
+<id>urn:bug-hou:GHSA-cj6c-8r52-wgg4</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;AbstractIntegratedModule &amp;gt;= 0.1.0, &amp;lt; 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97386&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>pip: AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-38q3-4r84-crr8"/>
+<id>urn:bug-hou:GHSA-38q3-4r84-crr8</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;AbstractIntegratedModule &amp;gt;= 0.1.0, &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97385&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] pip: AbstractIntegratedModule: Exposed authentication Security Vulnerability in the P2P Layer (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-fph3-ppxq-vg3g"/>

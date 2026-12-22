@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜domutils（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/domutils.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/domutils.xml</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: domutils: Deeply nested documents make find() and findAll() take quadratic time (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-qx47-vpjg-465w"/>
+<id>urn:bug-hou:GHSA-qx47-vpjg-465w</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;domutils &amp;gt;= 3.1.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145168&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: domutils: Comparing the positions of deeply nested nodes takes quadratic time (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-pvqx-4ghw-x6gp"/>
+<id>urn:bug-hou:GHSA-pvqx-4ghw-x6gp</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;domutils &amp;gt;= 1.5.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145158&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: domutils: Deeply nested documents overflow the call stack during text extraction (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-f3vc-4w2g-4762"/>
+<id>urn:bug-hou:GHSA-f3vc-4w2g-4762</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;domutils &amp;gt;= 1.1.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145167&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: domutils: Nested feed items multiply media objects in getFeed() (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-67qx-9g9r-35qr"/>
+<id>urn:bug-hou:GHSA-67qx-9g9r-35qr</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;domutils &amp;gt;= 2.8.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145164&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-5pwf-qwq7-cwxj"/>
+<id>urn:bug-hou:GHSA-5pwf-qwq7-cwxj</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;domutils &amp;gt;= 1.0.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145166&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-42h4-gpjh-8xhf"/>
+<id>urn:bug-hou:GHSA-42h4-gpjh-8xhf</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;domutils &amp;gt;= 1.3.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145165&lt;/p&gt;</content>
+</entry>
+</feed>

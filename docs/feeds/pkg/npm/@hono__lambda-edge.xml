@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜@hono/lambda-edge（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/@hono__lambda-edge.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/@hono__lambda-edge.xml</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (LOW)</title>
+<link href="https://github.com/advisories/GHSA-fchq-xxfc-3c5m"/>
+<id>urn:bug-hou:GHSA-fchq-xxfc-3c5m</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@hono/aws-lambda &amp;lt;= 1.0.2 → 1.0.3, @hono/lambda-edge &amp;lt;= 1.0.2 → 1.0.3, hono &amp;lt; 4.13.26 → 4.13.26&lt;/p&gt;&lt;p&gt;CVE-2026-154431&lt;/p&gt;</content>
+</entry>
+</feed>

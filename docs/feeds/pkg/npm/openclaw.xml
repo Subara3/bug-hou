@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜openclaw（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/openclaw.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/openclaw.xml</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: OpenClaw: Group activation changes could omit owner authorization (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-q9j5-4xr6-xqqw"/>
+<id>urn:bug-hou:GHSA-q9j5-4xr6-xqqw</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100593&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: OpenClaw : OpenShell filesystem mutations could race path validation (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-crg9-c62w-j2p5"/>
+<id>urn:bug-hou:GHSA-crg9-c62w-j2p5</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100597&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: OpenClaw : Cron tool could accept mixed-case command payloads (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-8xxh-v4vc-qvm4"/>
+<id>urn:bug-hou:GHSA-8xxh-v4vc-qvm4</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100580&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: OpenClaw: Trusted-host DNS checks could admit unspecified addresses (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-72p2-79fg-pvph"/>
+<id>urn:bug-hou:GHSA-72p2-79fg-pvph</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.8.1 → 2026.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-100574&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-5mrc-77hj-xjxv"/>
+<id>urn:bug-hou:GHSA-5mrc-77hj-xjxv</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;gt;= 2026.3.28, &amp;lt; 2026.8.1 → 2026.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-100570&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: OpenClaw : message.action could trust spoofed requester provenance (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-4wvr-f35r-f8w4"/>
+<id>urn:bug-hou:GHSA-4wvr-f35r-f8w4</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100579&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: OpenClaw : Workspace dotenv files could override provider credentials (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-4pqj-3c56-5fqq"/>
+<id>urn:bug-hou:GHSA-4pqj-3c56-5fqq</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.5.28 → 2026.5.28&lt;/p&gt;&lt;p&gt;CVE-2026-59261&lt;/p&gt;</content>
+</entry>
+</feed>
