@@ -1,5 +1,19 @@
 [
  {
+  "id": "JVN#87281170",
+  "title": "Movable Typeにおける複数の脆弱性",
+  "url": "https://jvn.jp/jp/JVN87281170/",
+  "desc": "シックス・アパート株式会社が提供するMovable Typeには、複数の脆弱性が存在します。",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "JVN#76673568",
+  "title": "WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性",
+  "url": "https://jvn.jp/jp/JVN76673568/",
+  "desc": "Yoast BVが提供するWordPress用プラグインYoast SEO Freeには、権限チェック欠如の脆弱性が存在します。",
+  "date": "2026-12-22"
+ },
+ {
   "id": "JVNVU#96673373",
   "title": "mackerel-agentにおけるアクセス制限不備の脆弱性",
   "url": "https://jvn.jp/vu/JVNVU96673373/",

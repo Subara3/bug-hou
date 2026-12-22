@@ -1,5 +1,30 @@
 [
  {
+  "id": "https://www.jpcert.or.jp/at/2026/at260042.html",
+  "org": "JPCERT/CC",
+  "title": "Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起",
+  "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+  "date": "2026-12-22",
+  "updated": false,
+  "cves": [
+   "CVE-2026-139968",
+   "CVE-2026-144980",
+   "CVE-2026-150519",
+   "CVE-2026-154040"
+  ],
+  "first": "2026-12-22"
+ },
+ {
+  "id": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+  "org": "IPA",
+  "title": "「Movable Type」における複数の脆弱性について（JVN#87281170）",
+  "url": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+  "date": "2026-12-22",
+  "updated": false,
+  "cves": [],
+  "first": "2026-12-22"
+ },
+ {
   "id": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
   "org": "IPA",
   "title": "PHPの脆弱性対策について（2026年12月）",
