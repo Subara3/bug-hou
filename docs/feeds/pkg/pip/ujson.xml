@@ -7,6 +7,13 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
+<title>[様子見] pip: ujson leaks objects returned by a recursive `default` handler (LOW)</title>
+<link href="https://github.com/advisories/GHSA-8g3h-c45c-7pg3"/>
+<id>urn:bug-hou:GHSA-8g3h-c45c-7pg3</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。再帰するdefault処理でオブジェクトが解放されない&lt;br&gt;→ ultrajsonを6.0.0に更新&lt;/p&gt;&lt;p&gt;ujson &amp;gt;= 4.2.0, &amp;lt; 6.0.0 → 6.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-145573&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>[様子見] pip: Duplicate Advisory: ultrajson leaks objects returned by a recursive `default` handler (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-2rgv-xv42-4wpf"/>
 <id>urn:bug-hou:GHSA-2rgv-xv42-4wpf</id>

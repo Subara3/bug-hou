@@ -52,6 +52,46 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-f37j-mqhm-fvh9",
+   "ecosystem": "npm",
+   "cve": null,
+   "summary": "Novu: Environment-scoped API keys can read sibling-environment workflows",
+   "severity": "MEDIUM",
+   "score": 4.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+   "published": "2026-12-23",
+   "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@novu/application-generic",
+     "range": "<= 0.24.2",
+     "fixed": null
+    }
+   ],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "GHSA-wppr-qmp4-w627",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-112148",
+   "summary": "line/liff: DOM-based cross-site scripting",
+   "severity": "MEDIUM",
+   "score": 5.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+   "published": "2026-12-23",
+   "url": "https://github.com/advisories/GHSA-wppr-qmp4-w627",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@line/liff",
+     "range": ">= 2.20.0, < 2.31.1",
+     "fixed": "2.31.1"
+    }
+   ],
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "GHSA-4pqj-3c56-5fqq",
    "ecosystem": "npm",
    "cve": "CVE-2026-59261",
@@ -2490,11 +2530,6 @@
    "packages": [
     {
      "name": "mongoose",
-     "range": "<= 6.13.13",
-     "fixed": null
-    },
-    {
-     "name": "mongoose",
      "range": ">= 7.0.0-rc0, < 7.8.14",
      "fixed": "7.8.14"
     },
@@ -2507,6 +2542,11 @@
      "name": "mongoose",
      "range": ">= 9.0.0-rc0, < 9.12.2",
      "fixed": "9.12.2"
+    },
+    {
+     "name": "mongoose",
+     "range": "< 6.13.13",
+     "fixed": "6.13.13"
     }
    ],
    "first_seen": "2026-12-10"
@@ -2827,51 +2867,6 @@
      "name": "@wbce-d9/api",
      "range": "<= 12.6.1",
      "fixed": "12.7.0"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-9v9p-pxh4-qxj9",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-145479",
-   "summary": "d9: Client-controlled `id` on file create becomes the storage-key prefix; prefix-based delete/replace can affect other objects",
-   "severity": "MEDIUM",
-   "score": 6.8,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-9v9p-pxh4-qxj9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@wbce-d9/api",
-     "range": "<= 12.6.1",
-     "fixed": "12.7.0"
-    },
-    {
-     "name": "@wbce-d9/directus9",
-     "range": "< 12.0.22",
-     "fixed": "12.0.22"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-r2vf-x7cg-3g52",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-103934",
-   "summary": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
-   "severity": "CRITICAL",
-   "score": 10.0,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-r2vf-x7cg-3g52",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@enclave-vm/core",
-     "range": "<= 2.15.0",
-     "fixed": "2.15.1"
     }
    ],
    "first_seen": "2026-12-10"
