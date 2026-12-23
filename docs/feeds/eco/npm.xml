@@ -7,18 +7,18 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Node.js: chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands (HIGH)</title>
+<title>[要確認] Node.js: chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-x439-jhfh-v9x2"/>
 <id>urn:bug-hou:GHSA-x439-jhfh-v9x2</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;chrome-devtools-axi &amp;lt;= 0.1.26 → 0.1.27&lt;/p&gt;&lt;p&gt;CVE-2026-102343&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; chrome-devtools-axiのHIGH。DNSリバインディングでChromeを操られる&lt;br&gt;→ chrome-devtools-axi 0.1.27 に更新&lt;/p&gt;&lt;p&gt;chrome-devtools-axi &amp;lt;= 0.1.26 → 0.1.27&lt;/p&gt;&lt;p&gt;CVE-2026-102343&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Duplicate Advisory: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (MEDIUM)</title>
+<title>[様子見] Node.js: Duplicate Advisory: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-wh4w-qw73-cw25"/>
 <id>urn:bug-hou:GHSA-wh4w-qw73-cw25</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;hono &amp;lt; 4.13.26&lt;/p&gt;&lt;p&gt;GHSA-wh4w-qw73-cw25&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。HonoのLambdaアダプタのパス取り違え（重複の勧告）&lt;/p&gt;&lt;p&gt;hono &amp;lt; 4.13.26&lt;/p&gt;&lt;p&gt;GHSA-wh4w-qw73-cw25&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Node.js: cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()` (MEDIUM)</title>
@@ -28,60 +28,60 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。cron式の解析でメモリを使い切る&lt;br&gt;→ cron-parserを5.10.1に更新&lt;/p&gt;&lt;p&gt;cron-parser &amp;lt;= 5.10.0 → 5.10.1&lt;/p&gt;&lt;p&gt;CVE-2026-137058&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: domutils: Deeply nested documents make find() and findAll() take quadratic time (MEDIUM)</title>
+<title>[様子見] Node.js: domutils: Deeply nested documents make find() and findAll() take quadratic time (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-qx47-vpjg-465w"/>
 <id>urn:bug-hou:GHSA-qx47-vpjg-465w</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;domutils &amp;gt;= 3.1.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145168&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。domutilsのfind()が深い入れ子で遅くなる&lt;br&gt;→ domutils 4.1.0 に更新&lt;/p&gt;&lt;p&gt;domutils &amp;gt;= 3.1.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145168&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: OpenClaw: Group activation changes could omit owner authorization (MEDIUM)</title>
+<title>[様子見] Node.js: OpenClaw: Group activation changes could omit owner authorization (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-q9j5-4xr6-xqqw"/>
 <id>urn:bug-hou:GHSA-q9j5-4xr6-xqqw</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100593&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。OpenClawのグループ設定変更で持ち主の確認が抜ける&lt;br&gt;→ openclaw 2026.7.1 に更新&lt;/p&gt;&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100593&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: better-auth: Phone numbers can be claimed before they are verified (HIGH)</title>
+<title>[要確認] Node.js: better-auth: Phone numbers can be claimed before they are verified (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-q747-mqgr-4gh7"/>
 <id>urn:bug-hou:GHSA-q747-mqgr-4gh7</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;better-auth &amp;gt;= 0.4.12-beta.7, &amp;lt; 1.7.16 → 1.7.16, better-auth &amp;gt;= 1.8.0-beta.0, &amp;lt; 1.8.0-beta.5 → 1.8.0-beta.5&lt;/p&gt;&lt;p&gt;CVE-2026-141323&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; better-authのHIGH。確認前の電話番号を他人が取れる&lt;br&gt;→ better-auth 1.7.16 に更新&lt;/p&gt;&lt;p&gt;better-auth &amp;gt;= 0.4.12-beta.7, &amp;lt; 1.7.16 → 1.7.16, better-auth &amp;gt;= 1.8.0-beta.0, &amp;lt; 1.8.0-beta.5 → 1.8.0-beta.5&lt;/p&gt;&lt;p&gt;CVE-2026-141323&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Snowflake drivers: Workload identity attestation generated before login host validation (HIGH)</title>
+<title>[要確認] Node.js: Snowflake drivers: Workload identity attestation generated before login host validation (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-q57w-g8rw-8595"/>
 <id>urn:bug-hou:GHSA-q57w-g8rw-8595</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;snowflake-sdk &amp;gt;= 2.1.1, &amp;lt; 3.3.0 → 3.3.0, snowflake-connector-python &amp;gt;= 3.14.1, &amp;lt; 4.7.3 → 4.7.3, net.snowflake:snowflake-jdbc &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, net.snowflake:snowflake-jdbc-thin &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, net.snowflake:snowflake-jdbc-fips &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, github.com/snowflakedb/gosnowflake &amp;gt;= 1.15.0, &amp;lt;= 1.19.1, Snowflake.Data &amp;gt;= 4.7.0, &amp;lt; 6.1.0 → 6.1.0, github.com/snowflakedb/gosnowflake/v2 &amp;lt; 2.2.0 → 2.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-86600&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; SnowflakeドライバのHIGH。接続先の確認前に認証情報を作ってしまう&lt;br&gt;→ snowflake-sdk 3.3.0 / connector-python 4.7.3 / JDBC 4.3.4&lt;/p&gt;&lt;p&gt;snowflake-sdk &amp;gt;= 2.1.1, &amp;lt; 3.3.0 → 3.3.0, snowflake-connector-python &amp;gt;= 3.14.1, &amp;lt; 4.7.3 → 4.7.3, net.snowflake:snowflake-jdbc &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, net.snowflake:snowflake-jdbc-thin &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, net.snowflake:snowflake-jdbc-fips &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, github.com/snowflakedb/gosnowflake &amp;gt;= 1.15.0, &amp;lt;= 1.19.1, Snowflake.Data &amp;gt;= 4.7.0, &amp;lt; 6.1.0 → 6.1.0, github.com/snowflakedb/gosnowflake/v2 &amp;lt; 2.2.0 → 2.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-86600&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: domutils: Comparing the positions of deeply nested nodes takes quadratic time (MEDIUM)</title>
+<title>[様子見] Node.js: domutils: Comparing the positions of deeply nested nodes takes quadratic time (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-pvqx-4ghw-x6gp"/>
 <id>urn:bug-hou:GHSA-pvqx-4ghw-x6gp</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;domutils &amp;gt;= 1.5.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145158&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。domutilsの位置比較が深い入れ子で遅くなる&lt;br&gt;→ domutils 4.1.0 に更新&lt;/p&gt;&lt;p&gt;domutils &amp;gt;= 1.5.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145158&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites) (HIGH)</title>
+<title>[要確認] Node.js: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-mc5p-3gj7-h877"/>
 <id>urn:bug-hou:GHSA-mc5p-3gj7-h877</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;es-toolkit &amp;gt;= 1.26.0, &amp;lt; 1.53.1 → 1.53.1&lt;/p&gt;&lt;p&gt;CVE-2026-144776&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; es-toolkitのHIGH。compatのtemplateで外から渡した値がコードとして動く&lt;br&gt;→ es-toolkit 1.53.1 に更新&lt;/p&gt;&lt;p&gt;es-toolkit &amp;gt;= 1.26.0, &amp;lt; 1.53.1 → 1.53.1&lt;/p&gt;&lt;p&gt;CVE-2026-144776&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store (CRITICAL)</title>
+<title>[要対応] Node.js: pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-jg5c-8mvg-5wph"/>
 <id>urn:bug-hou:GHSA-jg5c-8mvg-5wph</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;pnpm &amp;gt;= 12.0.0, &amp;lt; 12.10.0 → 12.10.0&lt;/p&gt;&lt;p&gt;CVE-2026-145650&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; pnpm v12のCRITICAL。依存のバージョン指定でストア外にファイルを書ける&lt;br&gt;→ pnpm 12.10.0 に更新&lt;/p&gt;&lt;p&gt;pnpm &amp;gt;= 12.0.0, &amp;lt; 12.10.0 → 12.10.0&lt;/p&gt;&lt;p&gt;CVE-2026-145650&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function (CRITICAL)</title>
+<title>[要対応] Node.js: vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-j89j-5m6r-cr2q"/>
 <id>urn:bug-hou:GHSA-j89j-5m6r-cr2q</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;vm2 &amp;lt;= 3.12.0 → 3.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-93603&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; vm2のCRITICAL。サンドボックスを抜けてホストでコードが動く&lt;br&gt;→ vm2 3.12.1 に更新&lt;/p&gt;&lt;p&gt;vm2 &amp;lt;= 3.12.0 → 3.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-93603&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s) (HIGH)</title>
@@ -91,11 +91,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。小さなJPEGで処理が長く止まる。主要パッケージではない&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134164&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (LOW)</title>
+<title>[様子見] Node.js: Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (LOW)</title>
 <link href="https://github.com/advisories/GHSA-fchq-xxfc-3c5m"/>
 <id>urn:bug-hou:GHSA-fchq-xxfc-3c5m</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@hono/aws-lambda &amp;lt;= 1.0.2 → 1.0.3, @hono/lambda-edge &amp;lt;= 1.0.2 → 1.0.3, hono &amp;lt; 4.13.26 → 4.13.26&lt;/p&gt;&lt;p&gt;CVE-2026-154431&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。HonoのLambdaアダプタでALB越しにパスを取り違える&lt;br&gt;→ hono 4.13.26 / @hono/aws-lambda・lambda-edge 1.0.3&lt;/p&gt;&lt;p&gt;@hono/aws-lambda &amp;lt;= 1.0.2 → 1.0.3, @hono/lambda-edge &amp;lt;= 1.0.2 → 1.0.3, hono &amp;lt; 4.13.26 → 4.13.26&lt;/p&gt;&lt;p&gt;CVE-2026-154431&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode (HIGH)</title>
@@ -105,25 +105,25 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。MySQLをNO_BACKSLASH_ESCAPESモードで使う場合のみSQLインジェクション&lt;br&gt;→ mysql2を3.25.0に更新&lt;/p&gt;&lt;p&gt;mysql2 &amp;lt;= 3.24.6 → 3.25.0&lt;/p&gt;&lt;p&gt;CVE-2026-139877&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: domutils: Deeply nested documents overflow the call stack during text extraction (MEDIUM)</title>
+<title>[様子見] Node.js: domutils: Deeply nested documents overflow the call stack during text extraction (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-f3vc-4w2g-4762"/>
 <id>urn:bug-hou:GHSA-f3vc-4w2g-4762</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;domutils &amp;gt;= 1.1.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145167&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。domutilsのテキスト取り出しで深い入れ子だと落ちる&lt;br&gt;→ domutils 4.1.0 に更新&lt;/p&gt;&lt;p&gt;domutils &amp;gt;= 1.1.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145167&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens (HIGH)</title>
+<title>[要確認] Node.js: KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-f3h5-h6ch-chp2"/>
 <id>urn:bug-hou:GHSA-f3h5-h6ch-chp2</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;keyguard-express &amp;lt; 0.4.0 → 0.4.0&lt;/p&gt;&lt;p&gt;CVE-2026-81874&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; keyguard-expressのHIGH。管理トークンで別組織のデータに触れる&lt;br&gt;→ keyguard-express 0.4.0 に更新&lt;/p&gt;&lt;p&gt;keyguard-express &amp;lt; 0.4.0 → 0.4.0&lt;/p&gt;&lt;p&gt;CVE-2026-81874&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: OpenClaw : OpenShell filesystem mutations could race path validation (HIGH)</title>
+<title>[要確認] Node.js: OpenClaw : OpenShell filesystem mutations could race path validation (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-crg9-c62w-j2p5"/>
 <id>urn:bug-hou:GHSA-crg9-c62w-j2p5</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100597&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; OpenClawのHIGH。ファイル操作がパスの確認と競合する&lt;br&gt;→ openclaw 2026.7.1 に更新&lt;/p&gt;&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100597&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Node.js: Highcharts library bundled with Vaadin Charts has multiple vulnerabilities (LOW)</title>
@@ -133,18 +133,18 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。Vaadin Chartsに同梱のHighchartsの問題&lt;br&gt;→ Vaadinを23.6.16、24.4.24、24.7.16、24.9.23、24.10.11以降に更新&lt;/p&gt;&lt;p&gt;com.vaadin:vaadin &amp;gt;= 22.0.0, &amp;lt; 23.6.16 → 23.6.16, com.vaadin:vaadin &amp;gt;= 24.0.0, &amp;lt; 24.4.24 → 24.4.24, com.vaadin:vaadin &amp;gt;= 24.5.0, &amp;lt; 24.7.16 → 24.7.16, com.vaadin:vaadin &amp;gt;= 24.8.0, &amp;lt; 24.9.23 → 24.9.23, com.vaadin:vaadin &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, com.vaadin:vaadin &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin &amp;gt;= 25.2.0, &amp;lt; 25.2.10 → 25.2.10, com.vaadin:vaadin &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1, com.vaadin:vaadin-charts-flow &amp;gt;= 22.0.0, &amp;lt; 23.6.16 → 23.6.16, com.vaadin:vaadin-charts-flow &amp;gt;= 24.0.0, &amp;lt; 24.4.24 → 24.4.24, com.vaadin:vaadin-charts-flow &amp;gt;= 24.5.0, &amp;lt; 24.7.15 → 24.7.15, com.vaadin:vaadin-charts-flow &amp;gt;= 24.8.0, &amp;lt; 24.9.23 → 24.9.23, com.vaadin:vaadin-charts-flow &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, com.vaadin:vaadin-charts-flow &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-charts-flow &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-charts-flow &amp;gt;= 25.2.0, &amp;lt; 25.2.10 → 25.2.10, com.vaadin:vaadin-charts-flow &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 21.0.0, &amp;lt; 23.6.16 → 23.6.16, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.0.0, &amp;lt; 24.4.24 → 24.4.24, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.5.0, &amp;lt; 24.7.15 → 24.7.15, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.8.0, &amp;lt; 24.9.23 → 24.9.23, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.2.0, &amp;lt; 25.2.10 → 25.2.10, com.vaadin:vaadin-charts-flow-svg-generator &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1, @vaadin/charts &amp;gt;= 22.0.0, &amp;lt; 23.6.7 → 23.6.7, @vaadin/charts &amp;gt;= 24.0.0, &amp;lt; 24.4.19 → 24.4.19, @vaadin/charts &amp;gt;= 24.5.0, &amp;lt; 24.7.13 → 24.7.13, @vaadin/charts &amp;gt;= 24.8.0, &amp;lt; 24.9.19 → 24.9.19, @vaadin/charts &amp;gt;= 24.10.0, &amp;lt; 24.10.7 → 24.10.7, @vaadin/charts &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, @vaadin/charts &amp;gt;= 25.1.0, &amp;lt; 25.1.15 → 25.1.15, @vaadin/charts &amp;gt;= 25.2.0, &amp;lt; 25.2.14 → 25.2.14, @vaadin/charts &amp;gt;= 25.3.0, &amp;lt; 25.3.1 → 25.3.1&lt;/p&gt;&lt;p&gt;CVE-2026-107588&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: OpenClaw : Cron tool could accept mixed-case command payloads (HIGH)</title>
+<title>[要確認] Node.js: OpenClaw : Cron tool could accept mixed-case command payloads (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-8xxh-v4vc-qvm4"/>
 <id>urn:bug-hou:GHSA-8xxh-v4vc-qvm4</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100580&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; OpenClawのHIGH。Cronツールが大文字小文字混じりのコマンドを通す&lt;br&gt;→ openclaw 2026.7.1 に更新&lt;/p&gt;&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100580&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: sanitize-html: SMIL attributeName extra-colon bypass (e.g. "xlink:href:x") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948 (MEDIUM)</title>
+<title>[様子見] Node.js: sanitize-html: SMIL attributeName extra-colon bypass (e.g. "xlink:href:x") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948 (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-8g6g-w2rq-xcmc"/>
 <id>urn:bug-hou:GHSA-8g6g-w2rq-xcmc</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;sanitize-html &amp;lt; 2.18.2 → 2.18.2&lt;/p&gt;&lt;p&gt;CVE-2026-145156&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。sanitize-htmlでjavascript: URIを通してしまうXSS&lt;br&gt;→ sanitize-html 2.18.2 に更新&lt;/p&gt;&lt;p&gt;sanitize-html &amp;lt; 2.18.2 → 2.18.2&lt;/p&gt;&lt;p&gt;CVE-2026-145156&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Node.js: probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit (LOW)</title>
@@ -154,39 +154,39 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。AVIF読み取りでftypを上限なしにため込む&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134165&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: OpenClaw: Trusted-host DNS checks could admit unspecified addresses (MEDIUM)</title>
+<title>[様子見] Node.js: OpenClaw: Trusted-host DNS checks could admit unspecified addresses (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-72p2-79fg-pvph"/>
 <id>urn:bug-hou:GHSA-72p2-79fg-pvph</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.8.1 → 2026.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-100574&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。OpenClawのDNSチェックが未指定アドレスを通す&lt;br&gt;→ openclaw 2026.8.1 に更新&lt;/p&gt;&lt;p&gt;openclaw &amp;lt; 2026.8.1 → 2026.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-100574&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (MEDIUM)</title>
+<title>[様子見] Node.js: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-67xj-gfww-g738"/>
 <id>urn:bug-hou:GHSA-67xj-gfww-g738</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;postcss-selector-parser &amp;gt;= 4.0.0-rc.0, &amp;lt; 6.1.6 → 6.1.6, postcss-selector-parser &amp;gt;= 7.0.0, &amp;lt; 7.1.8 → 7.1.8&lt;/p&gt;&lt;p&gt;CVE-2026-144684&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。postcss-selector-parserでCPUを食いつぶせる&lt;br&gt;→ postcss-selector-parser 6.1.6 / 7.1.8 に更新&lt;/p&gt;&lt;p&gt;postcss-selector-parser &amp;gt;= 4.0.0-rc.0, &amp;lt; 6.1.6 → 6.1.6, postcss-selector-parser &amp;gt;= 7.0.0, &amp;lt; 7.1.8 → 7.1.8&lt;/p&gt;&lt;p&gt;CVE-2026-144684&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: domutils: Nested feed items multiply media objects in getFeed() (HIGH)</title>
+<title>[要確認] Node.js: domutils: Nested feed items multiply media objects in getFeed() (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-67qx-9g9r-35qr"/>
 <id>urn:bug-hou:GHSA-67qx-9g9r-35qr</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;domutils &amp;gt;= 2.8.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145164&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; domutilsのHIGH。入れ子のフィードで負荷が膨らむ&lt;br&gt;→ domutils 4.1.0 に更新&lt;/p&gt;&lt;p&gt;domutils &amp;gt;= 2.8.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145164&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (HIGH)</title>
+<title>[要確認] Node.js: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-6746-99mh-37fc"/>
 <id>urn:bug-hou:GHSA-6746-99mh-37fc</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;axios &amp;gt;= 1.7.6, &amp;lt; 1.21.0 → 1.21.0&lt;/p&gt;&lt;p&gt;CVE-2026-139876&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; axiosのHIGH。プロトタイプ汚染で例外が起きて落ちる&lt;br&gt;→ axios 1.21.0 に更新&lt;/p&gt;&lt;p&gt;axios &amp;gt;= 1.7.6, &amp;lt; 1.21.0 → 1.21.0&lt;/p&gt;&lt;p&gt;CVE-2026-139876&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: vm2 host Promise species handling allows sandbox escape (CRITICAL)</title>
+<title>[要対応] Node.js: vm2 host Promise species handling allows sandbox escape (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-6454-5x88-m6jw"/>
 <id>urn:bug-hou:GHSA-6454-5x88-m6jw</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;vm2 &amp;lt;= 3.12.0 → 3.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-93606&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; vm2のCRITICAL。Promiseの扱いでサンドボックスから抜けられる&lt;br&gt;→ vm2 3.12.1 に更新&lt;/p&gt;&lt;p&gt;vm2 &amp;lt;= 3.12.0 → 3.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-93606&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Node.js: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit (LOW)</title>
@@ -196,46 +196,46 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。WebP読み取りでEXIFを上限なしにため込む&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134166&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (MEDIUM)</title>
+<title>[様子見] Node.js: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5pwf-qwq7-cwxj"/>
 <id>urn:bug-hou:GHSA-5pwf-qwq7-cwxj</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;domutils &amp;gt;= 1.0.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145166&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。domutilsのfindOne()などが深い入れ子で落ちる&lt;br&gt;→ domutils 4.1.0 に更新&lt;/p&gt;&lt;p&gt;domutils &amp;gt;= 1.0.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145166&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup (HIGH)</title>
+<title>[要確認] Node.js: OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-5mrc-77hj-xjxv"/>
 <id>urn:bug-hou:GHSA-5mrc-77hj-xjxv</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;openclaw &amp;gt;= 2026.3.28, &amp;lt; 2026.8.1 → 2026.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-100570&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; OpenClawのHIGH。Gmail設定中にCloud SDKの引数でコードが動く&lt;br&gt;→ openclaw 2026.8.1 に更新&lt;/p&gt;&lt;p&gt;openclaw &amp;gt;= 2026.3.28, &amp;lt; 2026.8.1 → 2026.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-100570&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed (MEDIUM)</title>
+<title>[様子見] Node.js: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5hp9-7522-fv96"/>
 <id>urn:bug-hou:GHSA-5hp9-7522-fv96</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129313&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。@enclave-vm/coreの設定allowComposites: falseを回避できる&lt;br&gt;→ @enclave-vm/core 2.19.0 に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129313&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: OpenClaw : message.action could trust spoofed requester provenance (HIGH)</title>
+<title>[要確認] Node.js: OpenClaw : message.action could trust spoofed requester provenance (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-4wvr-f35r-f8w4"/>
 <id>urn:bug-hou:GHSA-4wvr-f35r-f8w4</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100579&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; OpenClawのHIGH。偽の送信元情報を信用してしまう&lt;br&gt;→ openclaw 2026.7.1 に更新&lt;/p&gt;&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100579&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: OpenClaw : Workspace dotenv files could override provider credentials (HIGH)</title>
+<title>[要確認] Node.js: OpenClaw : Workspace dotenv files could override provider credentials (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-4pqj-3c56-5fqq"/>
 <id>urn:bug-hou:GHSA-4pqj-3c56-5fqq</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;openclaw &amp;lt; 2026.5.28 → 2026.5.28&lt;/p&gt;&lt;p&gt;CVE-2026-59261&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; OpenClawのHIGH。作業フォルダの.envで認証情報を上書きできる&lt;br&gt;→ openclaw 2026.5.28 に更新&lt;/p&gt;&lt;p&gt;openclaw &amp;lt; 2026.5.28 → 2026.5.28&lt;/p&gt;&lt;p&gt;CVE-2026-59261&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (HIGH)</title>
+<title>[要確認] Node.js: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-42h4-gpjh-8xhf"/>
 <id>urn:bug-hou:GHSA-42h4-gpjh-8xhf</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;domutils &amp;gt;= 1.3.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145165&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; domutilsのHIGH。大きい文書でremoveSubsets()がCPUを食う&lt;br&gt;→ domutils 4.1.0 に更新&lt;/p&gt;&lt;p&gt;domutils &amp;gt;= 1.3.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145165&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering (HIGH)</title>

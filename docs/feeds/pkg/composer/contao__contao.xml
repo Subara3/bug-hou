@@ -7,11 +7,11 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>composer: Duplicate Advisory: Contao has stored cross-site scripting via backend CSV import (MEDIUM)</title>
+<title>[様子見] composer: Duplicate Advisory: Contao has stored cross-site scripting via backend CSV import (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-pjrx-hg69-69c9"/>
 <id>urn:bug-hou:GHSA-pjrx-hg69-69c9</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;contao/contao &amp;gt;= 4.0.0, &amp;lt; 5.3.56&lt;/p&gt;&lt;p&gt;GHSA-pjrx-hg69-69c9&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。ContaoのCSVインポートのXSS（重複の勧告）&lt;/p&gt;&lt;p&gt;contao/contao &amp;gt;= 4.0.0, &amp;lt; 5.3.56&lt;/p&gt;&lt;p&gt;GHSA-pjrx-hg69-69c9&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>composer: Contao: Server-Side Request Forgery (SSRF) via Unvalidated RSS Feed URL in Feed Reader Module (LOW)</title>

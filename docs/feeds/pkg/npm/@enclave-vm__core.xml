@@ -7,11 +7,11 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed (MEDIUM)</title>
+<title>[様子見] npm: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5hp9-7522-fv96"/>
 <id>urn:bug-hou:GHSA-5hp9-7522-fv96</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129313&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。@enclave-vm/coreの設定allowComposites: falseを回避できる&lt;br&gt;→ @enclave-vm/core 2.19.0 に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129313&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] npm: Enclave: Protection Mechanism Failure in @enclave-vm/core (CRITICAL)</title>

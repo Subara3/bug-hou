@@ -7,10 +7,10 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (HIGH)</title>
+<title>[要確認] npm: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-6746-99mh-37fc"/>
 <id>urn:bug-hou:GHSA-6746-99mh-37fc</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;axios &amp;gt;= 1.7.6, &amp;lt; 1.21.0 → 1.21.0&lt;/p&gt;&lt;p&gt;CVE-2026-139876&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; axiosのHIGH。プロトタイプ汚染で例外が起きて落ちる&lt;br&gt;→ axios 1.21.0 に更新&lt;/p&gt;&lt;p&gt;axios &amp;gt;= 1.7.6, &amp;lt; 1.21.0 → 1.21.0&lt;/p&gt;&lt;p&gt;CVE-2026-139876&lt;/p&gt;</content>
 </entry>
 </feed>

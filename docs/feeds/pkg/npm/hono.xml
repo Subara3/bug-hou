@@ -7,18 +7,18 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Duplicate Advisory: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (MEDIUM)</title>
+<title>[様子見] npm: Duplicate Advisory: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-wh4w-qw73-cw25"/>
 <id>urn:bug-hou:GHSA-wh4w-qw73-cw25</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;hono &amp;lt; 4.13.26&lt;/p&gt;&lt;p&gt;GHSA-wh4w-qw73-cw25&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。HonoのLambdaアダプタのパス取り違え（重複の勧告）&lt;/p&gt;&lt;p&gt;hono &amp;lt; 4.13.26&lt;/p&gt;&lt;p&gt;GHSA-wh4w-qw73-cw25&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (LOW)</title>
+<title>[様子見] npm: Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (LOW)</title>
 <link href="https://github.com/advisories/GHSA-fchq-xxfc-3c5m"/>
 <id>urn:bug-hou:GHSA-fchq-xxfc-3c5m</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@hono/aws-lambda &amp;lt;= 1.0.2 → 1.0.3, @hono/lambda-edge &amp;lt;= 1.0.2 → 1.0.3, hono &amp;lt; 4.13.26 → 4.13.26&lt;/p&gt;&lt;p&gt;CVE-2026-154431&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。HonoのLambdaアダプタでALB越しにパスを取り違える&lt;br&gt;→ hono 4.13.26 / @hono/aws-lambda・lambda-edge 1.0.3&lt;/p&gt;&lt;p&gt;@hono/aws-lambda &amp;lt;= 1.0.2 → 1.0.3, @hono/lambda-edge &amp;lt;= 1.0.2 → 1.0.3, hono &amp;lt; 4.13.26 → 4.13.26&lt;/p&gt;&lt;p&gt;CVE-2026-154431&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>npm: Hono: RegExpRouter skips wildcard middleware for some route sets and for paths with an encoded line terminator (MEDIUM)</title>

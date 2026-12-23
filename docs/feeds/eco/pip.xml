@@ -14,11 +14,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。解放済みのmemoryviewを読むと解放後使用&lt;br&gt;→ 修正版の情報なし&lt;/p&gt;&lt;p&gt;orjson &amp;gt;= 3.5.0, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-111189&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation (MEDIUM)</title>
+<title>[様子見] Python: sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-xmww-55xg-h3vc"/>
 <id>urn:bug-hou:GHSA-xmww-55xg-h3vc</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;sqlparse &amp;lt;= 0.6.0 → 0.6.1&lt;/p&gt;&lt;p&gt;CVE-2026-112307&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。sqlparseが作るPHPのコードに$経由で入り込める&lt;br&gt;→ sqlparse 0.6.1 に更新&lt;/p&gt;&lt;p&gt;sqlparse &amp;lt;= 0.6.0 → 0.6.1&lt;/p&gt;&lt;p&gt;CVE-2026-112307&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要対応] Python: orjson: compact serializer can write past the output buffer when closing nested arrays (CRITICAL)</title>
@@ -28,11 +28,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; CRITICAL。入れ子の配列を閉じるときに出力バッファの外へ書き込む&lt;br&gt;→ 修正版の情報なし。公開されたらすぐ更新&lt;/p&gt;&lt;p&gt;orjson &amp;gt;= 3.10.6, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-120506&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python:  pypdf allows excessive memory use through crafted CMap entries (HIGH)</title>
+<title>[要確認] Python:  pypdf allows excessive memory use through crafted CMap entries (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-vxwm-8m4v-3m2w"/>
 <id>urn:bug-hou:GHSA-vxwm-8m4v-3m2w</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;pypdf &amp;lt; 7.2.0 → 7.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-150312&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; pypdfのHIGH。細工したCMapでメモリを使いきらせる&lt;br&gt;→ pypdf 7.2.0 に更新&lt;/p&gt;&lt;p&gt;pypdf &amp;lt; 7.2.0 → 7.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-150312&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Python: Docutils: HTML writers allow XSS through unescaped image alt text (MEDIUM)</title>
@@ -49,18 +49,18 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。ImageMathの割り算と余りで異常終了しうる&lt;br&gt;→ 修正版の情報なし。ImageMathを使っているか確認&lt;/p&gt;&lt;p&gt;pillow &amp;lt;= 13.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-137940&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer (LOW)</title>
+<title>[様子見] Python: AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer (LOW)</title>
 <link href="https://github.com/advisories/GHSA-qmjv-pqjf-57mh"/>
 <id>urn:bug-hou:GHSA-qmjv-pqjf-57mh</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;AbstractIntegratedModule &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97384&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。P2P層の待ち受け先が制限されていない&lt;br&gt;→ AbstractIntegratedModule 0.8.2 に更新&lt;/p&gt;&lt;p&gt;AbstractIntegratedModule &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97384&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Snowflake drivers: Workload identity attestation generated before login host validation (HIGH)</title>
+<title>[要確認] Python: Snowflake drivers: Workload identity attestation generated before login host validation (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-q57w-g8rw-8595"/>
 <id>urn:bug-hou:GHSA-q57w-g8rw-8595</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;snowflake-sdk &amp;gt;= 2.1.1, &amp;lt; 3.3.0 → 3.3.0, snowflake-connector-python &amp;gt;= 3.14.1, &amp;lt; 4.7.3 → 4.7.3, net.snowflake:snowflake-jdbc &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, net.snowflake:snowflake-jdbc-thin &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, net.snowflake:snowflake-jdbc-fips &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, github.com/snowflakedb/gosnowflake &amp;gt;= 1.15.0, &amp;lt;= 1.19.1, Snowflake.Data &amp;gt;= 4.7.0, &amp;lt; 6.1.0 → 6.1.0, github.com/snowflakedb/gosnowflake/v2 &amp;lt; 2.2.0 → 2.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-86600&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; SnowflakeドライバのHIGH。接続先の確認前に認証情報を作ってしまう&lt;br&gt;→ snowflake-sdk 3.3.0 / connector-python 4.7.3 / JDBC 4.3.4&lt;/p&gt;&lt;p&gt;snowflake-sdk &amp;gt;= 2.1.1, &amp;lt; 3.3.0 → 3.3.0, snowflake-connector-python &amp;gt;= 3.14.1, &amp;lt; 4.7.3 → 4.7.3, net.snowflake:snowflake-jdbc &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, net.snowflake:snowflake-jdbc-thin &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, net.snowflake:snowflake-jdbc-fips &amp;gt;= 3.24.0, &amp;lt; 4.3.4 → 4.3.4, github.com/snowflakedb/gosnowflake &amp;gt;= 1.15.0, &amp;lt;= 1.19.1, Snowflake.Data &amp;gt;= 4.7.0, &amp;lt; 6.1.0 → 6.1.0, github.com/snowflakedb/gosnowflake/v2 &amp;lt; 2.2.0 → 2.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-86600&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Python: Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution (HIGH)</title>
@@ -91,18 +91,18 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。文字列の後に数値を書き出すとヒープがあふれる&lt;br&gt;→ 修正版の情報なし。3.12.0以降を使っているか確認&lt;/p&gt;&lt;p&gt;orjson &amp;gt;= 3.12.0, &amp;lt;= 3.13.0&lt;/p&gt;&lt;p&gt;CVE-2026-111186&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal &lt;image href="#..."&gt; Vector References in SvgRenderer.renderNode() (HIGH)</title>
+<title>[要確認] Python: svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal &lt;image href="#..."&gt; Vector References in SvgRenderer.renderNode() (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-cmj4-5g24-pp37"/>
 <id>urn:bug-hou:GHSA-cmj4-5g24-pp37</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;svglib &amp;lt;= 2.4.0 → 2.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-137952&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; svglibのHIGH。SVG内の参照の展開で処理が膨らむ&lt;br&gt;→ svglib 2.5.0 に更新&lt;/p&gt;&lt;p&gt;svglib &amp;lt;= 2.4.0 → 2.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-137952&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer (CRITICAL)</title>
+<title>[要確認] Python: AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-cj6c-8r52-wgg4"/>
 <id>urn:bug-hou:GHSA-cj6c-8r52-wgg4</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;AbstractIntegratedModule &amp;gt;= 0.1.0, &amp;lt; 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97386&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないパッケージのCRITICAL。P2P層でpickleを読み込む&lt;/p&gt;&lt;p&gt;AbstractIntegratedModule &amp;gt;= 0.1.0, &amp;lt; 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97386&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Python: Docutils has TeX injection in the LaTeX writer through image URIs (HIGH)</title>
@@ -126,46 +126,46 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。再帰するdefault処理でオブジェクトが解放されない&lt;br&gt;→ ultrajsonを6.0.0に更新&lt;/p&gt;&lt;p&gt;ultrajson &amp;gt;= 4.2.0, &amp;lt; 6.0.0 → 6.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-145573&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: suricata-update: rule archive path traversal allows arbitrary file write (HIGH)</title>
+<title>[要確認] Python: suricata-update: rule archive path traversal allows arbitrary file write (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-6v4p-4w5x-9fp2"/>
 <id>urn:bug-hou:GHSA-6v4p-4w5x-9fp2</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;suricata-update &amp;lt; 1.3.8 → 1.3.8&lt;/p&gt;&lt;p&gt;CVE-2026-63347&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; suricata-updateのHIGH。ルールの圧縮ファイルで好きな場所に書き込める&lt;br&gt;→ suricata-update 1.3.8 に更新&lt;/p&gt;&lt;p&gt;suricata-update &amp;lt; 1.3.8 → 1.3.8&lt;/p&gt;&lt;p&gt;CVE-2026-63347&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Duplicate Advisory: XML Signature Wrapping in WS-Security signature verification (HIGH)</title>
+<title>[要確認] Python: Duplicate Advisory: XML Signature Wrapping in WS-Security signature verification (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-6552-jmpc-7cjf"/>
 <id>urn:bug-hou:GHSA-6552-jmpc-7cjf</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;zeep &amp;gt;= 0.26.0, &amp;lt; 5.0.0&lt;/p&gt;&lt;p&gt;GHSA-6552-jmpc-7cjf&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; zeepの署名確認すり抜け（重複の勧告）&lt;/p&gt;&lt;p&gt;zeep &amp;gt;= 0.26.0, &amp;lt; 5.0.0&lt;/p&gt;&lt;p&gt;GHSA-6552-jmpc-7cjf&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`) (MEDIUM)</title>
+<title>[様子見] Python: Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`) (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5fhc-4v76-7q52"/>
 <id>urn:bug-hou:GHSA-5fhc-4v76-7q52</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;wcmatch &amp;lt;= 12.0.4 → 13.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-141598&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。wcmatchで**が多いパターンだと処理が重くなる&lt;br&gt;→ wcmatch 13.0.0 に更新&lt;/p&gt;&lt;p&gt;wcmatch &amp;lt;= 12.0.4 → 13.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-141598&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external) (HIGH)</title>
+<title>[要確認] Python: mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-56qh-7rgp-wfgr"/>
 <id>urn:bug-hou:GHSA-56qh-7rgp-wfgr</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mcp-shell-server &amp;lt;= 1.1.1 → 1.1.2&lt;/p&gt;&lt;p&gt;CVE-2026-85735&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mcp-shell-serverのHIGH。許可したgitの設定経由で任意のコマンドが動く&lt;br&gt;→ mcp-shell-server 1.1.2 に更新&lt;/p&gt;&lt;p&gt;mcp-shell-server &amp;lt;= 1.1.1 → 1.1.2&lt;/p&gt;&lt;p&gt;CVE-2026-85735&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Duplicate Advisory:  pypdf allows excessive memory use through crafted CMap entries (HIGH)</title>
+<title>[要確認] Python: Duplicate Advisory:  pypdf allows excessive memory use through crafted CMap entries (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-3mrm-rpjc-6xv3"/>
 <id>urn:bug-hou:GHSA-3mrm-rpjc-6xv3</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;pypdf &amp;lt; 7.2.0&lt;/p&gt;&lt;p&gt;GHSA-3mrm-rpjc-6xv3&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; pypdfのメモリ使いきり（重複の勧告）&lt;/p&gt;&lt;p&gt;pypdf &amp;lt; 7.2.0&lt;/p&gt;&lt;p&gt;GHSA-3mrm-rpjc-6xv3&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer (MEDIUM)</title>
+<title>[様子見] Python: AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-38q3-4r84-crr8"/>
 <id>urn:bug-hou:GHSA-38q3-4r84-crr8</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;AbstractIntegratedModule &amp;gt;= 0.1.0, &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97385&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。P2P層で条件次第でどのIPも受け入れる&lt;br&gt;→ AbstractIntegratedModule 0.8.2 に更新&lt;/p&gt;&lt;p&gt;AbstractIntegratedModule &amp;gt;= 0.1.0, &amp;lt; 0.8.2 → 0.8.2&lt;/p&gt;&lt;p&gt;CVE-2026-97385&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Python: Duplicate Advisory: ultrajson leaks objects returned by a recursive `default` handler (MEDIUM)</title>
@@ -182,11 +182,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。トレースのタグ書き換えで権限チェックを回避できる&lt;br&gt;→ mlflowとmlflow-skinnyを3.18.0に更新&lt;/p&gt;&lt;p&gt;mlflow-skinny &amp;gt;= 3.7.0, &amp;lt; 3.18.0 → 3.18.0, mlflow &amp;gt;= 3.7.0, &amp;lt; 3.18.0 → 3.18.0&lt;/p&gt;&lt;p&gt;CVE-2026-150441&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: zeep: XML Signature Wrapping in WS-Security signature verification (HIGH)</title>
+<title>[要確認] Python: zeep: XML Signature Wrapping in WS-Security signature verification (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-26xg-pprf-xrpv"/>
 <id>urn:bug-hou:GHSA-26xg-pprf-xrpv</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;zeep &amp;gt;= 0.26.0, &amp;lt; 5.0.0 → 5.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-150361&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; zeepのHIGH。WS-Securityの署名確認をすり抜けられる&lt;br&gt;→ zeep 5.0.0 に更新&lt;/p&gt;&lt;p&gt;zeep &amp;gt;= 0.26.0, &amp;lt; 5.0.0 → 5.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-150361&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Python: pretalx: Stored Cross-Site Scripting in Organiser Backend (HIGH)</title>

@@ -7,11 +7,11 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal &lt;image href="#..."&gt; Vector References in SvgRenderer.renderNode() (HIGH)</title>
+<title>[要確認] pip: svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal &lt;image href="#..."&gt; Vector References in SvgRenderer.renderNode() (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-cmj4-5g24-pp37"/>
 <id>urn:bug-hou:GHSA-cmj4-5g24-pp37</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;svglib &amp;lt;= 2.4.0 → 2.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-137952&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; svglibのHIGH。SVG内の参照の展開で処理が膨らむ&lt;br&gt;→ svglib 2.5.0 に更新&lt;/p&gt;&lt;p&gt;svglib &amp;lt;= 2.4.0 → 2.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-137952&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>pip: svglib: Exponential resource consumption via nested &lt;use&gt; references in svg2rlg (HIGH)</title>

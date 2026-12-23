@@ -7,10 +7,10 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external) (HIGH)</title>
+<title>[要確認] pip: mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-56qh-7rgp-wfgr"/>
 <id>urn:bug-hou:GHSA-56qh-7rgp-wfgr</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mcp-shell-server &amp;lt;= 1.1.1 → 1.1.2&lt;/p&gt;&lt;p&gt;CVE-2026-85735&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; mcp-shell-serverのHIGH。許可したgitの設定経由で任意のコマンドが動く&lt;br&gt;→ mcp-shell-server 1.1.2 に更新&lt;/p&gt;&lt;p&gt;mcp-shell-server &amp;lt;= 1.1.1 → 1.1.2&lt;/p&gt;&lt;p&gt;CVE-2026-85735&lt;/p&gt;</content>
 </entry>
 </feed>

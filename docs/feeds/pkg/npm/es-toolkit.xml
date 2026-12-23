@@ -7,10 +7,10 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites) (HIGH)</title>
+<title>[要確認] npm: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-mc5p-3gj7-h877"/>
 <id>urn:bug-hou:GHSA-mc5p-3gj7-h877</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;es-toolkit &amp;gt;= 1.26.0, &amp;lt; 1.53.1 → 1.53.1&lt;/p&gt;&lt;p&gt;CVE-2026-144776&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; es-toolkitのHIGH。compatのtemplateで外から渡した値がコードとして動く&lt;br&gt;→ es-toolkit 1.53.1 に更新&lt;/p&gt;&lt;p&gt;es-toolkit &amp;gt;= 1.26.0, &amp;lt; 1.53.1 → 1.53.1&lt;/p&gt;&lt;p&gt;CVE-2026-144776&lt;/p&gt;</content>
 </entry>
 </feed>

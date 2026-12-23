@@ -7,10 +7,10 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation (MEDIUM)</title>
+<title>[様子見] pip: sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-xmww-55xg-h3vc"/>
 <id>urn:bug-hou:GHSA-xmww-55xg-h3vc</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;sqlparse &amp;lt;= 0.6.0 → 0.6.1&lt;/p&gt;&lt;p&gt;CVE-2026-112307&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。sqlparseが作るPHPのコードに$経由で入り込める&lt;br&gt;→ sqlparse 0.6.1 に更新&lt;/p&gt;&lt;p&gt;sqlparse &amp;lt;= 0.6.0 → 0.6.1&lt;/p&gt;&lt;p&gt;CVE-2026-112307&lt;/p&gt;</content>
 </entry>
 </feed>

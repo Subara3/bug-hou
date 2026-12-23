@@ -7,10 +7,10 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands (HIGH)</title>
+<title>[要確認] npm: chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-x439-jhfh-v9x2"/>
 <id>urn:bug-hou:GHSA-x439-jhfh-v9x2</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;chrome-devtools-axi &amp;lt;= 0.1.26 → 0.1.27&lt;/p&gt;&lt;p&gt;CVE-2026-102343&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; chrome-devtools-axiのHIGH。DNSリバインディングでChromeを操られる&lt;br&gt;→ chrome-devtools-axi 0.1.27 に更新&lt;/p&gt;&lt;p&gt;chrome-devtools-axi &amp;lt;= 0.1.26 → 0.1.27&lt;/p&gt;&lt;p&gt;CVE-2026-102343&lt;/p&gt;</content>
 </entry>
 </feed>

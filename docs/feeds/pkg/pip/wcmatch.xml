@@ -7,11 +7,11 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`) (MEDIUM)</title>
+<title>[様子見] pip: Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`) (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5fhc-4v76-7q52"/>
 <id>urn:bug-hou:GHSA-5fhc-4v76-7q52</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;wcmatch &amp;lt;= 12.0.4 → 13.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-141598&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。wcmatchで**が多いパターンだと処理が重くなる&lt;br&gt;→ wcmatch 13.0.0 に更新&lt;/p&gt;&lt;p&gt;wcmatch &amp;lt;= 12.0.4 → 13.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-141598&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>pip: wcmatch: Polynomial-time ReDoS when matching untrusted names against multi-star patterns (default flags) (MEDIUM)</title>

@@ -7,10 +7,10 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: sanitize-html: SMIL attributeName extra-colon bypass (e.g. "xlink:href:x") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948 (MEDIUM)</title>
+<title>[様子見] npm: sanitize-html: SMIL attributeName extra-colon bypass (e.g. "xlink:href:x") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948 (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-8g6g-w2rq-xcmc"/>
 <id>urn:bug-hou:GHSA-8g6g-w2rq-xcmc</id>
 <updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;sanitize-html &amp;lt; 2.18.2 → 2.18.2&lt;/p&gt;&lt;p&gt;CVE-2026-145156&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。sanitize-htmlでjavascript: URIを通してしまうXSS&lt;br&gt;→ sanitize-html 2.18.2 に更新&lt;/p&gt;&lt;p&gt;sanitize-html &amp;lt; 2.18.2 → 2.18.2&lt;/p&gt;&lt;p&gt;CVE-2026-145156&lt;/p&gt;</content>
 </entry>
 </feed>
