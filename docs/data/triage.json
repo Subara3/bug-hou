@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T00:47:31Z",
+ "updated_at": "2026-12-24T00:46:38Z",
  "items": {
   "CVE-2024-8928": {
    "level": "action",
@@ -1279,13 +1279,6 @@
    "kev": false,
    "at": "2026-12-23"
   },
-  "GHSA-5gvf-7wqf-r4cv": {
-   "level": "watch",
-   "reason": "lxml_html_cleanでsafe_attrs_only=False時にjavascript:が残る。MEDIUM",
-   "todo": "lxml-html-cleanを0.4.7に更新",
-   "kev": false,
-   "at": "2026-12-03"
-  },
   "GHSA-5hp9-7522-fv96": {
    "level": "watch",
    "reason": "MEDIUM。@enclave-vm/coreの設定allowComposites: falseを回避できる",
@@ -1743,13 +1736,6 @@
    "kev": false,
    "at": "2026-11-21"
   },
-  "GHSA-96p7-33vc-xgf2": {
-   "level": "check",
-   "reason": "Agentaのトレース検索でSQLインジェクションのHIGH",
-   "todo": "0.122.5 以降に更新",
-   "kev": false,
-   "at": "2026-12-04"
-  },
   "GHSA-976q-w6ch-6w82": {
    "level": "watch",
    "reason": "MEDIUM。ページのコピーや移動で閲覧制限が外れる",
@@ -1798,13 +1784,6 @@
    "todo": "coder.coder-remote を使っているなら 1.14.6 以降に更新",
    "kev": false,
    "at": "2026-12-16"
-  },
-  "GHSA-9v9p-pxh4-qxj9": {
-   "level": "watch",
-   "reason": "d9(Directus)でファイル作成時のidにより他のファイルを消せるMEDIUM",
-   "todo": "@wbce-d9/api 12.7.0 / directus9 12.0.22以降に更新",
-   "kev": false,
-   "at": "2026-12-10"
   },
   "GHSA-9xfw-vx6g-wpmm": {
    "level": "check",
@@ -1975,6 +1954,13 @@
    "todo": "5.0.12 / 5.1.3 以降に更新",
    "kev": false,
    "at": "2026-12-09"
+  },
+  "GHSA-f37j-mqhm-fvh9": {
+   "level": "watch",
+   "reason": "MEDIUM。環境ごとのAPIキーで別環境のワークフローが読める",
+   "todo": "修正版はまだない。@novu/application-genericを使っているか確認",
+   "kev": false,
+   "at": "2026-12-24"
   },
   "GHSA-f37p-fqrx-f498": {
    "level": "watch",
@@ -2667,13 +2653,6 @@
    "kev": false,
    "at": "2026-12-12"
   },
-  "GHSA-r2vf-x7cg-3g52": {
-   "level": "check",
-   "reason": "利用者の少ない@enclave-vm/coreの保護機能が働かないCRITICAL",
-   "todo": "@enclave-vm/core 2.15.1以降に更新",
-   "kev": false,
-   "at": "2026-12-10"
-  },
   "GHSA-r4h7-v3cc-86rw": {
    "level": "watch",
    "reason": "d9(Directus)でユーザー情報が伏せられずにログに残るMEDIUM",
@@ -2900,6 +2879,13 @@
    "kev": false,
    "at": "2026-11-20"
   },
+  "GHSA-wh26-m7f7-f77g": {
+   "level": "watch",
+   "reason": "MEDIUM。Airflowの接続APIで接続情報の一部が隠されずに見える",
+   "todo": "apache-airflow-coreを3.4.1以降に更新",
+   "kev": false,
+   "at": "2026-12-24"
+  },
   "GHSA-wh4w-qw73-cw25": {
    "level": "watch",
    "reason": "MEDIUM。HonoのLambdaアダプタのパス取り違え（重複の勧告）",
@@ -2920,6 +2906,20 @@
    "todo": "symfony/html-sanitizer 6.4.50/7.4.23/8.1.11に更新",
    "kev": false,
    "at": "2026-12-02"
+  },
+  "GHSA-wm65-64rq-rh8r": {
+   "level": "check",
+   "reason": "HIGH。WsgiDAVで途中のシンボリックリンク経由で公開範囲の外に出られる",
+   "todo": "WsgiDAVを使っていれば4.3.5以降に更新",
+   "kev": false,
+   "at": "2026-12-24"
+  },
+  "GHSA-wppr-qmp4-w627": {
+   "level": "watch",
+   "reason": "MEDIUM。@line/liffのDOMベースXSS",
+   "todo": "2.31.1以降に更新",
+   "kev": false,
+   "at": "2026-12-24"
   },
   "GHSA-wpxp-gqx6-4p5w": {
    "level": "watch",
