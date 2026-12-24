@@ -14,11 +14,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。@enclave-vm/coreの設定allowComposites: falseを回避できる&lt;br&gt;→ @enclave-vm/core 2.19.0 に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129313&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] npm: Enclave: Protection Mechanism Failure in @enclave-vm/core (CRITICAL)</title>
+<title>npm: Enclave: Protection Mechanism Failure in @enclave-vm/core (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-r2vf-x7cg-3g52"/>
 <id>urn:bug-hou:GHSA-r2vf-x7cg-3g52</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ない@enclave-vm/coreの保護機能が働かないCRITICAL&lt;br&gt;→ @enclave-vm/core 2.15.1以降に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.15.0 → 2.15.1&lt;/p&gt;&lt;p&gt;CVE-2026-103934&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;@enclave-vm/core &amp;lt;= 2.15.0 → 2.15.1&lt;/p&gt;&lt;p&gt;CVE-2026-103934&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] npm: Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core (HIGH)</title>

@@ -7,10 +7,10 @@
 <updated>2026-12-23T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Novu: Environment-scoped API keys can read sibling-environment workflows (MEDIUM)</title>
+<title>[様子見] npm: Novu: Environment-scoped API keys can read sibling-environment workflows (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-f37j-mqhm-fvh9"/>
 <id>urn:bug-hou:GHSA-f37j-mqhm-fvh9</id>
 <updated>2026-12-23T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@novu/application-generic &amp;lt;= 0.24.2&lt;/p&gt;&lt;p&gt;GHSA-f37j-mqhm-fvh9&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。環境ごとのAPIキーで別環境のワークフローが読める&lt;br&gt;→ 修正版はまだない。@novu/application-genericを使っているか確認&lt;/p&gt;&lt;p&gt;@novu/application-generic &amp;lt;= 0.24.2&lt;/p&gt;&lt;p&gt;GHSA-f37j-mqhm-fvh9&lt;/p&gt;</content>
 </entry>
 </feed>

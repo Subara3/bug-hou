@@ -7,18 +7,18 @@
 <updated>2026-12-23T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Node.js: line/liff: DOM-based cross-site scripting (MEDIUM)</title>
+<title>[様子見] Node.js: line/liff: DOM-based cross-site scripting (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-wppr-qmp4-w627"/>
 <id>urn:bug-hou:GHSA-wppr-qmp4-w627</id>
 <updated>2026-12-23T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@line/liff &amp;gt;= 2.20.0, &amp;lt; 2.31.1 → 2.31.1&lt;/p&gt;&lt;p&gt;CVE-2026-112148&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。@line/liffのDOMベースXSS&lt;br&gt;→ 2.31.1以降に更新&lt;/p&gt;&lt;p&gt;@line/liff &amp;gt;= 2.20.0, &amp;lt; 2.31.1 → 2.31.1&lt;/p&gt;&lt;p&gt;CVE-2026-112148&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Novu: Environment-scoped API keys can read sibling-environment workflows (MEDIUM)</title>
+<title>[様子見] Node.js: Novu: Environment-scoped API keys can read sibling-environment workflows (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-f37j-mqhm-fvh9"/>
 <id>urn:bug-hou:GHSA-f37j-mqhm-fvh9</id>
 <updated>2026-12-23T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@novu/application-generic &amp;lt;= 0.24.2&lt;/p&gt;&lt;p&gt;GHSA-f37j-mqhm-fvh9&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。環境ごとのAPIキーで別環境のワークフローが読める&lt;br&gt;→ 修正版はまだない。@novu/application-genericを使っているか確認&lt;/p&gt;&lt;p&gt;@novu/application-generic &amp;lt;= 0.24.2&lt;/p&gt;&lt;p&gt;GHSA-f37j-mqhm-fvh9&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[要確認] Node.js: chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands (HIGH)</title>

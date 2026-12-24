@@ -7,10 +7,10 @@
 <updated>2026-12-23T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment (HIGH)</title>
+<title>[要確認] pip: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-wm65-64rq-rh8r"/>
 <id>urn:bug-hou:GHSA-wm65-64rq-rh8r</id>
 <updated>2026-12-23T00:00:00Z</updated>
-<content type="html">&lt;p&gt;wsgidav &amp;lt; 4.3.5 → 4.3.5&lt;/p&gt;&lt;p&gt;CVE-2026-55560&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。WsgiDAVで途中のシンボリックリンク経由で公開範囲の外に出られる&lt;br&gt;→ WsgiDAVを使っていれば4.3.5以降に更新&lt;/p&gt;&lt;p&gt;wsgidav &amp;lt; 4.3.5 → 4.3.5&lt;/p&gt;&lt;p&gt;CVE-2026-55560&lt;/p&gt;</content>
 </entry>
 </feed>

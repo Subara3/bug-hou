@@ -7,18 +7,18 @@
 <updated>2026-12-23T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Python: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment (HIGH)</title>
+<title>[要確認] Python: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-wm65-64rq-rh8r"/>
 <id>urn:bug-hou:GHSA-wm65-64rq-rh8r</id>
 <updated>2026-12-23T00:00:00Z</updated>
-<content type="html">&lt;p&gt;wsgidav &amp;lt; 4.3.5 → 4.3.5&lt;/p&gt;&lt;p&gt;CVE-2026-55560&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。WsgiDAVで途中のシンボリックリンク経由で公開範囲の外に出られる&lt;br&gt;→ WsgiDAVを使っていれば4.3.5以降に更新&lt;/p&gt;&lt;p&gt;wsgidav &amp;lt; 4.3.5 → 4.3.5&lt;/p&gt;&lt;p&gt;CVE-2026-55560&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Apache Airflow incomplete redaction allowlist exposes provider-declared Connection extras through the connections API (MEDIUM)</title>
+<title>[様子見] Python: Apache Airflow incomplete redaction allowlist exposes provider-declared Connection extras through the connections API (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-wh26-m7f7-f77g"/>
 <id>urn:bug-hou:GHSA-wh26-m7f7-f77g</id>
 <updated>2026-12-23T00:00:00Z</updated>
-<content type="html">&lt;p&gt;apache-airflow-core &amp;lt; 3.4.1 → 3.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-101030&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。Airflowの接続APIで接続情報の一部が隠されずに見える&lt;br&gt;→ apache-airflow-coreを3.4.1以降に更新&lt;/p&gt;&lt;p&gt;apache-airflow-core &amp;lt; 3.4.1 → 3.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-101030&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Python: orjson: Use-after-free in orjson.loads() when decoding a released memoryview (MEDIUM)</title>
