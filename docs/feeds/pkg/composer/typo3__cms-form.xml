@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜typo3/cms-form（composer）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/composer/typo3__cms-form.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/composer/typo3__cms-form.xml</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>composer: TYPO3 CMS: Information Disclosure in Form Framework (MEDIUM) ⚠KEV</title>
+<link href="https://github.com/advisories/GHSA-98gj-8653-gqjx"/>
+<id>urn:bug-hou:GHSA-98gj-8653-gqjx</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;typo3/cms-form &amp;gt;= 14.0.0, &amp;lt; 14.3.12 → 14.3.12, typo3/cms-form &amp;gt;= 13.0.0, &amp;lt; 13.4.40 → 13.4.40, typo3/cms-form &amp;gt;= 12.0.0, &amp;lt; 12.4.52 → 12.4.52, typo3/cms-form &amp;gt;= 11.0.0, &amp;lt; 11.5.57 → 11.5.57, typo3/cms-form &amp;gt;= 10.0.0, &amp;lt; 10.4.63 → 10.4.63&lt;/p&gt;&lt;p&gt;CVE-2026-125160&lt;/p&gt;</content>
+</entry>
+</feed>

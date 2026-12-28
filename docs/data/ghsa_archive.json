@@ -1,5 +1,368 @@
 [
  {
+  "id": "GHSA-98gj-8653-gqjx",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-125160",
+  "summary": "TYPO3 CMS: Information Disclosure in Form Framework",
+  "severity": "MEDIUM",
+  "score": 6.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-98gj-8653-gqjx",
+  "kev": true,
+  "packages": [
+   {
+    "name": "typo3/cms-form",
+    "range": ">= 14.0.0, < 14.3.12",
+    "fixed": "14.3.12"
+   },
+   {
+    "name": "typo3/cms-form",
+    "range": ">= 13.0.0, < 13.4.40",
+    "fixed": "13.4.40"
+   },
+   {
+    "name": "typo3/cms-form",
+    "range": ">= 12.0.0, < 12.4.52",
+    "fixed": "12.4.52"
+   },
+   {
+    "name": "typo3/cms-form",
+    "range": ">= 11.0.0, < 11.5.57",
+    "fixed": "11.5.57"
+   },
+   {
+    "name": "typo3/cms-form",
+    "range": ">= 10.0.0, < 10.4.63",
+    "fixed": "10.4.63"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-6x7h-hm8p-xch9",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-161173",
+  "summary": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+  "severity": "MEDIUM",
+  "score": 6.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-6x7h-hm8p-xch9",
+  "kev": false,
+  "packages": [
+   {
+    "name": "mantisbt/mantisbt",
+    "range": "< 2.29.0",
+    "fixed": "2.29.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-jpf2-wjmq-x6cf",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-161167",
+  "summary": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+  "severity": "HIGH",
+  "score": 7.1,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf",
+  "kev": false,
+  "packages": [
+   {
+    "name": "mantisbt/mantisbt",
+    "range": "<= 2.28.4",
+    "fixed": "2.29.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-9p8q-vwgp-hx32",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-161172",
+  "summary": "MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
+  "severity": "LOW",
+  "score": 2.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-9p8q-vwgp-hx32",
+  "kev": false,
+  "packages": [
+   {
+    "name": "mantisbt/mantisbt",
+    "range": ">= 1.2.11, < 2.29.0",
+    "fixed": "2.29.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-5xh9-366r-7965",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-161168",
+  "summary": "MantisBT: Custom-field write-access control bypass via group actions",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-5xh9-366r-7965",
+  "kev": false,
+  "packages": [
+   {
+    "name": "mantisbt/mantisbt",
+    "range": ">= 1.0.0, < 2.29.0",
+    "fixed": "2.29.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-j9p8-jr9h-jf4f",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-159116",
+  "summary": "Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
+  "severity": "MEDIUM",
+  "score": 5.9,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "< 1.5.0",
+    "fixed": "1.5.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-9qhm-wq3j-j774",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-159117",
+  "summary": "Forge: Host name check of forge.http ignores the names in subjectAltName",
+  "severity": "HIGH",
+  "score": 7.4,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": ">= 1.4.3, < 1.5.0",
+    "fixed": "1.5.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-q5xr-2c22-5qfr",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161164",
+  "summary": " Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+  "severity": "HIGH",
+  "score": 7.4,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.5",
+    "fixed": "1.4.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-cr65-7wx4-q5vw",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-159118",
+  "summary": "Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": ">= 1.4.3, <= 1.4.5",
+    "fixed": "1.4.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-h42g-x9f9-rgvr",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161211",
+  "summary": "Validator has remote code execution in the checker service through request-supplied schemas",
+  "severity": "CRITICAL",
+  "score": 9.8,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "nu.validator:validator",
+    "range": "<= 26.12.12",
+    "fixed": null
+   },
+   {
+    "name": "vnu-jar",
+    "range": "< 26.12.22",
+    "fixed": "26.12.22"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-v27q-xm59-5w47",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-159119",
+  "summary": "Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+  "severity": "MEDIUM",
+  "score": 5.9,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.5",
+    "fixed": "1.4.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-9q7f-p82q-6r7x",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161183",
+  "summary": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@tapflowio/relay",
+    "range": "< 0.27.1",
+    "fixed": "0.27.1"
+   },
+   {
+    "name": "tapflow",
+    "range": "< 0.27.1",
+    "fixed": "0.27.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-3rhv-q43w-vpjg",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161176",
+  "summary": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tapflow",
+    "range": "<= 0.32.0",
+    "fixed": "0.33.0"
+   },
+   {
+    "name": "@tapflowio/relay",
+    "range": "<= 0.32.0",
+    "fixed": "0.33.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-jj96-5xwq-j8mx",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161177",
+  "summary": "Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+  "severity": "MEDIUM",
+  "score": 4.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@tapflowio/relay",
+    "range": "<= 0.32.0",
+    "fixed": "0.33.0"
+   },
+   {
+    "name": "tapflow",
+    "range": "<= 0.32.0",
+    "fixed": "0.33.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8vcw-c7rf-mfwq",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-159084",
+  "summary": "Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": ">= 1.4.3, < 1.5.0",
+    "fixed": "1.5.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-4f24-j528-49r3",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-159115",
+  "summary": "Forge: Certificates can be changed without invalidating their signature through another encoding",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-4f24-j528-49r3",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "< 1.5.0",
+    "fixed": "1.5.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-x376-cmxx-85c7",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-161175",
+  "summary": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+  "severity": "HIGH",
+  "score": 8.8,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-28",
+  "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
+  "kev": false,
+  "packages": [
+   {
+    "name": "python-arango-async",
+    "range": "<= 1.2.3",
+    "fixed": "1.2.4"
+   }
+  ]
+ },
+ {
   "id": "GHSA-f37j-mqhm-fvh9",
   "ecosystem": "npm",
   "cve": null,

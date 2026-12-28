@@ -4,8 +4,43 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/composer.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/composer.xml</id>
-<updated>2026-12-22T00:00:00Z</updated>
+<updated>2026-12-28T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>PHP: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-jpf2-wjmq-x6cf"/>
+<id>urn:bug-hou:GHSA-jpf2-wjmq-x6cf</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mantisbt/mantisbt &amp;lt;= 2.28.4 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161167&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: MantisBT: Unauthorized attachments deletion by owner without access to the Issue (LOW)</title>
+<link href="https://github.com/advisories/GHSA-9p8q-vwgp-hx32"/>
+<id>urn:bug-hou:GHSA-9p8q-vwgp-hx32</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mantisbt/mantisbt &amp;gt;= 1.2.11, &amp;lt; 2.29.0 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161172&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: TYPO3 CMS: Information Disclosure in Form Framework (MEDIUM) ⚠KEV</title>
+<link href="https://github.com/advisories/GHSA-98gj-8653-gqjx"/>
+<id>urn:bug-hou:GHSA-98gj-8653-gqjx</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;typo3/cms-form &amp;gt;= 14.0.0, &amp;lt; 14.3.12 → 14.3.12, typo3/cms-form &amp;gt;= 13.0.0, &amp;lt; 13.4.40 → 13.4.40, typo3/cms-form &amp;gt;= 12.0.0, &amp;lt; 12.4.52 → 12.4.52, typo3/cms-form &amp;gt;= 11.0.0, &amp;lt; 11.5.57 → 11.5.57, typo3/cms-form &amp;gt;= 10.0.0, &amp;lt; 10.4.63 → 10.4.63&lt;/p&gt;&lt;p&gt;CVE-2026-125160&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-6x7h-hm8p-xch9"/>
+<id>urn:bug-hou:GHSA-6x7h-hm8p-xch9</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mantisbt/mantisbt &amp;lt; 2.29.0 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161173&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: MantisBT: Custom-field write-access control bypass via group actions (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-5xh9-366r-7965"/>
+<id>urn:bug-hou:GHSA-5xh9-366r-7965</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mantisbt/mantisbt &amp;gt;= 1.0.0, &amp;lt; 2.29.0 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161168&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] PHP: Duplicate Advisory: Contao has stored cross-site scripting via backend CSV import (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-pjrx-hg69-69c9"/>
@@ -320,40 +355,5 @@
 <id>urn:bug-hou:GHSA-cq3g-fj94-c8p3</id>
 <updated>2026-12-03T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Laravelで空の配列キーにより入力チェックをすり抜ける。MEDIUM&lt;br&gt;→ laravel/frameworkを13.43.0 / 12.73.0に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142611&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-8jw7-8qw5-gqr3"/>
-<id>urn:bug-hou:GHSA-8jw7-8qw5-gqr3</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; TYPO3のLowlevelでSchedulerを通じて許可のない設定変更ができる。HIGH&lt;br&gt;→ typo3/cms-lowlevelを14.3.7に更新&lt;/p&gt;&lt;p&gt;typo3/cms-lowlevel &amp;gt;= 14.2.0, &amp;lt; 14.3.7 → 14.3.7&lt;/p&gt;&lt;p&gt;CVE-2026-85400&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: Laravel: Denial of service via crafted JSON request body (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-8h64-cpq2-9h2g"/>
-<id>urn:bug-hou:GHSA-8h64-cpq2-9h2g</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Laravelで細工したJSONの送信によりサービス停止。HIGHだがCRITICALではない&lt;br&gt;→ laravel/frameworkを13.38.0 / 12.74.0に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.38.0 → 13.38.0, laravel/framework &amp;lt; 12.74.0 → 12.74.0&lt;/p&gt;&lt;p&gt;CVE-2026-142612&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-xqw3-x93m-887x"/>
-<id>urn:bug-hou:GHSA-xqw3-x93m-887x</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Symfonyのルーティングでホストの置き換えがパスに掛かり、パスでの制限をすり抜け。MEDIUM&lt;br&gt;→ symfony/routing 5.4.56/6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/routing &amp;lt; 5.4.56 → 5.4.56, symfony/routing &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/routing &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/routing &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-118516&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for CVE-2026-48761 (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-wm2w-4mgj-vw33"/>
-<id>urn:bug-hou:GHSA-wm2w-4mgj-vw33</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; SymfonyのHtmlSanitizerでmeta refreshの判定漏れ。以前の修正漏れ。MEDIUM&lt;br&gt;→ symfony/html-sanitizer 6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/html-sanitizer &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/html-sanitizer &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/html-sanitizer &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;gt;= 6.1.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-121373&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request (LOW)</title>
-<link href="https://github.com/advisories/GHSA-wg5q-m2ww-f3c9"/>
-<id>urn:bug-hou:GHSA-wg5q-m2ww-f3c9</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Symfonyのインラインフラグメントで転送ヘッダーからURLのホストを変えられる。LOW&lt;br&gt;→ symfony/http-kernel 5.4.56/6.4.50/7.4.23/8.1.11に更新&lt;/p&gt;&lt;p&gt;symfony/http-kernel &amp;lt; 5.4.56 → 5.4.56, symfony/http-kernel &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/http-kernel &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/http-kernel &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11, symfony/symfony &amp;lt; 5.4.56 → 5.4.56, symfony/symfony &amp;gt;= 6.0.0, &amp;lt; 6.4.50 → 6.4.50, symfony/symfony &amp;gt;= 7.0.0, &amp;lt; 7.4.23 → 7.4.23, symfony/symfony &amp;gt;= 8.0.0, &amp;lt; 8.1.11 → 8.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-123339&lt;/p&gt;</content>
 </entry>
 </feed>

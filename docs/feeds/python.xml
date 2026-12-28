@@ -4,8 +4,15 @@
 <link href="https://subara3.github.io/bug-hou/#python"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/python.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/python.xml</id>
-<updated>2026-12-23T00:00:00Z</updated>
+<updated>2026-12-28T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Python: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-x376-cmxx-85c7"/>
+<id>urn:bug-hou:GHSA-x376-cmxx-85c7</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;python-arango-async &amp;lt;= 1.2.3 → 1.2.4&lt;/p&gt;&lt;p&gt;CVE-2026-161175&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] Python: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-wm65-64rq-rh8r"/>
@@ -348,12 +355,5 @@
 <id>urn:bug-hou:GHSA-3pfc-79r8-p8r7</id>
 <updated>2026-12-10T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Rayのread_numpyが信頼できないデータをpickleで読み込むHIGH&lt;br&gt;→ ray 2.57.0に更新&lt;/p&gt;&lt;p&gt;ray &amp;lt; 2.57.0 → 2.57.0&lt;/p&gt;&lt;p&gt;CVE-2026-126195&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: django CMS: Paste-a-copy IDOR discloses unauthorized plugin content (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-x6qc-fv74-f8r2"/>
-<id>urn:bug-hou:GHSA-x6qc-fv74-f8r2</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。貼り付けコピーで権限のないプラグインの内容が見える&lt;br&gt;→ 5.0.10 / 5.1.1 以降に更新&lt;/p&gt;&lt;p&gt;django-cms &amp;lt; 5.0.10 → 5.0.10, django-cms &amp;gt;= 5.1.0, &amp;lt; 5.1.1 → 5.1.1&lt;/p&gt;&lt;p&gt;CVE-2026-137007&lt;/p&gt;</content>
 </entry>
 </feed>

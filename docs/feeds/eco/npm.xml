@@ -4,8 +4,85 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/npm.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/npm.xml</id>
-<updated>2026-12-23T00:00:00Z</updated>
+<updated>2026-12-28T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Node.js: Forge: Certificates can be issued for a different name if a name has characters above 0xFF (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-v27q-xm59-5w47"/>
+<id>urn:bug-hou:GHSA-v27q-xm59-5w47</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.5 → 1.4.6&lt;/p&gt;&lt;p&gt;CVE-2026-159119&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js:  Forge: Certificates can be changed without invalidating their signature through a misplaced "=" in base64 data (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-q5xr-2c22-5qfr"/>
+<id>urn:bug-hou:GHSA-q5xr-2c22-5qfr</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.5 → 1.4.6&lt;/p&gt;&lt;p&gt;CVE-2026-161164&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-jj96-5xwq-j8mx"/>
+<id>urn:bug-hou:GHSA-jj96-5xwq-j8mx</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@tapflowio/relay &amp;lt;= 0.32.0 → 0.33.0, tapflow &amp;lt;= 0.32.0 → 0.33.0&lt;/p&gt;&lt;p&gt;CVE-2026-161177&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain() (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-j9p8-jr9h-jf4f"/>
+<id>urn:bug-hou:GHSA-j9p8-jr9h-jf4f</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt; 1.5.0 → 1.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-159116&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Validator has remote code execution in the checker service through request-supplied schemas (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-h42g-x9f9-rgvr"/>
+<id>urn:bug-hou:GHSA-h42g-x9f9-rgvr</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;nu.validator:validator &amp;lt;= 26.12.12, vnu-jar &amp;lt; 26.12.22 → 26.12.22&lt;/p&gt;&lt;p&gt;CVE-2026-161211&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: X.509 name constraints bypass via multi-valued RDNs in directory names (LOW)</title>
+<link href="https://github.com/advisories/GHSA-cr65-7wx4-q5vw"/>
+<id>urn:bug-hou:GHSA-cr65-7wx4-q5vw</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.5 → 1.4.6&lt;/p&gt;&lt;p&gt;CVE-2026-159118&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: Host name check of forge.http ignores the names in subjectAltName (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-9qhm-wq3j-j774"/>
+<id>urn:bug-hou:GHSA-9qhm-wq3j-j774</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt; 1.5.0 → 1.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-159117&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Tapflow: Unauthenticated relay crash from a truncated multipart upload (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-9q7f-p82q-6r7x"/>
+<id>urn:bug-hou:GHSA-9q7f-p82q-6r7x</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@tapflowio/relay &amp;lt; 0.27.1 → 0.27.1, tapflow &amp;lt; 0.27.1 → 0.27.1&lt;/p&gt;&lt;p&gt;CVE-2026-161183&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names (LOW)</title>
+<link href="https://github.com/advisories/GHSA-8vcw-c7rf-mfwq"/>
+<id>urn:bug-hou:GHSA-8vcw-c7rf-mfwq</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt; 1.5.0 → 1.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-159084&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: Certificates can be changed without invalidating their signature through another encoding (LOW)</title>
+<link href="https://github.com/advisories/GHSA-4f24-j528-49r3"/>
+<id>urn:bug-hou:GHSA-4f24-j528-49r3</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt; 1.5.0 → 1.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-159115&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-3rhv-q43w-vpjg"/>
+<id>urn:bug-hou:GHSA-3rhv-q43w-vpjg</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tapflow &amp;lt;= 0.32.0 → 0.33.0, @tapflowio/relay &amp;lt;= 0.32.0 → 0.33.0&lt;/p&gt;&lt;p&gt;CVE-2026-161176&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] Node.js: line/liff: DOM-based cross-site scripting (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-wppr-qmp4-w627"/>
@@ -278,82 +355,5 @@
 <id>urn:bug-hou:GHSA-x786-6gw9-p85p</id>
 <updated>2026-12-18T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; Node.js本体（V8のJSONパーサー）のuse-after-freeでCRITICAL&lt;br&gt;→ Node.js 26系は26.15.1に更新&lt;/p&gt;&lt;p&gt;node &amp;gt;= 26.0.0, &amp;lt; 26.15.1 → 26.15.1&lt;/p&gt;&lt;p&gt;CVE-2026-143945&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Prototype pollution in Vaadin Charts and Component Base deep merge helpers (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-gwfx-7pfc-xg68"/>
-<id>urn:bug-hou:GHSA-gwfx-7pfc-xg68</id>
-<updated>2026-12-18T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。Vaadin Charts などのdeep mergeのプロトタイプ汚染&lt;br&gt;→ Vaadinを使っていれば23.6.14 / 24.9.21 / 24.10.10 / 25.1.12 / 25.2.7に更新&lt;/p&gt;&lt;p&gt;com.vaadin:vaadin &amp;gt;= 23.0.0, &amp;lt; 23.6.14 → 23.6.14, com.vaadin:vaadin &amp;gt;= 24.0.0, &amp;lt; 24.9.21 → 24.9.21, com.vaadin:vaadin &amp;gt;= 24.10.0, &amp;lt; 24.10.10 → 24.10.10, com.vaadin:vaadin &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, com.vaadin:vaadin &amp;gt;= 25.2.0, &amp;lt; 25.2.7 → 25.2.7, com.vaadin:vaadin-core &amp;gt;= 24.7.0, &amp;lt; 24.9.21 → 24.9.21, com.vaadin:vaadin-core &amp;gt;= 24.10.0, &amp;lt; 24.10.10 → 24.10.10, com.vaadin:vaadin-core &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, com.vaadin:vaadin-core &amp;gt;= 25.2.0, &amp;lt; 25.2.7 → 25.2.7, com.vaadin:vaadin-charts-flow &amp;gt;= 23.0.0, &amp;lt; 23.6.14 → 23.6.14, com.vaadin:vaadin-charts-flow &amp;gt;= 24.0.0, &amp;lt; 24.9.21 → 24.9.21, com.vaadin:vaadin-charts-flow &amp;gt;= 24.10.0, &amp;lt; 24.10.10 → 24.10.10, com.vaadin:vaadin-charts-flow &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, com.vaadin:vaadin-charts-flow &amp;gt;= 25.2.0, &amp;lt; 25.2.7 → 25.2.7, @vaadin/charts &amp;gt;= 23.0.0, &amp;lt; 23.6.5 → 23.6.5, @vaadin/charts &amp;gt;= 24.0.0, &amp;lt; 24.9.18 → 24.9.18, @vaadin/charts &amp;gt;= 24.10.0, &amp;lt; 24.10.5 → 24.10.5, @vaadin/charts &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, @vaadin/charts &amp;gt;= 25.2.0, &amp;lt; 25.2.9 → 25.2.9, @vaadin/component-base &amp;gt;= 24.7.0, &amp;lt; 24.9.18 → 24.9.18, @vaadin/component-base &amp;gt;= 24.10.0, &amp;lt; 24.10.5 → 24.10.5, @vaadin/component-base &amp;gt;= 25.0.0, &amp;lt; 25.1.12 → 25.1.12, @vaadin/component-base &amp;gt;= 25.2.0, &amp;lt; 25.2.9 → 25.2.9&lt;/p&gt;&lt;p&gt;CVE-2026-91860&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-rfgr-cjwv-66j6"/>
-<id>urn:bug-hou:GHSA-rfgr-cjwv-66j6</id>
-<updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; semverの範囲解析のReDoS。MEDIUM&lt;br&gt;→ semver を 5.7.3 / 6.3.2 / 7.8.6 以降に更新&lt;/p&gt;&lt;p&gt;semver &amp;lt; 5.7.3 → 5.7.3, semver &amp;gt;= 6.0.0, &amp;lt; 6.3.2 → 6.3.2, semver &amp;gt;= 7.0.0, &amp;lt; 7.8.6 → 7.8.6&lt;/p&gt;&lt;p&gt;CVE-2026-137201&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要対応] Node.js: Vite: Network-exposed development server permits remote code execution (CRITICAL) ⚠KEV</title>
-<link href="https://github.com/advisories/GHSA-p4f5-76q4-ffq7"/>
-<id>urn:bug-hou:GHSA-p4f5-76q4-ffq7</id>
-<updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; KEV掲載。ネットワークに公開した開発サーバーで遠隔コード実行&lt;br&gt;→ 8.3.7 / 8.2.5 / 8.1.7 / 7.3.8 / 6.4.6 以降に更新&lt;/p&gt;&lt;p&gt;vite &amp;gt;= 8.3.0, &amp;lt; 8.3.7 → 8.3.7, vite &amp;gt;= 8.2.0, &amp;lt; 8.2.5 → 8.2.5, vite &amp;gt;= 8.0.0, &amp;lt; 8.1.7 → 8.1.7, vite &amp;gt;= 7.0.0, &amp;lt; 7.3.8 → 7.3.8, vite &amp;gt;= 4.0.0, &amp;lt; 6.4.6 → 6.4.6, vite-plus &amp;lt; 1.5.1 → 1.5.1&lt;/p&gt;&lt;p&gt;CVE-2026-140097&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-m4jg-6w3q-gm86"/>
-<id>urn:bug-hou:GHSA-m4jg-6w3q-gm86</id>
-<updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; network-aiのApprovalInboxで認証設定があっても内容が読める。MEDIUM&lt;br&gt;→ network-ai を 5.13.4 以降に更新&lt;/p&gt;&lt;p&gt;network-ai &amp;gt;= 5.12.2, &amp;lt; 5.13.4 → 5.13.4&lt;/p&gt;&lt;p&gt;GHSA-m4jg-6w3q-gm86&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Coder VS Code extension allowed workspace settings to trigger command execution (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-9q2g-22gh-hmgg"/>
-<id>urn:bug-hou:GHSA-9q2g-22gh-hmgg</id>
-<updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; CoderのVS Code拡張で、ワークスペース設定からコマンド実行できる（HIGH）&lt;br&gt;→ coder.coder-remote を使っているなら 1.14.6 以降に更新&lt;/p&gt;&lt;p&gt;coder.coder-remote &amp;gt;= 0.1.20, &amp;lt; 1.14.6 → 1.14.6&lt;/p&gt;&lt;p&gt;CVE-2026-69154&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: network-ai: APSAdapter fail-open signature verification enables privilege escalation (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-3jf7-33vc-hgf4"/>
-<id>urn:bug-hou:GHSA-3jf7-33vc-hgf4</id>
-<updated>2026-12-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; network-aiのAPSAdapterで署名検証が失敗しても通り、権限昇格できる（HIGH）&lt;br&gt;→ network-ai を 5.13.4 以降に更新&lt;/p&gt;&lt;p&gt;network-ai &amp;lt;= 5.13.3 → 5.13.4&lt;/p&gt;&lt;p&gt;GHSA-3jf7-33vc-hgf4&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Convex CLI hardcoded local deployment secret enables code execution via malicious websites (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-x7w9-v9f4-288p"/>
-<id>urn:bug-hou:GHSA-x7w9-v9f4-288p</id>
-<updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex CLIのローカル開発環境で悪意あるサイトからコード実行の恐れ&lt;br&gt;→ convexを1.41.0に更新&lt;/p&gt;&lt;p&gt;convex &amp;gt;= 1.15.0, &amp;lt; 1.41.0 → 1.41.0&lt;/p&gt;&lt;p&gt;GHSA-x7w9-v9f4-288p&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Convex Auth v1: Account takeover with phone sign-in (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"/>
-<id>urn:bug-hou:GHSA-v5f6-vr9p-5pr6</id>
-<updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex Authで電話番号サインインを使う場合に乗っ取りの恐れ。利用者は限られる&lt;br&gt;→ @convex-dev/authを0.0.99に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-v5f6-vr9p-5pr6&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Duplicate Advisory: Unbounded array index in field names causes event loop DoS (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-rxmq-gmrf-5fpx"/>
-<id>urn:bug-hou:GHSA-rxmq-gmrf-5fpx</id>
-<updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; parse-nested-form-dataのサービス停止（重複の告知）&lt;br&gt;→ parse-nested-form-dataを1.1.0に更新&lt;/p&gt;&lt;p&gt;parse-nested-form-data &amp;lt;= 1.0.1 → 1.1.0&lt;/p&gt;&lt;p&gt;GHSA-rxmq-gmrf-5fpx&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Convex CLI improperly validates local deployment backend versions (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-9mw5-7p28-rvv4"/>
-<id>urn:bug-hou:GHSA-9mw5-7p28-rvv4</id>
-<updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; Convex CLIのローカル環境のバージョン確認不備。MEDIUM&lt;br&gt;→ convexを1.48.0に更新&lt;/p&gt;&lt;p&gt;convex &amp;gt;= 1.32.0, &amp;lt; 1.48.0 → 1.48.0&lt;/p&gt;&lt;p&gt;GHSA-9mw5-7p28-rvv4&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: Convex Auth v1: Password brute force bypassing the sign-in rate limit (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-8294-qrgq-r2pw"/>
-<id>urn:bug-hou:GHSA-8294-qrgq-r2pw</id>
-<updated>2026-12-15T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Convex Authでパスワードの試行回数制限をすり抜けられる。利用者は限られる&lt;br&gt;→ @convex-dev/authを0.0.99に更新&lt;/p&gt;&lt;p&gt;@convex-dev/auth &amp;lt; 0.0.99 → 0.0.99&lt;/p&gt;&lt;p&gt;GHSA-8294-qrgq-r2pw&lt;/p&gt;</content>
 </entry>
 </feed>

@@ -259,26 +259,29 @@
     "CWE-297"
    ],
    "first_seen": "0000-00-00"
-  },
-  {
-   "id": "CVE-2026-12345",
-   "published": "2026-09-29",
-   "modified": "2026-12-22",
-   "status": "Awaiting Analysis",
-   "score": 5.9,
-   "severity": "MEDIUM",
-   "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "cvss": "4.0",
-   "desc": "The cleanup of tempfile.TemporaryDirectory is vulnerable to a race condition. An attacker who can modify the tree during cleanup can replace a directory with a symbolic link, causing files outside of the temporary directory to be deleted or have their permissions and file flags reset, with the privileges of the process performing the cleanup. Note that platforms where shutil.rmtree.avoids_symlink_attacks is false, remain affected, and file flags may still be reset outside of the tree on all platforms.",
-   "kev": false,
-   "affects": [],
-   "cwe": [
-    "CWE-59"
-   ],
-   "first_seen": "0000-00-00"
   }
  ],
  "ghsa": [
+  {
+   "id": "GHSA-x376-cmxx-85c7",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-161175",
+   "summary": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+   "severity": "HIGH",
+   "score": 8.8,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
+   "kev": false,
+   "packages": [
+    {
+     "name": "python-arango-async",
+     "range": "<= 1.2.3",
+     "fixed": "1.2.4"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
   {
    "id": "GHSA-wm65-64rq-rh8r",
    "ecosystem": "pip",
@@ -2358,26 +2361,6 @@
    "packages": [
     {
      "name": "openssl-encrypt",
-     "range": "< 1.4.8",
-     "fixed": "1.4.8"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "GHSA-vxf9-vwp6-2w43",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-74871",
-   "summary": "openssl-encrypt sequential XOR cancels the last key-derivation stage",
-   "severity": "MEDIUM",
-   "score": 6.2,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-12-03",
-   "url": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43",
-   "kev": false,
-   "packages": [
-    {
-     "name": "openssl_encrypt",
      "range": "< 1.4.8",
      "fixed": "1.4.8"
     }

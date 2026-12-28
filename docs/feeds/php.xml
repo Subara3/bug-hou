@@ -4,8 +4,43 @@
 <link href="https://subara3.github.io/bug-hou/#php"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/php.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/php.xml</id>
-<updated>2026-12-22T00:00:00Z</updated>
+<updated>2026-12-28T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>PHP: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-jpf2-wjmq-x6cf"/>
+<id>urn:bug-hou:GHSA-jpf2-wjmq-x6cf</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mantisbt/mantisbt &amp;lt;= 2.28.4 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161167&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: MantisBT: Unauthorized attachments deletion by owner without access to the Issue (LOW)</title>
+<link href="https://github.com/advisories/GHSA-9p8q-vwgp-hx32"/>
+<id>urn:bug-hou:GHSA-9p8q-vwgp-hx32</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mantisbt/mantisbt &amp;gt;= 1.2.11, &amp;lt; 2.29.0 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161172&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: TYPO3 CMS: Information Disclosure in Form Framework (MEDIUM) ⚠KEV</title>
+<link href="https://github.com/advisories/GHSA-98gj-8653-gqjx"/>
+<id>urn:bug-hou:GHSA-98gj-8653-gqjx</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;typo3/cms-form &amp;gt;= 14.0.0, &amp;lt; 14.3.12 → 14.3.12, typo3/cms-form &amp;gt;= 13.0.0, &amp;lt; 13.4.40 → 13.4.40, typo3/cms-form &amp;gt;= 12.0.0, &amp;lt; 12.4.52 → 12.4.52, typo3/cms-form &amp;gt;= 11.0.0, &amp;lt; 11.5.57 → 11.5.57, typo3/cms-form &amp;gt;= 10.0.0, &amp;lt; 10.4.63 → 10.4.63&lt;/p&gt;&lt;p&gt;CVE-2026-125160&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-6x7h-hm8p-xch9"/>
+<id>urn:bug-hou:GHSA-6x7h-hm8p-xch9</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mantisbt/mantisbt &amp;lt; 2.29.0 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161173&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>PHP: MantisBT: Custom-field write-access control bypass via group actions (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-5xh9-366r-7965"/>
+<id>urn:bug-hou:GHSA-5xh9-366r-7965</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;mantisbt/mantisbt &amp;gt;= 1.0.0, &amp;lt; 2.29.0 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161168&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] PHP: Duplicate Advisory: Contao has stored cross-site scripting via backend CSV import (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-pjrx-hg69-69c9"/>
@@ -380,40 +415,5 @@ This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before
 <id>urn:bug-hou:GHSA-f3ph-5p6j-34xr</id>
 <updated>2026-12-04T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。入れ子のsometimesルールが飛ばされることがある&lt;br&gt;→ 12.72.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.72.0 → 12.72.0&lt;/p&gt;&lt;p&gt;CVE-2026-142624&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Laravel: Denial of service in email validation via oversized Unicode domains (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-cvfq-f547-rv2g"/>
-<id>urn:bug-hou:GHSA-cvfq-f547-rv2g</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。長いUnicodeドメインでメールチェックが重くなる&lt;br&gt;→ 12.72.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.72.0 → 12.72.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0&lt;/p&gt;&lt;p&gt;CVE-2026-142625&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-ch34-gjmh-c4hp"/>
-<id>urn:bug-hou:GHSA-ch34-gjmh-c4hp</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。Rule::exists/uniqueのwhere値が特別扱いされる&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142637&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Laravel: Unbounded $ref chain resolution in Illuminate\JsonSchema\Deserializer allows denial of service (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-cgwv-q695-mj8g"/>
-<id>urn:bug-hou:GHSA-cgwv-q695-mj8g</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。JsonSchemaの$ref連鎖でサービス停止のおそれ&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.73.0 → 12.73.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0&lt;/p&gt;&lt;p&gt;CVE-2026-142623&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: silverstripe/userforms exposes restricted uploaded files through CSV export (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-c7hh-3mcg-3rjx"/>
-<id>urn:bug-hou:GHSA-c7hh-3mcg-3rjx</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。CSV出力から制限付きのアップロードファイルが見える&lt;br&gt;→ 7.1.4 以降に更新&lt;/p&gt;&lt;p&gt;silverstripe/userforms &amp;lt; 7.1.4 → 7.1.4&lt;/p&gt;&lt;p&gt;CVE-2026-88992&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] PHP: Laravel: Numeric validation can exhaust resources via extreme exponent input (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-c25c-x5r7-2v5m"/>
-<id>urn:bug-hou:GHSA-c25c-x5r7-2v5m</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Laravelの数値チェックに極端な指数を渡すと負荷が上がるHIGH&lt;br&gt;→ 12.74.0 / 13.44.1 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.74.0 → 12.74.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.44.1 → 13.44.1&lt;/p&gt;&lt;p&gt;CVE-2026-142610&lt;/p&gt;</content>
 </entry>
 </feed>

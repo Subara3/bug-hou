@@ -801,6 +801,126 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-98gj-8653-gqjx",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-125160",
+   "summary": "TYPO3 CMS: Information Disclosure in Form Framework",
+   "severity": "MEDIUM",
+   "score": 6.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-98gj-8653-gqjx",
+   "kev": true,
+   "packages": [
+    {
+     "name": "typo3/cms-form",
+     "range": ">= 14.0.0, < 14.3.12",
+     "fixed": "14.3.12"
+    },
+    {
+     "name": "typo3/cms-form",
+     "range": ">= 13.0.0, < 13.4.40",
+     "fixed": "13.4.40"
+    },
+    {
+     "name": "typo3/cms-form",
+     "range": ">= 12.0.0, < 12.4.52",
+     "fixed": "12.4.52"
+    },
+    {
+     "name": "typo3/cms-form",
+     "range": ">= 11.0.0, < 11.5.57",
+     "fixed": "11.5.57"
+    },
+    {
+     "name": "typo3/cms-form",
+     "range": ">= 10.0.0, < 10.4.63",
+     "fixed": "10.4.63"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-6x7h-hm8p-xch9",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-161173",
+   "summary": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+   "severity": "MEDIUM",
+   "score": 6.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-6x7h-hm8p-xch9",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mantisbt/mantisbt",
+     "range": "< 2.29.0",
+     "fixed": "2.29.0"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-jpf2-wjmq-x6cf",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-161167",
+   "summary": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+   "severity": "HIGH",
+   "score": 7.1,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mantisbt/mantisbt",
+     "range": "<= 2.28.4",
+     "fixed": "2.29.0"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-9p8q-vwgp-hx32",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-161172",
+   "summary": "MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
+   "severity": "LOW",
+   "score": 2.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-9p8q-vwgp-hx32",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mantisbt/mantisbt",
+     "range": ">= 1.2.11, < 2.29.0",
+     "fixed": "2.29.0"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-5xh9-366r-7965",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-161168",
+   "summary": "MantisBT: Custom-field write-access control bypass via group actions",
+   "severity": "MEDIUM",
+   "score": 5.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-5xh9-366r-7965",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mantisbt/mantisbt",
+     "range": ">= 1.0.0, < 2.29.0",
+     "fixed": "2.29.0"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
    "id": "GHSA-mrxc-hhfq-r2qm",
    "ecosystem": "composer",
    "cve": "CVE-2026-152641",
@@ -3406,106 +3526,6 @@
      "name": "bolt/core",
      "range": "< 6.1.4",
      "fixed": "6.1.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-3xjf-9q55-vxw4",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-77380",
-   "summary": "Bolt: Prevent SSRF due to unchecked followed redirects",
-   "severity": "MEDIUM",
-   "score": 5.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:L/A:N",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-3xjf-9q55-vxw4",
-   "kev": false,
-   "packages": [
-    {
-     "name": "bolt/core",
-     "range": "< 6.1.5",
-     "fixed": "6.1.5"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-6358-jg5p-hmjj",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-77379",
-   "summary": "Bolt: Information disclosure through unfiltered public relation API endpoint",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-6358-jg5p-hmjj",
-   "kev": false,
-   "packages": [
-    {
-     "name": "bolt/core",
-     "range": "< 6.1.4",
-     "fixed": "6.1.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-2535-j2pq-qq4r",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-77377",
-   "summary": "Bolt: Server-Side Request Forgery (SSRF) in URL-upload and embed endpoints",
-   "severity": "MEDIUM",
-   "score": 5.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:L/A:N",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-2535-j2pq-qq4r",
-   "kev": false,
-   "packages": [
-    {
-     "name": "bolt/core",
-     "range": "< 6.1.4",
-     "fixed": "6.1.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-xr6g-7g83-j865",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-77376",
-   "summary": "Bolt: Open redirect enables post-authentication redirection to arbitrary domains",
-   "severity": "MEDIUM",
-   "score": 6.1,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-xr6g-7g83-j865",
-   "kev": false,
-   "packages": [
-    {
-     "name": "bolt/core",
-     "range": "< 6.1.4",
-     "fixed": "6.1.4"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-c3cj-3p6p-j822",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-63415",
-   "summary": "Jane: $ref resolution performs SSRF + LFI (path traversal) at code-generation time (jane-php)",
-   "severity": "HIGH",
-   "score": 7.0,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-c3cj-3p6p-j822",
-   "kev": false,
-   "packages": [
-    {
-     "name": "jane-php/open-api-3",
-     "range": "< 7.12.0",
-     "fixed": "7.12.0"
     }
    ],
    "first_seen": "2026-11-20"

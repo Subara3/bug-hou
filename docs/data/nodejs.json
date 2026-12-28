@@ -52,6 +52,246 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-j9p8-jr9h-jf4f",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-159116",
+   "summary": "Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
+   "severity": "MEDIUM",
+   "score": 5.9,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
+   "kev": false,
+   "packages": [
+    {
+     "name": "node-forge",
+     "range": "< 1.5.0",
+     "fixed": "1.5.0"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-9qhm-wq3j-j774",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-159117",
+   "summary": "Forge: Host name check of forge.http ignores the names in subjectAltName",
+   "severity": "HIGH",
+   "score": 7.4,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+   "kev": false,
+   "packages": [
+    {
+     "name": "node-forge",
+     "range": ">= 1.4.3, < 1.5.0",
+     "fixed": "1.5.0"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-q5xr-2c22-5qfr",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-161164",
+   "summary": " Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+   "severity": "HIGH",
+   "score": 7.4,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
+   "kev": false,
+   "packages": [
+    {
+     "name": "node-forge",
+     "range": "<= 1.4.5",
+     "fixed": "1.4.6"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-cr65-7wx4-q5vw",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-159118",
+   "summary": "Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
+   "severity": "LOW",
+   "score": 3.7,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw",
+   "kev": false,
+   "packages": [
+    {
+     "name": "node-forge",
+     "range": ">= 1.4.3, <= 1.4.5",
+     "fixed": "1.4.6"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-h42g-x9f9-rgvr",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-161211",
+   "summary": "Validator has remote code execution in the checker service through request-supplied schemas",
+   "severity": "CRITICAL",
+   "score": 9.8,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nu.validator:validator",
+     "range": "<= 26.12.12",
+     "fixed": null
+    },
+    {
+     "name": "vnu-jar",
+     "range": "< 26.12.22",
+     "fixed": "26.12.22"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-v27q-xm59-5w47",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-159119",
+   "summary": "Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+   "severity": "MEDIUM",
+   "score": 5.9,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
+   "kev": false,
+   "packages": [
+    {
+     "name": "node-forge",
+     "range": "<= 1.4.5",
+     "fixed": "1.4.6"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-9q7f-p82q-6r7x",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-161183",
+   "summary": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@tapflowio/relay",
+     "range": "< 0.27.1",
+     "fixed": "0.27.1"
+    },
+    {
+     "name": "tapflow",
+     "range": "< 0.27.1",
+     "fixed": "0.27.1"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-3rhv-q43w-vpjg",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-161176",
+   "summary": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+   "severity": "HIGH",
+   "score": 7.5,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tapflow",
+     "range": "<= 0.32.0",
+     "fixed": "0.33.0"
+    },
+    {
+     "name": "@tapflowio/relay",
+     "range": "<= 0.32.0",
+     "fixed": "0.33.0"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-jj96-5xwq-j8mx",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-161177",
+   "summary": "Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+   "severity": "MEDIUM",
+   "score": 4.3,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@tapflowio/relay",
+     "range": "<= 0.32.0",
+     "fixed": "0.33.0"
+    },
+    {
+     "name": "tapflow",
+     "range": "<= 0.32.0",
+     "fixed": "0.33.0"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-8vcw-c7rf-mfwq",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-159084",
+   "summary": "Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+   "severity": "LOW",
+   "score": 3.7,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq",
+   "kev": false,
+   "packages": [
+    {
+     "name": "node-forge",
+     "range": ">= 1.4.3, < 1.5.0",
+     "fixed": "1.5.0"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "GHSA-4f24-j528-49r3",
+   "ecosystem": "npm",
+   "cve": "CVE-2026-159115",
+   "summary": "Forge: Certificates can be changed without invalidating their signature through another encoding",
+   "severity": "LOW",
+   "score": 3.7,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "published": "2026-12-28",
+   "url": "https://github.com/advisories/GHSA-4f24-j528-49r3",
+   "kev": false,
+   "packages": [
+    {
+     "name": "node-forge",
+     "range": "< 1.5.0",
+     "fixed": "1.5.0"
+    }
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
    "id": "GHSA-f37j-mqhm-fvh9",
    "ecosystem": "npm",
    "cve": null,
@@ -2612,261 +2852,6 @@
      "name": "@wbce-d9/directus9",
      "range": "<= 12.0.24",
      "fixed": "12.0.25"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-7w35-v7pm-5hfg",
-   "ecosystem": "npm",
-   "cve": null,
-   "summary": "d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-7w35-v7pm-5hfg",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@wbce-d9/api",
-     "range": "<= 12.7.2",
-     "fixed": "12.7.3"
-    },
-    {
-     "name": "@wbce-d9/directus9",
-     "range": "<= 12.0.24",
-     "fixed": "12.0.25"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-m9x7-h9px-p447",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-95856",
-   "summary": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
-   "severity": "CRITICAL",
-   "score": 9.5,
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@circleci/mcp-server-circleci",
-     "range": "< 0.16.1",
-     "fixed": "0.16.1"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-jwj7-74jh-p5c4",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-95855",
-   "summary": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
-   "severity": "CRITICAL",
-   "score": 9.0,
-   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@circleci/mcp-server-circleci",
-     "range": "< 0.17.0",
-     "fixed": "0.17.0"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-8xjg-jpfh-5257",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-95854",
-   "summary": "CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools",
-   "severity": "MEDIUM",
-   "score": 4.4,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-8xjg-jpfh-5257",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@circleci/mcp-server-circleci",
-     "range": "< 0.18.0",
-     "fixed": "0.18.0"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-q786-2x7v-hqmc",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-71484",
-   "summary": "ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import()",
-   "severity": "HIGH",
-   "score": 7.3,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-q786-2x7v-hqmc",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@contract-case/case-connector",
-     "range": ">= 0.16.0, < 0.30.0",
-     "fixed": "0.30.0"
-    },
-    {
-     "name": "io.contract-testing.contractcase:contract-case",
-     "range": ">= 0.19.0, < 0.30.0",
-     "fixed": "0.30.0"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-q27g-6v5j-m8v3",
-   "ecosystem": "npm",
-   "cve": null,
-   "summary": "d9: Directus's S3 assets become unavailable after a burst of malformed transformations",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-q27g-6v5j-m8v3",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@wbce-d9/api",
-     "range": "<= 12.7.2",
-     "fixed": "12.7.3"
-    },
-    {
-     "name": "@wbce-d9/storage-driver-s3",
-     "range": "<= 10.0.5",
-     "fixed": "10.0.6"
-    },
-    {
-     "name": "@wbce-d9/directus9",
-     "range": "<= 12.0.24",
-     "fixed": "12.0.25"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-hf4r-j8mx-g7pj",
-   "ecosystem": "npm",
-   "cve": null,
-   "summary": "d9: Directus's S3 assets become unavailable after a burst of HEAD requests",
-   "severity": "MEDIUM",
-   "score": 5.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-hf4r-j8mx-g7pj",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@wbce-d9/api",
-     "range": "<= 12.7.2",
-     "fixed": "12.7.3"
-    },
-    {
-     "name": "@wbce-d9/storage-driver-s3",
-     "range": "<= 10.0.5",
-     "fixed": "10.0.6"
-    },
-    {
-     "name": "@wbce-d9/directus9",
-     "range": "<= 12.0.24",
-     "fixed": "12.0.25"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-xmvp-c3mm-c5m6",
-   "ecosystem": "npm",
-   "cve": null,
-   "summary": "d9: Directus tokens are not redacted in Flow logs, exposing session credentials to all admin",
-   "severity": "MEDIUM",
-   "score": 4.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:N/A:N",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-xmvp-c3mm-c5m6",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@wbce-d9/api",
-     "range": "<= 12.7.2",
-     "fixed": "12.7.3"
-    },
-    {
-     "name": "@wbce-d9/directus9",
-     "range": "<= 12.0.24",
-     "fixed": "12.0.25"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-mpqv-hhgh-5rvm",
-   "ecosystem": "npm",
-   "cve": null,
-   "summary": "d9: Directus allows privilege escalation using Share feature",
-   "severity": "MEDIUM",
-   "score": 5.0,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-mpqv-hhgh-5rvm",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@wbce-d9/app",
-     "range": "<= 11.2.0",
-     "fixed": "11.3.0"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-h939-v5pf-p5xq",
-   "ecosystem": "npm",
-   "cve": "CVE-2026-113777",
-   "summary": "Saulx Utils: Prototype pollution possible in deepMerge and deepMergeArrays",
-   "severity": "HIGH",
-   "score": 7.3,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-h939-v5pf-p5xq",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@saulx/utils",
-     "range": "<= 6.7.2",
-     "fixed": "6.7.3"
-    }
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "GHSA-r4h7-v3cc-86rw",
-   "ecosystem": "npm",
-   "cve": null,
-   "summary": "d9: Directus is vulnerable to sensitive data exposure as user data is not being redacted when logged",
-   "severity": "MEDIUM",
-   "score": 4.2,
-   "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:H/I:N/A:N",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-r4h7-v3cc-86rw",
-   "kev": false,
-   "packages": [
-    {
-     "name": "@wbce-d9/api",
-     "range": "<= 12.6.1",
-     "fixed": "12.7.0"
     }
    ],
    "first_seen": "2026-12-10"
