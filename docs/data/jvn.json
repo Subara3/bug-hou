@@ -1,5 +1,19 @@
 [
  {
+  "id": "JVN#95360045",
+  "title": "Tera Termおよび同梱のプラグインにおける複数の脆弱性",
+  "url": "https://jvn.jp/jp/JVN95360045/",
+  "desc": "TeraTerm Projectが提供するTera Termおよび同梱のTTSSH2プラグイン、TTProxyプラグインには、複数の脆弱性が存在します。",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "JVNVU#91629745",
+  "title": "GROWIにおける権限チェックの欠如の脆弱性",
+  "url": "https://jvn.jp/vu/JVNVU91629745/",
+  "desc": "株式会社GROWIが提供するGROWIには、権限チェックの欠如の脆弱性が存在します。",
+  "date": "2026-12-28"
+ },
+ {
   "id": "JVN#42431444",
   "title": "Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性",
   "url": "https://jvn.jp/jp/JVN42431444/",
@@ -305,13 +319,6 @@
   "title": "日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性",
   "url": "https://jvn.jp/jp/JVN41107759/",
   "desc": "日本医師会ORCA管理機構株式会社が提供する日医標準レセプトソフトWebORCAオンプレ版には、複数の脆弱性が存在します。",
-  "date": "2026-12-08"
- },
- {
-  "id": "JVN#95360045",
-  "title": "Tera Termにおける複数の脆弱性",
-  "url": "https://jvn.jp/jp/JVN95360045/",
-  "desc": "TeraTerm Projectが提供するTera Termには、複数の脆弱性が存在します。",
   "date": "2026-12-08"
  },
  {
