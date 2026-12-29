@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T00:46:38Z",
+ "updated_at": "2026-12-29T06:47:05Z",
  "items": {
   "CVE-2024-8928": {
    "level": "action",
@@ -9,20 +9,6 @@
    "at": "2026-12-18",
    "urgency": "later",
    "comment": "データ上は手が空いたらでいいが、アップロードを受けるサイトなら次の更新で早めに"
-  },
-  "CVE-2025-1218": {
-   "level": "watch",
-   "reason": "悪意あるMySQLサーバー接続時の境界外読み。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2025-14181": {
-   "level": "watch",
-   "reason": "悪意あるSOAPサーバー接続時のヒープオーバーフロー。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "CVE-2026-101019": {
    "level": "check",
@@ -228,13 +214,6 @@
    "at": "2026-11-19",
    "urgency": "later",
    "comment": "HTTP/2を有効にして公開しているなら対象。データ上は急ぎではないので次の更新で大丈夫"
-  },
-  "CVE-2026-12345": {
-   "level": "watch",
-   "reason": "TemporaryDirectory削除時の競合。ローカル・MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "CVE-2026-123633": {
    "level": "action",
@@ -682,13 +661,6 @@
    "kev": false,
    "at": "2026-11-13"
   },
-  "CVE-2026-17545": {
-   "level": "watch",
-   "reason": "Windows上のPHPのみ。予約デバイス名でハング。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
-  },
   "CVE-2026-19445": {
    "level": "check",
    "reason": "sni_callbackでSSLContextを差し替えるTLSサーバーのみ影響",
@@ -803,13 +775,6 @@
    "kev": false,
    "at": "2026-11-02"
   },
-  "CVE-2026-6103": {
-   "level": "watch",
-   "reason": "PharのTARサイズ解析の桁あふれ。ローカル・LOW",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
-  },
   "CVE-2026-63045": {
    "level": "check",
    "reason": "mod_proxy_ftpの前方プロキシ構成で任意ホストへ接続",
@@ -887,48 +852,6 @@
    "kev": false,
    "at": "2026-11-02"
   },
-  "CVE-2026-91765": {
-   "level": "check",
-   "reason": "SoapServerに認証なしで深いXMLを送りクラッシュ。SOAP利用時のみ",
-   "todo": "SOAP拡張の利用有無を確認",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-91766": {
-   "level": "watch",
-   "reason": "http://ラッパーがリダイレクト先に認証ヘッダーを送る。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-91767": {
-   "level": "watch",
-   "reason": "TLSワイルドカード証明書検証の境界外読み。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-91768": {
-   "level": "watch",
-   "reason": "FPMのIPv6許可判定が/96単位になる。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-91769": {
-   "level": "watch",
-   "reason": "証明書検証でSAN不一致時にCNを使う。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-92842": {
-   "level": "watch",
-   "reason": "ストリームフィルターのオプションで境界外読み。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
-  },
   "CVE-2026-93479": {
    "level": "check",
    "reason": "mapの正規表現キャプチャをrootやログで先に参照する設定のみ",
@@ -940,13 +863,6 @@
    "level": "check",
    "reason": "mod_dav_fsで書込権限を持つ利用者がDBを破損。HIGH",
    "todo": "WebDAVの利用有無を確認",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-93682": {
-   "level": "watch",
-   "reason": "HTTPストリームのリダイレクト処理の境界外読み。MEDIUM",
-   "todo": "",
    "kev": false,
    "at": "2026-11-02"
   },
@@ -998,13 +914,6 @@
    "todo": "contao/core-bundleを5.3.50または5.7.12に更新",
    "kev": false,
    "at": "2026-11-21"
-  },
-  "GHSA-2535-j2pq-qq4r": {
-   "level": "watch",
-   "reason": "BoltのURLアップロードと埋め込み機能でSSRF。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-20"
   },
   "GHSA-25pm-c39m-65gr": {
    "level": "watch",
@@ -1160,12 +1069,12 @@
    "kev": false,
    "at": "2026-11-21"
   },
-  "GHSA-3xjf-9q55-vxw4": {
-   "level": "watch",
-   "reason": "Boltでリダイレクト先を確かめずSSRF。MEDIUM",
-   "todo": "",
+  "GHSA-3rhv-q43w-vpjg": {
+   "level": "check",
+   "reason": "HIGH。Tapflowのログイン口に本文サイズの上限がなく、ログインなしでメモリを使い切れる",
+   "todo": "tapflow / @tapflowio/relayを0.33.0に更新",
    "kev": false,
-   "at": "2026-11-20"
+   "at": "2026-12-29"
   },
   "GHSA-42h4-gpjh-8xhf": {
    "level": "check",
@@ -1187,6 +1096,13 @@
    "todo": "使っていれば1.3.3 / 2.1.2に更新",
    "kev": false,
    "at": "2026-11-25"
+  },
+  "GHSA-4f24-j528-49r3": {
+   "level": "watch",
+   "reason": "LOW。node-forgeで別の符号化により署名を壊さずに証明書を書き換えられる",
+   "todo": "node-forge 1.5.0に更新",
+   "kev": false,
+   "at": "2026-12-29"
   },
   "GHSA-4j9p-q6f9-vmwg": {
    "level": "watch",
@@ -1349,12 +1265,12 @@
    "kev": false,
    "at": "2026-12-04"
   },
-  "GHSA-6358-jg5p-hmjj": {
+  "GHSA-5xh9-366r-7965": {
    "level": "watch",
-   "reason": "Boltの公開APIから情報が漏れる。MEDIUM",
-   "todo": "",
+   "reason": "MEDIUM。MantisBTの一括操作でカスタム項目の書き込み制限をすり抜けられる",
+   "todo": "mantisbt 2.29.0に更新",
    "kev": false,
-   "at": "2026-11-20"
+   "at": "2026-12-29"
   },
   "GHSA-6454-5x88-m6jw": {
    "level": "action",
@@ -1477,6 +1393,13 @@
    "kev": false,
    "at": "2026-12-05"
   },
+  "GHSA-6x7h-hm8p-xch9": {
+   "level": "watch",
+   "reason": "MEDIUM。MantisBTのノート更新で権限チェックをすり抜けられる",
+   "todo": "mantisbt 2.29.0に更新",
+   "kev": false,
+   "at": "2026-12-29"
+  },
   "GHSA-6x95-wq6m-qwpf": {
    "level": "check",
    "reason": "pygeoapiのOGRProviderでSQLインジェクション",
@@ -1553,13 +1476,6 @@
    "todo": "4.6.01に更新",
    "kev": false,
    "at": "2026-12-01"
-  },
-  "GHSA-7w35-v7pm-5hfg": {
-   "level": "watch",
-   "reason": "d9(Directus)のGraphQLに問い合わせの重さの制限がないMEDIUM",
-   "todo": "@wbce-d9/api 12.7.3 / directus9 12.0.25に更新",
-   "kev": false,
-   "at": "2026-12-10"
   },
   "GHSA-7wwv-x6mc-pxqx": {
    "level": "check",
@@ -1694,6 +1610,13 @@
    "kev": false,
    "at": "2026-12-09"
   },
+  "GHSA-8vcw-c7rf-mfwq": {
+   "level": "watch",
+   "reason": "LOW。node-forgeで名前の制約がSmtpUTF8Mailboxに効かない",
+   "todo": "node-forge 1.5.0に更新",
+   "kev": false,
+   "at": "2026-12-29"
+  },
   "GHSA-8w9h-qcf8-jg86": {
    "level": "check",
    "reason": "HIGH。ハッシュが衝突すると別のJSONキーを使ってしまう",
@@ -1707,13 +1630,6 @@
    "todo": "4.6.01に更新",
    "kev": false,
    "at": "2026-12-01"
-  },
-  "GHSA-8xjg-jpfh-5257": {
-   "level": "watch",
-   "reason": "CircleCI MCPサーバーの破壊的なツールに注記がないMEDIUM",
-   "todo": "@circleci/mcp-server-circleci 0.18.0に更新",
-   "kev": false,
-   "at": "2026-12-10"
   },
   "GHSA-8xxh-v4vc-qvm4": {
    "level": "check",
@@ -1750,6 +1666,15 @@
    "kev": false,
    "at": "2026-12-17"
   },
+  "GHSA-98gj-8653-gqjx": {
+   "level": "action",
+   "reason": "KEVに載っている。TYPO3のフォーム機能から情報が漏れる",
+   "todo": "cms-formを14.3.12/13.4.40/12.4.52/11.5.57/10.4.63以降に更新",
+   "kev": true,
+   "at": "2026-12-29",
+   "urgency": "soon",
+   "comment": "悪用されているので、TYPO3を外に公開しているなら今週中に更新して"
+  },
   "GHSA-9966-43cq-4mpr": {
    "level": "watch",
    "reason": "MEDIUM。Bladeの動的コンポーネントで属性がエスケープされない",
@@ -1778,12 +1703,33 @@
    "kev": false,
    "at": "2026-12-15"
   },
+  "GHSA-9p8q-vwgp-hx32": {
+   "level": "watch",
+   "reason": "LOW。MantisBTで見る権限のない課題の添付を消せる",
+   "todo": "mantisbt 2.29.0に更新",
+   "kev": false,
+   "at": "2026-12-29"
+  },
   "GHSA-9q2g-22gh-hmgg": {
    "level": "check",
    "reason": "CoderのVS Code拡張で、ワークスペース設定からコマンド実行できる（HIGH）",
    "todo": "coder.coder-remote を使っているなら 1.14.6 以降に更新",
    "kev": false,
    "at": "2026-12-16"
+  },
+  "GHSA-9q7f-p82q-6r7x": {
+   "level": "check",
+   "reason": "HIGH。Tapflowのrelayがログインなしで途中で切れたアップロードにより落ちる",
+   "todo": "tapflow / @tapflowio/relayを0.27.1以降に更新",
+   "kev": false,
+   "at": "2026-12-29"
+  },
+  "GHSA-9qhm-wq3j-j774": {
+   "level": "check",
+   "reason": "HIGH。node-forgeのforge.httpがホスト名確認で別名欄を見ない",
+   "todo": "node-forge 1.5.0に更新",
+   "kev": false,
+   "at": "2026-12-29"
   },
   "GHSA-9xfw-vx6g-wpmm": {
    "level": "check",
@@ -1805,13 +1751,6 @@
    "todo": "docutilsを0.23.1に更新",
    "kev": false,
    "at": "2026-12-22"
-  },
-  "GHSA-c3cj-3p6p-j822": {
-   "level": "check",
-   "reason": "Janeのコード生成時に$refの解決でSSRFとファイル読み出し",
-   "todo": "jane-php/open-api-3を7.12.0に更新",
-   "kev": false,
-   "at": "2026-11-20"
   },
   "GHSA-c57w-9q2x-54pc": {
    "level": "check",
@@ -1926,6 +1865,13 @@
    "todo": "laravel/frameworkを13.43.0 / 12.73.0に更新",
    "kev": false,
    "at": "2026-12-03"
+  },
+  "GHSA-cr65-7wx4-q5vw": {
+   "level": "watch",
+   "reason": "LOW。node-forgeで名前の制約をすり抜けられる",
+   "todo": "node-forge 1.4.6以降に更新",
+   "kev": false,
+   "at": "2026-12-29"
   },
   "GHSA-crg9-c62w-j2p5": {
    "level": "check",
@@ -2165,6 +2111,13 @@
    "kev": false,
    "at": "2026-12-02"
   },
+  "GHSA-h42g-x9f9-rgvr": {
+   "level": "check",
+   "reason": "CRITICAL。Validatorのcheckerサービスを動かしている場合に外からコード実行",
+   "todo": "vnu-jarを26.12.22に更新。nu.validator:validatorは修正版なし",
+   "kev": false,
+   "at": "2026-12-29"
+  },
   "GHSA-h4mc-mqxc-5vrm": {
    "level": "watch",
    "reason": "LOW。filelockのロック処理の問題で、影響は限られる",
@@ -2199,20 +2152,6 @@
    "todo": "braintrust(npm) を 3.23.1 以降に更新",
    "kev": false,
    "at": "2026-12-11"
-  },
-  "GHSA-h939-v5pf-p5xq": {
-   "level": "check",
-   "reason": "@saulx/utilsのdeepMergeでプロトタイプ汚染が起きるHIGH",
-   "todo": "@saulx/utils 6.7.3に更新",
-   "kev": false,
-   "at": "2026-12-10"
-  },
-  "GHSA-hf4r-j8mx-g7pj": {
-   "level": "watch",
-   "reason": "d9(Directus)でHEADリクエストが続くとS3の画像が使えなくなるMEDIUM",
-   "todo": "@wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新",
-   "kev": false,
-   "at": "2026-12-10"
   },
   "GHSA-hh7f-fmp2-c679": {
    "level": "watch",
@@ -2330,6 +2269,13 @@
    "urgency": "soon",
    "comment": "外から受けたコードをvm2で動かしているなら今週中に更新を"
   },
+  "GHSA-j9p8-jr9h-jf4f": {
+   "level": "watch",
+   "reason": "MEDIUM。node-forgeの証明書チェーン確認で発行元の制限が効かない",
+   "todo": "node-forge 1.5.0に更新",
+   "kev": false,
+   "at": "2026-12-29"
+  },
   "GHSA-jcf5-mpj4-xfg8": {
    "level": "watch",
    "reason": "MEDIUM。filelockのロック処理の問題で、影響は限られる",
@@ -2360,6 +2306,20 @@
    "kev": false,
    "at": "2026-12-22"
   },
+  "GHSA-jj96-5xwq-j8mx": {
+   "level": "watch",
+   "reason": "MEDIUM。ログインした利用者が録画のアップロードでディスクを使い切れる",
+   "todo": "tapflow / @tapflowio/relayを0.33.0に更新",
+   "kev": false,
+   "at": "2026-12-29"
+  },
+  "GHSA-jpf2-wjmq-x6cf": {
+   "level": "check",
+   "reason": "HIGH。MantisBTで課題の複製時に非公開ノートの添付が見える",
+   "todo": "mantisbt 2.29.0に更新",
+   "kev": false,
+   "at": "2026-12-29"
+  },
   "GHSA-jqc8-qjfv-5m6r": {
    "level": "check",
    "reason": "HIGH。Pickleコーデックでデータを読むときだけ任意コード実行",
@@ -2373,13 +2333,6 @@
    "todo": "filelock 4.3.0に更新",
    "kev": false,
    "at": "2026-12-05"
-  },
-  "GHSA-jwj7-74jh-p5c4": {
-   "level": "check",
-   "reason": "利用者の少ないCircleCI MCPサーバーでDNSリバインディングによりツールを呼べるCRITICAL",
-   "todo": "@circleci/mcp-server-circleci 0.17.0以降に更新",
-   "kev": false,
-   "at": "2026-12-10"
   },
   "GHSA-m4jg-6w3q-gm86": {
    "level": "watch",
@@ -2409,13 +2362,6 @@
    "kev": false,
    "at": "2026-12-09"
   },
-  "GHSA-m9x7-h9px-p447": {
-   "level": "check",
-   "reason": "利用者の少ないCircleCI MCPサーバーのコマンド注入CRITICAL",
-   "todo": "@circleci/mcp-server-circleci 0.16.1以降に更新",
-   "kev": false,
-   "at": "2026-12-10"
-  },
   "GHSA-mc5p-3gj7-h877": {
    "level": "check",
    "reason": "es-toolkitのHIGH。compatのtemplateで外から渡した値がコードとして動く",
@@ -2434,13 +2380,6 @@
    "level": "watch",
    "reason": "django CMSで編集者がXSSを使い管理者権限を得られるMEDIUM",
    "todo": "django-cms 5.0.13 / 5.1.3に更新",
-   "kev": false,
-   "at": "2026-12-10"
-  },
-  "GHSA-mpqv-hhgh-5rvm": {
-   "level": "watch",
-   "reason": "d9(Directus)の共有機能で権限を上げられるMEDIUM",
-   "todo": "@wbce-d9/app 11.3.0に更新",
    "kev": false,
    "at": "2026-12-10"
   },
@@ -2523,13 +2462,6 @@
    "kev": false,
    "at": "2026-12-23"
   },
-  "GHSA-q27g-6v5j-m8v3": {
-   "level": "watch",
-   "reason": "d9(Directus)で不正な変換要求が続くとS3の画像が使えなくなるMEDIUM",
-   "todo": "@wbce-d9/api 12.7.3 / storage-driver-s3 10.0.6に更新",
-   "kev": false,
-   "at": "2026-12-10"
-  },
   "GHSA-q3p5-v4g2-85hm": {
    "level": "check",
    "reason": "空のカンマ区切りを数えないことによるDoSのHIGH",
@@ -2551,19 +2483,19 @@
    "kev": false,
    "at": "2026-12-05"
   },
+  "GHSA-q5xr-2c22-5qfr": {
+   "level": "check",
+   "reason": "HIGH。node-forgeで署名を壊さずに証明書を書き換えられる",
+   "todo": "node-forge 1.4.6以降に更新",
+   "kev": false,
+   "at": "2026-12-29"
+  },
   "GHSA-q747-mqgr-4gh7": {
    "level": "check",
    "reason": "better-authのHIGH。確認前の電話番号を他人が取れる",
    "todo": "better-auth 1.7.16 に更新",
    "kev": false,
    "at": "2026-12-23"
-  },
-  "GHSA-q786-2x7v-hqmc": {
-   "level": "check",
-   "reason": "ContractCaseのローカルgRPC経由でプラグインを読み込ませてコード実行できるHIGH",
-   "todo": "@contract-case/case-connector 0.30.0に更新",
-   "kev": false,
-   "at": "2026-12-10"
   },
   "GHSA-q7gf-2v9f-xq2p": {
    "level": "watch",
@@ -2653,13 +2585,6 @@
    "kev": false,
    "at": "2026-12-12"
   },
-  "GHSA-r4h7-v3cc-86rw": {
-   "level": "watch",
-   "reason": "d9(Directus)でユーザー情報が伏せられずにログに残るMEDIUM",
-   "todo": "@wbce-d9/api 12.7.0以降に更新",
-   "kev": false,
-   "at": "2026-12-10"
-  },
   "GHSA-r7h9-qx4h-77j5": {
    "level": "watch",
    "reason": "BoltのListFormatHelperでSQLインジェクション。MEDIUM",
@@ -2745,6 +2670,13 @@
    "todo": "0.25.0に更新",
    "kev": false,
    "at": "2026-12-17"
+  },
+  "GHSA-v27q-xm59-5w47": {
+   "level": "watch",
+   "reason": "MEDIUM。node-forgeで0xFFを超える文字を含む名前の証明書を別名で発行できる",
+   "todo": "node-forge 1.4.6以降に更新",
+   "kev": false,
+   "at": "2026-12-29"
   },
   "GHSA-v5ch-g375-82r6": {
    "level": "watch",
@@ -2836,13 +2768,6 @@
    "todo": "5.0.10 / 5.1.1 以降に更新",
    "kev": false,
    "at": "2026-12-09"
-  },
-  "GHSA-vxf9-vwp6-2w43": {
-   "level": "watch",
-   "reason": "MEDIUM。XORの重ねがけで鍵導出の最後の段が打ち消される",
-   "todo": "1.4.8 以降に更新",
-   "kev": false,
-   "at": "2026-12-04"
   },
   "GHSA-vxwm-8m4v-3m2w": {
    "level": "check",
@@ -2958,6 +2883,13 @@
    "urgency": "soon",
    "comment": "修正版がまだない。外から受けたデータをorjsonで書き出しているなら今週中に使い方を見直して"
   },
+  "GHSA-x376-cmxx-85c7": {
+   "level": "check",
+   "reason": "HIGH。python-arango-asyncでfilterの項目名からAQLを差し込める",
+   "todo": "python-arango-async 1.2.4に更新",
+   "kev": false,
+   "at": "2026-12-29"
+  },
   "GHSA-x3f4-g3q6-f985": {
    "level": "watch",
    "reason": "LOW。filelockのロック処理の問題で、影響は限られる",
@@ -3037,13 +2969,6 @@
    "kev": false,
    "at": "2026-12-12"
   },
-  "GHSA-xmvp-c3mm-c5m6": {
-   "level": "watch",
-   "reason": "d9(Directus)のFlowログにトークンが残り管理者に見えるMEDIUM",
-   "todo": "@wbce-d9/api 12.7.3 / directus9 12.0.25に更新",
-   "kev": false,
-   "at": "2026-12-10"
-  },
   "GHSA-xmww-55xg-h3vc": {
    "level": "watch",
    "reason": "MEDIUM。sqlparseが作るPHPのコードに$経由で入り込める",
@@ -3064,13 +2989,6 @@
    "todo": "symfony/routing 5.4.56/6.4.50/7.4.23/8.1.11に更新",
    "kev": false,
    "at": "2026-12-02"
-  },
-  "GHSA-xr6g-7g83-j865": {
-   "level": "watch",
-   "reason": "Boltでログイン後に任意のサイトへ飛ばされる。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-20"
   },
   "GHSA-xv5j-cwgj-22r4": {
    "level": "check",
