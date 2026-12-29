@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T22:30:57Z",
+ "updated_at": "2026-12-29T07:11:46Z",
  "items": {
   "CVE-2024-8928": {
    "u": "later",
@@ -3271,11 +3271,11 @@
   "GHSA-h42g-x9f9-rgvr": {
    "u": "soon",
    "exp": "none",
-   "exp_src": "",
+   "exp_src": "CISA",
    "auto": "yes",
-   "auto_src": "CVSS",
+   "auto_src": "CISA",
    "imp": "total",
-   "imp_src": "CVSS"
+   "imp_src": "CISA"
   },
   "GHSA-h4mc-mqxc-5vrm": {
    "u": "later",
@@ -4363,15 +4363,26 @@
    "pct": 0.6003
   },
   "GHSA-wm65-64rq-rh8r": {
-   "u": "later",
-   "exp": "none",
-   "exp_src": "",
+   "u": "soon",
+   "exp": "poc",
+   "exp_src": "CISA",
    "auto": "no",
-   "auto_src": "CVSS",
+   "auto_src": "CISA",
    "imp": "total",
-   "imp_src": "CVSS",
+   "imp_src": "CISA",
    "epss": 0.0077,
-   "pct": 0.5756
+   "pct": 0.5756,
+   "hist": [
+    {
+     "at": "2026-12-29",
+     "from": "later",
+     "to": "soon",
+     "why": [
+      "exp:none>poc"
+     ],
+     "src": "CISA"
+    }
+   ]
   },
   "GHSA-wppr-qmp4-w627": {
    "u": "later",
