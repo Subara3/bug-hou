@@ -5,6 +5,23 @@
  "kev": [],
  "cves": [
   {
+   "id": "CVE-2026-159501",
+   "published": "2026-12-29",
+   "modified": "2026-12-29",
+   "status": "Awaiting Analysis",
+   "score": 6.3,
+   "severity": "MEDIUM",
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "cvss": "4.0",
+   "desc": "When a client upgraded a connection to TLS with asyncio.StreamWriter.start_tls(), data that was received before the upgrade but not yet read stayed in the asyncio.StreamReader buffer. Later reads returned that data as if it had been received over TLS. An attacker able to modify the plaintext part of the connection could append data to the server's reply before the handshake, and the application would read it after the handshake as coming from the authenticated server.\n\n\n\n\nWith the fix, any leftover plaintext now makes the handshake fail. Only the client side of the asyncio streams API is affected.",
+   "kev": false,
+   "affects": [],
+   "cwe": [
+    "CWE-349"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "CVE-2026-147483",
    "published": "2026-12-11",
    "modified": "2026-12-21",
@@ -223,40 +240,6 @@
    "affects": [],
    "cwe": [
     "CWE-22"
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "CVE-2026-19445",
-   "published": "2026-09-30",
-   "modified": "2026-11-10",
-   "status": "Awaiting Analysis",
-   "score": 9.2,
-   "severity": "CRITICAL",
-   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "cvss": "4.0",
-   "desc": "A remote, unauthenticated TLS client can make a server crash or call\nthrough a freed pointer if its sni_callback assigns a different context to\nSSLSocket.context (the documented way to select a certificate per server\nname) and nothing else keeps the original ssl.SSLContext alive. Typical\ncases are servers that create an SSLContext per connection or replace it\nwhile connections are open; servers that wrap their listening socket with\nit are not affected.\n\n\nMitigation: keep a reference to every SSLContext that sets sni_callback for\nthe lifetime of the server. TLS clients are not affected.",
-   "kev": false,
-   "affects": [],
-   "cwe": [
-    "CWE-416"
-   ],
-   "first_seen": "0000-00-00"
-  },
-  {
-   "id": "CVE-2026-19553",
-   "published": "2026-09-30",
-   "modified": "2026-11-10",
-   "status": "Awaiting Analysis",
-   "score": 7.6,
-   "severity": "HIGH",
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "cvss": "4.0",
-   "desc": "ssl.SSLContext.wrap_bio() didn't require the server_hostname argument\nto not be None if ssl.SSLContext.check_hostname was set. Due to a\nmissing parameter check in SSLObject, if the server_hostname argument\nisn't supplied then hostname verification would be silently skipped.\n\n\nThis defect could lead to programs where certificate hostname verification\n*appeared* to be succeeding with SSLContext.check_hostname = True and no\nValueError being raised due to misconfiguration.\n\n\nIf the program passes a server_hostname value that isn't an empty string\nor None to any of these APIs then certificate hostname verification\nproceeds as expected and the program is not affected by this vulnerability.\n\n\nMitigating this vulnerability doesn't require updating Python or applying\nthe patch. To mitigate, pass a valid non-None and non-empty\nserver_hostname value to SSLContext.wrap_bio(),\nasyncio.create_connection(), or asyncio.loop.start_tls() and\ncertificate hostname verification will proceed as expected. Upgrading to\nthe latest version of Python or applying the patch only changes the\nbehavior from silently skipping hostname verification to raising a\nValueError, similar to SSLContext.wrap_socket(), when server_hostname\nisn't supplied.",
-   "kev": false,
-   "affects": [],
-   "cwe": [
-    "CWE-297"
    ],
    "first_seen": "0000-00-00"
   }

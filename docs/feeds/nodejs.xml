@@ -4,8 +4,92 @@
 <link href="https://subara3.github.io/bug-hou/#nodejs"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/nodejs.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/nodejs.xml</id>
-<updated>2026-12-28T00:00:00Z</updated>
+<updated>2026-12-29T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Node.js: Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-x728-49rf-gm68"/>
+<id>urn:bug-hou:GHSA-x728-49rf-gm68</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161316&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-mvv2-m5qf-cfcc"/>
+<id>urn:bug-hou:GHSA-mvv2-m5qf-cfcc</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;gt;= 0.9.1, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161315&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-m29p-c7xq-xwj3"/>
+<id>urn:bug-hou:GHSA-m29p-c7xq-xwj3</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt; 1.4.5 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161319&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (LOW)</title>
+<link href="https://github.com/advisories/GHSA-hjrx-998g-jwmr"/>
+<id>urn:bug-hou:GHSA-hjrx-998g-jwmr</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt; 8.1.1 → 8.1.1&lt;/p&gt;&lt;p&gt;CVE-2026-162095&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Cube: SQL Injection in database drivers via a specially crafted request (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-hfjj-rfm5-6x53"/>
+<id>urn:bug-hou:GHSA-hfjj-rfm5-6x53</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@cubejs-backend/prestodb-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/prestodb-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/prestodb-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/trino-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/trino-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/trino-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/athena-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/athena-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/athena-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/pinot-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/pinot-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/pinot-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/dremio-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/dremio-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/dremio-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/jdbc-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/jdbc-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/jdbc-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/shared &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/shared &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/shared &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12&lt;/p&gt;&lt;p&gt;CVE-2026-161194&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-g8j9-wcpg-fwqf"/>
+<id>urn:bug-hou:GHSA-g8j9-wcpg-fwqf</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;rnrun &amp;lt; 0.4.0 → 0.4.0&lt;/p&gt;&lt;p&gt;CVE-2026-161965&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: X.509 name constraints bypass via directoryName string types (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-fx9c-v7fv-x2gr"/>
+<id>urn:bug-hou:GHSA-fx9c-v7fv-x2gr</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161317&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: Prototype pollution in forge.form.serialize() via form field names (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-c2f4-jhh5-6jxf"/>
+<id>urn:bug-hou:GHSA-c2f4-jhh5-6jxf</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161312&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (LOW)</title>
+<link href="https://github.com/advisories/GHSA-9pfw-68pj-348w"/>
+<id>urn:bug-hou:GHSA-9pfw-68pj-348w</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;tar &amp;lt;= 8.1.2 → 8.1.3&lt;/p&gt;&lt;p&gt;CVE-2026-162094&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: TLS crash on resuming a session whose handshake did not complete (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-7748-3pxh-4r6r"/>
+<id>urn:bug-hou:GHSA-7748-3pxh-4r6r</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161314&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain() (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-4f2g-8g52-xpr2"/>
+<id>urn:bug-hou:GHSA-4f2g-8g52-xpr2</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161320&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Node.js: Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-3749-gxg9-4qm7"/>
+<id>urn:bug-hou:GHSA-3749-gxg9-4qm7</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161318&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] Node.js: Forge: Certificates can be issued for a different name if a name has characters above 0xFF (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-v27q-xm59-5w47"/>
@@ -35,7 +119,7 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。node-forgeの証明書チェーン確認で発行元の制限が効かない&lt;br&gt;→ node-forge 1.5.0に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt; 1.5.0 → 1.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-159116&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] Node.js: Validator has remote code execution in the checker service through request-supplied schemas (CRITICAL)</title>
+<title>[要確認] Node.js: Validator has remote code execution in the checker service through request-supplied schemas (CRITICAL) ⚠KEV</title>
 <link href="https://github.com/advisories/GHSA-h42g-x9f9-rgvr"/>
 <id>urn:bug-hou:GHSA-h42g-x9f9-rgvr</id>
 <updated>2026-12-28T00:00:00Z</updated>
@@ -271,89 +355,5 @@
 <id>urn:bug-hou:GHSA-6746-99mh-37fc</id>
 <updated>2026-12-22T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; axiosのHIGH。プロトタイプ汚染で例外が起きて落ちる&lt;br&gt;→ axios 1.21.0 に更新&lt;/p&gt;&lt;p&gt;axios &amp;gt;= 1.7.6, &amp;lt; 1.21.0 → 1.21.0&lt;/p&gt;&lt;p&gt;CVE-2026-139876&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要対応] Node.js: vm2 host Promise species handling allows sandbox escape (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-6454-5x88-m6jw"/>
-<id>urn:bug-hou:GHSA-6454-5x88-m6jw</id>
-<updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; vm2のCRITICAL。Promiseの扱いでサンドボックスから抜けられる&lt;br&gt;→ vm2 3.12.1 に更新&lt;/p&gt;&lt;p&gt;vm2 &amp;lt;= 3.12.0 → 3.12.1&lt;/p&gt;&lt;p&gt;CVE-2026-93606&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit (LOW)</title>
-<link href="https://github.com/advisories/GHSA-5v8x-rm7w-m4c7"/>
-<id>urn:bug-hou:GHSA-5v8x-rm7w-m4c7</id>
-<updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。WebP読み取りでEXIFを上限なしにため込む&lt;br&gt;→ probe-image-sizeを7.5.0に更新&lt;/p&gt;&lt;p&gt;probe-image-size &amp;lt;= 7.4.0 → 7.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-134166&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-5pwf-qwq7-cwxj"/>
-<id>urn:bug-hou:GHSA-5pwf-qwq7-cwxj</id>
-<updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。domutilsのfindOne()などが深い入れ子で落ちる&lt;br&gt;→ domutils 4.1.0 に更新&lt;/p&gt;&lt;p&gt;domutils &amp;gt;= 1.0.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145166&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-5mrc-77hj-xjxv"/>
-<id>urn:bug-hou:GHSA-5mrc-77hj-xjxv</id>
-<updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; OpenClawのHIGH。Gmail設定中にCloud SDKの引数でコードが動く&lt;br&gt;→ openclaw 2026.8.1 に更新&lt;/p&gt;&lt;p&gt;openclaw &amp;gt;= 2026.3.28, &amp;lt; 2026.8.1 → 2026.8.1&lt;/p&gt;&lt;p&gt;CVE-2026-100570&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-5hp9-7522-fv96"/>
-<id>urn:bug-hou:GHSA-5hp9-7522-fv96</id>
-<updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。@enclave-vm/coreの設定allowComposites: falseを回避できる&lt;br&gt;→ @enclave-vm/core 2.19.0 に更新&lt;/p&gt;&lt;p&gt;@enclave-vm/core &amp;lt;= 2.18.0 → 2.19.0&lt;/p&gt;&lt;p&gt;CVE-2026-129313&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: OpenClaw : message.action could trust spoofed requester provenance (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-4wvr-f35r-f8w4"/>
-<id>urn:bug-hou:GHSA-4wvr-f35r-f8w4</id>
-<updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; OpenClawのHIGH。偽の送信元情報を信用してしまう&lt;br&gt;→ openclaw 2026.7.1 に更新&lt;/p&gt;&lt;p&gt;openclaw &amp;lt; 2026.7.1 → 2026.7.1&lt;/p&gt;&lt;p&gt;CVE-2026-100579&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: OpenClaw : Workspace dotenv files could override provider credentials (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-4pqj-3c56-5fqq"/>
-<id>urn:bug-hou:GHSA-4pqj-3c56-5fqq</id>
-<updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; OpenClawのHIGH。作業フォルダの.envで認証情報を上書きできる&lt;br&gt;→ openclaw 2026.5.28 に更新&lt;/p&gt;&lt;p&gt;openclaw &amp;lt; 2026.5.28 → 2026.5.28&lt;/p&gt;&lt;p&gt;CVE-2026-59261&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-42h4-gpjh-8xhf"/>
-<id>urn:bug-hou:GHSA-42h4-gpjh-8xhf</id>
-<updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; domutilsのHIGH。大きい文書でremoveSubsets()がCPUを食う&lt;br&gt;→ domutils 4.1.0 に更新&lt;/p&gt;&lt;p&gt;domutils &amp;gt;= 1.3.0, &amp;lt;= 4.0.2 → 4.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-145165&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Node.js: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-r86g-382c-jjp2"/>
-<id>urn:bug-hou:GHSA-r86g-382c-jjp2</id>
-<updated>2026-12-19T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGHのSSRF。予約済みIPの除外が不完全。利用者の少ないパッケージ&lt;br&gt;→ terriajs-serverを5.0.0-alpha.2に更新&lt;/p&gt;&lt;p&gt;terriajs-server &amp;lt; 5.0.0-alpha.2 → 5.0.0-alpha.2&lt;/p&gt;&lt;p&gt;CVE-2026-34583&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property (LOW)</title>
-<link href="https://github.com/advisories/GHSA-4j9p-q6f9-vmwg"/>
-<id>urn:bug-hou:GHSA-4j9p-q6f9-vmwg</id>
-<updated>2026-12-19T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOWのXSS。Vaadin IconでsrcからSVGを読む場合&lt;br&gt;→ 24.4系は24.4.29に更新&lt;/p&gt;&lt;p&gt;com.vaadin:vaadin &amp;gt;= 24.2.0, &amp;lt;= 24.2.13, com.vaadin:vaadin &amp;gt;= 24.3.0, &amp;lt;= 24.3.21, com.vaadin:vaadin &amp;gt;= 24.4.0, &amp;lt; 24.4.29 → 24.4.29, com.vaadin:vaadin &amp;gt;= 24.5.0, &amp;lt;= 24.5.15, com.vaadin:vaadin &amp;gt;= 24.6.0, &amp;lt;= 24.6.13, com.vaadin:vaadin &amp;gt;= 24.7.0, &amp;lt; 24.7.20 → 24.7.20, com.vaadin:vaadin &amp;gt;= 24.8.0, &amp;lt;= 24.8.17, com.vaadin:vaadin &amp;gt;= 24.9.0, &amp;lt; 24.9.27 → 24.9.27, com.vaadin:vaadin &amp;gt;= 24.10.0, &amp;lt; 24.10.15 → 24.10.15, com.vaadin:vaadin &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin &amp;gt;= 25.2.0, &amp;lt;= 25.2.14, com.vaadin:vaadin &amp;gt;= 25.3.0, &amp;lt; 25.3.6 → 25.3.6, com.vaadin:vaadin-core &amp;gt;= 24.2.0, &amp;lt;= 24.2.13, com.vaadin:vaadin-core &amp;gt;= 24.3.0, &amp;lt;= 24.3.21, com.vaadin:vaadin-core &amp;gt;= 24.4.0, &amp;lt; 24.4.29 → 24.4.29, com.vaadin:vaadin-core &amp;gt;= 24.5.0, &amp;lt;= 24.5.15, com.vaadin:vaadin-core &amp;gt;= 24.6.0, &amp;lt;= 24.6.13, com.vaadin:vaadin-core &amp;gt;= 24.7.0, &amp;lt; 24.7.20 → 24.7.20, com.vaadin:vaadin-core &amp;gt;= 24.8.0, &amp;lt;= 24.8.17, com.vaadin:vaadin-core &amp;gt;= 24.9.0, &amp;lt; 24.9.27 → 24.9.27, com.vaadin:vaadin-core &amp;gt;= 24.10.0, &amp;lt; 24.10.15 → 24.10.15, com.vaadin:vaadin-core &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-core &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-core &amp;gt;= 25.2.0, &amp;lt;= 25.2.14, com.vaadin:vaadin-core &amp;gt;= 25.3.0, &amp;lt; 25.3.6 → 25.3.6, com.vaadin:vaadin-icons-flow &amp;gt;= 24.2.0, &amp;lt;= 24.2.12, com.vaadin:vaadin-icons-flow &amp;gt;= 24.3.0, &amp;lt;= 24.3.20, com.vaadin:vaadin-icons-flow &amp;gt;= 24.4.0, &amp;lt; 24.4.29 → 24.4.29, com.vaadin:vaadin-icons-flow &amp;gt;= 24.5.0, &amp;lt;= 24.5.14, com.vaadin:vaadin-icons-flow &amp;gt;= 24.6.0, &amp;lt;= 24.6.12, com.vaadin:vaadin-icons-flow &amp;gt;= 24.7.0, &amp;lt; 24.7.20 → 24.7.20, com.vaadin:vaadin-icons-flow &amp;gt;= 24.8.0, &amp;lt;= 24.8.16, com.vaadin:vaadin-icons-flow &amp;gt;= 24.9.0, &amp;lt; 24.9.27 → 24.9.27, com.vaadin:vaadin-icons-flow &amp;gt;= 24.10.0, &amp;lt; 24.10.15 → 24.10.15, com.vaadin:vaadin-icons-flow &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-icons-flow &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-icons-flow &amp;gt;= 25.2.0, &amp;lt;= 25.2.13, com.vaadin:vaadin-icons-flow &amp;gt;= 25.3.0, &amp;lt; 25.3.6 → 25.3.6, @vaadin/icon &amp;gt;= 24.2.0, &amp;lt;= 24.2.9, @vaadin/icon &amp;gt;= 24.3.0, &amp;lt;= 24.3.22, @vaadin/icon &amp;gt;= 24.4.0, &amp;lt; 24.4.22 → 24.4.22, @vaadin/icon &amp;gt;= 24.5.0, &amp;lt;= 24.5.12, @vaadin/icon &amp;gt;= 24.6.0, &amp;lt;= 24.6.11, @vaadin/icon &amp;gt;= 24.7.0, &amp;lt; 24.7.14 → 24.7.14, @vaadin/icon &amp;gt;= 24.8.0, &amp;lt;= 24.8.14, @vaadin/icon &amp;gt;= 24.9.0, &amp;lt; 24.9.23 → 24.9.23, @vaadin/icon &amp;gt;= 24.10.0, &amp;lt; 24.10.11 → 24.10.11, @vaadin/icon &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, @vaadin/icon &amp;gt;= 25.1.0, &amp;lt;= 25.1.14, @vaadin/icon &amp;gt;= 25.2.0, &amp;lt;= 25.2.17, @vaadin/icon &amp;gt;= 25.3.0, &amp;lt; 25.3.6 → 25.3.6&lt;/p&gt;&lt;p&gt;CVE-2026-136173&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Node.js: Vaadin Rich Text Editor video embeds enable stored cross-site scripting (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-25pm-c39m-65gr"/>
-<id>urn:bug-hou:GHSA-25pm-c39m-65gr</id>
-<updated>2026-12-19T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUMの保存型XSS。Rich Text Editorの動画埋め込み経由&lt;br&gt;→ 25.2.17 / 25.3.5（Flow版は25.2.13）に更新&lt;/p&gt;&lt;p&gt;@vaadin/rich-text-editor &amp;gt;= 25.2.0, &amp;lt; 25.2.17 → 25.2.17, @vaadin/rich-text-editor &amp;gt;= 25.3.0, &amp;lt; 25.3.5 → 25.3.5, @vaadin/rich-text-editor &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, @vaadin/rich-text-editor &amp;gt;= 25.1.0, &amp;lt;= 25.1.14, com.vaadin:vaadin-rich-text-editor-flow &amp;gt;= 25.2.0, &amp;lt; 25.2.13 → 25.2.13, com.vaadin:vaadin-rich-text-editor-flow &amp;gt;= 25.3.0, &amp;lt; 25.3.5 → 25.3.5, com.vaadin:vaadin-rich-text-editor-flow &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-rich-text-editor-flow &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin &amp;gt;= 25.2.0, &amp;lt; 25.2.13 → 25.2.13, com.vaadin:vaadin &amp;gt;= 25.3.0, &amp;lt; 25.3.5 → 25.3.5, com.vaadin:vaadin &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin &amp;gt;= 25.1.0, &amp;lt;= 25.1.13, com.vaadin:vaadin-core &amp;gt;= 25.2.0, &amp;lt; 25.2.13 → 25.2.13, com.vaadin:vaadin-core &amp;gt;= 25.3.0, &amp;lt; 25.3.5 → 25.3.5, com.vaadin:vaadin-core &amp;gt;= 25.0.0, &amp;lt;= 25.0.13, com.vaadin:vaadin-core &amp;gt;= 25.1.0, &amp;lt;= 25.1.13&lt;/p&gt;&lt;p&gt;CVE-2026-120350&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要対応] Node.js: Node.js: V8's JSON parser has a use-after-free (CRITICAL)</title>
-<link href="https://github.com/advisories/GHSA-x786-6gw9-p85p"/>
-<id>urn:bug-hou:GHSA-x786-6gw9-p85p</id>
-<updated>2026-12-18T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; Node.js本体（V8のJSONパーサー）のuse-after-freeでCRITICAL&lt;br&gt;→ Node.js 26系は26.15.1に更新&lt;/p&gt;&lt;p&gt;node &amp;gt;= 26.0.0, &amp;lt; 26.15.1 → 26.15.1&lt;/p&gt;&lt;p&gt;CVE-2026-143945&lt;/p&gt;</content>
 </entry>
 </feed>

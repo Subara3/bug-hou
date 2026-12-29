@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜@cubejs-backend/pinot-driver（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/@cubejs-backend__pinot-driver.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/@cubejs-backend__pinot-driver.xml</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: Cube: SQL Injection in database drivers via a specially crafted request (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-hfjj-rfm5-6x53"/>
+<id>urn:bug-hou:GHSA-hfjj-rfm5-6x53</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@cubejs-backend/prestodb-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/prestodb-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/prestodb-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/trino-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/trino-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/trino-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/athena-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/athena-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/athena-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/pinot-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/pinot-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/pinot-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/dremio-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/dremio-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/dremio-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/jdbc-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/jdbc-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/jdbc-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/shared &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/shared &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/shared &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12&lt;/p&gt;&lt;p&gt;CVE-2026-161194&lt;/p&gt;</content>
+</entry>
+</feed>
