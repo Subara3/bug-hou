@@ -7,24 +7,24 @@
 <updated>2026-12-28T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads (MEDIUM)</title>
+<title>[様子見] npm: Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-jj96-5xwq-j8mx"/>
 <id>urn:bug-hou:GHSA-jj96-5xwq-j8mx</id>
 <updated>2026-12-28T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@tapflowio/relay &amp;lt;= 0.32.0 → 0.33.0, tapflow &amp;lt;= 0.32.0 → 0.33.0&lt;/p&gt;&lt;p&gt;CVE-2026-161177&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。ログインした利用者が録画のアップロードでディスクを使い切れる&lt;br&gt;→ tapflow / @tapflowio/relayを0.33.0に更新&lt;/p&gt;&lt;p&gt;@tapflowio/relay &amp;lt;= 0.32.0 → 0.33.0, tapflow &amp;lt;= 0.32.0 → 0.33.0&lt;/p&gt;&lt;p&gt;CVE-2026-161177&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Tapflow: Unauthenticated relay crash from a truncated multipart upload (HIGH)</title>
+<title>[要確認] npm: Tapflow: Unauthenticated relay crash from a truncated multipart upload (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-9q7f-p82q-6r7x"/>
 <id>urn:bug-hou:GHSA-9q7f-p82q-6r7x</id>
 <updated>2026-12-28T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@tapflowio/relay &amp;lt; 0.27.1 → 0.27.1, tapflow &amp;lt; 0.27.1 → 0.27.1&lt;/p&gt;&lt;p&gt;CVE-2026-161183&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。Tapflowのrelayがログインなしで途中で切れたアップロードにより落ちる&lt;br&gt;→ tapflow / @tapflowio/relayを0.27.1以降に更新&lt;/p&gt;&lt;p&gt;@tapflowio/relay &amp;lt; 0.27.1 → 0.27.1, tapflow &amp;lt; 0.27.1 → 0.27.1&lt;/p&gt;&lt;p&gt;CVE-2026-161183&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit (HIGH)</title>
+<title>[要確認] npm: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-3rhv-q43w-vpjg"/>
 <id>urn:bug-hou:GHSA-3rhv-q43w-vpjg</id>
 <updated>2026-12-28T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tapflow &amp;lt;= 0.32.0 → 0.33.0, @tapflowio/relay &amp;lt;= 0.32.0 → 0.33.0&lt;/p&gt;&lt;p&gt;CVE-2026-161176&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。Tapflowのログイン口に本文サイズの上限がなく、ログインなしでメモリを使い切れる&lt;br&gt;→ tapflow / @tapflowio/relayを0.33.0に更新&lt;/p&gt;&lt;p&gt;tapflow &amp;lt;= 0.32.0 → 0.33.0, @tapflowio/relay &amp;lt;= 0.32.0 → 0.33.0&lt;/p&gt;&lt;p&gt;CVE-2026-161176&lt;/p&gt;</content>
 </entry>
 </feed>

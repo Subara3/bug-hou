@@ -7,39 +7,39 @@
 <updated>2026-12-28T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>PHP: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying (HIGH)</title>
+<title>[要確認] PHP: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-jpf2-wjmq-x6cf"/>
 <id>urn:bug-hou:GHSA-jpf2-wjmq-x6cf</id>
 <updated>2026-12-28T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mantisbt/mantisbt &amp;lt;= 2.28.4 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161167&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。MantisBTで課題の複製時に非公開ノートの添付が見える&lt;br&gt;→ mantisbt 2.29.0に更新&lt;/p&gt;&lt;p&gt;mantisbt/mantisbt &amp;lt;= 2.28.4 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161167&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: MantisBT: Unauthorized attachments deletion by owner without access to the Issue (LOW)</title>
+<title>[様子見] PHP: MantisBT: Unauthorized attachments deletion by owner without access to the Issue (LOW)</title>
 <link href="https://github.com/advisories/GHSA-9p8q-vwgp-hx32"/>
 <id>urn:bug-hou:GHSA-9p8q-vwgp-hx32</id>
 <updated>2026-12-28T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mantisbt/mantisbt &amp;gt;= 1.2.11, &amp;lt; 2.29.0 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161172&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。MantisBTで見る権限のない課題の添付を消せる&lt;br&gt;→ mantisbt 2.29.0に更新&lt;/p&gt;&lt;p&gt;mantisbt/mantisbt &amp;gt;= 1.2.11, &amp;lt; 2.29.0 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161172&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: TYPO3 CMS: Information Disclosure in Form Framework (MEDIUM) ⚠KEV</title>
+<title>[要対応] PHP: TYPO3 CMS: Information Disclosure in Form Framework (MEDIUM) ⚠KEV</title>
 <link href="https://github.com/advisories/GHSA-98gj-8653-gqjx"/>
 <id>urn:bug-hou:GHSA-98gj-8653-gqjx</id>
 <updated>2026-12-28T00:00:00Z</updated>
-<content type="html">&lt;p&gt;typo3/cms-form &amp;gt;= 14.0.0, &amp;lt; 14.3.12 → 14.3.12, typo3/cms-form &amp;gt;= 13.0.0, &amp;lt; 13.4.40 → 13.4.40, typo3/cms-form &amp;gt;= 12.0.0, &amp;lt; 12.4.52 → 12.4.52, typo3/cms-form &amp;gt;= 11.0.0, &amp;lt; 11.5.57 → 11.5.57, typo3/cms-form &amp;gt;= 10.0.0, &amp;lt; 10.4.63 → 10.4.63&lt;/p&gt;&lt;p&gt;CVE-2026-125160&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; KEVに載っている。TYPO3のフォーム機能から情報が漏れる&lt;br&gt;→ cms-formを14.3.12/13.4.40/12.4.52/11.5.57/10.4.63以降に更新&lt;/p&gt;&lt;p&gt;typo3/cms-form &amp;gt;= 14.0.0, &amp;lt; 14.3.12 → 14.3.12, typo3/cms-form &amp;gt;= 13.0.0, &amp;lt; 13.4.40 → 13.4.40, typo3/cms-form &amp;gt;= 12.0.0, &amp;lt; 12.4.52 → 12.4.52, typo3/cms-form &amp;gt;= 11.0.0, &amp;lt; 11.5.57 → 11.5.57, typo3/cms-form &amp;gt;= 10.0.0, &amp;lt; 10.4.63 → 10.4.63&lt;/p&gt;&lt;p&gt;CVE-2026-125160&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold (MEDIUM)</title>
+<title>[様子見] PHP: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-6x7h-hm8p-xch9"/>
 <id>urn:bug-hou:GHSA-6x7h-hm8p-xch9</id>
 <updated>2026-12-28T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mantisbt/mantisbt &amp;lt; 2.29.0 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161173&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。MantisBTのノート更新で権限チェックをすり抜けられる&lt;br&gt;→ mantisbt 2.29.0に更新&lt;/p&gt;&lt;p&gt;mantisbt/mantisbt &amp;lt; 2.29.0 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161173&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>PHP: MantisBT: Custom-field write-access control bypass via group actions (MEDIUM)</title>
+<title>[様子見] PHP: MantisBT: Custom-field write-access control bypass via group actions (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-5xh9-366r-7965"/>
 <id>urn:bug-hou:GHSA-5xh9-366r-7965</id>
 <updated>2026-12-28T00:00:00Z</updated>
-<content type="html">&lt;p&gt;mantisbt/mantisbt &amp;gt;= 1.0.0, &amp;lt; 2.29.0 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161168&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。MantisBTの一括操作でカスタム項目の書き込み制限をすり抜けられる&lt;br&gt;→ mantisbt 2.29.0に更新&lt;/p&gt;&lt;p&gt;mantisbt/mantisbt &amp;gt;= 1.0.0, &amp;lt; 2.29.0 → 2.29.0&lt;/p&gt;&lt;p&gt;CVE-2026-161168&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] PHP: Duplicate Advisory: Contao has stored cross-site scripting via backend CSV import (MEDIUM)</title>

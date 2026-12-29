@@ -7,10 +7,10 @@
 <updated>2026-12-28T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match (HIGH)</title>
+<title>[要確認] pip: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-x376-cmxx-85c7"/>
 <id>urn:bug-hou:GHSA-x376-cmxx-85c7</id>
 <updated>2026-12-28T00:00:00Z</updated>
-<content type="html">&lt;p&gt;python-arango-async &amp;lt;= 1.2.3 → 1.2.4&lt;/p&gt;&lt;p&gt;CVE-2026-161175&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。python-arango-asyncでfilterの項目名からAQLを差し込める&lt;br&gt;→ python-arango-async 1.2.4に更新&lt;/p&gt;&lt;p&gt;python-arango-async &amp;lt;= 1.2.3 → 1.2.4&lt;/p&gt;&lt;p&gt;CVE-2026-161175&lt;/p&gt;</content>
 </entry>
 </feed>
