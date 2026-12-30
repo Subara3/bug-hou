@@ -222,15 +222,4 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 <updated>2026-10-21T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; PHP本体のメモリ不足時の処理の不備でRCE。KEV掲載&lt;br&gt;→ PHPを修正済みの版に更新&lt;/p&gt;&lt;p&gt;PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).&lt;/p&gt;</content>
 </entry>
-<entry>
-<title>[要対応] Apache / nginx: CVE-2026-57941 9.8 CRITICAL</title>
-<link href="https://nvd.nist.gov/vuln/detail/CVE-2026-57941"/>
-<id>urn:bug-hou:CVE-2026-57941</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; httpdのmod_http2で解放後のメモリ使用。CRITICAL&lt;br&gt;→ mod_http2を使っているなら2.4.68より新しい版に更新&lt;/p&gt;&lt;p&gt;Use After Free vulnerability in Apache HTTP Server's mod_http2 via shared session-&amp;gt;bbtmp re-entrancy
-
-
-
-This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</content>
-</entry>
 </feed>

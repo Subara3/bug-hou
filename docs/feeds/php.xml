@@ -7,6 +7,13 @@
 <updated>2026-12-30T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
+<title>PHP: AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c "…"` (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-rc5x-vh5v-473f"/>
+<id>urn:bug-hou:GHSA-rc5x-vh5v-473f</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;wwbn/avideo &amp;lt;= 29.0 → 29.1.0&lt;/p&gt;&lt;p&gt;CVE-2026-64625&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>[様子見] PHP: LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-c6fm-453r-fqww"/>
 <id>urn:bug-hou:GHSA-c6fm-453r-fqww</id>
@@ -408,12 +415,5 @@ This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before
 <id>urn:bug-hou:GHSA-h84h-g58v-xg2h</id>
 <updated>2026-12-04T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。decimalチェックの正規表現でサービス停止のおそれ&lt;br&gt;→ 12.73.0 / 13.43.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.43.0 → 13.43.0, laravel/framework &amp;lt; 12.73.0 → 12.73.0&lt;/p&gt;&lt;p&gt;CVE-2026-142644&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] PHP: Laravel: `in` / `Rule::in` validation rule bypass via loose comparison (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-h2hg-mfj4-rg7q"/>
-<id>urn:bug-hou:GHSA-h2hg-mfj4-rg7q</id>
-<updated>2026-12-04T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。in / Rule::in のチェックがゆるい比較ですり抜ける&lt;br&gt;→ 12.67.0 / 13.26.0 以降に更新&lt;/p&gt;&lt;p&gt;laravel/framework &amp;lt; 12.67.0 → 12.67.0, laravel/framework &amp;gt;= 13.0.0, &amp;lt; 13.26.0 → 13.26.0&lt;/p&gt;&lt;p&gt;CVE-2026-142649&lt;/p&gt;</content>
 </entry>
 </feed>

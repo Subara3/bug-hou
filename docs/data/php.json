@@ -801,6 +801,26 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-rc5x-vh5v-473f",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-64625",
+   "summary": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+   "severity": "CRITICAL",
+   "score": 9.3,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-30",
+   "url": "https://github.com/advisories/GHSA-rc5x-vh5v-473f",
+   "kev": false,
+   "packages": [
+    {
+     "name": "wwbn/avideo",
+     "range": "<= 29.0",
+     "fixed": "29.1.0"
+    }
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "GHSA-7vx5-x39w-q24g",
    "ecosystem": "composer",
    "cve": "CVE-2021-32790",
@@ -3616,26 +3636,6 @@
      "name": "nilsteampassnet/TeamPass",
      "range": "< 3.2.2.0",
      "fixed": "3.2.2.0"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-wgvx-x5g3-9v29",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-63012",
-   "summary": "baserCMS administrative API authorization bypass through session fallback",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-wgvx-x5g3-9v29",
-   "kev": false,
-   "packages": [
-    {
-     "name": "baserproject/baser-core",
-     "range": "<= 5.2.3",
-     "fixed": "5.3.0"
     }
    ],
    "first_seen": "2026-11-20"

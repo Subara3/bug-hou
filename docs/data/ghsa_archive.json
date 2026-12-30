@@ -582,6 +582,25 @@
   ]
  },
  {
+  "id": "GHSA-rc5x-vh5v-473f",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-64625",
+  "summary": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+  "severity": "CRITICAL",
+  "score": 9.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-rc5x-vh5v-473f",
+  "kev": false,
+  "packages": [
+   {
+    "name": "wwbn/avideo",
+    "range": "<= 29.0",
+    "fixed": "29.1.0"
+   }
+  ]
+ },
+ {
   "id": "GHSA-hjrx-998g-jwmr",
   "ecosystem": "npm",
   "cve": "CVE-2026-162095",
