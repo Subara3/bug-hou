@@ -1,5 +1,587 @@
 [
  {
+  "id": "GHSA-fqqw-8w82-9whr",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162103",
+  "summary": "HTML Minifier: Template injection through escaped template delimiters that minification decodes",
+  "severity": "HIGH",
+  "score": 8.1,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-fqqw-8w82-9whr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "html-minifier",
+    "range": "<= 5.6.3",
+    "fixed": "5.6.4"
+   },
+   {
+    "name": "html-minifier-next",
+    "range": "<= 9.1.4",
+    "fixed": null
+   },
+   {
+    "name": "html-minifier-terser",
+    "range": "<= 8.0.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-xj2w-hgmw-33h3",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162104",
+  "summary": "HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
+  "severity": "MEDIUM",
+  "score": 4.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-xj2w-hgmw-33h3",
+  "kev": false,
+  "packages": [
+   {
+    "name": "html-minifier",
+    "range": ">= 0.6.0, <= 5.6.2",
+    "fixed": "5.6.3"
+   },
+   {
+    "name": "html-minifier-next",
+    "range": "<= 9.1.4",
+    "fixed": null
+   },
+   {
+    "name": "html-minifier-terser",
+    "range": "<= 8.0.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-2c5r-wgj8-9fr5",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-159085",
+  "summary": "Forge: pem.decode() reads a different PEM message than other parsers",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-2c5r-wgj8-9fr5",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "< 1.5.0",
+    "fixed": "1.5.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-6jp5-wpxx-g65c",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-159083",
+  "summary": "Forge: Denial of service via many signature checks in certificate chain verification",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-6jp5-wpxx-g65c",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "< 1.5.0",
+    "fixed": "1.5.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-gf9w-p28v-g2cc",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161285",
+  "summary": "Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
+  "severity": "MEDIUM",
+  "score": 5.9,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-gf9w-p28v-g2cc",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.5",
+    "fixed": "1.4.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-w9q8-q27m-pgqx",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161283",
+  "summary": "Forge: TLS client certificate requirement bypass via session resumption",
+  "severity": "MEDIUM",
+  "score": 4.8,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-w9q8-q27m-pgqx",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.5",
+    "fixed": "1.4.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-wh4r-fjr5-fj52",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161284",
+  "summary": "Forge: TLS server certificate verification bypass via sessions of other hosts",
+  "severity": "HIGH",
+  "score": 7.4,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-wh4r-fjr5-fj52",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.5",
+    "fixed": "1.4.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-7v6x-962f-pq9p",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161286",
+  "summary": "Forge: TLS certificate verification bypass when replies are processed synchronously",
+  "severity": "HIGH",
+  "score": 7.4,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-7v6x-962f-pq9p",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.5",
+    "fixed": "1.4.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-54mv-5qqw-jjmg",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161287",
+  "summary": "Forge: Denial of service via long host names in X.509 name constraint checks",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-54mv-5qqw-jjmg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "= 1.4.5",
+    "fixed": "1.4.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-h4px-73qx-fmc4",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161966",
+  "summary": "node-tar: On Windows, extract() writes a file through a symbolic link whose target does not exist",
+  "severity": "LOW",
+  "score": 2.5,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-h4px-73qx-fmc4",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 8.2.0, <= 8.2.1",
+    "fixed": "8.2.2"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-xwg2-h89f-j6f4",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162106",
+  "summary": "HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block",
+  "severity": "MEDIUM",
+  "score": 6.1,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-xwg2-h89f-j6f4",
+  "kev": false,
+  "packages": [
+   {
+    "name": "html-minifier",
+    "range": ">= 1.0.0, <= 5.6.1",
+    "fixed": "5.6.2"
+   },
+   {
+    "name": "html-minifier-next",
+    "range": ">= 1.0.0, <= 9.1.4",
+    "fixed": null
+   },
+   {
+    "name": "html-minifier-terser",
+    "range": ">= 5.0.0, <= 8.0.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-p9q2-3w37-w9wr",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162207",
+  "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
+  "severity": "MEDIUM",
+  "score": 5.9,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-p9q2-3w37-w9wr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "minimatch",
+    "range": ">= 11.0.0, < 11.0.25",
+    "fixed": "11.0.25"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-q375-c72j-q2hj",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161970",
+  "summary": "node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode()",
+  "severity": "LOW",
+  "score": 2.5,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-q375-c72j-q2hj",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "<= 8.2.0",
+    "fixed": "8.2.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-wjh6-3hx9-jchm",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162118",
+  "summary": "Vite+: Code execution via project registry settings forwarded by npm",
+  "severity": "HIGH",
+  "score": 7.0,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-wjh6-3hx9-jchm",
+  "kev": false,
+  "packages": [
+   {
+    "name": "vite-plus",
+    "range": ">= 0.1.0, <= 1.11.1",
+    "fixed": "1.12.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-q3h3-j3ww-q67p",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161198",
+  "summary": "Cube: SQL Injection in the Pinot, Dremio and JDBC drivers via a specially crafted request",
+  "severity": "HIGH",
+  "score": 7.7,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-q3h3-j3ww-q67p",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@cubejs-backend/pinot-driver",
+    "range": "< 1.4.4",
+    "fixed": "1.4.4"
+   },
+   {
+    "name": "@cubejs-backend/pinot-driver",
+    "range": ">= 1.5.0, < 1.6.70",
+    "fixed": "1.6.70"
+   },
+   {
+    "name": "@cubejs-backend/pinot-driver",
+    "range": ">= 1.7.0, < 1.7.12",
+    "fixed": "1.7.12"
+   },
+   {
+    "name": "@cubejs-backend/dremio-driver",
+    "range": "< 1.4.4",
+    "fixed": "1.4.4"
+   },
+   {
+    "name": "@cubejs-backend/dremio-driver",
+    "range": ">= 1.5.0, < 1.6.70",
+    "fixed": "1.6.70"
+   },
+   {
+    "name": "@cubejs-backend/dremio-driver",
+    "range": ">= 1.7.0, < 1.7.12",
+    "fixed": "1.7.12"
+   },
+   {
+    "name": "@cubejs-backend/jdbc-driver",
+    "range": "< 1.4.4",
+    "fixed": "1.4.4"
+   },
+   {
+    "name": "@cubejs-backend/jdbc-driver",
+    "range": ">= 1.5.0, < 1.6.70",
+    "fixed": "1.6.70"
+   },
+   {
+    "name": "@cubejs-backend/jdbc-driver",
+    "range": ">= 1.7.0, < 1.7.12",
+    "fixed": "1.7.12"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-2292-gf72-4xc6",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161196",
+  "summary": "Cube: SQL Injection in the Athena driver via a specially crafted request",
+  "severity": "HIGH",
+  "score": 7.7,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-2292-gf72-4xc6",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@cubejs-backend/athena-driver",
+    "range": "< 1.4.4",
+    "fixed": "1.4.4"
+   },
+   {
+    "name": "@cubejs-backend/athena-driver",
+    "range": ">= 1.5.0, < 1.6.70",
+    "fixed": "1.6.70"
+   },
+   {
+    "name": "@cubejs-backend/athena-driver",
+    "range": ">= 1.7.0, < 1.7.12",
+    "fixed": "1.7.12"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-5cx5-32j5-vrmm",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162116",
+  "summary": "Mongoose: Own `__proto__` keys in query and aggregate options inject inherited options, bypassing application-side option filtering",
+  "severity": "MEDIUM",
+  "score": 4.8,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-5cx5-32j5-vrmm",
+  "kev": false,
+  "packages": [
+   {
+    "name": "mongoose",
+    "range": ">= 6.0.0-0, < 6.13.15",
+    "fixed": "6.13.15"
+   },
+   {
+    "name": "mongoose",
+    "range": ">= 7.0.0-0, < 7.8.17",
+    "fixed": "7.8.17"
+   },
+   {
+    "name": "mongoose",
+    "range": ">= 8.0.0-0, < 8.24.14",
+    "fixed": "8.24.14"
+   },
+   {
+    "name": "mongoose",
+    "range": ">= 9.0.0-0, < 9.13.5",
+    "fixed": "9.13.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8qm5-hj8f-2jcg",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162107",
+  "summary": "HTML Minifier: XSS through malformed markup read differently than in browsers",
+  "severity": "MEDIUM",
+  "score": 6.1,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-8qm5-hj8f-2jcg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "html-minifier",
+    "range": "<= 5.6.0",
+    "fixed": "5.6.1"
+   },
+   {
+    "name": "html-minifier-next",
+    "range": "<= 9.1.4",
+    "fixed": null
+   },
+   {
+    "name": "html-minifier-terser",
+    "range": "<= 8.0.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-rhj3-8v7v-9x9v",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162109",
+  "summary": "HTML Minifier: XSS through content of `noscript`, `noframes`, and `noembed` elements",
+  "severity": "MEDIUM",
+  "score": 6.1,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-rhj3-8v7v-9x9v",
+  "kev": false,
+  "packages": [
+   {
+    "name": "html-minifier",
+    "range": "<= 5.6.0",
+    "fixed": "5.6.1"
+   },
+   {
+    "name": "html-minifier-next",
+    "range": "<= 9.1.4",
+    "fixed": null
+   },
+   {
+    "name": "html-minifier-terser",
+    "range": "<= 8.0.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8hjf-fpv2-qp3w",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162110",
+  "summary": "HTML Minifier: Denial of service through quadratic processing time on crafted input",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-8hjf-fpv2-qp3w",
+  "kev": false,
+  "packages": [
+   {
+    "name": "html-minifier",
+    "range": "<= 5.6.0",
+    "fixed": "5.6.1"
+   },
+   {
+    "name": "html-minifier-next",
+    "range": "<= 9.1.4",
+    "fixed": null
+   },
+   {
+    "name": "html-minifier-terser",
+    "range": "<= 8.0.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-64vc-xmc6-68xc",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162112",
+  "summary": "HTML Minifier: `minifyURLs` origin confusion: same-origin URLs rewritten to `javascript:` (XSS) or cross-origin hosts",
+  "severity": "MEDIUM",
+  "score": 4.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-64vc-xmc6-68xc",
+  "kev": false,
+  "packages": [
+   {
+    "name": "html-minifier-next",
+    "range": "<= 9.1.4",
+    "fixed": null
+   },
+   {
+    "name": "html-minifier",
+    "range": ">= 0.6.7, <= 5.5.3",
+    "fixed": "5.6.0"
+   },
+   {
+    "name": "html-minifier-terser",
+    "range": "<= 8.0.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-w94h-pxwq-2r67",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162111",
+  "summary": "HTML Minifier: XSS through `processScripts` templates when `decodeEntities` or `minifyCSS` is enabled",
+  "severity": "MEDIUM",
+  "score": 6.1,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-w94h-pxwq-2r67",
+  "kev": false,
+  "packages": [
+   {
+    "name": "html-minifier-next",
+    "range": "<= 9.1.4",
+    "fixed": null
+   },
+   {
+    "name": "html-minifier",
+    "range": ">= 1.5.0, <= 5.5.3",
+    "fixed": "5.6.0"
+   },
+   {
+    "name": "html-minifier-terser",
+    "range": "<= 8.0.0",
+    "fixed": null
+   }
+  ]
+ },
+ {
+  "id": "GHSA-ff83-cvp9-h5h3",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162142",
+  "summary": "Vite+: Repository .npmrc can plant a shared pnpm binary that the global shim and other projects later execute",
+  "severity": "HIGH",
+  "score": 7.8,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-ff83-cvp9-h5h3",
+  "kev": false,
+  "packages": [
+   {
+    "name": "vite-plus",
+    "range": ">= 0.1.0, <= 1.11.0",
+    "fixed": "1.11.1"
+   }
+  ]
+ },
+ {
   "id": "GHSA-hjrx-998g-jwmr",
   "ecosystem": "npm",
   "cve": "CVE-2026-162095",
@@ -324,6 +906,769 @@
     "name": "@cubejs-backend/shared",
     "range": ">= 1.7.0, < 1.7.12",
     "fixed": "1.7.12"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-7vx5-x39w-q24g",
+  "ecosystem": "composer",
+  "cve": "CVE-2021-32790",
+  "summary": "WooCommerce: Blind SQL Injection in Authenticated Webhook Search API",
+  "severity": "MEDIUM",
+  "score": 6.9,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-7vx5-x39w-q24g",
+  "kev": false,
+  "packages": [
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 3.3.0, < 3.3.6",
+    "fixed": "3.3.6"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 3.4.0, < 3.4.8",
+    "fixed": "3.4.8"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 3.5.0, < 3.5.9",
+    "fixed": "3.5.9"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 3.6.0, < 3.6.6",
+    "fixed": "3.6.6"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 3.7.0, < 3.7.2",
+    "fixed": "3.7.2"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 3.8.0, < 3.8.2",
+    "fixed": "3.8.2"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 3.9.0, < 3.9.4",
+    "fixed": "3.9.4"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 4.0.0, < 4.0.2",
+    "fixed": "4.0.2"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 4.1.0, < 4.1.2",
+    "fixed": "4.1.2"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 4.2.0, < 4.2.3",
+    "fixed": "4.2.3"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 4.3.0, < 4.3.4",
+    "fixed": "4.3.4"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 4.4.0, < 4.4.2",
+    "fixed": "4.4.2"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 4.5.0, < 4.5.3",
+    "fixed": "4.5.3"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 4.6.0, < 4.6.3",
+    "fixed": "4.6.3"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 4.7.0, < 4.7.2",
+    "fixed": "4.7.2"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 4.8.0, < 4.8.1",
+    "fixed": "4.8.1"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 4.9.0, < 4.9.3",
+    "fixed": "4.9.3"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 5.0.0, < 5.0.1",
+    "fixed": "5.0.1"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 5.1.0, < 5.1.1",
+    "fixed": "5.1.1"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 5.2.0, < 5.2.3",
+    "fixed": "5.2.3"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 5.3.0, < 5.3.1",
+    "fixed": "5.3.1"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 5.4.0, < 5.4.2",
+    "fixed": "5.4.2"
+   },
+   {
+    "name": "woocommerce/woocommerce",
+    "range": ">= 5.5.0, < 5.5.1",
+    "fixed": "5.5.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c6fm-453r-fqww",
+  "ecosystem": "composer",
+  "cve": "CVE-2026-161964",
+  "summary": "LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
+  "severity": "MEDIUM",
+  "score": 4.4,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:L/I:L/A:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-c6fm-453r-fqww",
+  "kev": false,
+  "packages": [
+   {
+    "name": "librenms/librenms",
+    "range": "< 26.11.0",
+    "fixed": "26.11.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-w3fr-4c3g-xhw3",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162119",
+  "summary": "Vite+: Untrusted repository code execution —  `detectPackageMetadata()` unconditionally requires a repository-controlled `.pnp.cjs`",
+  "severity": "HIGH",
+  "score": 7.8,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-w3fr-4c3g-xhw3",
+  "kev": false,
+  "packages": [
+   {
+    "name": "vite-plus",
+    "range": ">= 0.2.2, <= 1.11.0",
+    "fixed": "1.11.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-9hp4-wvx6-pwcw",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162180",
+  "summary": "Vite+: Code execution via unverified user-selected package manager download from a repository-named registry",
+  "severity": "HIGH",
+  "score": 7.8,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-9hp4-wvx6-pwcw",
+  "kev": false,
+  "packages": [
+   {
+    "name": "vite-plus",
+    "range": ">= 1.2.0, <= 1.11.0",
+    "fixed": "1.11.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-h9gv-f842-2hfx",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162169",
+  "summary": "Vite+: Repository-controlled vite-plus package executes during shell completion",
+  "severity": "HIGH",
+  "score": 7.8,
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-h9gv-f842-2hfx",
+  "kev": false,
+  "packages": [
+   {
+    "name": "vite-plus",
+    "range": ">= 0.1.15, <= 1.11.0",
+    "fixed": "1.11.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-4fq2-59rh-c7cw",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162009",
+  "summary": "node-tar creates a symlink pointing outside the extraction directory on Linux and macOS",
+  "severity": "MEDIUM",
+  "score": 5.7,
+  "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-4fq2-59rh-c7cw",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 8.0.0, <= 8.1.8",
+    "fixed": "8.1.9"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-fv35-hr65-fh5c",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161993",
+  "summary": "node-tar: Archive paths of repeated `c:` roots cost quadratic CPU on extraction",
+  "severity": "MEDIUM",
+  "score": 6.8,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-fv35-hr65-fh5c",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 4.4.18, < 5.0.0",
+    "fixed": "8.0.0"
+   },
+   {
+    "name": "tar",
+    "range": ">= 5.0.10, < 6.0.0",
+    "fixed": "8.0.0"
+   },
+   {
+    "name": "tar",
+    "range": ">= 6.1.9, < 8.0.0",
+    "fixed": "8.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-g43v-85q5-vxpx",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161290",
+  "summary": " Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain()",
+  "severity": "HIGH",
+  "score": 7.4,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-g43v-85q5-vxpx",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": ">= 1.4.3, <= 1.4.4",
+    "fixed": "1.4.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-v534-89xw-5wvm",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161288",
+  "summary": "Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain()",
+  "severity": "HIGH",
+  "score": 7.4,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-v534-89xw-5wvm",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": ">= 1.4.3, <= 1.4.4",
+    "fixed": "1.4.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hvfg-x766-5wj9",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161291",
+  "summary": "Forge: ASN.1 quadratic parsing time via BIT STRING decoding",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-hvfg-x766-5wj9",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.4",
+    "fixed": "1.4.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-6pgf-8pq2-6hv6",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161292",
+  "summary": "Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-6pgf-8pq2-6hv6",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.4",
+    "fixed": "1.4.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c8g7-6j84-27x3",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161305",
+  "summary": "Forge: ASN.1 OID arcs not validated as decimal numbers in asn1.oidToDer",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-c8g7-6j84-27x3",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.4",
+    "fixed": "1.4.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-fmgx-xj44-xhxr",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161304",
+  "summary": "Forge: RSA public-key operations accept keys of any size",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-fmgx-xj44-xhxr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.4",
+    "fixed": "1.4.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-2j99-9xr9-8qvj",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161308",
+  "summary": "Forge: Incomplete PKCS#7 padding validation in RC2 decryption",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-2j99-9xr9-8qvj",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.4",
+    "fixed": "1.4.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-fqv4-87wh-p5jg",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "blink-server: Agent-authenticated OTLP requests reach the Node.js Brotli decoder (CVE-2026-111497)",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-fqv4-87wh-p5jg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "blink-server",
+    "range": "<= 0.1.5",
+    "fixed": "0.1.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-jc59-wq3q-r794",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "@coder/xum and mux have nauthenticated request bodies and server responses reach the Node.js Brotli decoder (CVE-2026-111497)",
+  "severity": "HIGH",
+  "score": 8.1,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-jc59-wq3q-r794",
+  "kev": false,
+  "packages": [
+   {
+    "name": "@coder/xum",
+    "range": "<= 0.31.0",
+    "fixed": "0.31.1"
+   },
+   {
+    "name": "mux",
+    "range": "<= 0.31.0",
+    "fixed": "0.31.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-gcvg-jpfh-4xm8",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "code-server has unauthenticated remote code execution through the bundled Node.js Brotli decoder (CVE-2026-111497)",
+  "severity": "HIGH",
+  "score": 8.1,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-gcvg-jpfh-4xm8",
+  "kev": false,
+  "packages": [
+   {
+    "name": "code-server",
+    "range": "<= 4.141.0",
+    "fixed": "4.141.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-ch2x-r546-f75q",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-161306",
+  "summary": "Forge: Denial of service in RSA key generation with an even public exponent or an invalid key size",
+  "severity": "LOW",
+  "score": 2.9,
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-ch2x-r546-f75q",
+  "kev": false,
+  "packages": [
+   {
+    "name": "node-forge",
+    "range": "<= 1.4.4",
+    "fixed": "1.4.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-663w-cv8g-jj2p",
+  "ecosystem": "npm",
+  "cve": null,
+  "summary": "Bun's bundled brotli decoder has an out-of-bounds write (CVE-2026-111497)",
+  "severity": "HIGH",
+  "score": null,
+  "vector": null,
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-663w-cv8g-jj2p",
+  "kev": false,
+  "packages": [
+   {
+    "name": "bun",
+    "range": ">= 1.0.21, < 1.4.4",
+    "fixed": "1.4.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-xmcr-vgrj-vxj8",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162117",
+  "summary": "UAParser.js: Polynomial ReDoS (Regular-Expression Denial-of-Service) in Naver and Archos detection",
+  "severity": "MEDIUM",
+  "score": 5.3,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-xmcr-vgrj-vxj8",
+  "kev": false,
+  "packages": [
+   {
+    "name": "ua-parser-js",
+    "range": ">= 0.1.0, <= 0.7.41",
+    "fixed": "0.7.42"
+   },
+   {
+    "name": "ua-parser-js",
+    "range": ">= 1.0.0, <= 1.0.41",
+    "fixed": "1.0.42"
+   },
+   {
+    "name": "ua-parser-js",
+    "range": ">= 2.0.0, <= 2.0.10",
+    "fixed": "2.0.11"
+   },
+   {
+    "name": "@ua-parser-js/pro-personal",
+    "range": ">= 2.0.0, <= 2.0.10",
+    "fixed": "2.0.11"
+   },
+   {
+    "name": "@ua-parser-js/pro-business",
+    "range": ">= 2.0.0, <= 2.0.10",
+    "fixed": "2.0.11"
+   },
+   {
+    "name": "@ua-parser-js/pro-enterprise",
+    "range": ">= 2.0.0, <= 2.0.10",
+    "fixed": "2.0.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-82cr-xv6r-xmmx",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162115",
+  "summary": "HTML Minifier: Cross-site scripting via decoded CSS escapes in minified `style` elements",
+  "severity": "MEDIUM",
+  "score": 4.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-82cr-xv6r-xmmx",
+  "kev": false,
+  "packages": [
+   {
+    "name": "html-minifier",
+    "range": ">= 5.0.0, <= 5.5.0",
+    "fixed": "5.5.1"
+   },
+   {
+    "name": "html-minifier-next",
+    "range": ">= 4.0.2, <= 9.1.2",
+    "fixed": "9.1.3"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8282-h5g3-523j",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162097",
+  "summary": "node-tar ignores the ustar path prefix when the version field isn't '00', unlike GNU tar and Python",
+  "severity": "MEDIUM",
+  "score": 5.7,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-8282-h5g3-523j",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "<= 8.0.4",
+    "fixed": "8.0.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-844h-fxvq-x544",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162099",
+  "summary": "node-tar prefers a PAX path over a preceding GNU long name, unlike Python tarfile",
+  "severity": "MEDIUM",
+  "score": 5.7,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-844h-fxvq-x544",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "<= 8.0.4",
+    "fixed": "8.0.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-p4w4-63wp-74wq",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162100",
+  "summary": "node-tar: Trailing-slash regular-file header coerced to Directory discards native size, smuggling body bytes as extra entries past GNU tar",
+  "severity": "MEDIUM",
+  "score": 5.7,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-p4w4-63wp-74wq",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "<= 8.0.4",
+    "fixed": "8.0.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-5mp5-f8vr-fwgg",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162101",
+  "summary": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
+  "severity": "MEDIUM",
+  "score": 5.7,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-5mp5-f8vr-fwgg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "<= 8.0.3",
+    "fixed": "8.0.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-qm2x-gh7j-rqqf",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162102",
+  "summary": "node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry",
+  "severity": "MEDIUM",
+  "score": 6.9,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-qm2x-gh7j-rqqf",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "<= 8.0.2",
+    "fixed": "8.0.3"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-qxp6-2fh7-hvwj",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162048",
+  "summary": "node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-qxp6-2fh7-hvwj",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 8.0.0, <= 8.1.4",
+    "fixed": "8.1.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-2h56-6pjq-xv8m",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162021",
+  "summary": "node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",
+  "severity": "LOW",
+  "score": 2.0,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-2h56-6pjq-xv8m",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": "<= 8.1.5",
+    "fixed": "8.1.6"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-5vw7-xqq4-x9hg",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162093",
+  "summary": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
+  "severity": "MEDIUM",
+  "score": 6.8,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-5vw7-xqq4-x9hg",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 7.0.0, < 8.1.4",
+    "fixed": "8.1.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-q6pp-gp3x-fc7h",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162092",
+  "summary": "node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory",
+  "severity": "HIGH",
+  "score": 7.1,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-q6pp-gp3x-fc7h",
+  "kev": false,
+  "packages": [
+   {
+    "name": "tar",
+    "range": ">= 8.0.0, <= 8.1.3",
+    "fixed": "8.1.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-p3g4-mcgr-866r",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-161190",
+  "summary": "python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
+  "severity": "HIGH",
+  "score": 8.8,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-p3g4-mcgr-866r",
+  "kev": false,
+  "packages": [
+   {
+    "name": "python-arango",
+    "range": ">= 7.6.1, <= 8.3.3",
+    "fixed": "8.3.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-6946-mq52-g438",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-9147",
+  "summary": "Uproot: Code Injection via TStreamerInfo Metadata",
+  "severity": "HIGH",
+  "score": 8.5,
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": "2026-12-29",
+  "url": "https://github.com/advisories/GHSA-6946-mq52-g438",
+  "kev": false,
+  "packages": [
+   {
+    "name": "uproot",
+    "range": "<= 5.7.4",
+    "fixed": "5.7.5"
    }
   ]
  },

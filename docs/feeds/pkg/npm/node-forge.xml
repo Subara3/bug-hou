@@ -4,8 +4,113 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/node-forge.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/npm/node-forge.xml</id>
-<updated>2026-12-29T00:00:00Z</updated>
+<updated>2026-12-30T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>npm: Forge: TLS server certificate verification bypass via sessions of other hosts (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-wh4r-fjr5-fj52"/>
+<id>urn:bug-hou:GHSA-wh4r-fjr5-fj52</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.5 → 1.4.6&lt;/p&gt;&lt;p&gt;CVE-2026-161284&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: TLS client certificate requirement bypass via session resumption (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-w9q8-q27m-pgqx"/>
+<id>urn:bug-hou:GHSA-w9q8-q27m-pgqx</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.5 → 1.4.6&lt;/p&gt;&lt;p&gt;CVE-2026-161283&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain() (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-v534-89xw-5wvm"/>
+<id>urn:bug-hou:GHSA-v534-89xw-5wvm</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161288&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: ASN.1 quadratic parsing time via BIT STRING decoding (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-hvfg-x766-5wj9"/>
+<id>urn:bug-hou:GHSA-hvfg-x766-5wj9</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161291&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-gf9w-p28v-g2cc"/>
+<id>urn:bug-hou:GHSA-gf9w-p28v-g2cc</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.5 → 1.4.6&lt;/p&gt;&lt;p&gt;CVE-2026-161285&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm:  Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain() (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-g43v-85q5-vxpx"/>
+<id>urn:bug-hou:GHSA-g43v-85q5-vxpx</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161290&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: RSA public-key operations accept keys of any size (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-fmgx-xj44-xhxr"/>
+<id>urn:bug-hou:GHSA-fmgx-xj44-xhxr</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161304&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: Denial of service in RSA key generation with an even public exponent or an invalid key size (LOW)</title>
+<link href="https://github.com/advisories/GHSA-ch2x-r546-f75q"/>
+<id>urn:bug-hou:GHSA-ch2x-r546-f75q</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161306&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: ASN.1 OID arcs not validated as decimal numbers in asn1.oidToDer (LOW)</title>
+<link href="https://github.com/advisories/GHSA-c8g7-6j84-27x3"/>
+<id>urn:bug-hou:GHSA-c8g7-6j84-27x3</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161305&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: TLS certificate verification bypass when replies are processed synchronously (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-7v6x-962f-pq9p"/>
+<id>urn:bug-hou:GHSA-7v6x-962f-pq9p</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.5 → 1.4.6&lt;/p&gt;&lt;p&gt;CVE-2026-161286&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-6pgf-8pq2-6hv6"/>
+<id>urn:bug-hou:GHSA-6pgf-8pq2-6hv6</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161292&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: Denial of service via many signature checks in certificate chain verification (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-6jp5-wpxx-g65c"/>
+<id>urn:bug-hou:GHSA-6jp5-wpxx-g65c</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt; 1.5.0 → 1.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-159083&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: Denial of service via long host names in X.509 name constraint checks (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-54mv-5qqw-jjmg"/>
+<id>urn:bug-hou:GHSA-54mv-5qqw-jjmg</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge = 1.4.5 → 1.4.6&lt;/p&gt;&lt;p&gt;CVE-2026-161287&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: Incomplete PKCS#7 padding validation in RC2 decryption (LOW)</title>
+<link href="https://github.com/advisories/GHSA-2j99-9xr9-8qvj"/>
+<id>urn:bug-hou:GHSA-2j99-9xr9-8qvj</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161308&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>npm: Forge: pem.decode() reads a different PEM message than other parsers (LOW)</title>
+<link href="https://github.com/advisories/GHSA-2c5r-wgj8-9fr5"/>
+<id>urn:bug-hou:GHSA-2c5r-wgj8-9fr5</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;node-forge &amp;lt; 1.5.0 → 1.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-159085&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[様子見] npm: Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-x728-49rf-gm68"/>
@@ -250,19 +355,5 @@
 <id>urn:bug-hou:GHSA-525v-9gp9-w22h</id>
 <updated>2026-10-30T00:00:00Z</updated>
 <content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.0 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-118778&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>npm: Forge: ASN.1 OID first arc truncation in asn1.oidToDer (LOW)</title>
-<link href="https://github.com/advisories/GHSA-4642-5mcj-2rqw"/>
-<id>urn:bug-hou:GHSA-4642-5mcj-2rqw</id>
-<updated>2026-10-30T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.0 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-118775&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>npm: Forge: verifyCertificateChain() removes trusted CA certificates with the same subject from the CA store (LOW)</title>
-<link href="https://github.com/advisories/GHSA-4487-j8r4-4g2f"/>
-<id>urn:bug-hou:GHSA-4487-j8r4-4g2f</id>
-<updated>2026-10-30T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.0 → 1.4.1&lt;/p&gt;&lt;p&gt;CVE-2026-118780&lt;/p&gt;</content>
 </entry>
 </feed>

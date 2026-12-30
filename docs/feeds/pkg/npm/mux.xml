@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜mux（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/mux.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/mux.xml</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: @coder/xum and mux have nauthenticated request bodies and server responses reach the Node.js Brotli decoder (CVE-2026-111497) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-jc59-wq3q-r794"/>
+<id>urn:bug-hou:GHSA-jc59-wq3q-r794</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;@coder/xum &amp;lt;= 0.31.0 → 0.31.1, mux &amp;lt;= 0.31.0 → 0.31.1&lt;/p&gt;&lt;p&gt;GHSA-jc59-wq3q-r794&lt;/p&gt;</content>
+</entry>
+</feed>

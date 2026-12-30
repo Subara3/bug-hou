@@ -801,6 +801,156 @@
  ],
  "ghsa": [
   {
+   "id": "GHSA-7vx5-x39w-q24g",
+   "ecosystem": "composer",
+   "cve": "CVE-2021-32790",
+   "summary": "WooCommerce: Blind SQL Injection in Authenticated Webhook Search API",
+   "severity": "MEDIUM",
+   "score": 6.9,
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+   "published": "2026-12-29",
+   "url": "https://github.com/advisories/GHSA-7vx5-x39w-q24g",
+   "kev": false,
+   "packages": [
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 3.3.0, < 3.3.6",
+     "fixed": "3.3.6"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 3.4.0, < 3.4.8",
+     "fixed": "3.4.8"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 3.5.0, < 3.5.9",
+     "fixed": "3.5.9"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 3.6.0, < 3.6.6",
+     "fixed": "3.6.6"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 3.7.0, < 3.7.2",
+     "fixed": "3.7.2"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 3.8.0, < 3.8.2",
+     "fixed": "3.8.2"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 3.9.0, < 3.9.4",
+     "fixed": "3.9.4"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 4.0.0, < 4.0.2",
+     "fixed": "4.0.2"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 4.1.0, < 4.1.2",
+     "fixed": "4.1.2"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 4.2.0, < 4.2.3",
+     "fixed": "4.2.3"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 4.3.0, < 4.3.4",
+     "fixed": "4.3.4"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 4.4.0, < 4.4.2",
+     "fixed": "4.4.2"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 4.5.0, < 4.5.3",
+     "fixed": "4.5.3"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 4.6.0, < 4.6.3",
+     "fixed": "4.6.3"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 4.7.0, < 4.7.2",
+     "fixed": "4.7.2"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 4.8.0, < 4.8.1",
+     "fixed": "4.8.1"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 4.9.0, < 4.9.3",
+     "fixed": "4.9.3"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 5.0.0, < 5.0.1",
+     "fixed": "5.0.1"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 5.1.0, < 5.1.1",
+     "fixed": "5.1.1"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 5.2.0, < 5.2.3",
+     "fixed": "5.2.3"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 5.3.0, < 5.3.1",
+     "fixed": "5.3.1"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 5.4.0, < 5.4.2",
+     "fixed": "5.4.2"
+    },
+    {
+     "name": "woocommerce/woocommerce",
+     "range": ">= 5.5.0, < 5.5.1",
+     "fixed": "5.5.1"
+    }
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "GHSA-c6fm-453r-fqww",
+   "ecosystem": "composer",
+   "cve": "CVE-2026-161964",
+   "summary": "LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
+   "severity": "MEDIUM",
+   "score": 4.4,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:L/I:L/A:N",
+   "published": "2026-12-29",
+   "url": "https://github.com/advisories/GHSA-c6fm-453r-fqww",
+   "kev": false,
+   "packages": [
+    {
+     "name": "librenms/librenms",
+     "range": "< 26.11.0",
+     "fixed": "26.11.0"
+    }
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "GHSA-98gj-8653-gqjx",
    "ecosystem": "composer",
    "cve": "CVE-2026-125160",
@@ -3486,46 +3636,6 @@
      "name": "baserproject/baser-core",
      "range": "<= 5.2.3",
      "fixed": "5.3.0"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-2pj4-v76f-wjvx",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-62955",
-   "summary": "baserCMS: Path Traversal Bypass via realpath() in BcThemeFileService (CVE-2026-30940 Patch Bypass)",
-   "severity": "HIGH",
-   "score": 7.2,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-2pj4-v76f-wjvx",
-   "kev": false,
-   "packages": [
-    {
-     "name": "baserproject/baser-core",
-     "range": "< 5.3.0",
-     "fixed": "5.3.0"
-    }
-   ],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "GHSA-r7h9-qx4h-77j5",
-   "ecosystem": "composer",
-   "cve": "CVE-2026-77378",
-   "summary": "Bolt ListFormatHelper SQL injection",
-   "severity": "MEDIUM",
-   "score": 6.5,
-   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:N/I:H/A:L",
-   "published": "2026-11-20",
-   "url": "https://github.com/advisories/GHSA-r7h9-qx4h-77j5",
-   "kev": false,
-   "packages": [
-    {
-     "name": "bolt/core",
-     "range": "< 6.1.4",
-     "fixed": "6.1.4"
     }
    ],
    "first_seen": "2026-11-20"

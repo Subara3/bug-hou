@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+<title>バグ報｜bun（npm）</title>
+<link href="https://subara3.github.io/bug-hou/"/>
+<link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/bun.xml"/>
+<id>https://subara3.github.io/bug-hou/feeds/pkg/npm/bun.xml</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<author><name>バグ報</name></author>
+<entry>
+<title>npm: Bun's bundled brotli decoder has an out-of-bounds write (CVE-2026-111497) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-663w-cv8g-jj2p"/>
+<id>urn:bug-hou:GHSA-663w-cv8g-jj2p</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;bun &amp;gt;= 1.0.21, &amp;lt; 1.4.4 → 1.4.4&lt;/p&gt;&lt;p&gt;GHSA-663w-cv8g-jj2p&lt;/p&gt;</content>
+</entry>
+</feed>

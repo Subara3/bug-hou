@@ -7,7 +7,7 @@
   {
    "id": "CVE-2026-159501",
    "published": "2026-12-29",
-   "modified": "2026-12-29",
+   "modified": "2026-12-30",
    "status": "Awaiting Analysis",
    "score": 6.3,
    "severity": "MEDIUM",
@@ -245,6 +245,46 @@
   }
  ],
  "ghsa": [
+  {
+   "id": "GHSA-p3g4-mcgr-866r",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-161190",
+   "summary": "python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
+   "severity": "HIGH",
+   "score": 8.8,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "published": "2026-12-29",
+   "url": "https://github.com/advisories/GHSA-p3g4-mcgr-866r",
+   "kev": false,
+   "packages": [
+    {
+     "name": "python-arango",
+     "range": ">= 7.6.1, <= 8.3.3",
+     "fixed": "8.3.4"
+    }
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "GHSA-6946-mq52-g438",
+   "ecosystem": "pip",
+   "cve": "CVE-2026-9147",
+   "summary": "Uproot: Code Injection via TStreamerInfo Metadata",
+   "severity": "HIGH",
+   "score": 8.5,
+   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+   "published": "2026-12-29",
+   "url": "https://github.com/advisories/GHSA-6946-mq52-g438",
+   "kev": false,
+   "packages": [
+    {
+     "name": "uproot",
+     "range": "<= 5.7.4",
+     "fixed": "5.7.5"
+    }
+   ],
+   "first_seen": "2026-12-30"
+  },
   {
    "id": "GHSA-x376-cmxx-85c7",
    "ecosystem": "pip",
@@ -2309,46 +2349,6 @@
     }
    ],
    "first_seen": "2026-12-22"
-  },
-  {
-   "id": "GHSA-c3cf-rq9c-2hg9",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-144963",
-   "summary": "Docutils has TeX injection in the LaTeX writer through image URIs",
-   "severity": "HIGH",
-   "score": 8.2,
-   "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-c3cf-rq9c-2hg9",
-   "kev": false,
-   "packages": [
-    {
-     "name": "docutils",
-     "range": "< 0.23.1",
-     "fixed": "0.23.1"
-    }
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "GHSA-p9g8-wvh4-2jmx",
-   "ecosystem": "pip",
-   "cve": "CVE-2026-74870",
-   "summary": "openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
-   "severity": "LOW",
-   "score": 2.4,
-   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
-   "published": "2026-12-03",
-   "url": "https://github.com/advisories/GHSA-p9g8-wvh4-2jmx",
-   "kev": false,
-   "packages": [
-    {
-     "name": "openssl-encrypt",
-     "range": "< 1.4.8",
-     "fixed": "1.4.8"
-    }
-   ],
-   "first_seen": "2026-12-04"
   }
  ],
  "eol": {

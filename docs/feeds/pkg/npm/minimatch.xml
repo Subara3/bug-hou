@@ -4,8 +4,15 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/pkg/npm/minimatch.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/pkg/npm/minimatch.xml</id>
-<updated>2026-12-05T00:00:00Z</updated>
+<updated>2026-12-30T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>npm: minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation (MEDIUM)</title>
+<link href="https://github.com/advisories/GHSA-p9q2-3w37-w9wr"/>
+<id>urn:bug-hou:GHSA-p9q2-3w37-w9wr</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<content type="html">&lt;p&gt;minimatch &amp;gt;= 11.0.0, &amp;lt; 11.0.25 → 11.0.25&lt;/p&gt;&lt;p&gt;CVE-2026-162207&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>npm: minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache (LOW)</title>
 <link href="https://github.com/advisories/GHSA-3924-r96c-gp9w"/>
