@@ -7,18 +7,18 @@
 <updated>2026-12-29T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (LOW)</title>
+<title>[様子見] npm: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (LOW)</title>
 <link href="https://github.com/advisories/GHSA-hjrx-998g-jwmr"/>
 <id>urn:bug-hou:GHSA-hjrx-998g-jwmr</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.1.1 → 8.1.1&lt;/p&gt;&lt;p&gt;CVE-2026-162095&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。tarの展開で区切りの解釈がGNU tarとずれる問題&lt;br&gt;→ tarを8.1.1以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.1.1 → 8.1.1&lt;/p&gt;&lt;p&gt;CVE-2026-162095&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (LOW)</title>
+<title>[様子見] npm: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (LOW)</title>
 <link href="https://github.com/advisories/GHSA-9pfw-68pj-348w"/>
 <id>urn:bug-hou:GHSA-9pfw-68pj-348w</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt;= 8.1.2 → 8.1.3&lt;/p&gt;&lt;p&gt;CVE-2026-162094&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。PAXの項目名の扱いがGNU tarとずれてファイル名が食い違う&lt;br&gt;→ tarを8.1.3以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt;= 8.1.2 → 8.1.3&lt;/p&gt;&lt;p&gt;CVE-2026-162094&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>npm: node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS (HIGH)</title>

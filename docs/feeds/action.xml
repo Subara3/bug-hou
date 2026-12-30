@@ -7,6 +7,13 @@
 <updated>2026-12-28T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
+<title>[要対応] Node.js: Validator has remote code execution in the checker service through request-supplied schemas (CRITICAL) ⚠KEV</title>
+<link href="https://github.com/advisories/GHSA-h42g-x9f9-rgvr"/>
+<id>urn:bug-hou:GHSA-h42g-x9f9-rgvr</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; KEV掲載。Validatorのチェッカーでリクエストのスキーマから任意コード実行&lt;br&gt;→ vnu-jarを26.12.22以降に更新。nu.validatorは修正版なし&lt;/p&gt;&lt;p&gt;nu.validator:validator &amp;lt;= 26.12.12, vnu-jar &amp;lt; 26.12.22 → 26.12.22&lt;/p&gt;&lt;p&gt;CVE-2026-161211&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>[要対応] PHP: TYPO3 CMS: Information Disclosure in Form Framework (MEDIUM) ⚠KEV</title>
 <link href="https://github.com/advisories/GHSA-98gj-8653-gqjx"/>
 <id>urn:bug-hou:GHSA-98gj-8653-gqjx</id>

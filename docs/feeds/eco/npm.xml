@@ -7,88 +7,88 @@
 <updated>2026-12-29T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Node.js: Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty (MEDIUM)</title>
+<title>[様子見] Node.js: Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-x728-49rf-gm68"/>
 <id>urn:bug-hou:GHSA-x728-49rf-gm68</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161316&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。node-forgeのAES-GCMが空のIVを受け付けてしまう&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161316&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV (MEDIUM)</title>
+<title>[様子見] Node.js: Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-mvv2-m5qf-cfcc"/>
 <id>urn:bug-hou:GHSA-mvv2-m5qf-cfcc</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;gt;= 0.9.1, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161315&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。node-forgeのTLSクライアントが短いTLS 1.1レコードで落ちる&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;gt;= 0.9.1, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161315&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate (HIGH)</title>
+<title>[要確認] Node.js: Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-m29p-c7xq-xwj3"/>
 <id>urn:bug-hou:GHSA-m29p-c7xq-xwj3</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt; 1.4.5 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161319&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。node-forgeで証明書チェーンを検証する場合に名前制約が効かない&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt; 1.4.5 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161319&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (LOW)</title>
+<title>[様子見] Node.js: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (LOW)</title>
 <link href="https://github.com/advisories/GHSA-hjrx-998g-jwmr"/>
 <id>urn:bug-hou:GHSA-hjrx-998g-jwmr</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt; 8.1.1 → 8.1.1&lt;/p&gt;&lt;p&gt;CVE-2026-162095&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。tarの展開で区切りの解釈がGNU tarとずれる問題&lt;br&gt;→ tarを8.1.1以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt; 8.1.1 → 8.1.1&lt;/p&gt;&lt;p&gt;CVE-2026-162095&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Cube: SQL Injection in database drivers via a specially crafted request (HIGH)</title>
+<title>[要確認] Node.js: Cube: SQL Injection in database drivers via a specially crafted request (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-hfjj-rfm5-6x53"/>
 <id>urn:bug-hou:GHSA-hfjj-rfm5-6x53</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@cubejs-backend/prestodb-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/prestodb-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/prestodb-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/trino-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/trino-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/trino-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/athena-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/athena-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/athena-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/pinot-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/pinot-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/pinot-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/dremio-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/dremio-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/dremio-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/jdbc-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/jdbc-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/jdbc-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/shared &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/shared &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/shared &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12&lt;/p&gt;&lt;p&gt;CVE-2026-161194&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。CubeのPresto・Trinoドライバを使う場合のみSQLインジェクション&lt;br&gt;→ ドライバを1.4.4 / 1.6.70 / 1.7.12以降に更新&lt;/p&gt;&lt;p&gt;@cubejs-backend/prestodb-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/prestodb-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/prestodb-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/trino-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/trino-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/trino-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/athena-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/athena-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/athena-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/pinot-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/pinot-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/pinot-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/dremio-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/dremio-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/dremio-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/jdbc-driver &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/jdbc-driver &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/jdbc-driver &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12, @cubejs-backend/shared &amp;lt; 1.4.4 → 1.4.4, @cubejs-backend/shared &amp;gt;= 1.5.0, &amp;lt; 1.6.70 → 1.6.70, @cubejs-backend/shared &amp;gt;= 1.7.0, &amp;lt; 1.7.12 → 1.7.12&lt;/p&gt;&lt;p&gt;CVE-2026-161194&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm (HIGH)</title>
+<title>[要確認] Node.js: ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-g8j9-wcpg-fwqf"/>
 <id>urn:bug-hou:GHSA-g8j9-wcpg-fwqf</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;rnrun &amp;lt; 0.4.0 → 0.4.0&lt;/p&gt;&lt;p&gt;CVE-2026-161965&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。rnrunで信頼できないnpmスクリプトが実行され、全インターフェースで待ち受ける&lt;br&gt;→ rnrunを0.4.0以降に更新&lt;/p&gt;&lt;p&gt;rnrun &amp;lt; 0.4.0 → 0.4.0&lt;/p&gt;&lt;p&gt;CVE-2026-161965&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Forge: X.509 name constraints bypass via directoryName string types (MEDIUM)</title>
+<title>[様子見] Node.js: Forge: X.509 name constraints bypass via directoryName string types (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-fx9c-v7fv-x2gr"/>
 <id>urn:bug-hou:GHSA-fx9c-v7fv-x2gr</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161317&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。node-forgeの証明書の名前制約をすり抜けられる&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161317&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Forge: Prototype pollution in forge.form.serialize() via form field names (MEDIUM)</title>
+<title>[様子見] Node.js: Forge: Prototype pollution in forge.form.serialize() via form field names (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-c2f4-jhh5-6jxf"/>
 <id>urn:bug-hou:GHSA-c2f4-jhh5-6jxf</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161312&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。forge.form.serialize()のフォーム項目名でプロトタイプ汚染&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161312&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (LOW)</title>
+<title>[様子見] Node.js: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (LOW)</title>
 <link href="https://github.com/advisories/GHSA-9pfw-68pj-348w"/>
 <id>urn:bug-hou:GHSA-9pfw-68pj-348w</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;tar &amp;lt;= 8.1.2 → 8.1.3&lt;/p&gt;&lt;p&gt;CVE-2026-162094&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。PAXの項目名の扱いがGNU tarとずれてファイル名が食い違う&lt;br&gt;→ tarを8.1.3以降に更新&lt;/p&gt;&lt;p&gt;tar &amp;lt;= 8.1.2 → 8.1.3&lt;/p&gt;&lt;p&gt;CVE-2026-162094&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Forge: TLS crash on resuming a session whose handshake did not complete (MEDIUM)</title>
+<title>[様子見] Node.js: Forge: TLS crash on resuming a session whose handshake did not complete (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-7748-3pxh-4r6r"/>
 <id>urn:bug-hou:GHSA-7748-3pxh-4r6r</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161314&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。node-forgeのTLSで途中のセッション再開時に落ちる&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161314&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain() (HIGH)</title>
+<title>[要確認] Node.js: Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain() (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-4f2g-8g52-xpr2"/>
 <id>urn:bug-hou:GHSA-4f2g-8g52-xpr2</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161320&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。node-forgeのverifyCertificateChain()でbasicConstraintsを回避できる&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161320&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Node.js: Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID (HIGH)</title>
+<title>[要確認] Node.js: Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-3749-gxg9-4qm7"/>
 <id>urn:bug-hou:GHSA-3749-gxg9-4qm7</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161318&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。node-forgeで証明書チェーンを検証する場合に名前制約をすり抜けられる&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161318&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Node.js: Forge: Certificates can be issued for a different name if a name has characters above 0xFF (MEDIUM)</title>
@@ -119,11 +119,11 @@
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。node-forgeの証明書チェーン確認で発行元の制限が効かない&lt;br&gt;→ node-forge 1.5.0に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt; 1.5.0 → 1.5.0&lt;/p&gt;&lt;p&gt;CVE-2026-159116&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>[要確認] Node.js: Validator has remote code execution in the checker service through request-supplied schemas (CRITICAL) ⚠KEV</title>
+<title>[要対応] Node.js: Validator has remote code execution in the checker service through request-supplied schemas (CRITICAL) ⚠KEV</title>
 <link href="https://github.com/advisories/GHSA-h42g-x9f9-rgvr"/>
 <id>urn:bug-hou:GHSA-h42g-x9f9-rgvr</id>
 <updated>2026-12-28T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; CRITICAL。Validatorのcheckerサービスを動かしている場合に外からコード実行&lt;br&gt;→ vnu-jarを26.12.22に更新。nu.validator:validatorは修正版なし&lt;/p&gt;&lt;p&gt;nu.validator:validator &amp;lt;= 26.12.12, vnu-jar &amp;lt; 26.12.22 → 26.12.22&lt;/p&gt;&lt;p&gt;CVE-2026-161211&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要対応&lt;/b&gt; KEV掲載。Validatorのチェッカーでリクエストのスキーマから任意コード実行&lt;br&gt;→ vnu-jarを26.12.22以降に更新。nu.validatorは修正版なし&lt;/p&gt;&lt;p&gt;nu.validator:validator &amp;lt;= 26.12.12, vnu-jar &amp;lt; 26.12.22 → 26.12.22&lt;/p&gt;&lt;p&gt;CVE-2026-161211&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Node.js: Forge: X.509 name constraints bypass via multi-valued RDNs in directory names (LOW)</title>

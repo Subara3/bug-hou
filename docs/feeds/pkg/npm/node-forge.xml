@@ -7,60 +7,60 @@
 <updated>2026-12-29T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty (MEDIUM)</title>
+<title>[様子見] npm: Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-x728-49rf-gm68"/>
 <id>urn:bug-hou:GHSA-x728-49rf-gm68</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161316&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。node-forgeのAES-GCMが空のIVを受け付けてしまう&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161316&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV (MEDIUM)</title>
+<title>[様子見] npm: Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-mvv2-m5qf-cfcc"/>
 <id>urn:bug-hou:GHSA-mvv2-m5qf-cfcc</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;gt;= 0.9.1, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161315&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。node-forgeのTLSクライアントが短いTLS 1.1レコードで落ちる&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;gt;= 0.9.1, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161315&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate (HIGH)</title>
+<title>[要確認] npm: Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-m29p-c7xq-xwj3"/>
 <id>urn:bug-hou:GHSA-m29p-c7xq-xwj3</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt; 1.4.5 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161319&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。node-forgeで証明書チェーンを検証する場合に名前制約が効かない&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt; 1.4.5 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161319&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Forge: X.509 name constraints bypass via directoryName string types (MEDIUM)</title>
+<title>[様子見] npm: Forge: X.509 name constraints bypass via directoryName string types (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-fx9c-v7fv-x2gr"/>
 <id>urn:bug-hou:GHSA-fx9c-v7fv-x2gr</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161317&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。node-forgeの証明書の名前制約をすり抜けられる&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161317&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Forge: Prototype pollution in forge.form.serialize() via form field names (MEDIUM)</title>
+<title>[様子見] npm: Forge: Prototype pollution in forge.form.serialize() via form field names (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-c2f4-jhh5-6jxf"/>
 <id>urn:bug-hou:GHSA-c2f4-jhh5-6jxf</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161312&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。forge.form.serialize()のフォーム項目名でプロトタイプ汚染&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161312&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Forge: TLS crash on resuming a session whose handshake did not complete (MEDIUM)</title>
+<title>[様子見] npm: Forge: TLS crash on resuming a session whose handshake did not complete (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-7748-3pxh-4r6r"/>
 <id>urn:bug-hou:GHSA-7748-3pxh-4r6r</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161314&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。node-forgeのTLSで途中のセッション再開時に落ちる&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161314&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain() (HIGH)</title>
+<title>[要確認] npm: Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain() (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-4f2g-8g52-xpr2"/>
 <id>urn:bug-hou:GHSA-4f2g-8g52-xpr2</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161320&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。node-forgeのverifyCertificateChain()でbasicConstraintsを回避できる&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161320&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID (HIGH)</title>
+<title>[要確認] npm: Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-3749-gxg9-4qm7"/>
 <id>urn:bug-hou:GHSA-3749-gxg9-4qm7</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161318&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。node-forgeで証明書チェーンを検証する場合に名前制約をすり抜けられる&lt;br&gt;→ node-forgeを1.4.5以降に更新&lt;/p&gt;&lt;p&gt;node-forge &amp;gt;= 1.4.3, &amp;lt;= 1.4.4 → 1.4.5&lt;/p&gt;&lt;p&gt;CVE-2026-161318&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] npm: Forge: Certificates can be issued for a different name if a name has characters above 0xFF (MEDIUM)</title>

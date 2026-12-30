@@ -7,10 +7,10 @@
 <updated>2026-12-29T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm (HIGH)</title>
+<title>[要確認] npm: ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-g8j9-wcpg-fwqf"/>
 <id>urn:bug-hou:GHSA-g8j9-wcpg-fwqf</id>
 <updated>2026-12-29T00:00:00Z</updated>
-<content type="html">&lt;p&gt;rnrun &amp;lt; 0.4.0 → 0.4.0&lt;/p&gt;&lt;p&gt;CVE-2026-161965&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; HIGH。rnrunで信頼できないnpmスクリプトが実行され、全インターフェースで待ち受ける&lt;br&gt;→ rnrunを0.4.0以降に更新&lt;/p&gt;&lt;p&gt;rnrun &amp;lt; 0.4.0 → 0.4.0&lt;/p&gt;&lt;p&gt;CVE-2026-161965&lt;/p&gt;</content>
 </entry>
 </feed>
