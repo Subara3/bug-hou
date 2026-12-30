@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T06:47:05Z",
+ "updated_at": "2026-12-30T00:46:52Z",
  "items": {
   "CVE-2024-8928": {
    "level": "action",
@@ -654,6 +654,13 @@
    "kev": false,
    "at": "2026-11-20"
   },
+  "CVE-2026-159501": {
+   "level": "watch",
+   "reason": "MEDIUM。asyncioのstart_tls()でTLS前の平文がTLS後のデータとして読まれる",
+   "todo": "",
+   "kev": false,
+   "at": "2026-12-30"
+  },
   "CVE-2026-16052": {
    "level": "watch",
    "reason": "LOW。http.cookies.Morselで属性値のセミコロンがそのまま出力される",
@@ -661,26 +668,12 @@
    "kev": false,
    "at": "2026-11-13"
   },
-  "CVE-2026-19445": {
-   "level": "check",
-   "reason": "sni_callbackでSSLContextを差し替えるTLSサーバーのみ影響",
-   "todo": "sni_callbackを持つSSLContextの参照を保持",
-   "kev": false,
-   "at": "2026-11-02"
-  },
   "CVE-2026-19552": {
    "level": "check",
    "reason": "未採点だが、ssl.get_server_certificate()でca_certs指定時に証明書の相手を確かめない",
    "todo": "この関数で相手を確かめているか確認",
    "kev": false,
    "at": "2026-11-10"
-  },
-  "CVE-2026-19553": {
-   "level": "check",
-   "reason": "wrap_bio()でserver_hostname未指定時にホスト名検証が飛ばされる",
-   "todo": "wrap_bio()にserver_hostnameを渡しているか確認",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "CVE-2026-42356": {
    "level": "watch",
@@ -985,13 +978,6 @@
    "kev": false,
    "at": "2026-12-10"
   },
-  "GHSA-2xp8-p559-r942": {
-   "level": "watch",
-   "reason": "css-whatで深い入れ子のセレクタが解析時にスタックを溢れさせるMEDIUM",
-   "todo": "css-what 8.1.0に更新",
-   "kev": false,
-   "at": "2026-12-10"
-  },
   "GHSA-32cf-mp5x-gv7j": {
    "level": "check",
    "reason": "advancedworkflowの通知メールテンプレートでコード実行できるHIGH",
@@ -999,19 +985,19 @@
    "kev": false,
    "at": "2026-12-04"
   },
-  "GHSA-33x2-jv8j-4cxv": {
-   "level": "check",
-   "reason": "DNSリバインディングでrunCommand APIからコマンド実行できるHIGH",
-   "todo": "kanban を 0.1.66 以降に更新",
-   "kev": false,
-   "at": "2026-12-11"
-  },
   "GHSA-3422-566c-6jgv": {
    "level": "check",
    "reason": "d9でログインなしにdeepパラメータからサービスを止め続けられる。HIGH",
    "todo": "d9を使っていれば@wbce-d9/api 12.9.1以降に更新",
    "kev": false,
    "at": "2026-12-12"
+  },
+  "GHSA-3749-gxg9-4qm7": {
+   "level": "check",
+   "reason": "HIGH。node-forgeで証明書チェーンを検証する場合に名前制約をすり抜けられる",
+   "todo": "node-forgeを1.4.5以降に更新",
+   "kev": false,
+   "at": "2026-12-30"
   },
   "GHSA-386w-3w6q-9c53": {
    "level": "watch",
@@ -1026,13 +1012,6 @@
    "todo": "AbstractIntegratedModule 0.8.2 に更新",
    "kev": false,
    "at": "2026-12-23"
-  },
-  "GHSA-3hmc-phch-vq53": {
-   "level": "check",
-   "reason": "d9(Directus)でログインなしにGraphQLの別名でサービス停止にできるHIGH",
-   "todo": "@wbce-d9/api 12.7.3 / directus9 12.0.25に更新",
-   "kev": false,
-   "at": "2026-12-10"
   },
   "GHSA-3jf7-33vc-hgf4": {
    "level": "check",
@@ -1104,6 +1083,13 @@
    "kev": false,
    "at": "2026-12-29"
   },
+  "GHSA-4f2g-8g52-xpr2": {
+   "level": "check",
+   "reason": "HIGH。node-forgeのverifyCertificateChain()でbasicConstraintsを回避できる",
+   "todo": "node-forgeを1.4.5以降に更新",
+   "kev": false,
+   "at": "2026-12-30"
+  },
   "GHSA-4j9p-q6f9-vmwg": {
    "level": "watch",
    "reason": "LOWのXSS。Vaadin IconでsrcからSVGを読む場合",
@@ -1138,20 +1124,6 @@
    "todo": "openclaw 2026.7.1 に更新",
    "kev": false,
    "at": "2026-12-23"
-  },
-  "GHSA-4x64-245j-54h4": {
-   "level": "watch",
-   "reason": "css-whatがセレクタ内の区切り文字をそのまま通すMEDIUM",
-   "todo": "css-what 8.1.0に更新",
-   "kev": false,
-   "at": "2026-12-10"
-  },
-  "GHSA-5554-xpxf-j3jr": {
-   "level": "watch",
-   "reason": "MongooseのsanitizeProjectionが式を消さず別キーで値を読めるMEDIUM",
-   "todo": "mongoose 9.12.2 / 8.24.10 / 7.8.14に更新。6系は修正版なし",
-   "kev": false,
-   "at": "2026-12-10"
   },
   "GHSA-559m-v249-7qw2": {
    "level": "watch",
@@ -1428,6 +1400,13 @@
    "kev": false,
    "at": "2026-11-26"
   },
+  "GHSA-7748-3pxh-4r6r": {
+   "level": "watch",
+   "reason": "MEDIUM。node-forgeのTLSで途中のセッション再開時に落ちる",
+   "todo": "node-forgeを1.4.5以降に更新",
+   "kev": false,
+   "at": "2026-12-30"
+  },
   "GHSA-79vf-xh44-8cpm": {
    "level": "check",
    "reason": "django CMSでスタッフが制限付きプラグインの内容を見られる",
@@ -1448,13 +1427,6 @@
    "todo": "5.0.12 / 5.1.3 以降に更新",
    "kev": false,
    "at": "2026-12-09"
-  },
-  "GHSA-7h2h-f5h3-mjg5": {
-   "level": "check",
-   "reason": "利用者の少ない@enclave-vm/coreのサンドボックス脱出CRITICAL",
-   "todo": "@enclave-vm/core 2.19.0に更新",
-   "kev": false,
-   "at": "2026-12-10"
   },
   "GHSA-7mx6-8qvh-pvc4": {
    "level": "watch",
@@ -1497,13 +1469,6 @@
    "todo": "holocron-sync を 1.4.1 以降に更新",
    "kev": false,
    "at": "2026-12-11"
-  },
-  "GHSA-85hq-9rm8-3w8q": {
-   "level": "watch",
-   "reason": "protobufjsで壊れた入力が境界を越えて読まれるLOW",
-   "todo": "protobufjs 8.8.0 / 7.6.6に更新",
-   "kev": false,
-   "at": "2026-12-10"
   },
   "GHSA-8882-8vh7-g5jc": {
    "level": "watch",
@@ -1689,13 +1654,6 @@
    "kev": false,
    "at": "2026-12-08"
   },
-  "GHSA-9j36-46c5-8qff": {
-   "level": "watch",
-   "reason": "css-whatで深い入れ子のセレクタを文字列化するとスタックが溢れるMEDIUM",
-   "todo": "css-what 8.1.0に更新",
-   "kev": false,
-   "at": "2026-12-10"
-  },
   "GHSA-9mw5-7p28-rvv4": {
    "level": "watch",
    "reason": "Convex CLIのローカル環境のバージョン確認不備。MEDIUM",
@@ -1709,6 +1667,13 @@
    "todo": "mantisbt 2.29.0に更新",
    "kev": false,
    "at": "2026-12-29"
+  },
+  "GHSA-9pfw-68pj-348w": {
+   "level": "watch",
+   "reason": "LOW。PAXの項目名の扱いがGNU tarとずれてファイル名が食い違う",
+   "todo": "tarを8.1.3以降に更新",
+   "kev": false,
+   "at": "2026-12-30"
   },
   "GHSA-9q2g-22gh-hmgg": {
    "level": "check",
@@ -1745,6 +1710,13 @@
    "kev": false,
    "at": "2026-12-04"
   },
+  "GHSA-c2f4-jhh5-6jxf": {
+   "level": "watch",
+   "reason": "MEDIUM。forge.form.serialize()のフォーム項目名でプロトタイプ汚染",
+   "todo": "node-forgeを1.4.5以降に更新",
+   "kev": false,
+   "at": "2026-12-30"
+  },
   "GHSA-c3cf-rq9c-2hg9": {
    "level": "check",
    "reason": "HIGH。LaTeX出力を使う場合のみ画像URIでTeXを差し込める",
@@ -1758,13 +1730,6 @@
    "todo": "morganを0.15.0に更新",
    "kev": false,
    "at": "2026-12-08"
-  },
-  "GHSA-c5cf-gf4q-92vj": {
-   "level": "watch",
-   "reason": "MEDIUM。OIDC利用時にALLOWED_HOSTSを回避されトークンが漏れる",
-   "todo": "mongodb(npm) を 7.9.0 以降に更新",
-   "kev": false,
-   "at": "2026-12-11"
   },
   "GHSA-c76g-9c4c-gxrw": {
    "level": "watch",
@@ -2020,6 +1985,13 @@
    "kev": false,
    "at": "2026-12-05"
   },
+  "GHSA-fx9c-v7fv-x2gr": {
+   "level": "watch",
+   "reason": "MEDIUM。node-forgeの証明書の名前制約をすり抜けられる",
+   "todo": "node-forgeを1.4.5以降に更新",
+   "kev": false,
+   "at": "2026-12-30"
+  },
   "GHSA-g52p-phr3-hvx9": {
    "level": "watch",
    "reason": "MEDIUM。ページ追加の権限チェックをすり抜けられる",
@@ -2033,6 +2005,13 @@
    "todo": "convex-helpersを使っていれば0.1.127以降に更新",
    "kev": false,
    "at": "2026-12-12"
+  },
+  "GHSA-g8j9-wcpg-fwqf": {
+   "level": "check",
+   "reason": "HIGH。rnrunで信頼できないnpmスクリプトが実行され、全インターフェースで待ち受ける",
+   "todo": "rnrunを0.4.0以降に更新",
+   "kev": false,
+   "at": "2026-12-30"
   },
   "GHSA-g9x9-q7qj-6mv5": {
    "level": "check",
@@ -2112,11 +2091,21 @@
    "at": "2026-12-02"
   },
   "GHSA-h42g-x9f9-rgvr": {
-   "level": "check",
-   "reason": "CRITICAL。Validatorのcheckerサービスを動かしている場合に外からコード実行",
-   "todo": "vnu-jarを26.12.22に更新。nu.validator:validatorは修正版なし",
-   "kev": false,
-   "at": "2026-12-29"
+   "level": "action",
+   "reason": "KEV掲載。Validatorのチェッカーでリクエストのスキーマから任意コード実行",
+   "todo": "vnu-jarを26.12.22以降に更新。nu.validatorは修正版なし",
+   "kev": true,
+   "at": "2026-12-30",
+   "urgency": "now",
+   "comment": "チェッカーを外に公開しているなら、更新できるまで止めたほうがいい",
+   "hist": [
+    {
+     "at": "2026-12-30",
+     "from": "check",
+     "to": "action",
+     "kev": true
+    }
+   ]
   },
   "GHSA-h4mc-mqxc-5vrm": {
    "level": "watch",
@@ -2153,12 +2142,26 @@
    "kev": false,
    "at": "2026-12-11"
   },
+  "GHSA-hfjj-rfm5-6x53": {
+   "level": "check",
+   "reason": "HIGH。CubeのPresto・Trinoドライバを使う場合のみSQLインジェクション",
+   "todo": "ドライバを1.4.4 / 1.6.70 / 1.7.12以降に更新",
+   "kev": false,
+   "at": "2026-12-30"
+  },
   "GHSA-hh7f-fmp2-c679": {
    "level": "watch",
    "reason": "MEDIUM。Potatoのプロキシ機能のSSRF対策をすり抜けられる",
    "todo": "potato-annotation 2.14.1に更新",
    "kev": false,
    "at": "2026-12-05"
+  },
+  "GHSA-hjrx-998g-jwmr": {
+   "level": "watch",
+   "reason": "LOW。tarの展開で区切りの解釈がGNU tarとずれる問題",
+   "todo": "tarを8.1.1以降に更新",
+   "kev": false,
+   "at": "2026-12-30"
   },
   "GHSA-hjx8-83j4-9x3q": {
    "level": "watch",
@@ -2224,13 +2227,6 @@
    "todo": "12.73.0 / 13.43.0 以降に更新",
    "kev": false,
    "at": "2026-12-04"
-  },
-  "GHSA-j3v4-xfqw-7r96": {
-   "level": "check",
-   "reason": "@enclave-vm/coreでNode.js 24上で繰り返し実行するとホストが落ちるHIGH",
-   "todo": "@enclave-vm/core 2.19.0に更新",
-   "kev": false,
-   "at": "2026-12-10"
   },
   "GHSA-j44m-77cc-p3cc": {
    "level": "check",
@@ -2334,6 +2330,13 @@
    "kev": false,
    "at": "2026-12-05"
   },
+  "GHSA-m29p-c7xq-xwj3": {
+   "level": "check",
+   "reason": "HIGH。node-forgeで証明書チェーンを検証する場合に名前制約が効かない",
+   "todo": "node-forgeを1.4.5以降に更新",
+   "kev": false,
+   "at": "2026-12-30"
+  },
   "GHSA-m4jg-6w3q-gm86": {
    "level": "watch",
    "reason": "network-aiのApprovalInboxで認証設定があっても内容が読める。MEDIUM",
@@ -2396,6 +2399,13 @@
    "todo": "contao/core-bundle 5.3.56 / 5.7.19 / 6.0.9 に更新",
    "kev": false,
    "at": "2026-12-23"
+  },
+  "GHSA-mvv2-m5qf-cfcc": {
+   "level": "watch",
+   "reason": "MEDIUM。node-forgeのTLSクライアントが短いTLS 1.1レコードで落ちる",
+   "todo": "node-forgeを1.4.5以降に更新",
+   "kev": false,
+   "at": "2026-12-30"
   },
   "GHSA-p4f5-76q4-ffq7": {
    "level": "action",
@@ -2699,13 +2709,6 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-v773-3wx6-qc35": {
-   "level": "watch",
-   "reason": "protobufjsで大きすぎる整数の入力によりサービス停止になるMEDIUM",
-   "todo": "protobufjs 8.8.0に更新",
-   "kev": false,
-   "at": "2026-12-10"
-  },
   "GHSA-v7c9-gjc9-fv7g": {
    "level": "check",
    "reason": "TastyIgniterの決済拡張で偽のWebhookにより未払い注文が通る。利用者の少ないパッケージのHIGH",
@@ -2754,13 +2757,6 @@
    "todo": "使っていれば0.8.4に更新",
    "kev": false,
    "at": "2026-12-12"
-  },
-  "GHSA-vr58-973w-rrxh": {
-   "level": "watch",
-   "reason": "protobufjsのAny.fromObjectで再帰が止まらないMEDIUM",
-   "todo": "protobufjs 8.8.0 / 7.6.6に更新",
-   "kev": false,
-   "at": "2026-12-10"
   },
   "GHSA-vwcw-r26r-22cc": {
    "level": "check",
@@ -2924,6 +2920,13 @@
    "todo": "d9を使っていれば@wbce-d9/api 12.9.1以降に更新",
    "kev": false,
    "at": "2026-12-12"
+  },
+  "GHSA-x728-49rf-gm68": {
+   "level": "watch",
+   "reason": "MEDIUM。node-forgeのAES-GCMが空のIVを受け付けてしまう",
+   "todo": "node-forgeを1.4.5以降に更新",
+   "kev": false,
+   "at": "2026-12-30"
   },
   "GHSA-x786-6gw9-p85p": {
    "level": "action",
