@@ -7,10 +7,10 @@
 <updated>2026-12-30T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: code-server has unauthenticated remote code execution through the bundled Node.js Brotli decoder (CVE-2026-111497) (HIGH)</title>
+<title>[要確認] npm: code-server has unauthenticated remote code execution through the bundled Node.js Brotli decoder (CVE-2026-111497) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-gcvg-jpfh-4xm8"/>
 <id>urn:bug-hou:GHSA-gcvg-jpfh-4xm8</id>
 <updated>2026-12-30T00:00:00Z</updated>
-<content type="html">&lt;p&gt;code-server &amp;lt;= 4.141.0 → 4.141.1&lt;/p&gt;&lt;p&gt;GHSA-gcvg-jpfh-4xm8&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; code-serverで認証なしのリモートコード実行。HIGH&lt;br&gt;→ 4.141.1に更新&lt;/p&gt;&lt;p&gt;code-server &amp;lt;= 4.141.0 → 4.141.1&lt;/p&gt;&lt;p&gt;GHSA-gcvg-jpfh-4xm8&lt;/p&gt;</content>
 </entry>
 </feed>

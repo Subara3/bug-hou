@@ -7,10 +7,10 @@
 <updated>2026-12-30T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: @coder/xum and mux have nauthenticated request bodies and server responses reach the Node.js Brotli decoder (CVE-2026-111497) (HIGH)</title>
+<title>[要確認] npm: @coder/xum and mux have nauthenticated request bodies and server responses reach the Node.js Brotli decoder (CVE-2026-111497) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-jc59-wq3q-r794"/>
 <id>urn:bug-hou:GHSA-jc59-wq3q-r794</id>
 <updated>2026-12-30T00:00:00Z</updated>
-<content type="html">&lt;p&gt;@coder/xum &amp;lt;= 0.31.0 → 0.31.1, mux &amp;lt;= 0.31.0 → 0.31.1&lt;/p&gt;&lt;p&gt;GHSA-jc59-wq3q-r794&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; @coder/xum・muxで認証なしの要求がBrotli復号の不具合に届く。HIGH&lt;br&gt;→ 0.31.1に更新&lt;/p&gt;&lt;p&gt;@coder/xum &amp;lt;= 0.31.0 → 0.31.1, mux &amp;lt;= 0.31.0 → 0.31.1&lt;/p&gt;&lt;p&gt;GHSA-jc59-wq3q-r794&lt;/p&gt;</content>
 </entry>
 </feed>

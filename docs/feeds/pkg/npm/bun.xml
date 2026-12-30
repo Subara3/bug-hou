@@ -7,10 +7,10 @@
 <updated>2026-12-30T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Bun's bundled brotli decoder has an out-of-bounds write (CVE-2026-111497) (HIGH)</title>
+<title>[要確認] npm: Bun's bundled brotli decoder has an out-of-bounds write (CVE-2026-111497) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-663w-cv8g-jj2p"/>
 <id>urn:bug-hou:GHSA-663w-cv8g-jj2p</id>
 <updated>2026-12-30T00:00:00Z</updated>
-<content type="html">&lt;p&gt;bun &amp;gt;= 1.0.21, &amp;lt; 1.4.4 → 1.4.4&lt;/p&gt;&lt;p&gt;GHSA-663w-cv8g-jj2p&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Bun同梱のBrotli復号に範囲外書き込み。HIGH&lt;br&gt;→ 1.4.4に更新&lt;/p&gt;&lt;p&gt;bun &amp;gt;= 1.0.21, &amp;lt; 1.4.4 → 1.4.4&lt;/p&gt;&lt;p&gt;GHSA-663w-cv8g-jj2p&lt;/p&gt;</content>
 </entry>
 </feed>

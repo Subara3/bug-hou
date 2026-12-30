@@ -7,18 +7,18 @@
 <updated>2026-12-30T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>Python: python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()` (HIGH)</title>
+<title>[要確認] Python: python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()` (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-p3g4-mcgr-866r"/>
 <id>urn:bug-hou:GHSA-p3g4-mcgr-866r</id>
 <updated>2026-12-30T00:00:00Z</updated>
-<content type="html">&lt;p&gt;python-arango &amp;gt;= 7.6.1, &amp;lt;= 8.3.3 → 8.3.4&lt;/p&gt;&lt;p&gt;CVE-2026-161190&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; python-arangoのフィルター項目名経由のAQLインジェクション。HIGHで攻撃コードあり&lt;br&gt;→ 8.3.4に更新&lt;/p&gt;&lt;p&gt;python-arango &amp;gt;= 7.6.1, &amp;lt;= 8.3.3 → 8.3.4&lt;/p&gt;&lt;p&gt;CVE-2026-161190&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Python: Uproot: Code Injection via TStreamerInfo Metadata (HIGH)</title>
+<title>[要確認] Python: Uproot: Code Injection via TStreamerInfo Metadata (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-6946-mq52-g438"/>
 <id>urn:bug-hou:GHSA-6946-mq52-g438</id>
 <updated>2026-12-30T00:00:00Z</updated>
-<content type="html">&lt;p&gt;uproot &amp;lt;= 5.7.4 → 5.7.5&lt;/p&gt;&lt;p&gt;CVE-2026-9147&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; UprootのTStreamerInfoメタデータ経由のコード注入。HIGH&lt;br&gt;→ 5.7.5に更新&lt;/p&gt;&lt;p&gt;uproot &amp;lt;= 5.7.4 → 5.7.5&lt;/p&gt;&lt;p&gt;CVE-2026-9147&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Python: CVE-2026-159501 6.3 MEDIUM</title>
