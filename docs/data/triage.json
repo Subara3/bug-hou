@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T00:46:47Z",
+ "updated_at": "2026-12-31T06:46:58Z",
  "items": {
   "CVE-2024-8928": {
    "level": "action",
@@ -773,6 +773,13 @@
    "kev": false,
    "at": "2026-11-21"
   },
+  "GHSA-25qv-j4h4-x525": {
+   "level": "check",
+   "reason": "wsのHIGHのDoS。フレームの解析で処理が止まる",
+   "todo": "ws 8.23.4 / 7.5.16 / 6.2.9 / 5.2.10 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
+  },
   "GHSA-26xg-pprf-xrpv": {
    "level": "check",
    "reason": "zeepのHIGH。WS-Securityの署名確認をすり抜けられる",
@@ -822,6 +829,13 @@
    "kev": false,
    "at": "2026-12-30"
   },
+  "GHSA-2mvf-44v5-7m6v": {
+   "level": "watch",
+   "reason": "LOW。defaults() を使うとキャッシュで設定が混ざる",
+   "todo": "minimatch 11.0.11 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
+  },
   "GHSA-2rgv-xv42-4wpf": {
    "level": "watch",
    "reason": "MEDIUM。重複した勧告。再帰するdefault処理で解放もれ",
@@ -835,6 +849,13 @@
    "todo": "nesbot/carbon 3.15.2に更新",
    "kev": false,
    "at": "2026-12-10"
+  },
+  "GHSA-2xrw-5p2q-h55j": {
+   "level": "check",
+   "reason": "js-yamlのHIGH。資源を使い切らせられる",
+   "todo": "js-yaml 4.3.3 / 3.15.3 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
   },
   "GHSA-32cf-mp5x-gv7j": {
    "level": "check",
@@ -899,13 +920,6 @@
    "kev": false,
    "at": "2026-12-29"
   },
-  "GHSA-42h4-gpjh-8xhf": {
-   "level": "check",
-   "reason": "domutilsのHIGH。大きい文書でremoveSubsets()がCPUを食う",
-   "todo": "domutils 4.1.0 に更新",
-   "kev": false,
-   "at": "2026-12-23"
-  },
   "GHSA-46f8-hgf3-9p6m": {
    "level": "check",
    "reason": "TastyIgniterのパスワード再設定コードの比較で時間差から推測されるHIGH",
@@ -919,6 +933,13 @@
    "todo": "使っていれば1.3.3 / 2.1.2に更新",
    "kev": false,
    "at": "2026-11-25"
+  },
+  "GHSA-49wm-jrhm-7jr8": {
+   "level": "watch",
+   "reason": "LOW。minimatchのキャッシュで別の設定が混ざる",
+   "todo": "minimatch 11.0.12 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
   },
   "GHSA-4f24-j528-49r3": {
    "level": "watch",
@@ -1046,13 +1067,6 @@
    "kev": false,
    "at": "2026-12-23"
   },
-  "GHSA-5pwf-qwq7-cwxj": {
-   "level": "watch",
-   "reason": "MEDIUM。domutilsのfindOne()などが深い入れ子で落ちる",
-   "todo": "domutils 4.1.0 に更新",
-   "kev": false,
-   "at": "2026-12-23"
-  },
   "GHSA-5qxg-3g64-7g62": {
    "level": "watch",
    "reason": "LOW。filelockのロック処理の問題で、影響は限られる",
@@ -1123,24 +1137,10 @@
    "kev": false,
    "at": "2026-11-21"
   },
-  "GHSA-6746-99mh-37fc": {
-   "level": "check",
-   "reason": "axiosのHIGH。プロトタイプ汚染で例外が起きて落ちる",
-   "todo": "axios 1.21.0 に更新",
-   "kev": false,
-   "at": "2026-12-23"
-  },
   "GHSA-67qx-9g9r-35qr": {
    "level": "check",
    "reason": "domutilsのHIGH。入れ子のフィードで負荷が膨らむ",
    "todo": "domutils 4.1.0 に更新",
-   "kev": false,
-   "at": "2026-12-23"
-  },
-  "GHSA-67xj-gfww-g738": {
-   "level": "watch",
-   "reason": "MEDIUM。postcss-selector-parserでCPUを食いつぶせる",
-   "todo": "postcss-selector-parser 6.1.6 / 7.1.8 に更新",
    "kev": false,
    "at": "2026-12-23"
   },
@@ -1157,6 +1157,13 @@
    "todo": "5.7.5に更新",
    "kev": false,
    "at": "2026-12-30"
+  },
+  "GHSA-69rp-mmxg-f33g": {
+   "level": "watch",
+   "reason": "MEDIUM。minimatchのキャッシュでメモリを使いすぎる",
+   "todo": "minimatch 11.0.23 / nonrecursive-glob-match 1.1.11 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
   },
   "GHSA-69rv-9gxw-r2jh": {
    "level": "watch",
@@ -1346,6 +1353,13 @@
    "todo": "8.0.5に更新",
    "kev": false,
    "at": "2026-12-30"
+  },
+  "GHSA-8862-65x6-997w": {
+   "level": "check",
+   "reason": "wsのHIGHのDoS。上限超えのあとも展開が止まらない",
+   "todo": "ws 8.23.4 / 7.5.16 / 6.2.9 / 5.2.10 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
   },
   "GHSA-88pj-cgpg-492r": {
    "level": "check",
@@ -1580,6 +1594,13 @@
    "kev": false,
    "at": "2026-12-30"
   },
+  "GHSA-c2rc-mfgr-7g6v": {
+   "level": "watch",
+   "reason": "MEDIUM。rootにバックスラッシュがあるときだけ無視設定が効かない",
+   "todo": "glob 15.0.3 / 14.0.9 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
+  },
   "GHSA-c57w-9q2x-54pc": {
    "level": "check",
    "reason": "Morganでパッケージ索引のファイル名やURLによるパストラバーサル",
@@ -1694,6 +1715,13 @@
    "kev": false,
    "at": "2026-12-01"
   },
+  "GHSA-cpqq-22v3-2wfm": {
+   "level": "check",
+   "reason": "利用者の少ないSGLangのCRITICAL。ログインなしでモデルを抜かれ改ざんされる",
+   "todo": "sglang 1.0.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
+  },
   "GHSA-cq3g-fj94-c8p3": {
    "level": "watch",
    "reason": "Laravelで空の配列キーにより入力チェックをすり抜ける。MEDIUM",
@@ -1750,26 +1778,12 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-f3h5-h6ch-chp2": {
-   "level": "check",
-   "reason": "keyguard-expressのHIGH。管理トークンで別組織のデータに触れる",
-   "todo": "keyguard-express 0.4.0 に更新",
-   "kev": false,
-   "at": "2026-12-23"
-  },
   "GHSA-f3ph-5p6j-34xr": {
    "level": "watch",
    "reason": "MEDIUM。入れ子のsometimesルールが飛ばされることがある",
    "todo": "12.72.0 / 13.43.0 以降に更新",
    "kev": false,
    "at": "2026-12-04"
-  },
-  "GHSA-f3vc-4w2g-4762": {
-   "level": "watch",
-   "reason": "MEDIUM。domutilsのテキスト取り出しで深い入れ子だと落ちる",
-   "todo": "domutils 4.1.0 に更新",
-   "kev": false,
-   "at": "2026-12-23"
   },
   "GHSA-f5mx-f697-fcp9": {
    "level": "check",
@@ -1791,13 +1805,6 @@
    "todo": "filelock 4.3.0に更新",
    "kev": false,
    "at": "2026-12-05"
-  },
-  "GHSA-fchq-xxfc-3c5m": {
-   "level": "watch",
-   "reason": "LOW。HonoのLambdaアダプタでALB越しにパスを取り違える",
-   "todo": "hono 4.13.26 / @hono/aws-lambda・lambda-edge 1.0.3",
-   "kev": false,
-   "at": "2026-12-23"
   },
   "GHSA-fcw5-h6vw-hqqh": {
    "level": "watch",
@@ -2089,6 +2096,13 @@
    "kev": false,
    "at": "2026-12-04"
   },
+  "GHSA-hp5p-9wvv-f553": {
+   "level": "watch",
+   "reason": "MEDIUM。rootに波かっこがありwindowsPathsNoEscape設定時のみ",
+   "todo": "glob 15.0.1 / 14.0.8 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
+  },
   "GHSA-hq9r-72jq-2pxp": {
    "level": "watch",
    "reason": "MEDIUM。利用者が指定したテンプレートのパスから任意のファイルが読まれるおそれ",
@@ -2159,28 +2173,12 @@
    "kev": false,
    "at": "2026-12-30"
   },
-  "GHSA-jcf5-mpj4-xfg8": {
-   "level": "watch",
-   "reason": "MEDIUM。filelockのロック処理の問題で、影響は限られる",
-   "todo": "filelock 4.3.0に更新",
-   "kev": false,
-   "at": "2026-12-05"
-  },
   "GHSA-jcqr-c9r9-vgjh": {
    "level": "watch",
    "reason": "LOW。filelockのロック処理の問題で、影響は限られる",
    "todo": "filelock 4.3.0に更新",
    "kev": false,
    "at": "2026-12-05"
-  },
-  "GHSA-jg5c-8mvg-5wph": {
-   "level": "action",
-   "reason": "pnpm v12のCRITICAL。依存のバージョン指定でストア外にファイルを書ける",
-   "todo": "pnpm 12.10.0 に更新",
-   "kev": false,
-   "at": "2026-12-23",
-   "urgency": "soon",
-   "comment": "pnpm v12を使っているなら今週中に更新を。global virtual storeを使ってなければ影響は少なそう"
   },
   "GHSA-jhx3-h4jg-xvj3": {
    "level": "check",
@@ -2237,13 +2235,6 @@
    "todo": "",
    "kev": false,
    "at": "2026-12-09"
-  },
-  "GHSA-mc5p-3gj7-h877": {
-   "level": "check",
-   "reason": "es-toolkitのHIGH。compatのtemplateで外から渡した値がコードとして動く",
-   "todo": "es-toolkit 1.53.1 に更新",
-   "kev": false,
-   "at": "2026-12-23"
   },
   "GHSA-mgv8-5r6j-2gjq": {
    "level": "watch",
@@ -2308,6 +2299,13 @@
    "kev": false,
    "at": "2026-12-30"
   },
+  "GHSA-ph72-6qx5-m2gq": {
+   "level": "watch",
+   "reason": "MEDIUM。includeChildMatches:false の無視設定が効かない",
+   "todo": "glob 15.0.5 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
+  },
   "GHSA-pjrx-hg69-69c9": {
    "level": "watch",
    "reason": "MEDIUM。ContaoのCSVインポートのXSS（重複の勧告）",
@@ -2328,13 +2326,6 @@
    "todo": "Paymenterを1.5.7に更新",
    "kev": false,
    "at": "2026-11-21"
-  },
-  "GHSA-pvqx-4ghw-x6gp": {
-   "level": "watch",
-   "reason": "MEDIUM。domutilsの位置比較が深い入れ子で遅くなる",
-   "todo": "domutils 4.1.0 に更新",
-   "kev": false,
-   "at": "2026-12-23"
   },
   "GHSA-q375-c72j-q2hj": {
    "level": "watch",
@@ -2384,13 +2375,6 @@
    "todo": "8.1.4に更新",
    "kev": false,
    "at": "2026-12-30"
-  },
-  "GHSA-q747-mqgr-4gh7": {
-   "level": "check",
-   "reason": "better-authのHIGH。確認前の電話番号を他人が取れる",
-   "todo": "better-auth 1.7.16 に更新",
-   "kev": false,
-   "at": "2026-12-23"
   },
   "GHSA-q7gf-2v9f-xq2p": {
    "level": "watch",
@@ -2459,13 +2443,6 @@
    "urgency": "now",
    "comment": "Drupalを外に公開しているなら今すぐ更新を。できないなら止めたほうがいい"
   },
-  "GHSA-qx47-vpjg-465w": {
-   "level": "watch",
-   "reason": "MEDIUM。domutilsのfind()が深い入れ子で遅くなる",
-   "todo": "domutils 4.1.0 に更新",
-   "kev": false,
-   "at": "2026-12-23"
-  },
   "GHSA-qxp6-2fh7-hvwj": {
    "level": "check",
    "reason": "node-tarでgzip展開が途中で失敗するとプロセスが落ちる。HIGHで攻撃コードあり",
@@ -2479,6 +2456,13 @@
    "todo": "",
    "kev": false,
    "at": "2026-12-12"
+  },
+  "GHSA-r8xv-p3w3-58q4": {
+   "level": "check",
+   "reason": "SGLangのHIGH。/server_info で設定したAPIキーが見える",
+   "todo": "sglang 1.0.0 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
   },
   "GHSA-r9qp-pqx5-8369": {
    "level": "check",
@@ -2528,6 +2512,13 @@
    "todo": "修正版の情報なし。ImageMathを使っているか確認",
    "kev": false,
    "at": "2026-12-22"
+  },
+  "GHSA-rx28-c24h-x234": {
+   "level": "check",
+   "reason": "wsのHIGHのDoS。バッファが残りメモリを使い切る",
+   "todo": "ws 8.23.2 / 7.5.15 / 6.2.8 / 5.2.9 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
   },
   "GHSA-rxxp-22w8-2353": {
    "level": "action",
@@ -2580,13 +2571,6 @@
    "kev": false,
    "at": "2026-12-03"
   },
-  "GHSA-v94f-35v7-v735": {
-   "level": "watch",
-   "reason": "MEDIUM。HTML出力で画像のaltがエスケープされずXSS",
-   "todo": "docutilsを0.23.1に更新",
-   "kev": false,
-   "at": "2026-12-22"
-  },
   "GHSA-vfxr-r8f8-gfmp": {
    "level": "watch",
    "reason": "MEDIUM。特定の書き方でSanctumがIDの一番小さいユーザーになる",
@@ -2636,12 +2620,26 @@
    "kev": false,
    "at": "2026-12-30"
   },
+  "GHSA-w4g8-mp59-hhc3": {
+   "level": "watch",
+   "reason": "LOW。globの無視設定が特定のパス指定ですり抜ける",
+   "todo": "glob 15.0.14 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
+  },
   "GHSA-w5x6-r6v9-m8mg": {
    "level": "watch",
    "reason": "LOW。パスワード再設定の応答時間でアカウントの有無が分かる",
    "todo": "ti-ext-userを4.2.0、ti-theme-orangeを4.3.0に更新",
    "kev": false,
    "at": "2026-12-01"
+  },
+  "GHSA-w7p6-25gg-jppr": {
+   "level": "check",
+   "reason": "wsのHIGHのDoS。フレームの解析で例外が出て落ちる",
+   "todo": "ws 8.23.2 / 7.5.15 / 6.2.8 / 5.2.9 以降に更新",
+   "kev": false,
+   "at": "2026-12-31"
   },
   "GHSA-w8m6-r35w-9xrq": {
    "level": "check",
@@ -2764,12 +2762,12 @@
    "kev": false,
    "at": "2026-12-05"
   },
-  "GHSA-x439-jhfh-v9x2": {
-   "level": "check",
-   "reason": "chrome-devtools-axiのHIGH。DNSリバインディングでChromeを操られる",
-   "todo": "chrome-devtools-axi 0.1.27 に更新",
+  "GHSA-x3pc-7mcg-p4r2": {
+   "level": "watch",
+   "reason": "MEDIUM。optimizationLevel:2 のときメモリを使い切る",
+   "todo": "minimatch 11.0.14 以降に更新",
    "kev": false,
-   "at": "2026-12-23"
+   "at": "2026-12-31"
   },
   "GHSA-x5pg-547h-6r2p": {
    "level": "watch",
