@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T06:47:23Z",
+ "updated_at": "2026-12-31T00:46:47Z",
  "items": {
   "CVE-2024-8928": {
    "level": "action",
@@ -675,147 +675,12 @@
    "kev": false,
    "at": "2026-11-10"
   },
-  "CVE-2026-42356": {
-   "level": "watch",
-   "reason": "httpdのCGI内部リダイレクト先がCGIとして実行。LOW",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-42528": {
-   "level": "watch",
-   "reason": "mod_davでロック作成権限者がプロセスを落とす。MEDIUM",
-   "todo": "httpd 2.4.69に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-46729": {
-   "level": "check",
-   "reason": "mod_heartmonitorのNULL参照。モジュール使用時のみ",
-   "todo": "mod_heartmonitorの利用有無を確認",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-47360": {
-   "level": "check",
-   "reason": "mod_session_cookieでセッションCookieがバックエンドに渡る",
-   "todo": "mod_session_cookieの利用有無を確認",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-48005": {
-   "level": "check",
-   "reason": "mod_auth_digestでAuthDigestNcCheck有効時に認証なしDoS",
-   "todo": "httpd 2.4.69に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-56153": {
-   "level": "check",
-   "reason": "mod_charset_liteの境界外書込み。モジュール使用時のみ",
-   "todo": "mod_charset_liteの利用有無を確認",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-56154": {
-   "level": "check",
-   "reason": "mod_rewriteのLA-U先読み使用時にUAF。CRITICAL",
-   "todo": "%{LA-U:...}の使用有無を確認",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-56449": {
-   "level": "check",
-   "reason": "mod_proxy_htmlで細工レスポンスにより境界外書込み",
-   "todo": "mod_proxy_htmlの利用有無を確認",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-57941": {
-   "level": "action",
-   "reason": "httpdのmod_http2で解放後のメモリ使用。CRITICAL",
-   "todo": "mod_http2を使っているなら2.4.68より新しい版に更新",
-   "kev": false,
-   "at": "2026-11-02",
-   "urgency": "soon",
-   "comment": "HTTP/2を有効にしているなら数日のうちに更新したい"
-  },
-  "CVE-2026-58415": {
-   "level": "watch",
-   "reason": "mod_dav_fsで.DAV状態ディレクトリが読める。MEDIUM",
-   "todo": "httpd 2.4.69に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
   "CVE-2026-58577": {
    "level": "watch",
    "reason": "mod_http2の後始末漏れ。未採点で説明から深刻さが読み取れない",
    "todo": "",
    "kev": false,
    "at": "2026-12-11"
-  },
-  "CVE-2026-59685": {
-   "level": "check",
-   "reason": "Windows上のhttpdで8.3形式パスの境界外書込み",
-   "todo": "Windowsで運用していないか確認",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-59797": {
-   "level": "check",
-   "reason": "mod_sslのSSLRequireとファイル関連式で権限管理不備。CRITICAL",
-   "todo": "SSLRequireの使用有無を確認",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-63045": {
-   "level": "check",
-   "reason": "mod_proxy_ftpの前方プロキシ構成で任意ホストへ接続",
-   "todo": "httpd 2.4.69に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-63292": {
-   "level": "check",
-   "reason": "mod_vhost_aliasで上限を緩めた場合にスタック溢れ",
-   "todo": "httpd 2.4.69に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-63686": {
-   "level": "check",
-   "reason": "mod_xml2encで信頼できないバックエンドからDoS",
-   "todo": "httpd 2.4.69に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-63718": {
-   "level": "check",
-   "reason": "mod_proxy_uwsgiでレスポンススマグリング",
-   "todo": "mod_proxy_uwsgiの利用有無を確認",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-73636": {
-   "level": "check",
-   "reason": "mod_auth_digestでNonceLifetime=0時にリプレイ。MITM前提",
-   "todo": "httpd 2.4.69に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-73637": {
-   "level": "check",
-   "reason": "mod_auth_digestの同時要求でUAF。特定設定のみ",
-   "todo": "httpd 2.4.69に更新",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-79768": {
-   "level": "watch",
-   "reason": "mod_userdirの特定設定でパス同値の問題。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-02"
   },
   "CVE-2026-90797": {
    "level": "check",
@@ -849,13 +714,6 @@
    "level": "check",
    "reason": "mapの正規表現キャプチャをrootやログで先に参照する設定のみ",
    "todo": "該当するmap設定がないか確認",
-   "kev": false,
-   "at": "2026-11-02"
-  },
-  "CVE-2026-93546": {
-   "level": "check",
-   "reason": "mod_dav_fsで書込権限を持つ利用者がDBを破損。HIGH",
-   "todo": "WebDAVの利用有無を確認",
    "kev": false,
    "at": "2026-11-02"
   },
@@ -2629,6 +2487,13 @@
    "kev": false,
    "at": "2026-11-21"
   },
+  "GHSA-rc5x-vh5v-473f": {
+   "level": "check",
+   "reason": "AVideoのCRITICAL。CVE-2026-45578の修正が不完全だったもの",
+   "todo": "AVideoを使っていれば29.1.0に更新",
+   "kev": false,
+   "at": "2026-12-31"
+  },
   "GHSA-rfq9-vxwf-vmg8": {
    "level": "watch",
    "reason": "MEDIUM。TastyIgniterの外部URL取得でSSRFにつながるおそれ",
@@ -2805,13 +2670,6 @@
    "todo": "symfony/http-kernel 5.4.56/6.4.50/7.4.23/8.1.11に更新",
    "kev": false,
    "at": "2026-12-02"
-  },
-  "GHSA-wgvx-x5g3-9v29": {
-   "level": "watch",
-   "reason": "baserCMSの管理APIでセッション経由の認可回避。MEDIUM",
-   "todo": "",
-   "kev": false,
-   "at": "2026-11-20"
   },
   "GHSA-wh26-m7f7-f77g": {
    "level": "watch",
