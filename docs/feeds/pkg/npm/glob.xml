@@ -7,32 +7,32 @@
 <updated>2026-12-31T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (LOW)</title>
+<title>[様子見] npm: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (LOW)</title>
 <link href="https://github.com/advisories/GHSA-w4g8-mp59-hhc3"/>
 <id>urn:bug-hou:GHSA-w4g8-mp59-hhc3</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;glob &amp;gt;= 9.2.0, &amp;lt; 15.0.14 → 15.0.14&lt;/p&gt;&lt;p&gt;CVE-2026-162268&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。globの無視設定が特定のパス指定ですり抜ける&lt;br&gt;→ glob 15.0.14 以降に更新&lt;/p&gt;&lt;p&gt;glob &amp;gt;= 9.2.0, &amp;lt; 15.0.14 → 15.0.14&lt;/p&gt;&lt;p&gt;CVE-2026-162268&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings (MEDIUM)</title>
+<title>[様子見] npm: Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-ph72-6qx5-m2gq"/>
 <id>urn:bug-hou:GHSA-ph72-6qx5-m2gq</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;glob &amp;gt;= 10.4.0, &amp;lt;= 15.0.4 → 15.0.5&lt;/p&gt;&lt;p&gt;CVE-2026-162270&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。includeChildMatches:false の無視設定が効かない&lt;br&gt;→ glob 15.0.5 以降に更新&lt;/p&gt;&lt;p&gt;glob &amp;gt;= 10.4.0, &amp;lt;= 15.0.4 → 15.0.5&lt;/p&gt;&lt;p&gt;CVE-2026-162270&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Glob: Incomplete fix for CVE-2026-144291 still drops absolute ignore in bundled build when root has braces and windowsPathsNoEscape is set (MEDIUM)</title>
+<title>[様子見] npm: Glob: Incomplete fix for CVE-2026-144291 still drops absolute ignore in bundled build when root has braces and windowsPathsNoEscape is set (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-hp5p-9wvv-f553"/>
 <id>urn:bug-hou:GHSA-hp5p-9wvv-f553</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;glob &amp;gt;= 14.0.6, &amp;lt; 14.0.8 → 14.0.8, glob &amp;gt;= 15.0.0, &amp;lt; 15.0.1 → 15.0.1&lt;/p&gt;&lt;p&gt;CVE-2026-162277&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。rootに波かっこがありwindowsPathsNoEscape設定時のみ&lt;br&gt;→ glob 15.0.1 / 14.0.8 以降に更新&lt;/p&gt;&lt;p&gt;glob &amp;gt;= 14.0.6, &amp;lt; 14.0.8 → 14.0.8, glob &amp;gt;= 15.0.0, &amp;lt; 15.0.1 → 15.0.1&lt;/p&gt;&lt;p&gt;CVE-2026-162277&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX (MEDIUM)</title>
+<title>[様子見] npm: Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-c2rc-mfgr-7g6v"/>
 <id>urn:bug-hou:GHSA-c2rc-mfgr-7g6v</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;glob &amp;gt;= 14.0.0, &amp;lt; 14.0.9 → 14.0.9, glob &amp;gt;= 15.0.0, &amp;lt; 15.0.3 → 15.0.3&lt;/p&gt;&lt;p&gt;CVE-2026-162274&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。rootにバックスラッシュがあるときだけ無視設定が効かない&lt;br&gt;→ glob 15.0.3 / 14.0.9 以降に更新&lt;/p&gt;&lt;p&gt;glob &amp;gt;= 14.0.0, &amp;lt; 14.0.9 → 14.0.9, glob &amp;gt;= 15.0.0, &amp;lt; 15.0.3 → 15.0.3&lt;/p&gt;&lt;p&gt;CVE-2026-162274&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>npm: Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces (MEDIUM)</title>

@@ -7,32 +7,32 @@
 <updated>2026-12-31T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap (MEDIUM)</title>
+<title>[様子見] npm: minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-x3pc-7mcg-p4r2"/>
 <id>urn:bug-hou:GHSA-x3pc-7mcg-p4r2</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;minimatch &amp;gt;= 11.0.8, &amp;lt; 11.0.14 → 11.0.14&lt;/p&gt;&lt;p&gt;CVE-2026-162209&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。optimizationLevel:2 のときメモリを使い切る&lt;br&gt;→ minimatch 11.0.14 以降に更新&lt;/p&gt;&lt;p&gt;minimatch &amp;gt;= 11.0.8, &amp;lt; 11.0.14 → 11.0.14&lt;/p&gt;&lt;p&gt;CVE-2026-162209&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns (MEDIUM)</title>
+<title>[様子見] npm: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-69rp-mmxg-f33g"/>
 <id>urn:bug-hou:GHSA-69rp-mmxg-f33g</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;minimatch &amp;gt;= 11.0.0, &amp;lt;= 11.0.22 → 11.0.23, @isaacs/nonrecursive-glob-match &amp;gt;= 1.0.1, &amp;lt;= 1.1.10 → 1.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-162208&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。minimatchのキャッシュでメモリを使いすぎる&lt;br&gt;→ minimatch 11.0.23 / nonrecursive-glob-match 1.1.11 以降に更新&lt;/p&gt;&lt;p&gt;minimatch &amp;gt;= 11.0.0, &amp;lt;= 11.0.22 → 11.0.23, @isaacs/nonrecursive-glob-match &amp;gt;= 1.0.1, &amp;lt;= 1.1.10 → 1.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-162208&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax` (LOW)</title>
+<title>[様子見] npm: minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax` (LOW)</title>
 <link href="https://github.com/advisories/GHSA-49wm-jrhm-7jr8"/>
 <id>urn:bug-hou:GHSA-49wm-jrhm-7jr8</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;minimatch &amp;gt;= 11.0.3, &amp;lt;= 11.0.11 → 11.0.12&lt;/p&gt;&lt;p&gt;CVE-2026-162211&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。minimatchのキャッシュで別の設定が混ざる&lt;br&gt;→ minimatch 11.0.12 以降に更新&lt;/p&gt;&lt;p&gt;minimatch &amp;gt;= 11.0.3, &amp;lt;= 11.0.11 → 11.0.12&lt;/p&gt;&lt;p&gt;CVE-2026-162211&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: minimatch: Cache poisoning through `defaults()`: `optionsKey()`'s JSON key omits inherited options that `copyOptions()` passes to the matcher (LOW)</title>
+<title>[様子見] npm: minimatch: Cache poisoning through `defaults()`: `optionsKey()`'s JSON key omits inherited options that `copyOptions()` passes to the matcher (LOW)</title>
 <link href="https://github.com/advisories/GHSA-2mvf-44v5-7m6v"/>
 <id>urn:bug-hou:GHSA-2mvf-44v5-7m6v</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;minimatch &amp;gt;= 11.0.6, &amp;lt;= 11.0.10 → 11.0.11&lt;/p&gt;&lt;p&gt;CVE-2026-162249&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; LOW。defaults() を使うとキャッシュで設定が混ざる&lt;br&gt;→ minimatch 11.0.11 以降に更新&lt;/p&gt;&lt;p&gt;minimatch &amp;gt;= 11.0.6, &amp;lt;= 11.0.10 → 11.0.11&lt;/p&gt;&lt;p&gt;CVE-2026-162249&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] npm: minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation (MEDIUM)</title>

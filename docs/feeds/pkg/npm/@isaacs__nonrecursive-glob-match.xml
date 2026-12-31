@@ -7,10 +7,10 @@
 <updated>2026-12-31T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns (MEDIUM)</title>
+<title>[様子見] npm: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns (MEDIUM)</title>
 <link href="https://github.com/advisories/GHSA-69rp-mmxg-f33g"/>
 <id>urn:bug-hou:GHSA-69rp-mmxg-f33g</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;minimatch &amp;gt;= 11.0.0, &amp;lt;= 11.0.22 → 11.0.23, @isaacs/nonrecursive-glob-match &amp;gt;= 1.0.1, &amp;lt;= 1.1.10 → 1.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-162208&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。minimatchのキャッシュでメモリを使いすぎる&lt;br&gt;→ minimatch 11.0.23 / nonrecursive-glob-match 1.1.11 以降に更新&lt;/p&gt;&lt;p&gt;minimatch &amp;gt;= 11.0.0, &amp;lt;= 11.0.22 → 11.0.23, @isaacs/nonrecursive-glob-match &amp;gt;= 1.0.1, &amp;lt;= 1.1.10 → 1.1.11&lt;/p&gt;&lt;p&gt;CVE-2026-162208&lt;/p&gt;</content>
 </entry>
 </feed>

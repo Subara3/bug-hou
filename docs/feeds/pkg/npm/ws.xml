@@ -7,32 +7,32 @@
 <updated>2026-12-31T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: ws: DoS via uncaught TypeError when parsing WebSocket frames (HIGH)</title>
+<title>[要確認] npm: ws: DoS via uncaught TypeError when parsing WebSocket frames (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-w7p6-25gg-jppr"/>
 <id>urn:bug-hou:GHSA-w7p6-25gg-jppr</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;ws &amp;gt;= 5.0.0, &amp;lt; 5.2.9 → 5.2.9, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.8 → 6.2.8, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.15 → 7.5.15, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.2 → 8.23.2&lt;/p&gt;&lt;p&gt;CVE-2026-162252&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; wsのHIGHのDoS。フレームの解析で例外が出て落ちる&lt;br&gt;→ ws 8.23.2 / 7.5.15 / 6.2.8 / 5.2.9 以降に更新&lt;/p&gt;&lt;p&gt;ws &amp;gt;= 5.0.0, &amp;lt; 5.2.9 → 5.2.9, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.8 → 6.2.8, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.15 → 7.5.15, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.2 → 8.23.2&lt;/p&gt;&lt;p&gt;CVE-2026-162252&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: ws: Memory exhaustion DoS via retained backing buffers (HIGH)</title>
+<title>[要確認] npm: ws: Memory exhaustion DoS via retained backing buffers (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-rx28-c24h-x234"/>
 <id>urn:bug-hou:GHSA-rx28-c24h-x234</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;ws &amp;lt; 5.2.9 → 5.2.9, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.8 → 6.2.8, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.15 → 7.5.15, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.2 → 8.23.2&lt;/p&gt;&lt;p&gt;CVE-2026-162253&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; wsのHIGHのDoS。バッファが残りメモリを使い切る&lt;br&gt;→ ws 8.23.2 / 7.5.15 / 6.2.8 / 5.2.9 以降に更新&lt;/p&gt;&lt;p&gt;ws &amp;lt; 5.2.9 → 5.2.9, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.8 → 6.2.8, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.15 → 7.5.15, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.2 → 8.23.2&lt;/p&gt;&lt;p&gt;CVE-2026-162253&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: ws: DoS via unaborted decompression after payload limit exceeded (HIGH)</title>
+<title>[要確認] npm: ws: DoS via unaborted decompression after payload limit exceeded (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-8862-65x6-997w"/>
 <id>urn:bug-hou:GHSA-8862-65x6-997w</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;ws &amp;gt;= 2.0.0, &amp;lt; 5.2.10 → 5.2.10, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.9 → 6.2.9, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.16 → 7.5.16, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.4 → 8.23.4&lt;/p&gt;&lt;p&gt;CVE-2026-162250&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; wsのHIGHのDoS。上限超えのあとも展開が止まらない&lt;br&gt;→ ws 8.23.4 / 7.5.16 / 6.2.9 / 5.2.10 以降に更新&lt;/p&gt;&lt;p&gt;ws &amp;gt;= 2.0.0, &amp;lt; 5.2.10 → 5.2.10, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.9 → 6.2.9, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.16 → 7.5.16, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.4 → 8.23.4&lt;/p&gt;&lt;p&gt;CVE-2026-162250&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>npm: ws: DoS via event loop blocking when parsing WebSocket frames (HIGH)</title>
+<title>[要確認] npm: ws: DoS via event loop blocking when parsing WebSocket frames (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-25qv-j4h4-x525"/>
 <id>urn:bug-hou:GHSA-25qv-j4h4-x525</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;ws &amp;gt;= 2.0.0, &amp;lt; 5.2.10 → 5.2.10, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.9 → 6.2.9, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.16 → 7.5.16, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.4 → 8.23.4&lt;/p&gt;&lt;p&gt;CVE-2026-162251&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; wsのHIGHのDoS。フレームの解析で処理が止まる&lt;br&gt;→ ws 8.23.4 / 7.5.16 / 6.2.9 / 5.2.10 以降に更新&lt;/p&gt;&lt;p&gt;ws &amp;gt;= 2.0.0, &amp;lt; 5.2.10 → 5.2.10, ws &amp;gt;= 6.0.0, &amp;lt; 6.2.9 → 6.2.9, ws &amp;gt;= 7.0.0, &amp;lt; 7.5.16 → 7.5.16, ws &amp;gt;= 8.0.0, &amp;lt; 8.23.4 → 8.23.4&lt;/p&gt;&lt;p&gt;CVE-2026-162251&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>npm: ws: Memory exhaustion DoS via unbounded automatic pong responses (HIGH)</title>

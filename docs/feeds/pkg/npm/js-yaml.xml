@@ -7,10 +7,10 @@
 <updated>2026-12-31T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>npm: js-yaml: Uncontrolled Resource Consumption (HIGH)</title>
+<title>[要確認] npm: js-yaml: Uncontrolled Resource Consumption (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-2xrw-5p2q-h55j"/>
 <id>urn:bug-hou:GHSA-2xrw-5p2q-h55j</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;js-yaml &amp;gt;= 3.0.0, &amp;lt; 3.15.3 → 3.15.3, js-yaml &amp;gt;= 4.0.0, &amp;lt; 4.3.3 → 4.3.3&lt;/p&gt;&lt;p&gt;CVE-2026-162278&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; js-yamlのHIGH。資源を使い切らせられる&lt;br&gt;→ js-yaml 4.3.3 / 3.15.3 以降に更新&lt;/p&gt;&lt;p&gt;js-yaml &amp;gt;= 3.0.0, &amp;lt; 3.15.3 → 3.15.3, js-yaml &amp;gt;= 4.0.0, &amp;lt; 4.3.3 → 4.3.3&lt;/p&gt;&lt;p&gt;CVE-2026-162278&lt;/p&gt;</content>
 </entry>
 </feed>

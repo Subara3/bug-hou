@@ -7,17 +7,17 @@
 <updated>2026-12-31T00:00:00Z</updated>
 <author><name>バグ報</name></author>
 <entry>
-<title>pip: SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977) (HIGH)</title>
+<title>[要確認] pip: SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977) (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-r8xv-p3w3-58q4"/>
 <id>urn:bug-hou:GHSA-r8xv-p3w3-58q4</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;sglang &amp;gt;= 0.5.8, &amp;lt; 1.0.0 → 1.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-15977&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; SGLangのHIGH。/server_info で設定したAPIキーが見える&lt;br&gt;→ sglang 1.0.0 以降に更新&lt;/p&gt;&lt;p&gt;sglang &amp;gt;= 0.5.8, &amp;lt; 1.0.0 → 1.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-15977&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>pip: SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978) (CRITICAL)</title>
+<title>[要確認] pip: SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978) (CRITICAL)</title>
 <link href="https://github.com/advisories/GHSA-cpqq-22v3-2wfm"/>
 <id>urn:bug-hou:GHSA-cpqq-22v3-2wfm</id>
 <updated>2026-12-31T00:00:00Z</updated>
-<content type="html">&lt;p&gt;sglang &amp;gt;= 0.4.0, &amp;lt; 1.0.0 → 1.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-15978&lt;/p&gt;</content>
+<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; 利用者の少ないSGLangのCRITICAL。ログインなしでモデルを抜かれ改ざんされる&lt;br&gt;→ sglang 1.0.0 以降に更新&lt;/p&gt;&lt;p&gt;sglang &amp;gt;= 0.4.0, &amp;lt; 1.0.0 → 1.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-15978&lt;/p&gt;</content>
 </entry>
 </feed>
