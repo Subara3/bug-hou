@@ -4,8 +4,22 @@
 <link href="https://subara3.github.io/bug-hou/"/>
 <link rel="self" href="https://subara3.github.io/bug-hou/feeds/eco/pip.xml"/>
 <id>https://subara3.github.io/bug-hou/feeds/eco/pip.xml</id>
-<updated>2026-12-30T00:00:00Z</updated>
+<updated>2026-12-31T00:00:00Z</updated>
 <author><name>バグ報</name></author>
+<entry>
+<title>Python: SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977) (HIGH)</title>
+<link href="https://github.com/advisories/GHSA-r8xv-p3w3-58q4"/>
+<id>urn:bug-hou:GHSA-r8xv-p3w3-58q4</id>
+<updated>2026-12-31T00:00:00Z</updated>
+<content type="html">&lt;p&gt;sglang &amp;gt;= 0.5.8, &amp;lt; 1.0.0 → 1.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-15977&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python: SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978) (CRITICAL)</title>
+<link href="https://github.com/advisories/GHSA-cpqq-22v3-2wfm"/>
+<id>urn:bug-hou:GHSA-cpqq-22v3-2wfm</id>
+<updated>2026-12-31T00:00:00Z</updated>
+<content type="html">&lt;p&gt;sglang &amp;gt;= 0.4.0, &amp;lt; 1.0.0 → 1.0.0&lt;/p&gt;&lt;p&gt;CVE-2026-15978&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[要確認] Python: python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()` (HIGH)</title>
 <link href="https://github.com/advisories/GHSA-p3g4-mcgr-866r"/>
@@ -68,13 +82,6 @@
 <id>urn:bug-hou:GHSA-vxwm-8m4v-3m2w</id>
 <updated>2026-12-22T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; pypdfのHIGH。細工したCMapでメモリを使いきらせる&lt;br&gt;→ pypdf 7.2.0 に更新&lt;/p&gt;&lt;p&gt;pypdf &amp;lt; 7.2.0 → 7.2.0&lt;/p&gt;&lt;p&gt;CVE-2026-150312&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[様子見] Python: Docutils: HTML writers allow XSS through unescaped image alt text (MEDIUM)</title>
-<link href="https://github.com/advisories/GHSA-v94f-35v7-v735"/>
-<id>urn:bug-hou:GHSA-v94f-35v7-v735</id>
-<updated>2026-12-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; MEDIUM。HTML出力で画像のaltがエスケープされずXSS&lt;br&gt;→ docutilsを0.23.1に更新&lt;/p&gt;&lt;p&gt;docutils &amp;lt; 0.23.1 → 0.23.1&lt;/p&gt;&lt;p&gt;CVE-2026-144966&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>[様子見] Python: Pillow: ImageMath integer division and modulo can trigger a hardware exception (MEDIUM)</title>
@@ -348,12 +355,5 @@
 <id>urn:bug-hou:GHSA-6w35-hmhh-pv63</id>
 <updated>2026-12-10T00:00:00Z</updated>
 <content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：様子見&lt;/b&gt; django-email-learningでログインした人が他組織のコースを見られるMEDIUM&lt;br&gt;→ django-email-learning 1.17.0に更新&lt;/p&gt;&lt;p&gt;django-email-learning &amp;lt; 1.17.0 → 1.17.0&lt;/p&gt;&lt;p&gt;CVE-2026-77419&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[要確認] Python: Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True (HIGH)</title>
-<link href="https://github.com/advisories/GHSA-3pfc-79r8-p8r7"/>
-<id>urn:bug-hou:GHSA-3pfc-79r8-p8r7</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<content type="html">&lt;p&gt;&lt;b&gt;Claudeの仕分け：要確認&lt;/b&gt; Rayのread_numpyが信頼できないデータをpickleで読み込むHIGH&lt;br&gt;→ ray 2.57.0に更新&lt;/p&gt;&lt;p&gt;ray &amp;lt; 2.57.0 → 2.57.0&lt;/p&gt;&lt;p&gt;CVE-2026-126195&lt;/p&gt;</content>
 </entry>
 </feed>

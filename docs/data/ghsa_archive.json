@@ -1,5 +1,135 @@
 [
  {
+  "id": "GHSA-w4g8-mp59-hhc3",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162268",
+  "summary": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "published": "2026-12-31",
+  "url": "https://github.com/advisories/GHSA-w4g8-mp59-hhc3",
+  "kev": false,
+  "packages": [
+   {
+    "name": "glob",
+    "range": ">= 9.2.0, < 15.0.14",
+    "fixed": "15.0.14"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-69rp-mmxg-f33g",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162208",
+  "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+  "severity": "MEDIUM",
+  "score": 5.9,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-31",
+  "url": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
+  "kev": false,
+  "packages": [
+   {
+    "name": "minimatch",
+    "range": ">= 11.0.0, <= 11.0.22",
+    "fixed": "11.0.23"
+   },
+   {
+    "name": "@isaacs/nonrecursive-glob-match",
+    "range": ">= 1.0.1, <= 1.1.10",
+    "fixed": "1.1.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-8862-65x6-997w",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162250",
+  "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-31",
+  "url": "https://github.com/advisories/GHSA-8862-65x6-997w",
+  "kev": false,
+  "packages": [
+   {
+    "name": "ws",
+    "range": ">= 2.0.0, < 5.2.10",
+    "fixed": "5.2.10"
+   },
+   {
+    "name": "ws",
+    "range": ">= 6.0.0, < 6.2.9",
+    "fixed": "6.2.9"
+   },
+   {
+    "name": "ws",
+    "range": ">= 7.0.0, < 7.5.16",
+    "fixed": "7.5.16"
+   },
+   {
+    "name": "ws",
+    "range": ">= 8.0.0, < 8.23.4",
+    "fixed": "8.23.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-25qv-j4h4-x525",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162251",
+  "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-31",
+  "url": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+  "kev": false,
+  "packages": [
+   {
+    "name": "ws",
+    "range": ">= 2.0.0, < 5.2.10",
+    "fixed": "5.2.10"
+   },
+   {
+    "name": "ws",
+    "range": ">= 6.0.0, < 6.2.9",
+    "fixed": "6.2.9"
+   },
+   {
+    "name": "ws",
+    "range": ">= 7.0.0, < 7.5.16",
+    "fixed": "7.5.16"
+   },
+   {
+    "name": "ws",
+    "range": ">= 8.0.0, < 8.23.4",
+    "fixed": "8.23.4"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-x3pc-7mcg-p4r2",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162209",
+  "summary": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+  "severity": "MEDIUM",
+  "score": 5.9,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-31",
+  "url": "https://github.com/advisories/GHSA-x3pc-7mcg-p4r2",
+  "kev": false,
+  "packages": [
+   {
+    "name": "minimatch",
+    "range": ">= 11.0.8, < 11.0.14",
+    "fixed": "11.0.14"
+   }
+  ]
+ },
+ {
   "id": "GHSA-fqqw-8w82-9whr",
   "ecosystem": "npm",
   "cve": "CVE-2026-162103",
@@ -597,6 +727,241 @@
     "name": "wwbn/avideo",
     "range": "<= 29.0",
     "fixed": "29.1.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-ph72-6qx5-m2gq",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162270",
+  "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+  "severity": "MEDIUM",
+  "score": 6.3,
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-ph72-6qx5-m2gq",
+  "kev": false,
+  "packages": [
+   {
+    "name": "glob",
+    "range": ">= 10.4.0, <= 15.0.4",
+    "fixed": "15.0.5"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-w7p6-25gg-jppr",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162252",
+  "summary": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
+  "kev": false,
+  "packages": [
+   {
+    "name": "ws",
+    "range": ">= 5.0.0, < 5.2.9",
+    "fixed": "5.2.9"
+   },
+   {
+    "name": "ws",
+    "range": ">= 6.0.0, < 6.2.8",
+    "fixed": "6.2.8"
+   },
+   {
+    "name": "ws",
+    "range": ">= 7.0.0, < 7.5.15",
+    "fixed": "7.5.15"
+   },
+   {
+    "name": "ws",
+    "range": ">= 8.0.0, < 8.23.2",
+    "fixed": "8.23.2"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-rx28-c24h-x234",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162253",
+  "summary": "ws: Memory exhaustion DoS via retained backing buffers",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-rx28-c24h-x234",
+  "kev": false,
+  "packages": [
+   {
+    "name": "ws",
+    "range": "< 5.2.9",
+    "fixed": "5.2.9"
+   },
+   {
+    "name": "ws",
+    "range": ">= 6.0.0, < 6.2.8",
+    "fixed": "6.2.8"
+   },
+   {
+    "name": "ws",
+    "range": ">= 7.0.0, < 7.5.15",
+    "fixed": "7.5.15"
+   },
+   {
+    "name": "ws",
+    "range": ">= 8.0.0, < 8.23.2",
+    "fixed": "8.23.2"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c2rc-mfgr-7g6v",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162274",
+  "summary": "Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
+  "severity": "MEDIUM",
+  "score": 6.3,
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-c2rc-mfgr-7g6v",
+  "kev": false,
+  "packages": [
+   {
+    "name": "glob",
+    "range": ">= 14.0.0, < 14.0.9",
+    "fixed": "14.0.9"
+   },
+   {
+    "name": "glob",
+    "range": ">= 15.0.0, < 15.0.3",
+    "fixed": "15.0.3"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-49wm-jrhm-7jr8",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162211",
+  "summary": "minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-49wm-jrhm-7jr8",
+  "kev": false,
+  "packages": [
+   {
+    "name": "minimatch",
+    "range": ">= 11.0.3, <= 11.0.11",
+    "fixed": "11.0.12"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-2mvf-44v5-7m6v",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162249",
+  "summary": "minimatch: Cache poisoning through `defaults()`: `optionsKey()`'s JSON key omits inherited options that `copyOptions()` passes to the matcher",
+  "severity": "LOW",
+  "score": 3.7,
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-2mvf-44v5-7m6v",
+  "kev": false,
+  "packages": [
+   {
+    "name": "minimatch",
+    "range": ">= 11.0.6, <= 11.0.10",
+    "fixed": "11.0.11"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-hp5p-9wvv-f553",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162277",
+  "summary": "Glob: Incomplete fix for CVE-2026-144291 still drops absolute ignore in bundled build when root has braces and windowsPathsNoEscape is set",
+  "severity": "MEDIUM",
+  "score": 6.3,
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-hp5p-9wvv-f553",
+  "kev": false,
+  "packages": [
+   {
+    "name": "glob",
+    "range": ">= 14.0.6, < 14.0.8",
+    "fixed": "14.0.8"
+   },
+   {
+    "name": "glob",
+    "range": ">= 15.0.0, < 15.0.1",
+    "fixed": "15.0.1"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-2xrw-5p2q-h55j",
+  "ecosystem": "npm",
+  "cve": "CVE-2026-162278",
+  "summary": "js-yaml: Uncontrolled Resource Consumption",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-2xrw-5p2q-h55j",
+  "kev": false,
+  "packages": [
+   {
+    "name": "js-yaml",
+    "range": ">= 3.0.0, < 3.15.3",
+    "fixed": "3.15.3"
+   },
+   {
+    "name": "js-yaml",
+    "range": ">= 4.0.0, < 4.3.3",
+    "fixed": "4.3.3"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-cpqq-22v3-2wfm",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-15978",
+  "summary": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+  "severity": "CRITICAL",
+  "score": 9.1,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+  "kev": false,
+  "packages": [
+   {
+    "name": "sglang",
+    "range": ">= 0.4.0, < 1.0.0",
+    "fixed": "1.0.0"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-r8xv-p3w3-58q4",
+  "ecosystem": "pip",
+  "cve": "CVE-2026-15977",
+  "summary": "SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+  "severity": "HIGH",
+  "score": 7.5,
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "published": "2026-12-30",
+  "url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4",
+  "kev": false,
+  "packages": [
+   {
+    "name": "sglang",
+    "range": ">= 0.5.8, < 1.0.0",
+    "fixed": "1.0.0"
    }
   ]
  },
